@@ -23,25 +23,55 @@ RSS_FEEDS = {
     "Brasil": [
         "https://www12.senado.leg.br/noticias/rss",
         "https://www.camara.leg.br/noticias/rss/dinamico/POLITICA",
-        "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
         "https://g1.globo.com/rss/g1/politica/"
     ],
     "Geopolitica": [
         "https://g1.globo.com/rss/g1/mundo/",
-        "https://feeds.bbci.co.uk/portuguese/rss.xml",
-        "https://feeds.bbci.co.uk/news/world/rss.xml"
+        "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "https://feeds.bbci.co.uk/portuguese/rss.xml"
     ],
     "Mercado_Financeiro": [
         "https://www.infomoney.com.br/mercados/feed/",
-        "https://g1.globo.com/rss/g1/economia/",
-        "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+        "https://www.infomoney.com.br/onde-investir/feed/",
+        "https://g1.globo.com/rss/g1/economia/"
     ],
     "Industria_e_Tecnologia": [
-        "https://g1.globo.com/rss/g1/tecnologia/",
         "https://techcrunch.com/feed/",
+        "https://g1.globo.com/rss/g1/tecnologia/",
         "https://www.infomoney.com.br/business/feed/"
     ]
 }
+
+
+def fetch_live_market_quotes():
+    """Fetches real market quotes (Ibovespa, USD/BRL, Brent, S&P 500) from Yahoo Finance open chart API."""
+    tickers = [
+        ("^BVSP", "Ibovespa", "pts"),
+        ("USDBRL=X", "Dólar (USD/BRL)", "R$"),
+        ("BZ=F", "Petróleo Brent", "US$"),
+        ("^GSPC", "S&P 500", "pts")
+    ]
+    lines = []
+    for sym, label, unit in tickers:
+        try:
+            url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5d&interval=1d"
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            meta = data["chart"]["result"][0]["meta"]
+            price = meta.get("regularMarketPrice")
+            prev = meta.get("chartPreviousClose") or meta.get("previousClose")
+            if price is not None:
+                chg = ((price - prev) / prev * 100.0) if prev else 0.0
+                sign = "+" if chg >= 0 else ""
+                if unit == "pts":
+                    val_str = f"{price:,.0f} pts".replace(",", ".")
+                else:
+                    val_str = f"{unit} {price:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+                lines.append(f"- {label}: {val_str} ({sign}{chg:.2f}%)")
+        except Exception:
+            continue
+    return "\n".join(lines)
 
 
 def fetch_rss_news(category, max_items=14):
@@ -81,14 +111,14 @@ CATEGORY_META = {
     },
     "Mercado_Financeiro": {
         "label": "📈 Mercado Financeiro",
-        "scope": "Fechamento brasileiro e global: Dólar, Ibovespa, Selic/CDI, Curva DI, fluxo estrangeiro, inflação (IPCA) e impacto real em CDBs, Tesouro, crédito e custos operacionais.",
-        "sources": "B3, Banco Central, IBGE, InfoMoney, Broadcast/Estadão, Reuters Markets.",
+        "scope": "EXCLUSIVAMENTE Bolsa de Valores (Ibovespa, ações em destaque, S&P 500), câmbio (Dólar), juros (Selic/CDI, curva DI), inflação (IPCA) e fluxo de investidores. PROIBIDO incluir notícias de inovação, projetos governamentais de tecnologia (ex.: Funttel) ou política partidária pura.",
+        "sources": "Cotações ao vivo (Yahoo Finance/B3), InfoMoney Mercados, G1 Economia.",
         "panel_cols": ["Indicador", "Cotação / Dado", "Leitura Prática"]
     },
     "Industria_e_Tecnologia": {
-        "label": "⚙️ Indústria e Tecnologia",
-        "scope": "Semicondutores, IA (Nvidia, TSMC, encapsulamento avançado, HBM), energia para data centers, infraestrutura elétrica, BNDES/indústria brasileira e cadeias produtivas globais.",
-        "sources": "Reuters Tech, Investor Relations (Nvidia/TSMC), BNDES, CNI, Financial Times/Bloomberg resumos abertos.",
+        "label": "⚙️ Indústria e Inovação",
+        "scope": "EXCLUSIVAMENTE investimentos industriais, tecnologia, IA, semicondutores, data centers, energia industrial, fábricas, telecomunicações e inovação produtiva. PROIBIDO política partidária ou cotações do Ibovespa.",
+        "sources": "TechCrunch, G1 Tecnologia, InfoMoney Business.",
         "panel_cols": ["Setor / Ator", "Dado / Marco", "Leitura Prática"]
     }
 }
@@ -199,10 +229,12 @@ def generate_observatorio(category):
 
     blind_spots_txt = ", ".join(profile["blind_spots"]) if profile["blind_spots"] else "nenhum registrado ainda"
     live_news = fetch_rss_news(category)
+    live_quotes = fetch_live_market_quotes() if category in ("Mercado_Financeiro", "Geopolitica") else ""
+    quotes_block = f"\nCOTAÇÕES REAIS DE MERCADO COLETADAS AGORA (USE ESTES NÚMEROS EXATOS NO PAINEL):\n{live_quotes}\n" if live_quotes else ""
 
     prompt = f"""Você é o motor analítico de elite do **Observatório {meta['label']}** ({date_br} — Modo: {mode_label}).
-Analise as manchetes REAIS e RECENTES coletadas agora de fontes oficiais e abertas abaixo, filtre apenas os 3 a 4 fatos de maior impacto estrutural e produza o relatório:
-
+Analise as manchetes REAIS e RECENTES coletadas agora de fontes oficiais e abertas abaixo, filtre apenas os 3 a 4 fatos de maior impacto estrutural DENTRO DO ESCOPO EXCLUSIVO deste Observatório e produza o relatório:
+{quotes_block}
 MANCHETES REAIS COLETADAS AGORA ({date_br}):
 {live_news or 'Sem feed disponível no momento; use o contexto recente.'}
 
