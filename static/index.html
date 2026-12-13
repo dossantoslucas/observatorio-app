@@ -6,10 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
-
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -478,10 +474,12 @@ async function loadAll() {
       fetch("/api/profile").then(x => x.json())
     ]);
     STATE.isCloudStatic = false;
+    const cloudEds = edRes.editions || [];
+    const cloudKeys = new Set(cloudEds.map(e => `${e.category}_${e.date}`));
     const localEds = JSON.parse(localStorage.getItem("obs_local_editions") || "[]")
-      .filter(e => e && e.data && ((e.data.topics && e.data.topics.length) || (e.data.priming && e.data.priming.length)));
+      .filter(e => e && e.data && ((e.data.topics && e.data.topics.length) || (e.data.priming && e.data.priming.length)) && !cloudKeys.has(`${e.category}_${e.date}`));
     localStorage.setItem("obs_local_editions", JSON.stringify(localEds));
-    STATE.editions = [...localEds, ...(edRes.editions || [])];
+    STATE.editions = [...localEds, ...cloudEds];
     STATE.flashcards = fcRes.flashcards || [];
     STATE.profile = prRes.profile;
   } catch {
@@ -490,10 +488,12 @@ async function loadAll() {
       fetch("./data/editions.json").then(x => x.json()).catch(() => ({ editions: [] })),
       fetch("./data/flashcards.json").then(x => x.json()).catch(() => ({ flashcards: [] }))
     ]);
+    const cloudEds = edRes.editions || [];
+    const cloudKeys = new Set(cloudEds.map(e => `${e.category}_${e.date}`));
     const localEds = JSON.parse(localStorage.getItem("obs_local_editions") || "[]")
-      .filter(e => e && e.data && ((e.data.topics && e.data.topics.length) || (e.data.priming && e.data.priming.length)));
+      .filter(e => e && e.data && ((e.data.topics && e.data.topics.length) || (e.data.priming && e.data.priming.length)) && !cloudKeys.has(`${e.category}_${e.date}`));
     localStorage.setItem("obs_local_editions", JSON.stringify(localEds));
-    STATE.editions = [...localEds, ...(edRes.editions || [])];
+    STATE.editions = [...localEds, ...cloudEds];
     const savedFcState = JSON.parse(localStorage.getItem("obs_fc_state") || "{}");
     STATE.flashcards = (fcRes.flashcards || []).map(fc => ({ ...fc, ...(savedFcState[fc.id] || {}) }));
     STATE.profile = getLocalProfile();
@@ -868,14 +868,5 @@ function closeModal(id) {
 
 loadAll();
 </script>
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").catch(() => {});
-  });
-}
-</script>
 </body>
 </html>
-
-
