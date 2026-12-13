@@ -74,8 +74,32 @@ def fetch_live_market_quotes():
     return "\n".join(lines)
 
 
-def fetch_rss_news(category, max_items=14):
-    """Fetches real-time headlines from official/open RSS feeds (zero API cost, zero 429)."""
+def fetch_article_text(url, max_chars=1800):
+    """Fetches and extracts readable paragraph text from an article URL so the AI has full details (numbers, rules, exceptions)."""
+    if not url or not url.startswith("http"):
+        return ""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            html = resp.read().decode("utf-8", errors="ignore")
+        # Remove scripts/styles
+        html = re.sub(r"<(script|style|noscript)[^>]*>.*?</\1>", " ", html, flags=re.DOTALL | re.IGNORECASE)
+        # Extract <p> blocks
+        paras = re.findall(r"<p[^>]*>(.*?)</p>", html, flags=re.DOTALL | re.IGNORECASE)
+        clean_paras = []
+        for p in paras:
+            txt = re.sub(r"<[^>]+>", "", p)
+            txt = re.sub(r"\s+", " ", txt).strip()
+            if len(txt) > 55:
+                clean_paras.append(txt)
+        joined = " ".join(clean_paras)
+        return joined[:max_chars]
+    except Exception:
+        return ""
+
+
+def fetch_rss_news(category, max_items=10):
+    """Fetches real-time headlines AND full article excerpts from official/open RSS feeds."""
     urls = RSS_FEEDS.get(category, [])
     items = []
     for url in urls:
@@ -84,17 +108,19 @@ def fetch_rss_news(category, max_items=14):
             with urllib.request.urlopen(req, timeout=12) as resp:
                 xml_data = resp.read()
             root = ET.fromstring(xml_data)
-            for item in root.findall(".//item")[:6]:
+            for item in root.findall(".//item")[:4]:
                 title = (item.findtext("title") or "").strip()
                 link = (item.findtext("link") or "").strip()
-                desc = re.sub(r"<[^>]+>", "", (item.findtext("description") or "")).strip()[:220]
+                desc = re.sub(r"<[^>]+>", "", (item.findtext("description") or "")).strip()[:280]
                 if title:
-                    items.append(f"- {title} | {desc} | Fonte: {link}")
+                    body = fetch_article_text(link, max_chars=1400) if len(items) < 6 else ""
+                    detail = body if len(body) > len(desc) else desc
+                    items.append(f"### {title}\nFonte: {link}\nConteúdo: {detail}")
         except Exception:
             continue
         if len(items) >= max_items:
             break
-    return "\n".join(items[:max_items])
+    return "\n\n".join(items[:max_items])
 
 CATEGORY_META = {
     "Brasil": {
@@ -248,11 +274,16 @@ PERFIL COGNITIVO DO LEITOR (para calibrar o Laboratório de Inferências):
 - Estágio Atual: {profile['current_stage']} ({profile['stage_name']})
 - Pontos cegos recentes a atacar: {blind_spots_txt}
 
-REGRAS EDITORIAIS RIGOROSAS:
-1. PRIMING DO DIA: 3 a 4 tópicos curtos (máx 12 palavras cada) preparando o cérebro para o que será tratado.
-2. PAINEL MOBILE (3 colunas curtas: {meta['panel_cols']}): coesão total entre linhas e colunas; nunca force fatos qualitativos em colunas de cotação.
+REGRAS EDITORIAIS RIGOROSAS (SENSO CRÍTICO E PROFUNDIDADE — ZERO INFORMAÇÃO PELA METADE):
+1. PRIMING DO DIA (ESPECÍFICO, NUNCA GENÉRICO): 3 a 4 tópicos curtos trazendo o IDENTIFICADOR CONCRETO e o DADO CENTRAL (ex.: "**PEC 12/2026 (Doações):** Libera doação empresarial até X% para campanhas de 2028" — PROIBIDO escrever "PEC permite doações" sem dizer qual PEC ou qual regra).
+2. PAINEL MOBILE (3 colunas curtas: {meta['panel_cols']}): coesão total entre linhas e colunas; use os números reais das cotações quando disponíveis.
 3. DENSIDADE REAL: 2 a 4 tópicos de alto impacto (NUNCA transforme feriados ou avisos simples em tópico).
-4. AUTOSSUFICIÊNCIA DE CONTEXTO: Nunca use "o projeto" ou "o pacote" solto. Em todo tópico, inclua o campo "mechanism" explicando claramente: Como era antes -> O que muda -> Como funciona por dentro e quem paga a conta.
+4. INTERROGATÓRIO CRÍTICO 5W1H (PROIBIDO TEXTO RASO): Nunca use "a PEC", "o projeto" ou "o pacote" no vazio. No campo "mechanism" ("⚙️ Do que se trata e como funciona na prática"), responda explicitamente com base no texto completo da matéria:
+   - **Qual exatamente** é a norma/PEC/PL/medida (número e órgão);
+   - **Quem entra e quem fica de fora** (ex.: quais empresas, setores ou exceções);
+   - **Como funciona e quais os limites/valores/prazos**;
+   - **Quando passa a valer** e **por que está acontecendo agora** (o incentivo real por trás).
+   - Se a matéria original não informar algum desses detalhes, **aponte a lacuna abertamente** (ex.: "O texto divulgado não especificou o teto por empresa") em vez de disfarçar com frase genérica!
 5. ZERO CAUTELA ROBÓTICA: Não termine frases com obviedades como "não é projeção", "não é garantia". Use verbos precisos.
 6. MICRO-TRADUÇÃO: Sempre explique jargões técnicos pesados entre parênteses (4 a 7 palavras).
 7. RADAR DE MEMÓRIA: 3 a 4 fatos estruturais que continuam valendo por semanas (PROIBIDO placares de votação ou feriados).
