@@ -6,10 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
-
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -336,6 +332,9 @@
   <button class="nav-item active" data-tab="read" onclick="switchTab('read')">
     <span class="ico">📰</span>Leitura
   </button>
+  <button class="nav-item" data-tab="investigate" onclick="switchTab('investigate')">
+    <span class="ico">🔎</span>Investigar
+  </button>
   <button class="nav-item" data-tab="cards" onclick="switchTab('cards')">
     <span class="ico">🧠</span>Memória
   </button>
@@ -434,17 +433,21 @@ function getLocalProfile() {
   } catch { return { current_stage: 2, stage_name: "Cadeia de 2ª Ordem", blind_spots: [], strengths: [], sessions_completed: 0 }; }
 }
 
-async function callGeminiDirect(prompt, expectJson = false) {
+async function callGeminiDirect(prompt, expectJson = false, imageBase64 = null, imageMime = "image/jpeg") {
   const key = localStorage.getItem("obs_gemini_key") || "";
   if (!key) throw new Error("Configure sua chave da Gemini API em ⚙️ Configurações no topo do app.");
   const primary = localStorage.getItem("obs_primary_model") || "gemini-3.1-flash-lite";
   const fallback = localStorage.getItem("obs_fallback_model") || "gemini-3.5-flash-lite";
   const models = [...new Set(["gemini-3.1-flash-lite", primary, fallback, "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.8-flash"])];
   let lastErr = "";
+  const parts = [{ text: prompt }];
+  if (imageBase64) {
+    parts.push({ inline_data: { mime_type: imageMime, data: imageBase64 } });
+  }
   for (const model of models) {
     try {
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`;
-      const payload = { contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.35 } };
+      const payload = { contents: [{ role: "user", parts }], generationConfig: { temperature: 0.35 } };
       if (expectJson) payload.generationConfig.responseMimeType = "application/json";
       const resp = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -518,8 +521,102 @@ function switchTab(tab) {
 function render() {
   const view = document.getElementById("mainView");
   if (STATE.tab === "read") renderReadView(view);
+  else if (STATE.tab === "investigate") renderInvestigateView(view);
   else if (STATE.tab === "cards") renderCardsView(view);
   else renderProfileView(view);
+}
+
+function renderInvestigateView(view) {
+  view.innerHTML = `
+    <div class="card" style="border-color:var(--accent);">
+      <div class="card-title">🔎 Raio-X de Tema Específico</div>
+      <p style="font-size:0.84rem; color:var(--muted); margin-bottom:10px;">Digite ou fale qualquer tema (ex.: <strong>Escala 6x1</strong>, <strong>PLP 299</strong>, <strong>Imposto Seletivo</strong>). O app busca no seu histórico e gera um parecer atualizado.</p>
+      <div style="display:flex; gap:8px;">
+        <input id="invQuery" type="text" placeholder="Ex.: Alteração da escala 6x1..." style="flex:1; padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); font-size:0.9rem;">
+        <button class="icon-btn" onclick="startVoice('invQuery')">🎙️</button>
+      </div>
+      <button class="icon-btn primary" style="width:100%; margin-top:10px; padding:10px;" onclick="runTopicInvestigation()">🔎 Investigar Tema</button>
+      <div id="invTopicResult" style="margin-top:14px;"></div>
+    </div>
+
+    <div class="card" style="border-color:var(--indigo);">
+      <div class="card-title" style="color:var(--indigo);">📸 Verificar Print de Notícia (Checador por Imagem)</div>
+      <p style="font-size:0.84rem; color:var(--muted); margin-bottom:10px;">Envie um print de manchete, post ou notícia que você viu fora do app. A IA lê a imagem, detecta exageros/clickbait e explica a situação real.</p>
+      <input type="file" id="invImageInput" accept="image/*" style="display:none;" onchange="handlePrintUpload(event)">
+      <button class="icon-btn" style="width:100%; padding:11px; border-color:var(--indigo); color:#fff;" onclick="document.getElementById('invImageInput').click()">📸 Escolher Print da Galeria</button>
+      <div id="invImagePreview" style="margin-top:10px;"></div>
+      <div id="invImageResult" style="margin-top:12px;"></div>
+    </div>
+  `;
+}
+
+async function runTopicInvestigation() {
+  const q = (document.getElementById("invQuery").value || "").trim();
+  if (!q) return toast("Digite ou fale um tema primeiro.");
+  const out = document.getElementById("invTopicResult");
+  out.innerHTML = `<div class="feedback-box">⏳ Varrendo histórico e montando Raio-X de "${q}"...</div>`;
+
+  // 1. Search local/cloud history
+  const qLow = q.toLowerCase();
+  const matches = [];
+  STATE.editions.forEach(ed => {
+    const txt = JSON.stringify(ed.data).toLowerCase();
+    if (txt.includes(qLow)) {
+      const matchedTopics = (ed.data.topics || []).filter(t => JSON.stringify(t).toLowerCase().includes(qLow));
+      matches.push({ date: ed.date, category: ed.category, summary: matchedTopics[0]?.title || (ed.data.priming?.[0] || "") });
+    }
+  });
+
+  const histSummary = matches.slice(0, 6).map(m => `[${m.date} - ${m.category}] ${m.summary}`).join("\n");
+  const histHtml = matches.length
+    ? `<div style="margin-bottom:12px; padding:10px; background:var(--card-soft); border-radius:8px; font-size:0.82rem;"><strong>📚 Encontrado em ${matches.length} edição(ões) do seu histórico:</strong><br>${matches.slice(0, 5).map(m => `• <strong>${m.date}</strong> (${m.category.replace('_',' ')}): ${fmtBold(m.summary)}`).join("<br>")}</div>`
+    : `<div style="margin-bottom:12px; font-size:0.8rem; color:var(--muted);">ℹ️ Este tema ainda não apareceu nas edições salvas — gerando análise completa pela IA.</div>`;
+
+  try {
+    const prompt = `Você é o analista do Observatório Inteligente (hoje é ${new Date().toISOString().slice(0,10)}).
+O leitor quer um RAIO-X direto e objetivo sobre o tema: "${q}".
+Histórico já registrado no Observatório do leitor:
+${histSummary || "Nenhum registro anterior."}
+
+Responda em português brasileiro claro, sem enrolação, estruturando EXATAMENTE nestes 4 blocos curtos:
+1. **⚙️ Do que se trata e como funciona na prática:** (regra central, antes vs. depois)
+2. **📍 Situação Atual:** (em que pé está: proposta, votação, STF, em vigor, etc.)
+3. **💰 Impacto Prático:** (como afeta o bolso, trabalho, empresas ou mercado)
+4. **⚠️ Fato confirmado vs. O que ainda é incerto:**`;
+    const r = await callGeminiDirect(prompt, false);
+    const gNews = `https://news.google.com/search?q=${encodeURIComponent(q)}&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
+    out.innerHTML = histHtml + `<div class="feedback-box" style="white-space:pre-wrap;">${fmtBold(r.text)}<div style="margin-top:12px; padding-top:8px; border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:center;"><span style="font-size:0.74rem; color:var(--muted);">Via ${r.model}</span><a class="src-link" href="${gNews}" target="_blank">🌐 Ver últimas notícias no Google</a></div></div>`;
+  } catch (e) {
+    out.innerHTML = histHtml + `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro: ${e.message}</div>`;
+  }
+}
+
+async function handlePrintUpload(ev) {
+  const file = ev.target.files?.[0];
+  if (!file) return;
+  const prev = document.getElementById("invImagePreview");
+  const out = document.getElementById("invImageResult");
+  const reader = new FileReader();
+  reader.onload = async () => {
+    const dataUrl = reader.result;
+    const base64 = dataUrl.split(",")[1];
+    const mime = file.type || "image/jpeg";
+    prev.innerHTML = `<img src="${dataUrl}" style="max-width:100%; max-height:220px; border-radius:8px; border:1px solid var(--border);">`;
+    out.innerHTML = `<div class="feedback-box">⏳ Lendo o print e verificando os fatos...</div>`;
+    try {
+      const prompt = `Você é o checador de fatos e analista do Observatório Inteligente (hoje é ${new Date().toISOString().slice(0,10)}).
+Analise esta imagem (print de notícia/post enviado pelo leitor) com máximo rigor:
+1. **📰 O que o print afirma:** (resumo fiel do texto/manchete da imagem)
+2. **🎯 Veredito & Qualidade da Informação:** (indique se parece Fato Confirmado, Exagero/Clickbait, Proposta confundida com Lei Aprovada, ou Fora de Contexto — explique o porquê)
+3. **📍 Situação Real e Mecanismo:** (o que realmente acontece na prática e qual o impacto real)
+4. **🔍 O que conferir para ter 100% de certeza:** (qual fonte oficial ou dado observar)`;
+      const r = await callGeminiDirect(prompt, false, base64, mime);
+      out.innerHTML = `<div class="feedback-box" style="white-space:pre-wrap;">${fmtBold(r.text)}<div style="margin-top:10px; font-size:0.74rem; color:var(--muted);">Análise multimodal via ${r.model}</div></div>`;
+    } catch (e) {
+      out.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro: ${e.message}</div>`;
+    }
+  };
+  reader.readAsDataURL(file);
 }
 
 function renderReadView(view) {
@@ -873,13 +970,4 @@ function closeModal(id) {
 loadAll();
 </script>
 </body>
-<script>
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
-</script>
 </html>
-
-
-
-
