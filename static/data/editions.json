@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-12T22:33:35.323372",
+  "updated_at": "2026-12-13T11:53:08.473325",
   "editions": [
+    {
+      "id": 41,
+      "category": "Brasil",
+      "date": "2026-12-13",
+      "mode": "domingo_auditoria",
+      "title": "Observatório 🇧🇷 Brasil — 13/12/2026",
+      "data": {
+        "subtitle": "Auditoria Semanal · 13/12/2026",
+        "priming": [
+          "**Ajuste Fiscal:** Emenda 143/2026 promulgada com gatilhos de contenção.",
+          "**Financiamento:** PEC permite doações empresariais para campanhas eleitorais.",
+          "**Inovação:** Funttel destina R$ 1,43 bilhão para infraestrutura digital.",
+          "**Clima:** Alerta nacional para impactos do Super El Niño."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Emenda 143/2026",
+            "Promulgada",
+            "Corte de despesas vinculado à dívida/PIB"
+          ],
+          [
+            "Doação Eleitoral",
+            "Aprovada em PEC",
+            "Retorno de capital privado em campanhas"
+          ],
+          [
+            "Funttel 2026",
+            "Recursos liberados",
+            "Investimento em telemedicina e data centers"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Promulgação da Emenda Constitucional 143/2026",
+            "fact": "O Congresso promulgou a EC 143, estabelecendo gatilhos automáticos de contenção de despesas quando a dívida pública cresce frente ao PIB.",
+            "mechanism": "Antes: Ausência de gatilhos automáticos vinculados à dívida. Agora: O teto de gastos é substituído por travas automáticas (congelamento de despesas) disparadas por indicadores fiscais. Quem paga: O setor público e beneficiários de gastos discricionários.",
+            "analysis": "O ajuste busca credibilidade fiscal para conter a dívida, mas gera críticas sobre a rigidez na execução de políticas públicas essenciais durante crises.",
+            "impact": "Redução da pressão sobre a dívida pública, com potencial economia de R$ 1 trilhão em 10 anos, afetando a execução orçamentária federal.",
+            "source_name": "Senado Federal",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+          },
+          {
+            "tag": "POLÍTICA",
+            "title": "Retorno das Doações Empresariais em Campanhas",
+            "fact": "O texto aprovado da PEC do ajuste fiscal incluiu a permissão para que empresas voltem a financiar campanhas eleitorais.",
+            "mechanism": "Antes: Proibição de doações por pessoas jurídicas. Agora: Empresas podem aportar recursos diretamente. Mecanismo: O fluxo de caixa privado entra no sistema eleitoral sob novas regras de transparência ainda a serem detalhadas.",
+            "analysis": "A medida visa reduzir a dependência de fundos públicos, mas reabre o debate sobre o poder de influência do setor privado nas decisões legislativas.",
+            "impact": "Alteração estrutural no financiamento político brasileiro, aumentando o volume de recursos privados no pleito eleitoral.",
+            "source_name": "Câmara dos Deputados",
+            "source_url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais"
+          },
+          {
+            "tag": "ECONOMIA",
+            "title": "Funttel destina R$ 1,43 bilhão para Inovação",
+            "fact": "O Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel) liberou R$ 1,43 bilhão para projetos de infraestrutura digital.",
+            "mechanism": "Antes: Recursos retidos ou de uso restrito. Agora: Destinação direta para telemedicina, data centers e internet das coisas (comunicação entre objetos). Mecanismo: Subsídio estatal para expansão tecnológica.",
+            "analysis": "O investimento busca modernizar a infraestrutura de dados do país, essencial para a competitividade tecnológica e eficiência em saúde pública.",
+            "impact": "Aceleração da digitalização nacional e fortalecimento da infraestrutura de telecomunicações com capital público.",
+            "source_name": "Agência Brasil",
+            "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes"
+          }
+        ],
+        "connections": [
+          "A Emenda 143/2026 (ajuste fiscal) cria um ambiente de restrição orçamentária que contrasta com a injeção de R$ 1,43 bilhão do Funttel, indicando priorização de investimentos tecnológicos em detrimento de gastos correntes."
+        ],
+        "memory_radar": [
+          {
+            "title": "Emenda 143/2026",
+            "rule": "Gatilhos de corte de gastos vinculados à dívida/PIB",
+            "status": "Promulgada"
+          },
+          {
+            "title": "Orçamento 2027",
+            "rule": "Definição de R$ 85,9 bilhões em emendas parlamentares",
+            "status": "Em análise"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "11/12",
+            "event": "Promulgação da Emenda 143/2026"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é o gatilho principal para o corte de despesas na nova Emenda 143/2026?",
+              "hint": "Dívida pública versus PIB"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a permissão de doação empresarial pode alterar a dinâmica de votação de projetos de ajuste fiscal no futuro?",
+              "hint": "Influência privada na política"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando o ajuste fiscal rigoroso, como o governo justifica o aporte de R$ 1,43 bilhão do Funttel?",
+              "hint": "Priorização de inovação tecnológica"
+            }
+          ]
+        },
+        "generated_by": "gemini-3.1-flash-lite",
+        "mode_label": "🔎 Auditoria Semanal & Preparação"
+      },
+      "created_at": "2026-12-13T11:53:08.441063"
+    },
     {
       "id": 18,
       "category": "Brasil",

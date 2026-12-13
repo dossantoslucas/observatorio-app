@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:33:35.347017",
+  "updated_at": "2026-12-13T11:53:08.489406",
   "flashcards": [
     {
       "id": 116,
@@ -946,6 +946,18 @@
       "hint": "Texto-base aprovado em 12/11",
       "interval_days": 1,
       "next_review": "2026-12-12",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 117,
+      "category": "Brasil",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Emenda 143/2026?",
+      "back": "Gatilhos de corte de gastos vinculados à dívida/PIB — Status: Promulgada",
+      "hint": "Promulgada",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
       "review_count": 0,
       "last_result": "new"
     }
