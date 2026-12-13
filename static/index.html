@@ -1,10 +1,839 @@
-<!DOCTYPE html> <html lang="pt-BR"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"> <meta name="theme-color" content="#0f172a"> <link rel="manifest" href="./manifest.json"> <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-  <link rel="apple-touch-icon" href="./icon-192.png"> <title>Observatório Inteligente</title> <style> :root { --bg: #0b1120; --surface: #111827; --card: #1e293b; --card-soft: #172033; --border: #334155; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --indigo: #818cf8; --green: #4ade80; --amber: #fbbf24; --red: #f87171; } * { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; padding-bottom: 84px; } header { position: sticky; top: 0; z-index: 20; background: rgba(15, 23, 42, 0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; } .brand { display: flex; align-items: center; gap: 10px; } .brand h1 { font-size: 1.05rem; font-weight: 700; } .brand span { font-size: 0.72rem; color: var(--accent); display: block; } .header-actions { display: flex; gap: 8px; } .icon-btn { background: var(--card); border: 1px solid var(--border); color: var(--text); padding: 7px 11px; border-radius: 8px; font-size: 0.82rem; cursor: pointer; font-weight: 600; } .icon-btn.primary { background: var(--accent); color: #0b1120; border-color: var(--accent); } .icon-btn:hover { opacity: 0.9; } .container { max-width: 820px; margin: 0 auto; padding: 14px 14px 30px; } /* Category pills */ .cat-bar { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 12px; scrollbar-width: none; } .cat-bar::-webkit-scrollbar { display: none; } .cat-pill { white-space: nowrap; padding: 7px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; font-weight: 600; cursor: pointer; } .cat-pill.active { background: var(--accent); color: #0b1120; border-color: var(--accent); } /* Edition date selector */ .edition-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; } select { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 8px 12px; border-radius: 8px; font-size: 0.85rem; flex: 1; min-width: 200px; } /* Cards */ .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-bottom: 14px; } .card-title { font-size: 0.95rem; font-weight: 700; color: var(--accent); margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; } .priming-list { list-style: none; display: flex; flex-direction: column; gap: 8px; } .priming-list li { background: var(--card-soft); border-left: 3px solid var(--accent); padding: 8px 12px; border-radius: 6px; font-size: 0.88rem; } /* Mobile-safe 3-col table */ table { width: 100%; border-collapse: collapse; font-size: 0.82rem; } th, td { padding: 8px 6px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; } th { color: var(--muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; } /* Topic block */ .topic-tag { display: inline-block; font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; background: rgba(56, 189, 248, 0.15); color: var(--accent); margin-bottom: 6px; } .topic-h { font-size: 1.05rem; font-weight: 700; margin-bottom: 10px; color: #fff; } .sec-box { margin-bottom: 10px; font-size: 0.9rem; color: #cbd5e1; } .sec-box strong { color: #fff; } .mech-box { background: rgba(129, 140, 248, 0.1); border: 1px solid rgba(129, 140, 248, 0.35); border-radius: 10px; padding: 10px 12px; margin: 10px 0; font-size: 0.88rem; } .topic-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border); gap: 8px; flex-wrap: wrap; } .src-link { color: var(--accent); font-size: 0.78rem; text-decoration: none; } /* Inference Lab */ .diff-tabs { display: flex; gap: 8px; margin-bottom: 12px; } .diff-btn { flex: 1; padding: 8px 6px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); font-size: 0.8rem; font-weight: 700; cursor: pointer; } .diff-btn.active[data-lvl="facil"] { background: rgba(74, 222, 128, 0.2); border-color: var(--green); color: var(--green); } .diff-btn.active[data-lvl="medio"] { background: rgba(251, 191, 36, 0.2); border-color: var(--amber); color: var(--amber); } .diff-btn.active[data-lvl="dificil"] { background: rgba(248, 113, 113, 0.2); border-color: var(--red); color: var(--red); } textarea { width: 100%; min-height: 92px; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-family: inherit; font-size: 0.9rem; resize: vertical; margin-top: 10px; } .lab-actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; } .feedback-box { margin-top: 14px; padding: 14px; border-radius: 10px; background: rgba(56, 189, 248, 0.08); border: 1px solid var(--accent); font-size: 0.88rem; } /* Flashcards */ .fc-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 12px; } .fc-ans { display: none; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border); color: var(--green); font-size: 0.9rem; } .fc-btns { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; } /* Bottom Navigation */ nav.bottom-nav { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(15, 23, 42, 0.96); border-top: 1px solid var(--border); display: flex; justify-content: space-around; padding: 8px 4px 12px; z-index: 30; } .nav-item { background: none; border: none; color: var(--muted); font-size: 0.72rem; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 3px; cursor: pointer; padding: 4px 12px; } .nav-item span.ico { font-size: 1.2rem; } .nav-item.active { color: var(--accent); } /* Modal */ .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.72); z-index: 50; align-items: center; justify-content: center; padding: 16px; } .modal-bg.open { display: flex; } .modal { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; width: 100%; max-width: 480px; max-height: 88vh; overflow-y: auto; } .field { margin-bottom: 12px; } .field label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; } .field input, .field select { width: 100%; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 0.88rem; } .toast { position: fixed; top: 70px; right: 16px; background: var(--accent); color: #0b1120; padding: 10px 14px; border-radius: 8px; font-weight: 700; font-size: 0.82rem; display: none; z-index: 60; } </style> </head> <body> <header> <div class="brand"> <div> <h1>Observatório Inteligente</h1> <span id="stageBadge">Carregando perfil...</span> </div> </div> <div class="header-actions"> <button class="icon-btn primary" onclick="openGenerateModal()">✨ Gerar Hoje</button> <button class="icon-btn" onclick="openSettingsModal()">⚙️</button> </div> </header> <div class="toast" id="toast"></div> <div class="container" id="mainView"></div> <nav class="bottom-nav"> <button class="nav-item active" data-tab="read" onclick="switchTab('read')"> <span class="ico">📰</span>Leitura </button> <button class="nav-item" data-tab="cards" onclick="switchTab('cards')"> <span class="ico">🧠</span>Memória </button> <button class="nav-item" data-tab="profile" onclick="switchTab('profile')"> <span class="ico">📈</span>Evolução </button> </nav> <!-- Settings Modal --> <div class="modal-bg" id="settingsModal"> <div class="modal"> <h2 style="font-size:1.05rem; margin-bottom:12px;">⚙️ Configurações do Motor Gemini</h2> <div class="field"> <label>Chave da Gemini API (gratuita em aistudio.google.com/apikey)</label> <input type="password" id="setApiKey" placeholder="Cole sua chave AIza... aqui"> <small id="apiKeyStatus" style="color:var(--muted); font-size:0.75rem;"></small> </div> <div class="field"> <label>Modelo Principal</label> <select id="setPrimaryModel"> <option value="gemini-4-hydrogen">gemini-4-hydrogen (Recomendado — Grátis & Rápido)</option> <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Alta Cota Gratuita)</option> <option value="gemini-4-neon">gemini-4-neon (Equilíbrio — Requer faturamento)</option> <option value="gemini-4-argon">gemini-4-argon (Máximo Raciocínio — Requer faturamento)</option> </select> </div> <div class="field"> <label>Modelo Fallback (Plano B Automático)</label> <select id="setFallbackModel"> <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Recomendado)</option> <option value="gemini-4-hydrogen">gemini-4-hydrogen</option> </select> </div> <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:16px;"> <button class="icon-btn" onclick="closeModal('settingsModal')">Cancelar</button> <button class="icon-btn primary" onclick="saveSettings()">Salvar</button> </div> </div> </div> <!-- Generate Modal --> <div class="modal-bg" id="generateModal"> <div class="modal"> <h2 style="font-size:1.05rem; margin-bottom:10px;">✨ Gerar Novo Observatório em Tempo Real</h2> <p style="font-size:0.84rem; color:var(--muted); margin-bottom:14px;">Usa busca do Google em fontes oficiais + seu Perfil Cognitivo + histórico dos últimos 7 dias.</p> <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;"> <button class="icon-btn" onclick="triggerGenerate('Brasil')">🇧🇷 Brasil</button> <button class="icon-btn" onclick="triggerGenerate('Geopolitica')">🌍 Geopolítica</button> <button class="icon-btn" onclick="triggerGenerate('Mercado_Financeiro')">📈 Mercado</button> <button class="icon-btn" onclick="triggerGenerate('Industria_e_Tecnologia')">⚙️ Indústria & Tech</button> </div> <p id="genStatus" style="font-size:0.82rem; color:var(--amber); margin-top:12px;"></p> <div style="display:flex; justify-content:flex-end; margin-top:14px;"> <button class="icon-btn" onclick="closeModal('generateModal')">Fechar</button> </div> </div> </div> <!-- Deep Dive Modal --> <div class="modal-bg" id="askModal"> <div class="modal"> <h2 style="font-size:1rem; margin-bottom:6px;" id="askTitle">💬 Aprofundar Tópico</h2> <textarea id="askInput" placeholder="Pergunte qualquer dúvida sobre este assunto ou questione um número..."></textarea> <div style="display:flex; gap:8px; margin-top:10px;"> <button class="icon-btn" onclick="startVoice('askInput')">🎙️ Falar</button> <button class="icon-btn primary" onclick="submitDeepDive()" style="flex:1;">Enviar Pergunta</button> <button class="icon-btn" onclick="closeModal('askModal')">Fechar</button> </div> <div id="askAnswer" style="margin-top:14px; font-size:0.88rem; color:#e2e8f0; white-space:pre-wrap;"></div> </div> </div> <script> let STATE = { isCloudStatic: false, tab: "read", category: "Brasil", editions: [], currentEditionId: null, selectedDiff: "medio", flashcards: [], profile: null, askContext: { title: "", context: "" } }; function getLocalProfile() { try { return JSON.parse(localStorage.getItem("obs_profile") || "null") || { current_stage: 2, stage_name: "Cadeia de 2ª Ordem e Efeitos Colaterais", blind_spots: [], strengths: [], sessions_completed: 0 }; } catch { return { current_stage: 2, stage_name: "Cadeia de 2ª Ordem", blind_spots: [], strengths: [], sessions_completed: 0 }; } } async function callGeminiDirect(prompt, expectJson = false) { const key = localStorage.getItem("obs_gemini_key") || ""; if (!key) throw new Error("Configure sua chave da Gemini API em ⚙️ Configurações no topo do app."); const primary = localStorage.getItem("obs_primary_model") || "gemini-2.5-pro"; const fallback = localStorage.getItem("obs_fallback_model") || "gemini-2.5-flash"; const models = primary === fallback ? [primary] : [primary, fallback]; let lastErr = ""; for (const model of models) { try { const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`; const payload = { contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.35 } }; if (expectJson) payload.generationConfig.responseMimeType = "application/json"; const resp = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) }); if (!resp.ok) throw new Error(`HTTP ${resp.status}`); const data = await resp.json(); const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("").trim(); if (!text) throw new Error("Resposta vazia"); return { text, model }; } catch (e) { lastErr = `${model}: ${e.message}`; } } throw new Error("Falha Gemini: " + lastErr); } function toast(msg) { const el = document.getElementById("toast"); el.textContent = msg; el.style.display = "block"; setTimeout(() => el.style.display = "none", 3200); } function fmtBold(s) { return (s || "").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>"); } async function loadAll() { try { const r = await fetch("/api/editions?category=ALL"); if (!r.ok) throw new Error("no-local-api"); const [edRes, fcRes, prRes] = await Promise.all([ r.json(), fetch("/api/flashcards").then(x => x.json()), fetch("/api/profile").then(x => x.json()) ]); STATE.isCloudStatic = false; STATE.editions = edRes.editions || []; STATE.flashcards = fcRes.flashcards || []; STATE.profile = prRes.profile; } catch { STATE.isCloudStatic = true; const [edRes, fcRes] = await Promise.all([ fetch("./data/editions.json").then(x => x.json()).catch(() => ({ editions: [] })), fetch("./data/flashcards.json").then(x => x.json()).catch(() => ({ flashcards: [] })) ]); STATE.editions = edRes.editions || []; const savedFcState = JSON.parse(localStorage.getItem("obs_fc_state") || "{}"); STATE.flashcards = (fcRes.flashcards || []).map(fc => ({ ...fc, ...(savedFcState[fc.id] || {}) })); STATE.profile = getLocalProfile(); } if (STATE.profile) { document.getElementById("stageBadge").textContent = `Estágio ${STATE.profile.current_stage} · ${STATE.profile.stage_name}`; } render(); } function switchTab(tab) { STATE.tab = tab; document.querySelectorAll(".nav-item").forEach(b => b.classList.toggle("active", b.dataset.tab === tab)); render(); } function render() { const view = document.getElementById("mainView"); if (STATE.tab === "read") renderReadView(view); else if (STATE.tab === "cards") renderCardsView(view); else renderProfileView(view); } function renderReadView(view) { const cats = [ ["Brasil", "🇧🇷 Brasil"], ["Geopolitica", "🌍 Geopolítica"], ["Mercado_Financeiro", "📈 Mercado"], ["Industria_e_Tecnologia", "⚙️ Indústria & Tech"] ]; const catEditions = STATE.editions.filter(e => e.category === STATE.category); let activeEd = catEditions.find(e => e.id === STATE.currentEditionId) || catEditions[0]; if (activeEd) STATE.currentEditionId = activeEd.id; let html = `<div class="cat-bar">`; cats.forEach(([k, lbl]) => { html += `<button class="cat-pill ${STATE.category === k ? 'active' : ''}" onclick="STATE.category='${k}'; STATE.currentEditionId=null; render();">${lbl}</button>`; }); html += `</div>`; if (!activeEd) { html += `<div class="card"><p>Nenhuma edição nesta categoria ainda. Clique em <strong>✨ Gerar Hoje</strong> no topo.</p></div>`; view.innerHTML = html; return; } html += `<div class="edition-bar"> <select onchange="STATE.currentEditionId=Number(this.value); render();"> ${catEditions.map(e => `<option value="${e.id}" ${e.id === activeEd.id ? 'selected' : ''}>${e.date} — ${e.data.mode_label || e.mode}</option>`).join("")} </select> </div>`; const d = activeEd.data; // Priming if (d.priming && d.priming.length) { html += `<div class="card"> <div class="card-title">⚡ Priming do Dia <span style="font-size:0.74rem; color:var(--muted);">${d.subtitle || activeEd.date}</span></div> <ul class="priming-list">${d.priming.map(p => `<li>${fmtBold(p)}</li>`).join("")}</ul> </div>`; } // Mobile 3-col panel if (d.panel_rows && d.panel_rows.length) { const cols = d.panel_columns || ["Indicador", "Dado", "Leitura"]; html += `<div class="card"> <div class="card-title">📊 Painel de Leitura Rápida</div> <table> <thead><tr>${cols.map(c => `<th>${c}</th>`).join("")}</tr></thead> <tbody>${d.panel_rows.map(row => `<tr>${row.map(c => `<td>${fmtBold(c)}</td>`).join("")}</tr>`).join("")}</tbody> </table> </div>`; } // Topics (d.topics || []).forEach((t, idx) => { const ctxSafe = encodeURIComponent(`${t.fact}\n${t.mechanism}\n${t.analysis}\n${t.impact}`); const titleSafe = encodeURIComponent(t.title); html += `<div class="card"> <span class="topic-tag">${t.tag || 'DESTAQUE'}</span> <div class="topic-h">${idx + 1}. ${t.title}</div> ${t.fact ? `<div class="sec-box"><strong>Fato & Estágio:</strong> ${fmtBold(t.fact)}</div>` : ""} ${t.mechanism ? `<div class="mech-box"><strong>⚙️ Do que se trata e como funciona na prática:</strong><br>${fmtBold(t.mechanism)}</div>` : ""} ${t.analysis ? `<div class="sec-box"><strong>Análise Crítica:</strong> ${fmtBold(t.analysis)}</div>` : ""} ${t.impact ? `<div class="sec-box"><strong>Impacto Prático:</strong> ${fmtBold(t.impact)}</div>` : ""} <div class="topic-footer"> ${t.source_url ? `<a class="src-link" href="${t.source_url}" target="_blank">🔗 ${t.source_name || 'Fonte primária'}</a>` : `<span></span>`} <button class="icon-btn" onclick="openAskModal('${titleSafe}', '${ctxSafe}')">💬 Aprofundar</button> </div> </div>`; }); // Cross-connections if (d.connections && d.connections.length) { html += `<div class="card"> <div class="card-title">🔗 Mapa de Conexões</div> <ul class="priming-list">${d.connections.map(c => `<li>${fmtBold(c)}</li>`).join("")}</ul> </div>`; } // Inference Lab with Difficulty Choice const qs = (d.inference_lab && d.inference_lab.questions) || []; if (qs.length) { const activeQ = qs.find(q => q.level === STATE.selectedDiff) || qs[0]; html += `<div class="card" style="border-color:var(--accent);"> <div class="card-title">🧠 Laboratório de Inferências <span style="font-size:0.72rem; color:var(--muted);">Escolha a dificuldade</span></div> <div class="diff-tabs"> <button class="diff-btn ${activeQ.level === 'facil' ? 'active' : ''}" data-lvl="facil" onclick="STATE.selectedDiff='facil'; render();">🟢 Direto</button> <button class="diff-btn ${activeQ.level === 'medio' ? 'active' : ''}" data-lvl="medio" onclick="STATE.selectedDiff='medio'; render();">🟡 Analítico</button> <button class="diff-btn ${activeQ.level === 'dificil' ? 'active' : ''}" data-lvl="dificil" onclick="STATE.selectedDiff='dificil'; render();">🔴 Estratégico</button> </div> <p style="font-size:0.8rem; color:var(--accent); font-weight:700; margin-bottom:6px;">${activeQ.label}</p> <p style="font-size:0.95rem; color:#fff; margin-bottom:8px;">${activeQ.question}</p> ${activeQ.hint ? `<p style="font-size:0.78rem; color:var(--amber);">💡 Pista: ${activeQ.hint}</p>` : ""} <textarea id="labAnswerInput" placeholder="Digite seu raciocínio aqui ou toque em 🎙️ Falar..."></textarea> <div class="lab-actions"> <button class="icon-btn" onclick="startVoice('labAnswerInput')">🎙️ Responder por Voz</button> <button class="icon-btn primary" style="flex:1;" onclick="submitInference(${activeEd.id}, '${activeEd.category}', '${activeEd.date}', '${activeQ.level}', '${encodeURIComponent(activeQ.question)}')">Avaliar Raciocínio</button> </div> <div id="labFeedbackArea"></div> </div>`; } view.innerHTML = html; } function renderCardsView(view) { let html = `<div class="card"> <div class="card-title">🧠 Radar de Memória — Repetição Espaçada</div> <p style="font-size:0.85rem; color:var(--muted);">Tente lembrar a regra central antes de revelar. Marque sua facilidade para o algoritmo agendar a próxima revisão.</p> </div>`; if (!STATE.flashcards.length) { html += `<div class="card"><p>Nenhum cartão cadastrado ainda.</p></div>`; } STATE.flashcards.forEach(fc => { html += `<div class="fc-card" id="fc-${fc.id}"> <div style="display:flex; justify-content:space-between; font-size:0.75rem; color:var(--muted); margin-bottom:8px;"> <span>${fc.category.replace('_', ' ')}</span> <span>Próx. revisão: ${fc.next_review}</span> </div> <div style="font-weight:700; font-size:0.96rem; color:#fff;">${fc.front}</div> <div class="fc-ans" id="fc-ans-${fc.id}">${fc.back}</div> <div class="fc-btns"> <button class="icon-btn" onclick="document.getElementById('fc-ans-${fc.id}').style.display='block'">👁️ Revelar</button> <button class="icon-btn" style="color:var(--red);" onclick="rateCard(${fc.id}, 'forgot')">Esqueci (1d)</button> <button class="icon-btn" style="color:var(--amber);" onclick="rateCard(${fc.id}, 'hard')">Difícil</button> <button class="icon-btn" style="color:var(--green);" onclick="rateCard(${fc.id}, 'easy')">Lembrei Fácil</button> </div> </div>`; }); view.innerHTML = html; } function renderProfileView(view) { const p = STATE.profile || { current_stage: 2, stage_name: "", blind_spots: [], strengths: [], sessions_completed: 0, recent_sessions: [] }; let html = `<div class="card"> <div class="card-title">📈 Perfil de Maturidade Analítica</div> <p style="font-size:1.1rem; font-weight:700; color:#fff; margin-bottom:6px;">Estágio ${p.current_stage} / 5 — ${p.stage_name}</p> <p style="font-size:0.84rem; color:var(--muted);">Sessões avaliadas: ${p.sessions_completed}</p> </div> <div class="card"> <div class="card-title" style="color:var(--amber);">🎯 Pontos Cegos Monitorados (Atacados nas Próximas Perguntas)</div> ${p.blind_spots.length ? `<ul class="priming-list">${p.blind_spots.map(b => `<li>${b}</li>`).join("")}</ul>` : `<p style="font-size:0.85rem; color:var(--muted);">Responda ao Laboratório de Inferências para o mentor mapear seus padrões de raciocínio.</p>`} </div> <div class="card"> <div class="card-title" style="color:var(--green);">✅ Pontos Fortes Consolidados</div> ${p.strengths.length ? `<ul class="priming-list">${p.strengths.map(s => `<li>${s}</li>`).join("")}</ul>` : `<p style="font-size:0.85rem; color:var(--muted);">Ainda sem registros.</p>`} </div>`; view.innerHTML = html; } async function rateCard(id, result) { if (STATE.isCloudStatic) { const saved = JSON.parse(localStorage.getItem("obs_fc_state") || "{}"); const days = result === "easy" ? 7 : (result === "hard" ? 2 : 1); const d = new Date(Date.now() + days * 86400000).toISOString().slice(0, 10); saved[id] = { next_review: d, last_result: result }; localStorage.setItem("obs_fc_state", JSON.stringify(saved)); } else { await fetch("/api/flashcards/review", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, result }) }); } toast("Revisão agendada!"); loadAll(); } async function submitInference(editionId, cat, dateStr, diff, encQ) { const answer = document.getElementById("labAnswerInput").value.trim(); if (!answer) return toast("Escreva ou fale sua resposta primeiro."); const area = document.getElementById("labFeedbackArea"); area.innerHTML = `<div class="feedback-box">⏳ Avaliando seu raciocínio com rigor lógico...</div>`; const activeEd = STATE.editions.find(e => e.id === editionId); const ctxSummary = activeEd ? JSON.stringify(activeEd.data.topics || []) : ""; try { let ev; if (STATE.isCloudStatic) { const p = getLocalProfile(); const prompt = `Avalie com rigor lógico a resposta do leitor.\nCONTEXTO: ${ctxSummary.slice(0, 2500)}\nPERGUNTA (${diff}): ${decodeURIComponent(encQ)}\nRESPOSTA: ${answer}\nRetorne JSON: {"score":8.0,"what_was_strong":"...","missing_piece":"...","model_explanation":"...","detected_blind_spot":"...","detected_strength":"..."}`; const r = await callGeminiDirect(prompt, true); ev = JSON.parse(r.text); ev.used_model = r.model; if (ev.detected_blind_spot && !p.blind_spots.includes(ev.detected_blind_spot)) p.blind_spots.push(ev.detected_blind_spot); if (ev.detected_strength && !p.strengths.includes(ev.detected_strength)) p.strengths.push(ev.detected_strength); p.sessions_completed = (p.sessions_completed || 0) + 1; localStorage.setItem("obs_profile", JSON.stringify(p)); } else { const res = await fetch("/api/evaluate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ edition_id: editionId, category: cat, date: dateStr, difficulty: diff, question: decodeURIComponent(encQ), user_answer: answer, context_summary: ctxSummary }) }).then(r => r.json()); if (!res.ok) throw new Error(res.error); ev = res.evaluation; } area.innerHTML = `<div class="feedback-box"> <div style="font-weight:700; color:var(--accent); margin-bottom:8px;">Avaliação (${ev.used_model}) · Nota: ${ev.score}/10</div> <p style="margin-bottom:8px;"><strong>✅ O que foi forte:</strong> ${ev.what_was_strong}</p> <p style="margin-bottom:8px;"><strong>🔍 Peça que faltou:</strong> ${ev.missing_piece}</p> <p style="margin-bottom:8px;"><strong>⚙️ Mecanismo completo:</strong> ${ev.model_explanation}</p> ${ev.detected_blind_spot ? `<p style="color:var(--amber); font-size:0.82rem;">🎯 Ponto cego salvo no seu perfil: <strong>${ev.detected_blind_spot}</strong></p>` : ""} </div>`; loadAll(); } catch (e) { area.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro: ${e.message}</div>`; } } function startVoice(targetId) { const SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!SR) return toast("Ditado por voz não suportado neste navegador."); const rec = new SR(); rec.lang = "pt-BR"; toast("🎙️ Ouvindo... pode falar!"); rec.onresult = (e) => { const txt = e.results[0][0].transcript; const el = document.getElementById(targetId); el.value = (el.value ? el.value + " " : "") + txt; }; rec.start(); } function openAskModal(encTitle, encCtx) { STATE.askContext = { title: decodeURIComponent(encTitle), context: decodeURIComponent(encCtx) }; document.getElementById("askTitle").textContent = "💬 " + STATE.askContext.title; document.getElementById("askInput").value = ""; document.getElementById("askAnswer").textContent = ""; document.getElementById("askModal").classList.add("open"); } async function submitDeepDive() { const q = document.getElementById("askInput").value.trim(); if (!q) return; const out = document.getElementById("askAnswer"); out.textContent = "⏳ Pesquisando e formulando resposta..."; try { if (STATE.isCloudStatic) { const r = await callGeminiDirect(`Responda de forma direta e clara em PT-BR.\nTÓPICO: ${STATE.askContext.title}\nCONTEXTO: ${STATE.askContext.context}\nPERGUNTA: ${q}`, false); out.textContent = r.text; } else { const res = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ topic_title: STATE.askContext.title, topic_context: STATE.askContext.context, user_question: q }) }).then(r => r.json()); out.textContent = res.ok ? res.result.answer : ("Erro: " + res.error); } } catch (e) { out.textContent = "Erro: " + e.message; } } async function openSettingsModal() { if (STATE.isCloudStatic) { const k = localStorage.getItem("obs_gemini_key") || ""; document.getElementById("setApiKey").value = ""; document.getElementById("apiKeyStatus").textContent = k ? `Chave salva neste dispositivo (${k.slice(0,6)}...${k.slice(-4)})` : "Nenhuma chave configurada ainda."; document.getElementById("setPrimaryModel").value = localStorage.getItem("obs_primary_model") || "gemini-2.5-pro"; document.getElementById("setFallbackModel").value = localStorage.getItem("obs_fallback_model") || "gemini-2.5-flash"; } else { const s = await fetch("/api/settings").then(r => r.json()); document.getElementById("setApiKey").value = ""; document.getElementById("apiKeyStatus").textContent = s.has_api_key ? `Chave salva: ${s.api_key_preview}` : "Nenhuma chave configurada ainda."; document.getElementById("setPrimaryModel").value = s.primary_model; document.getElementById("setFallbackModel").value = s.fallback_model; } document.getElementById("settingsModal").classList.add("open"); } async function saveSettings() { const key = document.getElementById("setApiKey").value.trim(); const pm = document.getElementById("setPrimaryModel").value; const fm = document.getElementById("setFallbackModel").value; if (key) localStorage.setItem("obs_gemini_key", key); localStorage.setItem("obs_primary_model", pm); localStorage.setItem("obs_fallback_model", fm); if (!STATE.isCloudStatic) { await fetch("/api/settings", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ gemini_api_key: key, primary_model: pm, fallback_model: fm }) }); } closeModal("settingsModal"); toast("Configurações salvas!"); } function openGenerateModal() { document.getElementById("genStatus").textContent = ""; document.getElementById("generateModal").classList.add("open"); } async function triggerGenerate(cat) { const st = document.getElementById("genStatus"); st.textContent = `⏳ Buscando fontes oficiais e gerando Observatório ${cat.replace('_', ' ')}... (pode levar ~20s)`; const res = await fetch("/api/generate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ category: cat }) }).then(r => r.json()); if (!res.ok) { st.textContent = "❌ " + res.error; return; } st.textContent = `✅ Gerado com sucesso via ${res.result.model}!`; STATE.category = cat; STATE.currentEditionId = null; await loadAll(); setTimeout(() => closeModal("generateModal"), 1000); } function closeModal(id) { document.getElementById(id).classList.remove("open"); } loadAll(); </script>   <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js').catch(() => {});
-      });
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="theme-color" content="#0f172a">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<title>Observatório Inteligente</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --card: #1e293b;
+    --card-soft: #172033;
+    --border: #334155;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --indigo: #818cf8;
+    --green: #4ade80;
+    --amber: #fbbf24;
+    --red: #f87171;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    padding-bottom: 84px;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(15, 23, 42, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand h1 { font-size: 1.05rem; font-weight: 700; }
+  .brand span { font-size: 0.72rem; color: var(--accent); display: block; }
+  .header-actions { display: flex; gap: 8px; }
+  .icon-btn {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 7px 11px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .icon-btn.primary { background: var(--accent); color: #0b1120; border-color: var(--accent); }
+  .icon-btn:hover { opacity: 0.9; }
+
+  .container { max-width: 820px; margin: 0 auto; padding: 14px 14px 30px; }
+
+  /* Category pills */
+  .cat-bar {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+    scrollbar-width: none;
+  }
+  .cat-bar::-webkit-scrollbar { display: none; }
+  .cat-pill {
+    white-space: nowrap;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .cat-pill.active {
+    background: var(--accent);
+    color: #0b1120;
+    border-color: var(--accent);
+  }
+
+  /* Edition date selector */
+  .edition-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  select {
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    flex: 1;
+    min-width: 200px;
+  }
+
+  /* Cards */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .card-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .priming-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .priming-list li {
+    background: var(--card-soft);
+    border-left: 3px solid var(--accent);
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.88rem;
+  }
+
+  /* Mobile-safe 3-col table */
+  table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+  th, td { padding: 8px 6px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
+
+  /* Topic block */
+  .topic-tag {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: rgba(56, 189, 248, 0.15);
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+  .topic-h { font-size: 1.05rem; font-weight: 700; margin-bottom: 10px; color: #fff; }
+  .sec-box { margin-bottom: 10px; font-size: 0.9rem; color: #cbd5e1; }
+  .sec-box strong { color: #fff; }
+  .mech-box {
+    background: rgba(129, 140, 248, 0.1);
+    border: 1px solid rgba(129, 140, 248, 0.35);
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin: 10px 0;
+    font-size: 0.88rem;
+  }
+  .topic-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .src-link { color: var(--accent); font-size: 0.78rem; text-decoration: none; }
+
+  /* Inference Lab */
+  .diff-tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+  .diff-btn {
+    flex: 1;
+    padding: 8px 6px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .diff-btn.active[data-lvl="facil"] { background: rgba(74, 222, 128, 0.2); border-color: var(--green); color: var(--green); }
+  .diff-btn.active[data-lvl="medio"] { background: rgba(251, 191, 36, 0.2); border-color: var(--amber); color: var(--amber); }
+  .diff-btn.active[data-lvl="dificil"] { background: rgba(248, 113, 113, 0.2); border-color: var(--red); color: var(--red); }
+
+  textarea {
+    width: 100%;
+    min-height: 92px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    resize: vertical;
+    margin-top: 10px;
+  }
+  .lab-actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .feedback-box {
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: 10px;
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid var(--accent);
+    font-size: 0.88rem;
+  }
+
+  /* Flashcards */
+  .fc-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 12px;
+  }
+  .fc-ans {
+    display: none;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--border);
+    color: var(--green);
+    font-size: 0.9rem;
+  }
+  .fc-btns { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+
+  /* Bottom Navigation */
+  nav.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(15, 23, 42, 0.96);
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-around;
+    padding: 8px 4px 12px;
+    z-index: 30;
+  }
+  .nav-item {
+    background: none;
+    border: none;
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    cursor: pointer;
+    padding: 4px 12px;
+  }
+  .nav-item span.ico { font-size: 1.2rem; }
+  .nav-item.active { color: var(--accent); }
+
+  /* Modal */
+  .modal-bg {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.72);
+    z-index: 50;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    width: 100%;
+    max-width: 480px;
+    max-height: 88vh;
+    overflow-y: auto;
+  }
+  .field { margin-bottom: 12px; }
+  .field label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+  .field input, .field select {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 0.88rem;
+  }
+  .toast {
+    position: fixed;
+    top: 70px;
+    right: 16px;
+    background: var(--accent);
+    color: #0b1120;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.82rem;
+    display: none;
+    z-index: 60;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div>
+      <h1>Observatório Inteligente</h1>
+      <span id="stageBadge">Carregando perfil...</span>
+    </div>
+  </div>
+  <div class="header-actions">
+    <button class="icon-btn primary" onclick="openGenerateModal()">✨ Gerar Hoje</button>
+    <button class="icon-btn" onclick="openSettingsModal()">⚙️</button>
+  </div>
+</header>
+
+<div class="toast" id="toast"></div>
+
+<div class="container" id="mainView"></div>
+
+<nav class="bottom-nav">
+  <button class="nav-item active" data-tab="read" onclick="switchTab('read')">
+    <span class="ico">📰</span>Leitura
+  </button>
+  <button class="nav-item" data-tab="cards" onclick="switchTab('cards')">
+    <span class="ico">🧠</span>Memória
+  </button>
+  <button class="nav-item" data-tab="profile" onclick="switchTab('profile')">
+    <span class="ico">📈</span>Evolução
+  </button>
+</nav>
+
+<!-- Settings Modal -->
+<div class="modal-bg" id="settingsModal">
+  <div class="modal">
+    <h2 style="font-size:1.05rem; margin-bottom:12px;">⚙️ Configurações do Motor Gemini</h2>
+    <div class="field">
+      <label>Chave da Gemini API (gratuita em aistudio.google.com/apikey)</label>
+      <input type="password" id="setApiKey" placeholder="Cole sua chave AIza... aqui">
+      <small id="apiKeyStatus" style="color:var(--muted); font-size:0.75rem;"></small>
+    </div>
+    <div class="field">
+      <label>Modelo Principal</label>
+      <select id="setPrimaryModel">
+        <option value="gemini-4-hydrogen">gemini-4-hydrogen (Recomendado — Grátis & Rápido)</option>
+        <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Alta Cota Gratuita)</option>
+        <option value="gemini-4-neon">gemini-4-neon (Equilíbrio — Requer faturamento)</option>
+        <option value="gemini-4-argon">gemini-4-argon (Máximo Raciocínio — Requer faturamento)</option>
+      </select>
+    </div>
+    <div class="field">
+      <label>Modelo Fallback (Plano B Automático)</label>
+      <select id="setFallbackModel">
+        <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Recomendado)</option>
+        <option value="gemini-4-hydrogen">gemini-4-hydrogen</option>
+      </select>
+    </div>
+    <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:16px;">
+      <button class="icon-btn" onclick="closeModal('settingsModal')">Cancelar</button>
+      <button class="icon-btn primary" onclick="saveSettings()">Salvar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Generate Modal -->
+<div class="modal-bg" id="generateModal">
+  <div class="modal">
+    <h2 style="font-size:1.05rem; margin-bottom:10px;">✨ Gerar Novo Observatório em Tempo Real</h2>
+    <p style="font-size:0.84rem; color:var(--muted); margin-bottom:14px;">Usa busca do Google em fontes oficiais + seu Perfil Cognitivo + histórico dos últimos 7 dias.</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+      <button class="icon-btn" onclick="triggerGenerate('Brasil')">🇧🇷 Brasil</button>
+      <button class="icon-btn" onclick="triggerGenerate('Geopolitica')">🌍 Geopolítica</button>
+      <button class="icon-btn" onclick="triggerGenerate('Mercado_Financeiro')">📈 Mercado</button>
+      <button class="icon-btn" onclick="triggerGenerate('Industria_e_Tecnologia')">⚙️ Indústria & Tech</button>
+    </div>
+    <p id="genStatus" style="font-size:0.82rem; color:var(--amber); margin-top:12px;"></p>
+    <div style="display:flex; justify-content:flex-end; margin-top:14px;">
+      <button class="icon-btn" onclick="closeModal('generateModal')">Fechar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Deep Dive Modal -->
+<div class="modal-bg" id="askModal">
+  <div class="modal">
+    <h2 style="font-size:1rem; margin-bottom:6px;" id="askTitle">💬 Aprofundar Tópico</h2>
+    <textarea id="askInput" placeholder="Pergunte qualquer dúvida sobre este assunto ou questione um número..."></textarea>
+    <div style="display:flex; gap:8px; margin-top:10px;">
+      <button class="icon-btn" onclick="startVoice('askInput')">🎙️ Falar</button>
+      <button class="icon-btn primary" onclick="submitDeepDive()" style="flex:1;">Enviar Pergunta</button>
+      <button class="icon-btn" onclick="closeModal('askModal')">Fechar</button>
+    </div>
+    <div id="askAnswer" style="margin-top:14px; font-size:0.88rem; color:#e2e8f0; white-space:pre-wrap;"></div>
+  </div>
+</div>
+
+<script>
+let STATE = {
+  isCloudStatic: false,
+  tab: "read",
+  category: "Brasil",
+  editions: [],
+  currentEditionId: null,
+  selectedDiff: "medio",
+  flashcards: [],
+  profile: null,
+  askContext: { title: "", context: "" }
+};
+
+function getLocalProfile() {
+  try {
+    return JSON.parse(localStorage.getItem("obs_profile") || "null") || {
+      current_stage: 2,
+      stage_name: "Cadeia de 2ª Ordem e Efeitos Colaterais",
+      blind_spots: [],
+      strengths: [],
+      sessions_completed: 0
+    };
+  } catch { return { current_stage: 2, stage_name: "Cadeia de 2ª Ordem", blind_spots: [], strengths: [], sessions_completed: 0 }; }
+}
+
+async function callGeminiDirect(prompt, expectJson = false) {
+  const key = localStorage.getItem("obs_gemini_key") || "";
+  if (!key) throw new Error("Configure sua chave da Gemini API em ⚙️ Configurações no topo do app.");
+  const primary = localStorage.getItem("obs_primary_model") || "gemini-2.5-pro";
+  const fallback = localStorage.getItem("obs_fallback_model") || "gemini-2.5-flash";
+  const models = primary === fallback ? [primary] : [primary, fallback];
+  let lastErr = "";
+  for (const model of models) {
+    try {
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`;
+      const payload = { contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig: { temperature: 0.35 } };
+      if (expectJson) payload.generationConfig.responseMimeType = "application/json";
+      const resp = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const data = await resp.json();
+      const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("").trim();
+      if (!text) throw new Error("Resposta vazia");
+      return { text, model };
+    } catch (e) { lastErr = `${model}: ${e.message}`; }
+  }
+  throw new Error("Falha Gemini: " + lastErr);
+}
+
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.display = "block";
+  setTimeout(() => el.style.display = "none", 3200);
+}
+
+function fmtBold(s) {
+  return (s || "").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+}
+
+async function loadAll() {
+  try {
+    const r = await fetch("/api/editions?category=ALL");
+    if (!r.ok) throw new Error("no-local-api");
+    const [edRes, fcRes, prRes] = await Promise.all([
+      r.json(),
+      fetch("/api/flashcards").then(x => x.json()),
+      fetch("/api/profile").then(x => x.json())
+    ]);
+    STATE.isCloudStatic = false;
+    STATE.editions = edRes.editions || [];
+    STATE.flashcards = fcRes.flashcards || [];
+    STATE.profile = prRes.profile;
+  } catch {
+    STATE.isCloudStatic = true;
+    const [edRes, fcRes] = await Promise.all([
+      fetch("./data/editions.json").then(x => x.json()).catch(() => ({ editions: [] })),
+      fetch("./data/flashcards.json").then(x => x.json()).catch(() => ({ flashcards: [] }))
+    ]);
+    STATE.editions = edRes.editions || [];
+    const savedFcState = JSON.parse(localStorage.getItem("obs_fc_state") || "{}");
+    STATE.flashcards = (fcRes.flashcards || []).map(fc => ({ ...fc, ...(savedFcState[fc.id] || {}) }));
+    STATE.profile = getLocalProfile();
+  }
+  if (STATE.profile) {
+    document.getElementById("stageBadge").textContent =
+      `Estágio ${STATE.profile.current_stage} · ${STATE.profile.stage_name}`;
+  }
+  render();
+}
+
+function switchTab(tab) {
+  STATE.tab = tab;
+  document.querySelectorAll(".nav-item").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+  render();
+}
+
+function render() {
+  const view = document.getElementById("mainView");
+  if (STATE.tab === "read") renderReadView(view);
+  else if (STATE.tab === "cards") renderCardsView(view);
+  else renderProfileView(view);
+}
+
+function renderReadView(view) {
+  const cats = [
+    ["Brasil", "🇧🇷 Brasil"],
+    ["Geopolitica", "🌍 Geopolítica"],
+    ["Mercado_Financeiro", "📈 Mercado"],
+    ["Industria_e_Tecnologia", "⚙️ Indústria & Tech"]
+  ];
+  const catEditions = STATE.editions.filter(e => e.category === STATE.category);
+  let activeEd = catEditions.find(e => e.id === STATE.currentEditionId) || catEditions[0];
+  if (activeEd) STATE.currentEditionId = activeEd.id;
+
+  let html = `<div class="cat-bar">`;
+  cats.forEach(([k, lbl]) => {
+    html += `<button class="cat-pill ${STATE.category === k ? 'active' : ''}" onclick="STATE.category='${k}'; STATE.currentEditionId=null; render();">${lbl}</button>`;
+  });
+  html += `</div>`;
+
+  if (!activeEd) {
+    html += `<div class="card"><p>Nenhuma edição nesta categoria ainda. Clique em <strong>✨ Gerar Hoje</strong> no topo.</p></div>`;
+    view.innerHTML = html;
+    return;
+  }
+
+  html += `<div class="edition-bar">
+    <select onchange="STATE.currentEditionId=Number(this.value); render();">
+      ${catEditions.map(e => `<option value="${e.id}" ${e.id === activeEd.id ? 'selected' : ''}>${e.date} — ${e.data.mode_label || e.mode}</option>`).join("")}
+    </select>
+  </div>`;
+
+  const d = activeEd.data;
+
+  // Priming
+  if (d.priming && d.priming.length) {
+    html += `<div class="card">
+      <div class="card-title">⚡ Priming do Dia <span style="font-size:0.74rem; color:var(--muted);">${d.subtitle || activeEd.date}</span></div>
+      <ul class="priming-list">${d.priming.map(p => `<li>${fmtBold(p)}</li>`).join("")}</ul>
+    </div>`;
+  }
+
+  // Mobile 3-col panel
+  if (d.panel_rows && d.panel_rows.length) {
+    const cols = d.panel_columns || ["Indicador", "Dado", "Leitura"];
+    html += `<div class="card">
+      <div class="card-title">📊 Painel de Leitura Rápida</div>
+      <table>
+        <thead><tr>${cols.map(c => `<th>${c}</th>`).join("")}</tr></thead>
+        <tbody>${d.panel_rows.map(row => `<tr>${row.map(c => `<td>${fmtBold(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+      </table>
+    </div>`;
+  }
+
+  // Topics
+  (d.topics || []).forEach((t, idx) => {
+    const ctxSafe = encodeURIComponent(`${t.fact}\n${t.mechanism}\n${t.analysis}\n${t.impact}`);
+    const titleSafe = encodeURIComponent(t.title);
+    html += `<div class="card">
+      <span class="topic-tag">${t.tag || 'DESTAQUE'}</span>
+      <div class="topic-h">${idx + 1}. ${t.title}</div>
+      ${t.fact ? `<div class="sec-box"><strong>Fato & Estágio:</strong> ${fmtBold(t.fact)}</div>` : ""}
+      ${t.mechanism ? `<div class="mech-box"><strong>⚙️ Do que se trata e como funciona na prática:</strong><br>${fmtBold(t.mechanism)}</div>` : ""}
+      ${t.analysis ? `<div class="sec-box"><strong>Análise Crítica:</strong> ${fmtBold(t.analysis)}</div>` : ""}
+      ${t.impact ? `<div class="sec-box"><strong>Impacto Prático:</strong> ${fmtBold(t.impact)}</div>` : ""}
+      <div class="topic-footer">
+        ${t.source_url ? `<a class="src-link" href="${t.source_url}" target="_blank">🔗 ${t.source_name || 'Fonte primária'}</a>` : `<span></span>`}
+        <button class="icon-btn" onclick="openAskModal('${titleSafe}', '${ctxSafe}')">💬 Aprofundar</button>
+      </div>
+    </div>`;
+  });
+
+  // Cross-connections
+  if (d.connections && d.connections.length) {
+    html += `<div class="card">
+      <div class="card-title">🔗 Mapa de Conexões</div>
+      <ul class="priming-list">${d.connections.map(c => `<li>${fmtBold(c)}</li>`).join("")}</ul>
+    </div>`;
+  }
+
+  // Inference Lab with Difficulty Choice
+  const qs = (d.inference_lab && d.inference_lab.questions) || [];
+  if (qs.length) {
+    const activeQ = qs.find(q => q.level === STATE.selectedDiff) || qs[0];
+    html += `<div class="card" style="border-color:var(--accent);">
+      <div class="card-title">🧠 Laboratório de Inferências <span style="font-size:0.72rem; color:var(--muted);">Escolha a dificuldade</span></div>
+      <div class="diff-tabs">
+        <button class="diff-btn ${activeQ.level === 'facil' ? 'active' : ''}" data-lvl="facil" onclick="STATE.selectedDiff='facil'; render();">🟢 Direto</button>
+        <button class="diff-btn ${activeQ.level === 'medio' ? 'active' : ''}" data-lvl="medio" onclick="STATE.selectedDiff='medio'; render();">🟡 Analítico</button>
+        <button class="diff-btn ${activeQ.level === 'dificil' ? 'active' : ''}" data-lvl="dificil" onclick="STATE.selectedDiff='dificil'; render();">🔴 Estratégico</button>
+      </div>
+      <p style="font-size:0.8rem; color:var(--accent); font-weight:700; margin-bottom:6px;">${activeQ.label}</p>
+      <p style="font-size:0.95rem; color:#fff; margin-bottom:8px;">${activeQ.question}</p>
+      ${activeQ.hint ? `<p style="font-size:0.78rem; color:var(--amber);">💡 Pista: ${activeQ.hint}</p>` : ""}
+      <textarea id="labAnswerInput" placeholder="Digite seu raciocínio aqui ou toque em 🎙️ Falar..."></textarea>
+      <div class="lab-actions">
+        <button class="icon-btn" onclick="startVoice('labAnswerInput')">🎙️ Responder por Voz</button>
+        <button class="icon-btn primary" style="flex:1;" onclick="submitInference(${activeEd.id}, '${activeEd.category}', '${activeEd.date}', '${activeQ.level}', '${encodeURIComponent(activeQ.question)}')">Avaliar Raciocínio</button>
+      </div>
+      <div id="labFeedbackArea"></div>
+    </div>`;
+  }
+
+  view.innerHTML = html;
+}
+
+function renderCardsView(view) {
+  let html = `<div class="card">
+    <div class="card-title">🧠 Radar de Memória — Repetição Espaçada</div>
+    <p style="font-size:0.85rem; color:var(--muted);">Tente lembrar a regra central antes de revelar. Marque sua facilidade para o algoritmo agendar a próxima revisão.</p>
+  </div>`;
+  if (!STATE.flashcards.length) {
+    html += `<div class="card"><p>Nenhum cartão cadastrado ainda.</p></div>`;
+  }
+  STATE.flashcards.forEach(fc => {
+    html += `<div class="fc-card" id="fc-${fc.id}">
+      <div style="display:flex; justify-content:space-between; font-size:0.75rem; color:var(--muted); margin-bottom:8px;">
+        <span>${fc.category.replace('_', ' ')}</span>
+        <span>Próx. revisão: ${fc.next_review}</span>
+      </div>
+      <div style="font-weight:700; font-size:0.96rem; color:#fff;">${fc.front}</div>
+      <div class="fc-ans" id="fc-ans-${fc.id}">${fc.back}</div>
+      <div class="fc-btns">
+        <button class="icon-btn" onclick="document.getElementById('fc-ans-${fc.id}').style.display='block'">👁️ Revelar</button>
+        <button class="icon-btn" style="color:var(--red);" onclick="rateCard(${fc.id}, 'forgot')">Esqueci (1d)</button>
+        <button class="icon-btn" style="color:var(--amber);" onclick="rateCard(${fc.id}, 'hard')">Difícil</button>
+        <button class="icon-btn" style="color:var(--green);" onclick="rateCard(${fc.id}, 'easy')">Lembrei Fácil</button>
+      </div>
+    </div>`;
+  });
+  view.innerHTML = html;
+}
+
+function renderProfileView(view) {
+  const p = STATE.profile || { current_stage: 2, stage_name: "", blind_spots: [], strengths: [], sessions_completed: 0, recent_sessions: [] };
+  let html = `<div class="card">
+    <div class="card-title">📈 Perfil de Maturidade Analítica</div>
+    <p style="font-size:1.1rem; font-weight:700; color:#fff; margin-bottom:6px;">Estágio ${p.current_stage} / 5 — ${p.stage_name}</p>
+    <p style="font-size:0.84rem; color:var(--muted);">Sessões avaliadas: ${p.sessions_completed}</p>
+  </div>
+  <div class="card">
+    <div class="card-title" style="color:var(--amber);">🎯 Pontos Cegos Monitorados (Atacados nas Próximas Perguntas)</div>
+    ${p.blind_spots.length ? `<ul class="priming-list">${p.blind_spots.map(b => `<li>${b}</li>`).join("")}</ul>` : `<p style="font-size:0.85rem; color:var(--muted);">Responda ao Laboratório de Inferências para o mentor mapear seus padrões de raciocínio.</p>`}
+  </div>
+  <div class="card">
+    <div class="card-title" style="color:var(--green);">✅ Pontos Fortes Consolidados</div>
+    ${p.strengths.length ? `<ul class="priming-list">${p.strengths.map(s => `<li>${s}</li>`).join("")}</ul>` : `<p style="font-size:0.85rem; color:var(--muted);">Ainda sem registros.</p>`}
+  </div>`;
+  view.innerHTML = html;
+}
+
+async function rateCard(id, result) {
+  if (STATE.isCloudStatic) {
+    const saved = JSON.parse(localStorage.getItem("obs_fc_state") || "{}");
+    const days = result === "easy" ? 7 : (result === "hard" ? 2 : 1);
+    const d = new Date(Date.now() + days * 86400000).toISOString().slice(0, 10);
+    saved[id] = { next_review: d, last_result: result };
+    localStorage.setItem("obs_fc_state", JSON.stringify(saved));
+  } else {
+    await fetch("/api/flashcards/review", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id, result })
+    });
+  }
+  toast("Revisão agendada!");
+  loadAll();
+}
+
+async function submitInference(editionId, cat, dateStr, diff, encQ) {
+  const answer = document.getElementById("labAnswerInput").value.trim();
+  if (!answer) return toast("Escreva ou fale sua resposta primeiro.");
+  const area = document.getElementById("labFeedbackArea");
+  area.innerHTML = `<div class="feedback-box">⏳ Avaliando seu raciocínio com rigor lógico...</div>`;
+
+  const activeEd = STATE.editions.find(e => e.id === editionId);
+  const ctxSummary = activeEd ? JSON.stringify(activeEd.data.topics || []) : "";
+
+  try {
+    let ev;
+    if (STATE.isCloudStatic) {
+      const p = getLocalProfile();
+      const prompt = `Avalie com rigor lógico a resposta do leitor.\nCONTEXTO: ${ctxSummary.slice(0, 2500)}\nPERGUNTA (${diff}): ${decodeURIComponent(encQ)}\nRESPOSTA: ${answer}\nRetorne JSON: {"score":8.0,"what_was_strong":"...","missing_piece":"...","model_explanation":"...","detected_blind_spot":"...","detected_strength":"..."}`;
+      const r = await callGeminiDirect(prompt, true);
+      ev = JSON.parse(r.text);
+      ev.used_model = r.model;
+      if (ev.detected_blind_spot && !p.blind_spots.includes(ev.detected_blind_spot)) p.blind_spots.push(ev.detected_blind_spot);
+      if (ev.detected_strength && !p.strengths.includes(ev.detected_strength)) p.strengths.push(ev.detected_strength);
+      p.sessions_completed = (p.sessions_completed || 0) + 1;
+      localStorage.setItem("obs_profile", JSON.stringify(p));
+    } else {
+      const res = await fetch("/api/evaluate", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          edition_id: editionId, category: cat, date: dateStr, difficulty: diff,
+          question: decodeURIComponent(encQ), user_answer: answer, context_summary: ctxSummary
+        })
+      }).then(r => r.json());
+      if (!res.ok) throw new Error(res.error);
+      ev = res.evaluation;
     }
-  </script>
-</body> </html>
+    area.innerHTML = `<div class="feedback-box">
+      <div style="font-weight:700; color:var(--accent); margin-bottom:8px;">Avaliação (${ev.used_model}) · Nota: ${ev.score}/10</div>
+      <p style="margin-bottom:8px;"><strong>✅ O que foi forte:</strong> ${ev.what_was_strong}</p>
+      <p style="margin-bottom:8px;"><strong>🔍 Peça que faltou:</strong> ${ev.missing_piece}</p>
+      <p style="margin-bottom:8px;"><strong>⚙️ Mecanismo completo:</strong> ${ev.model_explanation}</p>
+      ${ev.detected_blind_spot ? `<p style="color:var(--amber); font-size:0.82rem;">🎯 Ponto cego salvo no seu perfil: <strong>${ev.detected_blind_spot}</strong></p>` : ""}
+    </div>`;
+    loadAll();
+  } catch (e) {
+    area.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro: ${e.message}</div>`;
+  }
+}
+
+function startVoice(targetId) {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) return toast("Ditado por voz não suportado neste navegador.");
+  const rec = new SR();
+  rec.lang = "pt-BR";
+  toast("🎙️ Ouvindo... pode falar!");
+  rec.onresult = (e) => {
+    const txt = e.results[0][0].transcript;
+    const el = document.getElementById(targetId);
+    el.value = (el.value ? el.value + " " : "") + txt;
+  };
+  rec.start();
+}
+
+function openAskModal(encTitle, encCtx) {
+  STATE.askContext = { title: decodeURIComponent(encTitle), context: decodeURIComponent(encCtx) };
+  document.getElementById("askTitle").textContent = "💬 " + STATE.askContext.title;
+  document.getElementById("askInput").value = "";
+  document.getElementById("askAnswer").textContent = "";
+  document.getElementById("askModal").classList.add("open");
+}
+
+async function submitDeepDive() {
+  const q = document.getElementById("askInput").value.trim();
+  if (!q) return;
+  const out = document.getElementById("askAnswer");
+  out.textContent = "⏳ Pesquisando e formulando resposta...";
+  try {
+    if (STATE.isCloudStatic) {
+      const r = await callGeminiDirect(`Responda de forma direta e clara em PT-BR.\nTÓPICO: ${STATE.askContext.title}\nCONTEXTO: ${STATE.askContext.context}\nPERGUNTA: ${q}`, false);
+      out.textContent = r.text;
+    } else {
+      const res = await fetch("/api/ask", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ topic_title: STATE.askContext.title, topic_context: STATE.askContext.context, user_question: q })
+      }).then(r => r.json());
+      out.textContent = res.ok ? res.result.answer : ("Erro: " + res.error);
+    }
+  } catch (e) { out.textContent = "Erro: " + e.message; }
+}
+
+async function openSettingsModal() {
+  if (STATE.isCloudStatic) {
+    const k = localStorage.getItem("obs_gemini_key") || "";
+    document.getElementById("setApiKey").value = "";
+    document.getElementById("apiKeyStatus").textContent = k ? `Chave salva neste dispositivo (${k.slice(0,6)}...${k.slice(-4)})` : "Nenhuma chave configurada ainda.";
+    document.getElementById("setPrimaryModel").value = localStorage.getItem("obs_primary_model") || "gemini-2.5-pro";
+    document.getElementById("setFallbackModel").value = localStorage.getItem("obs_fallback_model") || "gemini-2.5-flash";
+  } else {
+    const s = await fetch("/api/settings").then(r => r.json());
+    document.getElementById("setApiKey").value = "";
+    document.getElementById("apiKeyStatus").textContent = s.has_api_key ? `Chave salva: ${s.api_key_preview}` : "Nenhuma chave configurada ainda.";
+    document.getElementById("setPrimaryModel").value = s.primary_model;
+    document.getElementById("setFallbackModel").value = s.fallback_model;
+  }
+  document.getElementById("settingsModal").classList.add("open");
+}
+
+async function saveSettings() {
+  const key = document.getElementById("setApiKey").value.trim();
+  const pm = document.getElementById("setPrimaryModel").value;
+  const fm = document.getElementById("setFallbackModel").value;
+  if (key) localStorage.setItem("obs_gemini_key", key);
+  localStorage.setItem("obs_primary_model", pm);
+  localStorage.setItem("obs_fallback_model", fm);
+  if (!STATE.isCloudStatic) {
+    await fetch("/api/settings", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ gemini_api_key: key, primary_model: pm, fallback_model: fm })
+    });
+  }
+  closeModal("settingsModal");
+  toast("Configurações salvas!");
+}
+
+function openGenerateModal() {
+  document.getElementById("genStatus").textContent = "";
+  document.getElementById("generateModal").classList.add("open");
+}
+
+async function triggerGenerate(cat) {
+  const st = document.getElementById("genStatus");
+  st.textContent = `⏳ Buscando fontes oficiais e gerando Observatório ${cat.replace('_', ' ')}... (pode levar ~20s)`;
+  const res = await fetch("/api/generate", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ category: cat })
+  }).then(r => r.json());
+  if (!res.ok) {
+    st.textContent = "❌ " + res.error;
+    return;
+  }
+  st.textContent = `✅ Gerado com sucesso via ${res.result.model}!`;
+  STATE.category = cat;
+  STATE.currentEditionId = null;
+  await loadAll();
+  setTimeout(() => closeModal("generateModal"), 1000);
+}
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove("open");
+}
+
+loadAll();
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
+</script>
+</body>
+  </html>
