@@ -1,0 +1,324 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Gemini Intelligence Engine for Observatório Inteligente.
+Uses Gemini REST API directly (zero external dependencies) with:
+- Google Search Grounding for live, verified primary sources
+- Automatic primary -> fallback model resilience (e.g. gemini-2.5-pro -> gemini-2.5-flash)
+- Calendar cadence detection (diaria, sabado_sintese, domingo_auditoria, balanco_mensal)
+- Strict JSON structured output for mobile-first UI rendering
+- Adaptive Inference Lab evaluator & Cognitive Profile updater
+"""
+
+import json
+import re
+import calendar
+import urllib.request
+import urllib.error
+from datetime import datetime
+import db
+
+CATEGORY_META = {
+    "Brasil": {
+        "label": "🇧🇷 Brasil",
+        "scope": "Política institucional brasileira (Congresso, Executivo, STF), política fiscal, tributária, regulação e decisões com impacto direto no país e no bolso.",
+        "sources": "Agência Senado, Agência Câmara, Ministério da Fazenda, Banco Central, IBGE, STF, Diário Oficial.",
+        "panel_cols": ["Fato / Medida", "Situação Hoje", "Impacto Prático"]
+    },
+    "Geopolitica": {
+        "label": "🌍 Geopolítica",
+        "scope": "Conflitos estratégicos, sanções internacionais, rotas energéticas/marítimas, diplomacia entre grandes potências (EUA, China, Rússia, UE, Oriente Médio) e reflexos no Brasil.",
+        "sources": "Reuters, AP, Gov.uk, Conselho da União Europeia, Departamento de Estado/Tesouro dos EUA, AIE.",
+        "panel_cols": ["Foco Geopolítico", "Dado / Marco", "Leitura Prática"]
+    },
+    "Mercado_Financeiro": {
+        "label": "📈 Mercado Financeiro",
+        "scope": "Fechamento brasileiro e global: Dólar, Ibovespa, Selic/CDI, Curva DI, fluxo estrangeiro, inflação (IPCA) e impacto real em CDBs, Tesouro, crédito e custos operacionais.",
+        "sources": "B3, Banco Central, IBGE, InfoMoney, Broadcast/Estadão, Reuters Markets.",
+        "panel_cols": ["Indicador", "Cotação / Dado", "Leitura Prática"]
+    },
+    "Industria_e_Tecnologia": {
+        "label": "⚙️ Indústria e Tecnologia",
+        "scope": "Semicondutores, IA (Nvidia, TSMC, encapsulamento avançado, HBM), energia para data centers, infraestrutura elétrica, BNDES/indústria brasileira e cadeias produtivas globais.",
+        "sources": "Reuters Tech, Investor Relations (Nvidia/TSMC), BNDES, CNI, Financial Times/Bloomberg resumos abertos.",
+        "panel_cols": ["Setor / Ator", "Dado / Marco", "Leitura Prática"]
+    }
+}
+
+STAGES = {
+    1: "Mecanismo e Causa Direta",
+    2: "Cadeia de 2ª Ordem e Efeitos Colaterais",
+    3: "Assimetrias, Incentivos e Falácias",
+    4: "Cruzamento Sistêmico",
+    5: "Pensamento Probabilístico e Invalidação"
+}
+
+
+def detect_calendar_mode(dt=None):
+    dt = dt or datetime.now()
+    last_day = calendar.monthrange(dt.year, dt.month)[1]
+    if dt.day == last_day:
+        return "balanco_mensal", "📊 Balanço Mensal Macro"
+    wd = dt.weekday()  # 5=Sat, 6=Sun
+    if wd == 5:
+        return "sabado_sintese", "🧩 Síntese Semanal & Conexões"
+    if wd == 6:
+        return "domingo_auditoria", "🔎 Auditoria Semanal & Preparação"
+    return "diaria", "⚡ Edição Diária"
+
+
+def call_gemini(prompt, use_search=False, expect_json=True):
+    api_key = db.get_setting("gemini_api_key", "").strip()
+    if not api_key:
+        raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
+
+    primary = db.get_setting("primary_model", "gemini-4-hydrogen").strip() or "gemini-4-hydrogen"
+    fallback = db.get_setting("fallback_model", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
+    models_to_try = [primary] if primary == fallback else [primary, fallback]
+
+    last_err = None
+    for model in models_to_try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        payload = {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "temperature": 0.35
+            }
+        }
+        if expect_json and not use_search:
+            payload["generationConfig"]["responseMimeType"] = "application/json"
+        if use_search:
+            payload["tools"] = [{"google_search": {}}]
+
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+            candidates = body.get("candidates", [])
+            if not candidates:
+                raise RuntimeError(f"Resposta vazia do modelo {model}.")
+            parts = candidates[0].get("content", {}).get("parts", [])
+            text = "".join(p.get("text", "") for p in parts).strip()
+            if not text:
+                raise RuntimeError(f"Texto vazio retornado por {model}.")
+            return text, model
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            last_err = f"HTTP {e.code} ({model}): {err_body[:300]}"
+            continue
+        except Exception as e:
+            last_err = f"{model}: {str(e)}"
+            continue
+
+    raise RuntimeError(f"Falha ao consultar Gemini ({last_err})")
+
+
+def extract_json_block(text):
+    text = text.strip()
+    # Try direct parse
+    try:
+        return json.loads(text)
+    except Exception:
+        pass
+    # Try fenced ```json ... ```
+    m = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.DOTALL)
+    if m:
+        return json.loads(m.group(1))
+    # Try outermost braces
+    start = text.find("{")
+    end = text.rfind("}")
+    if start != -1 and end != -1 and end > start:
+        return json.loads(text[start:end + 1])
+    raise ValueError("Não foi possível extrair JSON válido da resposta da IA.")
+
+
+def generate_observatorio(category):
+    if category not in CATEGORY_META:
+        raise ValueError(f"Categoria inválida: {category}")
+
+    meta = CATEGORY_META[category]
+    now = datetime.now()
+    date_str = now.strftime("%Y-%m-%d")
+    date_br = now.strftime("%d/%m/%Y")
+    mode_code, mode_label = detect_calendar_mode(now)
+    recent_ctx = db.get_recent_context(category, days=7)
+    profile = db.get_cognitive_profile()
+
+    blind_spots_txt = ", ".join(profile["blind_spots"]) if profile["blind_spots"] else "nenhum registrado ainda"
+
+    prompt = f"""Você é o motor analítico de elite do **Observatório {meta['label']}** ({date_br} — Modo: {mode_label}).
+Use a busca do Google em tempo real para coletar APENAS fatos reais, verificados e recentes de fontes primárias ({meta['sources']}).
+
+ESCOPO EXCLUSIVO DESTE OBSERVATÓRIO:
+{meta['scope']}
+
+CONTEXTO DAS ÚLTIMAS EDIÇÕES (para evitar repetição burra, mas SEMPRE mantendo autossuficiência explicativa quando um projeto continuar):
+{recent_ctx or 'Sem edições anteriores registradas.'}
+
+PERFIL COGNITIVO DO LEITOR (para calibrar o Laboratório de Inferências):
+- Estágio Atual: {profile['current_stage']} ({profile['stage_name']})
+- Pontos cegos recentes a atacar: {blind_spots_txt}
+
+REGRAS EDITORIAIS RIGOROSAS:
+1. PRIMING DO DIA: 3 a 4 tópicos curtos (máx 12 palavras cada) preparando o cérebro para o que será tratado.
+2. PAINEL MOBILE (3 colunas curtas: {meta['panel_cols']}): coesão total entre linhas e colunas; nunca force fatos qualitativos em colunas de cotação.
+3. DENSIDADE REAL: 2 a 4 tópicos de alto impacto (NUNCA transforme feriados ou avisos simples em tópico).
+4. AUTOSSUFICIÊNCIA DE CONTEXTO: Nunca use "o projeto" ou "o pacote" solto. Em todo tópico, inclua o campo "mechanism" explicando claramente: Como era antes -> O que muda -> Como funciona por dentro e quem paga a conta.
+5. ZERO CAUTELA ROBÓTICA: Não termine frases com obviedades como "não é projeção", "não é garantia". Use verbos precisos.
+6. MICRO-TRADUÇÃO: Sempre explique jargões técnicos pesados entre parênteses (4 a 7 palavras).
+7. RADAR DE MEMÓRIA: 3 a 4 fatos estruturais que continuam valendo por semanas (PROIBIDO placares de votação ou feriados).
+8. LABORATÓRIO DE INFERÊNCIAS (ANCORADO 100% NA REALIDADE DO DIA):
+   - Gere 3 perguntas de inferência (1 por nível de dificuldade: "facil", "medio", "dificil") usando EXCLUSIVAMENTE os números e a direção REAIS dos fatos desta edição.
+   - PROIBIDO inventar cenários numéricos hipotéticos na direção oposta à realidade do dia.
+   - PROIBIDO cobrar mecanismos que não foram explicados no próprio relatório.
+
+RETORNE EXCLUSIVAMENTE UM JSON VÁLIDO (sem texto fora do JSON) seguindo exatamente esta estrutura:
+{{
+  "subtitle": "Resumo curto da data e modo (ex.: Edição Diária · 12/12/2026)",
+  "priming": ["**Tema:** resumo curto em até 10 palavras"],
+  "panel_columns": {json.dumps(meta['panel_cols'], ensure_ascii=False)},
+  "panel_rows": [
+    ["Coluna 1", "Coluna 2", "Coluna 3"]
+  ],
+  "topics": [
+    {{
+      "tag": "ALTO IMPACTO",
+      "title": "Título direto e específico",
+      "fact": "Fato verificado e estágio atual com números reais.",
+      "mechanism": "Do que se trata e como funciona na prática (antes -> regra -> mecanismo).",
+      "analysis": "Análise crítica equilibrada (dois lados sem clichês).",
+      "impact": "Impacto prático no Brasil / no bolso / na operação.",
+      "source_name": "Nome da fonte primária",
+      "source_url": "https://..."
+    }}
+  ],
+  "connections": [
+    "Conexão cruzada: Como [Fato A] se conecta com [Fato B / outro setor]"
+  ],
+  "memory_radar": [
+    {{
+      "title": "Sigla ou Fato Estrutural",
+      "rule": "Mecanismo central e número relevante",
+      "status": "Estágio atual"
+    }}
+  ],
+  "agenda": [
+    {{
+      "date": "DD/MM",
+      "event": "Apenas eventos com data real confirmada"
+    }}
+  ],
+  "inference_lab": {{
+    "stage_note": "Estágio {profile['current_stage']} — {profile['stage_name']}",
+    "questions": [
+      {{
+        "level": "facil",
+        "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+        "question": "Pergunta ancorada na realidade do dia...",
+        "hint": "Pista curta de 4 palavras"
+      }},
+      {{
+        "level": "medio",
+        "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+        "question": "Pergunta ancorada na realidade do dia...",
+        "hint": "Pista curta de 4 palavras"
+      }},
+      {{
+        "level": "dificil",
+        "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+        "question": "Pergunta avançada ancorada na realidade do dia...",
+        "hint": ""
+      }}
+    ]
+  }}
+}}"""
+
+    raw_text, used_model = call_gemini(prompt, use_search=True, expect_json=False)
+    data = extract_json_block(raw_text)
+    data["generated_by"] = used_model
+    data["mode_label"] = mode_label
+
+    title = f"Observatório {meta['label']} — {date_br}"
+    db.save_edition(category, date_str, mode_code, title, data)
+    return {"category": category, "date": date_str, "model": used_model, "data": data}
+
+
+def evaluate_inference_answer(edition_id, category, date_str, difficulty, question, user_answer, context_summary):
+    profile = db.get_cognitive_profile()
+    prompt = f"""Você é um mentor analítico rigoroso e construtivo (sem gamificação, sem linguagem de jogo).
+Avalie a resposta do leitor a uma questão do Laboratório de Inferências.
+
+CONTEXTO REAL DA EDIÇÃO ({category} - {date_str}):
+{context_summary[:3000]}
+
+PERGUNTA ({difficulty}):
+{question}
+
+RESPOSTA DO LEITOR:
+{user_answer}
+
+PERFIL ATUAL DO LEITOR:
+- Estágio Atual: {profile['current_stage']} ({profile['stage_name']})
+- Pontos cegos anteriores: {profile['blind_spots']}
+
+RETORNE EXCLUSIVAMENTE UM JSON VÁLIDO:
+{{
+  "score": 8.5,
+  "what_was_strong": "O que o leitor acertou na lógica causal (direto e honesto).",
+  "missing_piece": "Qual mecanismo ou variável faltou considerar.",
+  "model_explanation": "Explicação concisa e cristalina do mecanismo completo ancorado na realidade.",
+  "detected_blind_spot": "Resumo de 3 a 6 palavras do ponto cego (ou vazio se a resposta foi excelente).",
+  "detected_strength": "Resumo de 3 a 6 palavras do ponto forte demonstrado.",
+  "recommend_stage": {profile['current_stage']}
+}}
+Regra para recommend_stage: mantenha {profile['current_stage']} normalmente; só aumente em +1 (máx 5) se a resposta demonstrar domínio consistente e rigoroso acima do estágio atual."""
+
+    raw_text, used_model = call_gemini(prompt, use_search=False, expect_json=True)
+    res = extract_json_block(raw_text)
+
+    score = float(res.get("score", 7.0))
+    blind_spot = (res.get("detected_blind_spot") or "").strip()
+    strength = (res.get("detected_strength") or "").strip()
+    rec_stage = int(res.get("recommend_stage", profile["current_stage"]))
+    rec_stage = max(1, min(5, rec_stage))
+
+    blind_spots = list(profile["blind_spots"])
+    strengths = list(profile["strengths"])
+    if blind_spot and blind_spot not in blind_spots:
+        blind_spots.append(blind_spot)
+    if strength and strength not in strengths:
+        strengths.append(strength)
+
+    feedback_text = (
+        f"**Pontos fortes:** {res.get('what_was_strong', '')}\n\n"
+        f"**Peça que faltou:** {res.get('missing_piece', '')}\n\n"
+        f"**Mecanismo completo:** {res.get('model_explanation', '')}"
+    )
+
+    db.save_inference_session(edition_id, category, date_str, difficulty, question, user_answer, feedback_text, score, blind_spot)
+    db.update_cognitive_profile(rec_stage, STAGES[rec_stage], blind_spots, strengths)
+
+    res["used_model"] = used_model
+    res["new_stage"] = rec_stage
+    res["new_stage_name"] = STAGES[rec_stage]
+    return res
+
+
+def ask_topic_deep_dive(topic_title, topic_context, user_question):
+    prompt = f"""Você é o analista do Observatório Inteligente. Responda de forma direta, clara, sem enrolação e ancorada em fatos reais à dúvida do leitor sobre este tópico.
+
+TÓPICO: {topic_title}
+CONTEXTO DO RELATÓRIO:
+{topic_context}
+
+PERGUNTA DO LEITOR:
+{user_question}
+
+Responda em português brasileiro claro, explicando o mecanismo prático em 1 a 3 parágrafos objetivos."""
+    text, used_model = call_gemini(prompt, use_search=True, expect_json=False)
+    return {"answer": text, "model": used_model}
