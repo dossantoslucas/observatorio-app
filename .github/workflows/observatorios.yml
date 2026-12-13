@@ -78,6 +78,8 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: 'static'
-      - name: Publicar no GitHub Pages
+            - name: Aguardar indexação do artefato
+        run: sleep 15
+- name: Publicar no GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
