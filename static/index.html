@@ -6,8 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -354,17 +352,18 @@
     <div class="field">
       <label>Modelo Principal</label>
       <select id="setPrimaryModel">
-        <option value="gemini-4-hydrogen">gemini-4-hydrogen (Recomendado — Grátis & Rápido)</option>
+        <option value="gemini-3.8-flash">gemini-3.8-flash (Recomendado — Mais Inteligente & Grátis)</option>
+        <option value="gemini-3.5-flash">gemini-3.5-flash (Rápido & Estável)</option>
         <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Alta Cota Gratuita)</option>
-        <option value="gemini-4-neon">gemini-4-neon (Equilíbrio — Requer faturamento)</option>
-        <option value="gemini-4-argon">gemini-4-argon (Máximo Raciocínio — Requer faturamento)</option>
+        <option value="gemini-4-hydrogen">gemini-4-hydrogen (Experimental)</option>
       </select>
     </div>
     <div class="field">
       <label>Modelo Fallback (Plano B Automático)</label>
       <select id="setFallbackModel">
-        <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Recomendado)</option>
-        <option value="gemini-4-hydrogen">gemini-4-hydrogen</option>
+        <option value="gemini-3.5-flash">gemini-3.5-flash (Recomendado)</option>
+        <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite</option>
+        <option value="gemini-3.1-flash-lite">gemini-3.1-flash-lite</option>
       </select>
     </div>
     <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:16px;">
@@ -434,9 +433,9 @@ function getLocalProfile() {
 async function callGeminiDirect(prompt, expectJson = false) {
   const key = localStorage.getItem("obs_gemini_key") || "";
   if (!key) throw new Error("Configure sua chave da Gemini API em ⚙️ Configurações no topo do app.");
-  const primary = localStorage.getItem("obs_primary_model") || "gemini-4-hydrogen";
-  const fallback = localStorage.getItem("obs_fallback_model") || "gemini-3.5-flash-lite";
-  const models = primary === fallback ? [primary] : [primary, fallback];
+  const primary = localStorage.getItem("obs_primary_model") || "gemini-3.8-flash";
+  const fallback = localStorage.getItem("obs_fallback_model") || "gemini-3.5-flash";
+  const models = [...new Set([primary, fallback, "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"])];
   let lastErr = "";
   for (const model of models) {
     try {
@@ -857,11 +856,4 @@ function closeModal(id) {
 loadAll();
 </script>
 </body>
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").catch(() => {});
-  });
-}
-</script>
 </html>
