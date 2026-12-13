@@ -57,6 +57,18 @@ def main():
 
     db.init_db()
 
+    # Preserve existing static/data/editions.json if SQLite DB starts empty in cloud
+    ed_path = os.path.join(STATIC_DATA_DIR, "editions.json")
+    if not db.list_editions(limit=1) and os.path.exists(ed_path):
+        try:
+            with open(ed_path, "r", encoding="utf-8") as f:
+                existing = json.load(f).get("editions", [])
+            for ed in existing:
+                db.save_edition(ed["category"], ed["date"], ed.get("mode", "diaria"), ed.get("title", ""), ed["data"])
+            print(f"[CloudRunner] Restauradas {len(existing)} edições de static/data/editions.json.")
+        except Exception as e:
+            print(f"[CloudRunner] Aviso ao restaurar edições: {e}")
+
     # In GitHub Actions, read GEMINI_API_KEY from environment secret
     env_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if env_key:
