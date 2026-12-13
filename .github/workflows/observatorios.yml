@@ -1,16 +1,9 @@
-name: Observatórios Diários (Automático 05h30 e 19h00)
+name: Observatórios Diários (Automático 05h30)
 
 on:
-  push:
-    branches: ['main']
-    paths:
-      - 'static/**'
-      - '.github/workflows/observatorios.yml'
   schedule:
-    # 05:30 Brasília (UTC-3) = 08:30 UTC -> Brasil + Geopolítica
+    # 05:30 Brasília (UTC-3) = 08:30 UTC -> Todos os 4 Observatórios
     - cron: '30 8 * * *'
-    # 19:00 Brasília (UTC-3) = 22:00 UTC -> Mercado Financeiro + Indústria e Tecnologia
-    - cron: '0 22 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -19,9 +12,9 @@ on:
         default: 'all'
         type: choice
         options:
+          - all
           - morning
           - evening
-          - all
 
 permissions:
   contents: write
@@ -30,7 +23,6 @@ permissions:
 
 jobs:
   generate-and-publish:
-    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repositório
@@ -47,10 +39,8 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             SLOT="${{ github.event.inputs.slot }}"
-          elif [ "${{ github.event.schedule }}" = "30 8 * * *" ]; then
-            SLOT="morning"
           else
-            SLOT="evening"
+            SLOT="all"
           fi
           echo "Executando slot: $SLOT"
           python cloud_runner.py --slot "$SLOT"
@@ -65,7 +55,6 @@ jobs:
 
   deploy-pages:
     needs: generate-and-publish
-    if: ${{ !cancelled() && (needs.generate-and-publish.result == 'success' || needs.generate-and-publish.result == 'skipped') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -73,18 +62,10 @@ jobs:
     steps:
       - name: Checkout atualizado
         uses: actions/checkout@v4
-
-      - name: Gerar ícones PNG do PWA
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin
-          rsvg-convert -w 192 -h 192 static/icon.svg -o static/icon-192.png
-          rsvg-convert -w 512 -h 512 static/icon.svg -o static/icon-512.png
-
       - name: Upload PWA (pasta static)
         uses: actions/upload-pages-artifact@v3
         with:
           path: 'static'
-
       - name: Publicar no GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
