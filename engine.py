@@ -15,8 +15,56 @@ import re
 import calendar
 import urllib.request
 import urllib.error
+import xml.etree.ElementTree as ET
 from datetime import datetime
 import db
+
+RSS_FEEDS = {
+    "Brasil": [
+        "https://www12.senado.leg.br/noticias/rss",
+        "https://www.camara.leg.br/noticias/rss/dinamico/POLITICA",
+        "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
+        "https://g1.globo.com/rss/g1/politica/"
+    ],
+    "Geopolitica": [
+        "https://g1.globo.com/rss/g1/mundo/",
+        "https://feeds.bbci.co.uk/portuguese/rss.xml",
+        "https://feeds.bbci.co.uk/news/world/rss.xml"
+    ],
+    "Mercado_Financeiro": [
+        "https://www.infomoney.com.br/mercados/feed/",
+        "https://g1.globo.com/rss/g1/economia/",
+        "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+    ],
+    "Industria_e_Tecnologia": [
+        "https://g1.globo.com/rss/g1/tecnologia/",
+        "https://techcrunch.com/feed/",
+        "https://www.infomoney.com.br/business/feed/"
+    ]
+}
+
+
+def fetch_rss_news(category, max_items=14):
+    """Fetches real-time headlines from official/open RSS feeds (zero API cost, zero 429)."""
+    urls = RSS_FEEDS.get(category, [])
+    items = []
+    for url in urls:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "ObservatorioInteligente/1.0"})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                xml_data = resp.read()
+            root = ET.fromstring(xml_data)
+            for item in root.findall(".//item")[:6]:
+                title = (item.findtext("title") or "").strip()
+                link = (item.findtext("link") or "").strip()
+                desc = re.sub(r"<[^>]+>", "", (item.findtext("description") or "")).strip()[:220]
+                if title:
+                    items.append(f"- {title} | {desc} | Fonte: {link}")
+        except Exception:
+            continue
+        if len(items) >= max_items:
+            break
+    return "\n".join(items[:max_items])
 
 CATEGORY_META = {
     "Brasil": {
@@ -72,9 +120,9 @@ def call_gemini(prompt, use_search=False, expect_json=True):
     if not api_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
-    primary = db.get_setting("primary_model", "gemini-3.8-flash").strip() or "gemini-3.8-flash"
-    fallback = db.get_setting("fallback_model", "gemini-3.5-flash").strip() or "gemini-3.5-flash"
-    models_to_try = list(dict.fromkeys([primary, fallback, "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]))
+    primary = db.get_setting("primary_model", "gemini-3.1-flash-lite").strip() or "gemini-3.1-flash-lite"
+    fallback = db.get_setting("fallback_model", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
+    models_to_try = list(dict.fromkeys([primary, fallback, "gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.8-flash"]))
 
     last_err = None
     for model in models_to_try:
@@ -150,9 +198,13 @@ def generate_observatorio(category):
     profile = db.get_cognitive_profile()
 
     blind_spots_txt = ", ".join(profile["blind_spots"]) if profile["blind_spots"] else "nenhum registrado ainda"
+    live_news = fetch_rss_news(category)
 
     prompt = f"""Você é o motor analítico de elite do **Observatório {meta['label']}** ({date_br} — Modo: {mode_label}).
-Use a busca do Google em tempo real para coletar APENAS fatos reais, verificados e recentes de fontes primárias ({meta['sources']}).
+Analise as manchetes REAIS e RECENTES coletadas agora de fontes oficiais e abertas abaixo, filtre apenas os 3 a 4 fatos de maior impacto estrutural e produza o relatório:
+
+MANCHETES REAIS COLETADAS AGORA ({date_br}):
+{live_news or 'Sem feed disponível no momento; use o contexto recente.'}
 
 ESCOPO EXCLUSIVO DESTE OBSERVATÓRIO:
 {meta['scope']}
@@ -238,7 +290,7 @@ RETORNE EXCLUSIVAMENTE UM JSON VÁLIDO (sem texto fora do JSON) seguindo exatame
   }}
 }}"""
 
-    raw_text, used_model = call_gemini(prompt, use_search=True, expect_json=False)
+    raw_text, used_model = call_gemini(prompt, use_search=False, expect_json=True)
     data = extract_json_block(raw_text)
     data["generated_by"] = used_model
     data["mode_label"] = mode_label
