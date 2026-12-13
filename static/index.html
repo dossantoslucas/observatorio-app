@@ -6,10 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
-
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -437,9 +433,9 @@ function getLocalProfile() {
 async function callGeminiDirect(prompt, expectJson = false) {
   const key = localStorage.getItem("obs_gemini_key") || "";
   if (!key) throw new Error("Configure sua chave da Gemini API em ⚙️ Configurações no topo do app.");
-  const primary = localStorage.getItem("obs_primary_model") || "gemini-3.8-flash";
-  const fallback = localStorage.getItem("obs_fallback_model") || "gemini-3.5-flash";
-  const models = [...new Set([primary, fallback, "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"])];
+  const primary = localStorage.getItem("obs_primary_model") || "gemini-3.1-flash-lite";
+  const fallback = localStorage.getItem("obs_fallback_model") || "gemini-3.5-flash-lite";
+  const models = [...new Set(["gemini-3.1-flash-lite", primary, fallback, "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.8-flash"])];
   let lastErr = "";
   for (const model of models) {
     try {
@@ -867,13 +863,6 @@ function closeModal(id) {
 }
 
 loadAll();
-</script>
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").catch(() => {});
-  });
-}
 </script>
 </body>
 </html>
