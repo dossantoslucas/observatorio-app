@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:12:02.666362",
+  "updated_at": "2026-12-13T17:30:06.176839",
   "flashcards": [
     {
       "id": 116,
@@ -946,6 +946,78 @@
       "hint": "Texto-base aprovado em 12/11",
       "interval_days": 1,
       "next_review": "2026-12-12",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 134,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Infraestrutura de IA?",
+      "back": "Dependência de energia e chips de alto desempenho — Status: Sob pressão de custos e segurança",
+      "hint": "Sob pressão de custos e segurança",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 133,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Restrições de Chips (EUA-China)?",
+      "back": "Proibição de exportação de semicondutores avançados para IA — Status: Em vigor com fiscalização intensificada",
+      "hint": "Em vigor com fiscalização intensificada",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 132,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Curva DI?",
+      "back": "Precificação de juros futuros e risco fiscal — Status: Elevada e sob pressão",
+      "hint": "Elevada e sob pressão",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 130,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Crise do Narcotráfico (México)?",
+      "back": "500 mil mortos em 20 anos, falência da segurança pública — Status: Estagnação estrutural",
+      "hint": "Estagnação estrutural",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 129,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Dívida Venezuelana?",
+      "back": "242% do PIB, maior dívida externa relativa do mundo — Status: Monitoramento de colapso fiscal",
+      "hint": "Monitoramento de colapso fiscal",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 127,
+      "category": "Brasil",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: EC 143/2026?",
+      "back": "Gatilhos de corte de gastos (R$ 1 trilhão/10 anos) — Status: Promulgada",
+      "hint": "Promulgada",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
       "review_count": 0,
       "last_result": "new"
     },

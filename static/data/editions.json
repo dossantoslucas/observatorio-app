@@ -1,19 +1,18 @@
 {
-  "updated_at": "2026-12-13T12:12:02.645941",
+  "updated_at": "2026-12-13T17:30:06.159454",
   "editions": [
     {
       "id": 45,
       "category": "Industria_e_Tecnologia",
       "date": "2026-12-13",
       "mode": "domingo_auditoria",
-      "title": "Observatório ⚙️ Indústria e Tecnologia — 13/12/2026",
+      "title": "Observatório ⚙️ Indústria e Inovação — 13/12/2026",
       "data": {
-        "subtitle": "Edição Especial · 13/12/2026",
+        "subtitle": "Auditoria Semanal · 13/12/2026",
         "priming": [
-          "**Cibersegurança:** Estado de Maryland declara emergência por ataques impulsionados por IA.",
-          "**Infraestrutura:** Autoridade de Energia Atômica do Reino Unido sofre ataque digital.",
-          "**Cadeia Global:** Companhias aéreas europeias têm dados de 575 mil passageiros expostos.",
-          "**Segurança de IA:** Ex-funcionários de OpenAI e Anthropic pressionam legisladores americanos."
+          "**Cibersegurança:** Ataques sistêmicos forçam emergências em infraestruturas críticas globais.",
+          "**Semicondutores:** Crackdown em contrabando de chips revela vulnerabilidade industrial profunda.",
+          "**IA:** Segurança e robustez tornam-se exigências prioritárias dos usuários finais."
         ],
         "panel_columns": [
           "Setor / Ator",
@@ -22,72 +21,62 @@
         ],
         "panel_rows": [
           [
-            "Governo de Maryland (EUA)",
-            "Emergência declarada por ataques de IA",
-            "Escalada de vulnerabilidades sistêmicas em infraestruturas estatais."
+            "Cibersegurança",
+            "575 mil dados expostos",
+            "Vulnerabilidade em infraestrutura de transporte"
           ],
           [
-            "Energia Atômica (Reino Unido)",
-            "Incidente cibernético e suspensão de acesso",
-            "Setores críticos de energia elevam barreiras operacionais de defesa."
+            "Semicondutores",
+            "Megaspeed crackdown",
+            "Cadeia de suprimentos sob vigilância intensa"
           ],
           [
-            "Aviação Europeia",
-            "575 mil passageiros com dados comprometidos",
-            "Vazamentos em larga escala pressionam compliance de dados digitais."
+            "Mobilidade / IA",
+            "Rivian Autonomy",
+            "Eficiência operacional via IA embarcada"
           ]
         ],
         "topics": [
           {
-            "tag": "INFRAESTRUTURA CRÍTICA",
-            "title": "Ataques cibernéticos impulsionados por IA forçam estado americano a decretar emergência",
-            "fact": "O governo do estado de Maryland (EUA) declarou situação de emergência após uma onda de ataques cibernéticos que exploram brechas em sistemas governamentais, impulsionados por inteligência artificial.",
-            "mechanism": "Antes -> Brechas em sistemas legados eram exploradas de forma manual e lenta. O que muda -> O uso de IA automatiza a varredura e a exploração de vulnerabilidades em escala industrial. Como funciona -> Algoritmos maliciosos mapeiam pontos cegos em minutos, forçando governos a suspender operações e injetar recursos emergenciais em defesas automatizadas.",
-            "analysis": "A velocidade com que os vetores de ataque se adaptam via inteligência artificial expõe a fragilidade de defesas baseadas em resposta humana. Por outro lado, acelera investimentos forçados em resiliência cibernética, movimentando o setor de segurança digital.",
-            "impact": "Empresas e governos globais revisam orçamentos de infraestrutura de TI para blindar redes corporativas contra ameaças automatizadas por IA.",
-            "source_name": "g1",
+            "tag": "ALTO IMPACTO",
+            "title": "Crise de Cibersegurança em Infraestrutura Crítica",
+            "fact": "Governo de Maryland declara emergência e Autoridade de Energia Atômica britânica suspende sistemas após ataques.",
+            "mechanism": "Antes: Segurança perimetral estática. Agora: Ataques impulsionados por IA (uso de algoritmos para encontrar falhas). O mecanismo envolve a exploração automatizada de brechas zero-day (falhas de software ainda não corrigidas), exigindo investimentos massivos em defesa proativa.",
+            "analysis": "A transição de ataques manuais para ataques orquestrados por IA reduz o custo de entrada para cibercriminosos, tornando infraestruturas estatais e energéticas alvos de alta frequência.",
+            "impact": "Aumento nos custos de seguros cibernéticos e necessidade urgente de atualização de sistemas legados em indústrias brasileiras.",
+            "source_name": "G1 / TechCrunch",
             "source_url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml"
           },
           {
-            "tag": "ENERGIA E SEGURANÇA",
-            "title": "Autoridade de Energia Atômica do Reino Unido suspende acessos após ataque cibernético",
-            "fact": "A Autoridade de Energia Atômica britânica sofreu um incidente de segurança cibernética e suspendeu acessos por precaução em suas redes operacionais.",
-            "mechanism": "Antes -> Setores estratégicos mantinham redes isoladas (air-gapped) com baixa conectividade externa. O que muda -> A digitalização de plantas energéticas e data centers acoplados expande a superfície de ataque. Como funciona -> Tentativas de intrusão forçam o desligamento preventivo de sistemas de controle para evitar contaminação em larga escala.",
-            "analysis": "A intersecção entre infraestrutura energética e sistemas digitais torna qualquer falha um risco geopolítico crítico. A medida preventiva evita danos maiores, mas evidencia que o setor energético é alvo primário na corrida tecnológica atual.",
-            "impact": "Aumenta a rigidez regulatória para fornecedores de tecnologia que operam em cadeias de infraestrutura crítica e geração de energia.",
-            "source_name": "g1",
-            "source_url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml"
-          },
-          {
-            "tag": "GOVERNANÇA DE DADOS",
-            "title": "Ataques a companhias aéreas europeias comprometem dados de mais de 575 mil passageiros",
-            "fact": "Três companhias aéreas europeias de baixo custo confirmaram o vazamento de dados de mais de 575 mil passageiros devido a invasões cibernéticas coordenadas.",
-            "mechanism": "Antes -> Vazamentos focavam em credenciais isoladas de cartões de crédito em e-commerces. O que muda -> Ataques direcionados extraem bases de dados completas de passageiros de grandes operadoras de transporte. Como funciona -> Hackers exploram falhas em APIs (interfaces de programação de aplicativos que integram sistemas) de terceiros para burlar firewalls corporativos.",
-            "analysis": "O episódio reforça que o elo mais fraco da cadeia digital continua sendo a integração com sistemas terceirizados, exigindo auditorias contínuas em toda a arquitetura de software das empresas.",
-            "impact": "Eleva os custos de compliance com leis de proteção de dados e impulsiona o mercado de seguros contra riscos cibernéticos na Europa e conexões globais.",
-            "source_name": "g1",
-            "source_url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml"
+            "tag": "CADEIA GLOBAL",
+            "title": "Desmantelamento de Rede de Contrabando de Chips",
+            "fact": "Grupo de 60 especialistas em DC revelou que o caso 'Megaspeed' é apenas o início de uma rede de contrabando de semicondutores.",
+            "mechanism": "Antes: Fiscalização baseada em documentos. Agora: Rastreamento de fluxo de hardware (monitoramento de chips de alto desempenho). O mecanismo foca em identificar como chips proibidos chegam a mercados restritos via empresas de fachada, com custos de investigação arcados por agências de inteligência.",
+            "analysis": "A complexidade da cadeia de suprimentos de chips avançados permite que o mercado cinza opere com alta resiliência, desafiando as sanções de exportação vigentes.",
+            "impact": "Maior rigor na conformidade de exportação para empresas brasileiras que importam componentes de alta tecnologia.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
           }
         ],
         "connections": [
-          "A escalada de ataques cibernéticos impulsionados por IA em governos e infraestruturas energéticas eleva a pressão regulatória sobre o desenvolvimento de modelos de IA de fronteira, alinhando-se aos pleitos de ex-funcionários de segurança de grandes laboratórios tecnológicos."
+          "A instabilidade na cibersegurança (Maryland/Reino Unido) força empresas a priorizarem a segurança de IA (Anthropic) em vez de apenas novas funcionalidades."
         ],
         "memory_radar": [
           {
-            "title": "Cibersegurança de Fronteira",
-            "rule": "Defesa automatizada contra ameaças potencializadas por algoritmos de IA",
-            "status": "Em expansão forçada por emergências estatais"
+            "title": "Restrições de Chips (EUA-China)",
+            "rule": "Proibição de exportação de semicondutores avançados para IA",
+            "status": "Em vigor com fiscalização intensificada"
           },
           {
-            "title": "Infraestrutura Crítica Global",
-            "rule": "Proteção de redes energéticas e de transporte contra intrusões digitais",
-            "status": "Sob alerta máximo após incidentes no Reino Unido e Europa"
+            "title": "Infraestrutura de IA",
+            "rule": "Dependência de energia e chips de alto desempenho",
+            "status": "Sob pressão de custos e segurança"
           }
         ],
         "agenda": [
           {
-            "date": "15/12",
-            "event": "Reunião de comitês internacionais de cibersegurança para avaliação de vulnerabilidades em infraestrutura de IA"
+            "date": "13/12",
+            "event": "Auditoria de segurança em sistemas de energia (Reino Unido)"
           }
         ],
         "inference_lab": {
@@ -96,27 +85,27 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual foi o volume de passageiros afetados pelos ataques cibernéticos contra as companhias aéreas europeias?",
-              "hint": "Mais de 575 mil"
+              "question": "Qual é o principal vetor de aceleração dos ataques cibernéticos em Maryland?",
+              "hint": "Inteligência Artificial escala ataques"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "De que maneira o uso de inteligência artificial em ataques cibernéticos altera a dinâmica de resposta dos governos, a exemplo do estado de Maryland?",
-              "hint": "Automatização e emergência estatal"
+              "question": "Como o contrabando de chips (Megaspeed) pode afetar a cibersegurança de longo prazo?",
+              "hint": "Chips avançados habilitam ataques"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Como a vulnerabilidade simultânea em infraestruturas de energia atômica e aviação comercial redefine os critérios de investimento em segurança digital para cadeias industriais globais?",
-              "hint": ""
+              "question": "Se a demanda por segurança de IA cresce, como isso impacta o ritmo de inovação em novos modelos?",
+              "hint": "Recursos desviados para proteção"
             }
           ]
         },
-        "generated_by": "gemini-3.5-flash-lite",
+        "generated_by": "gemini-3.1-flash-lite",
         "mode_label": "🔎 Auditoria Semanal & Preparação"
       },
-      "created_at": "2026-12-13T12:12:02.616202"
+      "created_at": "2026-12-13T17:30:06.128546"
     },
     {
       "id": 44,
@@ -125,11 +114,11 @@
       "mode": "domingo_auditoria",
       "title": "Observatório 📈 Mercado Financeiro — 13/12/2026",
       "data": {
-        "subtitle": "Auditoria Semanal · 13/12/2026",
+        "subtitle": "Edição de Auditoria Semanal · 13/12/2026",
         "priming": [
-          "**Fiscal:** EC 143/2026 promulgada estabelece travas automáticas para despesas.",
-          "**Câmbio:** Dólar recua a R$ 5,75 sob efeito de ajuste fiscal.",
-          "**Inovação:** Funttel injeta R$ 1,43 bilhão em infraestrutura de telecomunicações."
+          "**Mercado:** Queda global acentuada derruba ativos de risco.",
+          "**Commodities:** Petróleo em forte retração impacta balança comercial.",
+          "**Câmbio:** Dólar resiste em alta frente ao pessimismo externo."
         ],
         "panel_columns": [
           "Indicador",
@@ -138,62 +127,67 @@
         ],
         "panel_rows": [
           [
-            "Dólar (USD/BRL)",
-            "R$ 5,75",
-            "Alívio pontual com ajuste fiscal"
-          ],
-          [
             "Ibovespa",
-            "Em leve baixa",
-            "Pressão setorial sobre ações listadas"
+            "165.174 pts",
+            "Aversão ao risco global"
           ],
           [
-            "Funttel",
-            "R$ 1,43 bilhão",
-            "Aporte em tecnologia e conectividade"
+            "Dólar (USD/BRL)",
+            "R$ 5,74",
+            "Pressão cambial persistente"
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 83,04",
+            "Queda brusca na demanda"
+          ],
+          [
+            "S&P 500",
+            "7.066 pts",
+            "Correção técnica severa"
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "Promulgação da Emenda Constitucional 143/2026",
-            "fact": "O Congresso promulgou a EC 143/2026, criando mecanismos de contenção de despesas públicas vinculados à relação Dívida/PIB.",
-            "mechanism": "Antes: Ausência de gatilhos automáticos rígidos para controle de gastos. Agora: Quando a dívida ultrapassa limites, despesas são automaticamente contidas. Funciona como um freio de arrumação que limita o orçamento para evitar insolvência.",
-            "analysis": "O mercado reagiu positivamente no câmbio, mas a bolsa segue cautelosa. O sucesso depende da efetiva execução das travas sem judicialização política.",
-            "impact": "Redução da percepção de risco-país, tendendo a estabilizar a curva de juros futuros e o custo de crédito.",
-            "source_name": "Agência Brasil",
-            "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
+            "title": "Correção global e aversão ao risco",
+            "fact": "Ibovespa recua 3,00% e S&P 500 cai 3,16% em movimento de liquidação generalizada.",
+            "mechanism": "Antes: otimismo com ajustes fiscais. Regra: fuga para ativos de segurança (dólar/títulos). Mecanismo: investidores vendem ações para reduzir exposição a mercados emergentes e voláteis.",
+            "analysis": "O movimento reflete um desalinhamento entre a expectativa de crescimento global e a realidade de juros altos, forçando uma reavaliação de preços em ativos de risco.",
+            "impact": "Redução imediata do patrimônio em renda variável e aumento da volatilidade na carteira do investidor brasileiro.",
+            "source_name": "Observatório de Mercado",
+            "source_url": "https://observatorio.financeiro.br"
           },
           {
             "tag": "ALTO IMPACTO",
-            "title": "Aporte Estratégico do Funttel",
-            "fact": "O Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel) destinou R$ 1,43 bilhão para inovação em telemedicina e data centers.",
-            "mechanism": "Antes: Recursos dispersos ou subutilizados. Agora: Direcionamento para infraestrutura crítica (centros de dados e IoT). O fundo utiliza contribuições do setor para financiar o próprio ecossistema de inovação.",
-            "analysis": "O investimento fortalece a infraestrutura digital brasileira, essencial para a produtividade de longo prazo, embora não gere impacto imediato na inflação de curto prazo.",
-            "impact": "Aumento da capacidade operacional de empresas de tecnologia e redução de custos logísticos digitais.",
-            "source_name": "Agência Brasil",
-            "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes"
+            "title": "Despencada do Petróleo Brent",
+            "fact": "Brent atinge US$ 83,04 com queda de 8,50%, pressionando o setor de energia.",
+            "mechanism": "Antes: preços sustentados por oferta restrita. Regra: ajuste de demanda global. Mecanismo: queda no preço do barril reduz margens de lucro de petroleiras e pressiona a arrecadação de royalties.",
+            "analysis": "A queda acentuada sugere preocupação com a desaceleração econômica global, impactando diretamente o peso das petroleiras no Ibovespa.",
+            "impact": "Pressão vendedora sobre ações de empresas do setor de óleo e gás na B3.",
+            "source_name": "Observatório de Mercado",
+            "source_url": "https://observatorio.financeiro.br"
           }
         ],
         "connections": [
-          "A aprovação da EC 143/2026 (ajuste fiscal) reduziu o prêmio de risco, permitindo a queda do dólar para R$ 5,75, o que favorece a importação de insumos tecnológicos para os projetos financiados pelo Funttel."
+          "A queda do petróleo (Brent -8,50%) reduz a atratividade de exportadoras brasileiras, exacerbando a fuga de capital que pressiona o dólar para R$ 5,74."
         ],
         "memory_radar": [
           {
-            "title": "Relação Dívida/PIB",
-            "rule": "Gatilhos de contenção da EC 143/2026",
-            "status": "Monitoramento ativo"
+            "title": "EC 143/2026",
+            "rule": "Travas automáticas para despesas públicas",
+            "status": "Em vigência e monitoramento"
           },
           {
-            "title": "Câmbio (USD/BRL)",
-            "rule": "Sensibilidade ao risco fiscal doméstico",
-            "status": "Tendência de volatilidade"
+            "title": "Curva DI",
+            "rule": "Precificação de juros futuros e risco fiscal",
+            "status": "Elevada e sob pressão"
           }
         ],
         "agenda": [
           {
-            "date": "11/12",
-            "event": "Promulgação da Emenda Constitucional 143/2026"
+            "date": "15/12",
+            "event": "Divulgação de dados de fluxo cambial semanal"
           }
         ],
         "inference_lab": {
@@ -202,27 +196,27 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual foi o efeito imediato da promulgação da EC 143/2026 no mercado de câmbio?",
-              "hint": "Dólar recuou para 5,75"
+              "question": "Qual a relação direta entre a queda do Brent e o comportamento do Ibovespa hoje?",
+              "hint": "Petroleiras pesam no índice"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Como a contenção de despesas públicas pode influenciar o custo de captação para empresas de tecnologia?",
-              "hint": "Juros futuros tendem cair"
+              "question": "Por que o dólar sobe para R$ 5,74 mesmo com o ajuste fiscal da EC 143/2026 em vigor?",
+              "hint": "Fuga para ativos seguros"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Se a dívida pública continuar subindo apesar da EC 143/2026, qual o impacto esperado na atratividade de investimentos em infraestrutura como os do Funttel?",
-              "hint": "Risco país eleva custos"
+              "question": "Como a queda de 3,16% no S&P 500 limita a capacidade do Banco Central brasileiro de reduzir a Selic?",
+              "hint": "Dólar alto impede cortes"
             }
           ]
         },
         "generated_by": "gemini-3.1-flash-lite",
         "mode_label": "🔎 Auditoria Semanal & Preparação"
       },
-      "created_at": "2026-12-13T12:11:54.404440"
+      "created_at": "2026-12-13T17:30:01.117672"
     },
     {
       "id": 43,
@@ -231,11 +225,12 @@
       "mode": "domingo_auditoria",
       "title": "Observatório 🌍 Geopolítica — 13/12/2026",
       "data": {
-        "subtitle": "Edição Semanal · 13/12/2026",
+        "subtitle": "Edição de Auditoria Semanal · 13/12/2026",
         "priming": [
-          "**Diplomacia:** Lula busca alinhamento estratégico com China no G20.",
-          "**Geopolítica:** Israel pressionado por acesso da imprensa internacional em Gaza.",
-          "**Risco:** Explosões na Sérvia levantam suspeitas de sabotagem industrial."
+          "**Sérvia:** Explosões em Barič elevam risco de sabotagem industrial europeia.",
+          "**Comércio:** Índia e Canadá eliminam tarifas em novo eixo comercial.",
+          "**EUA:** Republicanos consolidam controle legislativo após desfecho das midterms.",
+          "**Mercados:** Petróleo em queda acentuada pressiona ativos globais de risco."
         ],
         "panel_columns": [
           "Foco Geopolítico",
@@ -244,72 +239,77 @@
         ],
         "panel_rows": [
           [
-            "G20 EUA",
-            "Encontro Lula-Xi",
-            "Ajuste comercial Brasil-China"
+            "Ibovespa",
+            "165.174 pts",
+            "Queda de 3,00%"
           ],
           [
-            "Israel/Gaza",
-            "Pressão FPA",
-            "Transparência no conflito"
+            "Dólar (USD/BRL)",
+            "R$ 5,74",
+            "Alta de 0,70%"
           ],
           [
-            "Sérvia",
-            "13 mortos",
-            "Risco de infraestrutura crítica"
+            "Petróleo Brent",
+            "US$ 83,04",
+            "Queda de 8,50%"
+          ],
+          [
+            "S&P 500",
+            "7.066 pts",
+            "Queda de 3,16%"
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "Diplomacia Brasileira no G20",
-            "fact": "Lula embarca para Miami para cúpula do G20 com foco em reuniões bilaterais com Xi Jinping.",
-            "mechanism": "Antes: Brasil mantinha neutralidade pragmática. Agora: Busca de investimentos diretos. O mecanismo envolve a negociação de parcerias tecnológicas e infraestrutura, onde o Brasil oferece commodities e a China capital e tecnologia.",
-            "analysis": "O encontro sinaliza a tentativa de Lula de equilibrar a influência dos EUA com o poder econômico chinês, em um momento de transição política global.",
-            "impact": "Possível atração de investimentos em infraestrutura, mas com risco de atrito com a política externa americana.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml"
-          },
-          {
-            "tag": "ALTO IMPACTO",
-            "title": "Crise de Acesso em Gaza",
-            "fact": "Associação da Imprensa Estrangeira exige ao novo premiê Gadi Eisenkot acesso livre a Gaza.",
-            "mechanism": "Antes: Acesso restrito por segurança militar. Agora: Exigência de transparência internacional. O mecanismo funciona via pressão diplomática sobre a legitimidade das operações militares israelenses.",
-            "analysis": "A pressão sobre Eisenkot testa a capacidade do novo governo israelense de manter o suporte internacional enquanto conduz operações de alta intensidade.",
-            "impact": "Aumento da pressão global sobre a narrativa de guerra de Israel, afetando o suporte político ocidental.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/13/imprensa-estrangeira-pede-a-eisenkot-retorno-do-acesso-a-gaza.ghtml"
-          },
-          {
-            "tag": "ALTO IMPACTO",
-            "title": "Instabilidade na Sérvia",
-            "fact": "Explosões em fábrica de explosivos deixam 13 mortos e mais de 1.700 feridos; sabotagem investigada.",
-            "mechanism": "Antes: Operação industrial padrão. Agora: Investigação de sabotagem. O mecanismo de segurança falhou, resultando em crise humanitária e logística em região sensível da Europa.",
-            "analysis": "A possibilidade de sabotagem em um país estrategicamente posicionado entre a UE e a Rússia eleva o risco de instabilidade regional.",
-            "impact": "Possível interrupção de cadeias de suprimentos industriais e aumento de tensões de segurança na região balcânica.",
-            "source_name": "BBC",
+            "title": "Sabotagem e instabilidade na infraestrutura industrial da Sérvia",
+            "fact": "Explosões em Barič resultam em 14 mortes e 1.700 feridos, com autoridades investigando sabotagem.",
+            "mechanism": "Antes: Infraestrutura industrial operava sob normas padrão de segurança. Agora: Suspeita de sabotagem externa força revisão de protocolos de segurança. O custo da reconstrução e da paralisação é absorvido por seguradoras e pelo Estado sérvio.",
+            "analysis": "O incidente na Sérvia, em um momento de tensões regionais, cria um precedente de vulnerabilidade para cadeias de suprimentos europeias, forçando um endurecimento na vigilância de ativos críticos.",
+            "impact": "Aumento do prêmio de risco em investimentos na Europa Central e possível pressão inflacionária em insumos industriais importados pelo Brasil.",
+            "source_name": "BBC News",
             "source_url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Realinhamento comercial: Índia e Canadá eliminam tarifas",
+            "fact": "Líderes de ambos os países confirmaram a eliminação da maioria das tarifas bilaterais.",
+            "mechanism": "Antes: Barreiras tarifárias protegiam mercados domésticos. Agora: Livre fluxo de bens. O mecanismo funciona via redução de impostos de importação (taxas sobre mercadorias estrangeiras), beneficiando exportadores de ambos os lados e reduzindo custos para consumidores finais.",
+            "analysis": "Este acordo sinaliza uma diversificação estratégica da Índia para reduzir dependência de blocos tradicionais, enquanto o Canadá busca novos mercados fora da órbita exclusiva dos EUA.",
+            "impact": "Brasil pode enfrentar maior concorrência em commodities agrícolas exportadas para o mercado indiano, agora mais acessível a produtos canadenses.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Consolidação legislativa republicana nos EUA",
+            "fact": "Republicanos venceram as duas últimas cadeiras da Câmara após runoffs (segundo turno eleitoral), finalizando as midterms.",
+            "mechanism": "Antes: Câmara dividida ou sob disputa. Agora: Controle unificado republicano. O mecanismo funciona através da maioria simples para aprovar orçamentos e pautas de política externa, com o custo político sendo a polarização acentuada.",
+            "analysis": "A vitória completa dá ao Partido Republicano mandato total para implementar agendas de desregulamentação e política externa mais assertiva, impactando diretamente o dólar e o apetite ao risco global.",
+            "impact": "Pressão de alta no dólar (R$ 5,74) e volatilidade no mercado brasileiro devido à expectativa de juros americanos mais altos por mais tempo.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o"
           }
         ],
         "connections": [
-          "A instabilidade na Sérvia pode forçar a UE a desviar recursos de segurança, enquanto a cúpula do G20 define o tom do comércio global para 2027."
+          "A queda de 8,50% no petróleo Brent reflete o temor de desaceleração econômica global, exacerbado pela incerteza política após a consolidação republicana nos EUA."
         ],
         "memory_radar": [
           {
-            "title": "Dívida Venezuela",
-            "rule": "242% do PIB, maior dívida externa mundial",
-            "status": "Crise de solvência"
+            "title": "Dívida Venezuelana",
+            "rule": "242% do PIB, maior dívida externa relativa do mundo",
+            "status": "Monitoramento de colapso fiscal"
           },
           {
-            "title": "Super El Niño",
-            "rule": "Impacto climático extremo em sistemas produtivos",
-            "status": "Monitoramento científico"
+            "title": "Crise do Narcotráfico (México)",
+            "rule": "500 mil mortos em 20 anos, falência da segurança pública",
+            "status": "Estagnação estrutural"
           }
         ],
         "agenda": [
           {
             "date": "13/12",
-            "event": "Cúpula do G20 em Miami"
+            "event": "Divulgação de dados de inflação industrial (EUA)"
           }
         ],
         "inference_lab": {
@@ -318,27 +318,27 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual é o foco principal da agenda de Lula no G20?",
-              "hint": "Encontro com Xi Jinping."
+              "question": "Como a consolidação republicana nos EUA afeta a cotação do dólar hoje?",
+              "hint": "Dólar em alta, R$5,74"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Como a investigação de sabotagem na Sérvia pode afetar a percepção de segurança industrial europeia?",
-              "hint": "Aumenta risco de instabilidade."
+              "question": "A queda de 8,50% no petróleo Brent pode ser interpretada como um sinal de desconfiança na estabilidade industrial europeia após o incidente na Sérvia?",
+              "hint": "Risco industrial, demanda menor"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Se a pressão da FPA for bem-sucedida, como isso altera a margem de manobra militar de Eisenkot?",
-              "hint": "Reduz controle da narrativa."
+              "question": "Considerando o controle republicano e a queda do petróleo, qual o impacto provável na balança comercial brasileira de energia?",
+              "hint": "Exportação menos rentável, pressão"
             }
           ]
         },
         "generated_by": "gemini-3.1-flash-lite",
         "mode_label": "🔎 Auditoria Semanal & Preparação"
       },
-      "created_at": "2026-12-13T12:11:48.662499"
+      "created_at": "2026-12-13T17:29:52.595086"
     },
     {
       "id": 41,
@@ -350,8 +350,8 @@
         "subtitle": "Auditoria Semanal · 13/12/2026",
         "priming": [
           "**Ajuste Fiscal:** Emenda 143/2026 promulgada com gatilhos de contenção.",
-          "**Financiamento:** PEC permite doações empresariais para campanhas eleitorais.",
-          "**Legislativo:** Erundina encerra ciclo de 28 anos na Câmara."
+          "**Financiamento:** PEC aprovada permite doações empresariais para campanhas eleitorais.",
+          "**Legislativo:** Erundina encerra ciclo histórico de 28 anos na Câmara."
         ],
         "panel_columns": [
           "Fato / Medida",
@@ -361,55 +361,55 @@
         "panel_rows": [
           [
             "Emenda 143/2026",
-            "Promulgada",
-            "Contenção de despesas obrigatórias"
+            "Promulgada pelo Congresso",
+            "Contenção de despesas obrigatória"
           ],
           [
             "Doação Empresarial",
-            "Aprovada em PEC",
+            "Aprovada em texto da PEC",
             "Retorno do financiamento corporativo"
           ],
           [
-            "Emendas Parlamentares",
-            "Em tramitação",
-            "Flexibilização durante períodos eleitorais"
+            "Erundina",
+            "Despedida da Câmara",
+            "Renovação da bancada paulista"
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
             "title": "Promulgação da Emenda Constitucional 143/2026",
-            "fact": "O Congresso promulgou a EC 143, estabelecendo gatilhos automáticos para corte de gastos quando a dívida pública subir em relação ao PIB.",
-            "mechanism": "Antes: gastos cresciam sem trava automática vinculada à dívida. Agora: o teto de gastos é substituído por gatilhos de contenção (suspensão de reajustes e contratações) ativados por indicadores fiscais. O mecanismo visa poupar R$ 1 trilhão em 10 anos.",
-            "analysis": "A medida traz previsibilidade ao mercado, mas enfrenta resistência política por limitar a discricionariedade do Executivo em anos de crise.",
-            "impact": "Redução da percepção de risco fiscal e possível estabilização da curva de juros a longo prazo.",
+            "fact": "O Congresso promulgou a EC 143, estabelecendo gatilhos automáticos de corte de gastos vinculados à dívida pública.",
+            "mechanism": "Antes, o controle de gastos dependia de decisões discricionárias do Executivo. Agora, ao atingir limites de endividamento em relação ao PIB, o governo é obrigado a acionar gatilhos (congelamento de salários, suspensão de concursos e cortes de subsídios). A meta é economizar R$ 1 trilhão em 10 anos.",
+            "analysis": "A medida traz previsibilidade fiscal e sinaliza austeridade ao mercado, mas impõe rigidez severa ao orçamento, limitando a margem de manobra do Executivo em crises econômicas.",
+            "impact": "Redução da pressão sobre a dívida pública e maior controle sobre o crescimento das despesas obrigatórias.",
             "source_name": "Senado Federal",
             "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
           },
           {
-            "tag": "POLÍTICA",
-            "title": "Retorno das Doações Empresariais",
-            "fact": "O texto aprovado da PEC do ajuste fiscal incluiu a permissão para doações de empresas a campanhas eleitorais.",
-            "mechanism": "Antes: doações empresariais eram proibidas desde 2015 (decisão STF). Agora: a PEC reintroduz a possibilidade de financiamento corporativo. O mecanismo altera a dinâmica de arrecadação, permitindo que empresas financiem candidatos sob novas regras de transparência.",
-            "analysis": "O tema é altamente controverso; defensores alegam transparência e combate ao caixa 2, enquanto críticos apontam risco de captura do poder público pelo poder econômico.",
-            "impact": "Mudança estrutural no financiamento das campanhas de 2028 e 2030, aumentando o custo e a influência corporativa.",
+            "tag": "ALTO IMPACTO",
+            "title": "Retorno das Doações Empresariais para Campanhas",
+            "fact": "O texto aprovado da PEC do ajuste fiscal incluiu dispositivo que autoriza novamente o financiamento de campanhas por empresas.",
+            "mechanism": "Desde 2015, o STF proibiu doações de pessoas jurídicas (empresas) para evitar influência indevida. A nova PEC reverte essa proibição, permitindo que empresas contribuam para partidos e candidatos, alterando o fluxo de caixa das eleições.",
+            "analysis": "Defensores argumentam que a medida traz transparência ao financiamento, enquanto críticos apontam o risco de captura do poder público por interesses privados.",
+            "impact": "Aumento do volume de recursos nas campanhas eleitorais e alteração na dinâmica de poder entre candidatos e setor privado.",
             "source_name": "Câmara dos Deputados",
             "source_url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais"
           }
         ],
         "connections": [
-          "A Emenda 143/2026 (ajuste fiscal) cria o ambiente de austeridade que contrasta com a flexibilização das emendas parlamentares em período eleitoral."
+          "A inclusão das doações empresariais dentro da PEC do ajuste fiscal (EC 143) sugere uma negociação política onde o apoio ao rigor fiscal foi condicionado à flexibilização das regras de financiamento eleitoral."
         ],
         "memory_radar": [
           {
-            "title": "Emenda 143/2026",
-            "rule": "Gatilhos automáticos de contenção de gastos",
+            "title": "EC 143/2026",
+            "rule": "Gatilhos de corte de gastos (R$ 1 trilhão/10 anos)",
             "status": "Promulgada"
           },
           {
-            "title": "Reforma Tributária",
-            "rule": "Transição de alíquotas sobre o consumo",
-            "status": "Em implementação"
+            "title": "Orçamento 2027",
+            "rule": "Definição de prioridades e emendas parlamentares",
+            "status": "Em tramitação"
           }
         ],
         "agenda": [
@@ -424,27 +424,27 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual o objetivo fiscal da Emenda 143/2026 promulgada pelo Congresso?",
-              "hint": "Poupar um trilhão reais"
+              "question": "Qual é a meta de economia da Emenda 143/2026 em uma década?",
+              "hint": "Um trilhão de reais"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Como a reintrodução de doações empresariais pode alterar o equilíbrio de poder nas próximas eleições?",
-              "hint": "Aumenta influência poder econômico"
+              "question": "Como a inclusão de doações empresariais na PEC fiscal altera a percepção de risco político?",
+              "hint": "Captura de interesses privados"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Existe uma contradição sistêmica entre a aprovação de gatilhos de corte de gastos e a permissão de repasse de emendas parlamentares em período eleitoral?",
-              "hint": "Conflito entre austeridade política"
+              "question": "Considerando o gatilho de corte de gastos, como o retorno das doações empresariais pode influenciar a pressão por subsídios setoriais no orçamento?",
+              "hint": "Lobby e financiamento eleitoral"
             }
           ]
         },
         "generated_by": "gemini-3.1-flash-lite",
         "mode_label": "🔎 Auditoria Semanal & Preparação"
       },
-      "created_at": "2026-12-13T12:11:43.124361"
+      "created_at": "2026-12-13T17:29:42.641377"
     },
     {
       "id": 18,
