@@ -69,8 +69,8 @@ def fetch_rss_news(category, max_items=14):
 CATEGORY_META = {
     "Brasil": {
         "label": "🇧🇷 Brasil",
-        "scope": "Política institucional brasileira (Congresso, Executivo, STF), política fiscal, tributária, regulação e decisões com impacto direto no país e no bolso.",
-        "sources": "Agência Senado, Agência Câmara, Ministério da Fazenda, Banco Central, IBGE, STF, Diário Oficial.",
+        "scope": "EXCLUSIVAMENTE Política institucional brasileira (Congresso, Senado, Câmara, Executivo, STF), política fiscal, orçamento e reforma tributária. PROIBIDO incluir notícias de clima, meio ambiente, esportes ou inovação/tecnologia (que pertencem ao Observatório Indústria e Tecnologia).",
+        "sources": "Agência Senado, Agência Câmara, G1 Política, Ministério da Fazenda, Banco Central, STF.",
         "panel_cols": ["Fato / Medida", "Situação Hoje", "Impacto Prático"]
     },
     "Geopolitica": {
