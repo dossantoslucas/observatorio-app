@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T11:53:08.489406",
+  "updated_at": "2026-12-13T12:12:02.666362",
   "flashcards": [
     {
       "id": 116,
@@ -946,6 +946,90 @@
       "hint": "Texto-base aprovado em 12/11",
       "interval_days": 1,
       "next_review": "2026-12-12",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 126,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Infraestrutura Crítica Global?",
+      "back": "Proteção de redes energéticas e de transporte contra intrusões digitais — Status: Sob alerta máximo após incidentes no Reino Unido e Europa",
+      "hint": "Sob alerta máximo após incidentes no Reino Unido e Europa",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 125,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Cibersegurança de Fronteira?",
+      "back": "Defesa automatizada contra ameaças potencializadas por algoritmos de IA — Status: Em expansão forçada por emergências estatais",
+      "hint": "Em expansão forçada por emergências estatais",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 124,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Câmbio (USD/BRL)?",
+      "back": "Sensibilidade ao risco fiscal doméstico — Status: Tendência de volatilidade",
+      "hint": "Tendência de volatilidade",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 123,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Relação Dívida/PIB?",
+      "back": "Gatilhos de contenção da EC 143/2026 — Status: Monitoramento ativo",
+      "hint": "Monitoramento ativo",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 122,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Super El Niño?",
+      "back": "Impacto climático extremo em sistemas produtivos — Status: Monitoramento científico",
+      "hint": "Monitoramento científico",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 121,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Dívida Venezuela?",
+      "back": "242% do PIB, maior dívida externa mundial — Status: Crise de solvência",
+      "hint": "Crise de solvência",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 120,
+      "category": "Brasil",
+      "ref_date": "2026-12-13",
+      "front": "O que você precisa lembrar sobre: Reforma Tributária?",
+      "back": "Transição de alíquotas sobre o consumo — Status: Em implementação",
+      "hint": "Em implementação",
+      "interval_days": 1,
+      "next_review": "2026-12-13",
       "review_count": 0,
       "last_result": "new"
     },

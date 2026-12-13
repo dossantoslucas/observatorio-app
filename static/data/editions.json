@@ -1,6 +1,345 @@
 {
-  "updated_at": "2026-12-13T11:53:08.473325",
+  "updated_at": "2026-12-13T12:12:02.645941",
   "editions": [
+    {
+      "id": 45,
+      "category": "Industria_e_Tecnologia",
+      "date": "2026-12-13",
+      "mode": "domingo_auditoria",
+      "title": "Observatório ⚙️ Indústria e Tecnologia — 13/12/2026",
+      "data": {
+        "subtitle": "Edição Especial · 13/12/2026",
+        "priming": [
+          "**Cibersegurança:** Estado de Maryland declara emergência por ataques impulsionados por IA.",
+          "**Infraestrutura:** Autoridade de Energia Atômica do Reino Unido sofre ataque digital.",
+          "**Cadeia Global:** Companhias aéreas europeias têm dados de 575 mil passageiros expostos.",
+          "**Segurança de IA:** Ex-funcionários de OpenAI e Anthropic pressionam legisladores americanos."
+        ],
+        "panel_columns": [
+          "Setor / Ator",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Governo de Maryland (EUA)",
+            "Emergência declarada por ataques de IA",
+            "Escalada de vulnerabilidades sistêmicas em infraestruturas estatais."
+          ],
+          [
+            "Energia Atômica (Reino Unido)",
+            "Incidente cibernético e suspensão de acesso",
+            "Setores críticos de energia elevam barreiras operacionais de defesa."
+          ],
+          [
+            "Aviação Europeia",
+            "575 mil passageiros com dados comprometidos",
+            "Vazamentos em larga escala pressionam compliance de dados digitais."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "INFRAESTRUTURA CRÍTICA",
+            "title": "Ataques cibernéticos impulsionados por IA forçam estado americano a decretar emergência",
+            "fact": "O governo do estado de Maryland (EUA) declarou situação de emergência após uma onda de ataques cibernéticos que exploram brechas em sistemas governamentais, impulsionados por inteligência artificial.",
+            "mechanism": "Antes -> Brechas em sistemas legados eram exploradas de forma manual e lenta. O que muda -> O uso de IA automatiza a varredura e a exploração de vulnerabilidades em escala industrial. Como funciona -> Algoritmos maliciosos mapeiam pontos cegos em minutos, forçando governos a suspender operações e injetar recursos emergenciais em defesas automatizadas.",
+            "analysis": "A velocidade com que os vetores de ataque se adaptam via inteligência artificial expõe a fragilidade de defesas baseadas em resposta humana. Por outro lado, acelera investimentos forçados em resiliência cibernética, movimentando o setor de segurança digital.",
+            "impact": "Empresas e governos globais revisam orçamentos de infraestrutura de TI para blindar redes corporativas contra ameaças automatizadas por IA.",
+            "source_name": "g1",
+            "source_url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml"
+          },
+          {
+            "tag": "ENERGIA E SEGURANÇA",
+            "title": "Autoridade de Energia Atômica do Reino Unido suspende acessos após ataque cibernético",
+            "fact": "A Autoridade de Energia Atômica britânica sofreu um incidente de segurança cibernética e suspendeu acessos por precaução em suas redes operacionais.",
+            "mechanism": "Antes -> Setores estratégicos mantinham redes isoladas (air-gapped) com baixa conectividade externa. O que muda -> A digitalização de plantas energéticas e data centers acoplados expande a superfície de ataque. Como funciona -> Tentativas de intrusão forçam o desligamento preventivo de sistemas de controle para evitar contaminação em larga escala.",
+            "analysis": "A intersecção entre infraestrutura energética e sistemas digitais torna qualquer falha um risco geopolítico crítico. A medida preventiva evita danos maiores, mas evidencia que o setor energético é alvo primário na corrida tecnológica atual.",
+            "impact": "Aumenta a rigidez regulatória para fornecedores de tecnologia que operam em cadeias de infraestrutura crítica e geração de energia.",
+            "source_name": "g1",
+            "source_url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml"
+          },
+          {
+            "tag": "GOVERNANÇA DE DADOS",
+            "title": "Ataques a companhias aéreas europeias comprometem dados de mais de 575 mil passageiros",
+            "fact": "Três companhias aéreas europeias de baixo custo confirmaram o vazamento de dados de mais de 575 mil passageiros devido a invasões cibernéticas coordenadas.",
+            "mechanism": "Antes -> Vazamentos focavam em credenciais isoladas de cartões de crédito em e-commerces. O que muda -> Ataques direcionados extraem bases de dados completas de passageiros de grandes operadoras de transporte. Como funciona -> Hackers exploram falhas em APIs (interfaces de programação de aplicativos que integram sistemas) de terceiros para burlar firewalls corporativos.",
+            "analysis": "O episódio reforça que o elo mais fraco da cadeia digital continua sendo a integração com sistemas terceirizados, exigindo auditorias contínuas em toda a arquitetura de software das empresas.",
+            "impact": "Eleva os custos de compliance com leis de proteção de dados e impulsiona o mercado de seguros contra riscos cibernéticos na Europa e conexões globais.",
+            "source_name": "g1",
+            "source_url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml"
+          }
+        ],
+        "connections": [
+          "A escalada de ataques cibernéticos impulsionados por IA em governos e infraestruturas energéticas eleva a pressão regulatória sobre o desenvolvimento de modelos de IA de fronteira, alinhando-se aos pleitos de ex-funcionários de segurança de grandes laboratórios tecnológicos."
+        ],
+        "memory_radar": [
+          {
+            "title": "Cibersegurança de Fronteira",
+            "rule": "Defesa automatizada contra ameaças potencializadas por algoritmos de IA",
+            "status": "Em expansão forçada por emergências estatais"
+          },
+          {
+            "title": "Infraestrutura Crítica Global",
+            "rule": "Proteção de redes energéticas e de transporte contra intrusões digitais",
+            "status": "Sob alerta máximo após incidentes no Reino Unido e Europa"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "15/12",
+            "event": "Reunião de comitês internacionais de cibersegurança para avaliação de vulnerabilidades em infraestrutura de IA"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual foi o volume de passageiros afetados pelos ataques cibernéticos contra as companhias aéreas europeias?",
+              "hint": "Mais de 575 mil"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que maneira o uso de inteligência artificial em ataques cibernéticos altera a dinâmica de resposta dos governos, a exemplo do estado de Maryland?",
+              "hint": "Automatização e emergência estatal"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como a vulnerabilidade simultânea em infraestruturas de energia atômica e aviação comercial redefine os critérios de investimento em segurança digital para cadeias industriais globais?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "gemini-3.5-flash-lite",
+        "mode_label": "🔎 Auditoria Semanal & Preparação"
+      },
+      "created_at": "2026-12-13T12:12:02.616202"
+    },
+    {
+      "id": 44,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-13",
+      "mode": "domingo_auditoria",
+      "title": "Observatório 📈 Mercado Financeiro — 13/12/2026",
+      "data": {
+        "subtitle": "Auditoria Semanal · 13/12/2026",
+        "priming": [
+          "**Fiscal:** EC 143/2026 promulgada estabelece travas automáticas para despesas.",
+          "**Câmbio:** Dólar recua a R$ 5,75 sob efeito de ajuste fiscal.",
+          "**Inovação:** Funttel injeta R$ 1,43 bilhão em infraestrutura de telecomunicações."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,75",
+            "Alívio pontual com ajuste fiscal"
+          ],
+          [
+            "Ibovespa",
+            "Em leve baixa",
+            "Pressão setorial sobre ações listadas"
+          ],
+          [
+            "Funttel",
+            "R$ 1,43 bilhão",
+            "Aporte em tecnologia e conectividade"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Promulgação da Emenda Constitucional 143/2026",
+            "fact": "O Congresso promulgou a EC 143/2026, criando mecanismos de contenção de despesas públicas vinculados à relação Dívida/PIB.",
+            "mechanism": "Antes: Ausência de gatilhos automáticos rígidos para controle de gastos. Agora: Quando a dívida ultrapassa limites, despesas são automaticamente contidas. Funciona como um freio de arrumação que limita o orçamento para evitar insolvência.",
+            "analysis": "O mercado reagiu positivamente no câmbio, mas a bolsa segue cautelosa. O sucesso depende da efetiva execução das travas sem judicialização política.",
+            "impact": "Redução da percepção de risco-país, tendendo a estabilizar a curva de juros futuros e o custo de crédito.",
+            "source_name": "Agência Brasil",
+            "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Aporte Estratégico do Funttel",
+            "fact": "O Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel) destinou R$ 1,43 bilhão para inovação em telemedicina e data centers.",
+            "mechanism": "Antes: Recursos dispersos ou subutilizados. Agora: Direcionamento para infraestrutura crítica (centros de dados e IoT). O fundo utiliza contribuições do setor para financiar o próprio ecossistema de inovação.",
+            "analysis": "O investimento fortalece a infraestrutura digital brasileira, essencial para a produtividade de longo prazo, embora não gere impacto imediato na inflação de curto prazo.",
+            "impact": "Aumento da capacidade operacional de empresas de tecnologia e redução de custos logísticos digitais.",
+            "source_name": "Agência Brasil",
+            "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes"
+          }
+        ],
+        "connections": [
+          "A aprovação da EC 143/2026 (ajuste fiscal) reduziu o prêmio de risco, permitindo a queda do dólar para R$ 5,75, o que favorece a importação de insumos tecnológicos para os projetos financiados pelo Funttel."
+        ],
+        "memory_radar": [
+          {
+            "title": "Relação Dívida/PIB",
+            "rule": "Gatilhos de contenção da EC 143/2026",
+            "status": "Monitoramento ativo"
+          },
+          {
+            "title": "Câmbio (USD/BRL)",
+            "rule": "Sensibilidade ao risco fiscal doméstico",
+            "status": "Tendência de volatilidade"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "11/12",
+            "event": "Promulgação da Emenda Constitucional 143/2026"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual foi o efeito imediato da promulgação da EC 143/2026 no mercado de câmbio?",
+              "hint": "Dólar recuou para 5,75"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a contenção de despesas públicas pode influenciar o custo de captação para empresas de tecnologia?",
+              "hint": "Juros futuros tendem cair"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Se a dívida pública continuar subindo apesar da EC 143/2026, qual o impacto esperado na atratividade de investimentos em infraestrutura como os do Funttel?",
+              "hint": "Risco país eleva custos"
+            }
+          ]
+        },
+        "generated_by": "gemini-3.1-flash-lite",
+        "mode_label": "🔎 Auditoria Semanal & Preparação"
+      },
+      "created_at": "2026-12-13T12:11:54.404440"
+    },
+    {
+      "id": 43,
+      "category": "Geopolitica",
+      "date": "2026-12-13",
+      "mode": "domingo_auditoria",
+      "title": "Observatório 🌍 Geopolítica — 13/12/2026",
+      "data": {
+        "subtitle": "Edição Semanal · 13/12/2026",
+        "priming": [
+          "**Diplomacia:** Lula busca alinhamento estratégico com China no G20.",
+          "**Geopolítica:** Israel pressionado por acesso da imprensa internacional em Gaza.",
+          "**Risco:** Explosões na Sérvia levantam suspeitas de sabotagem industrial."
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "G20 EUA",
+            "Encontro Lula-Xi",
+            "Ajuste comercial Brasil-China"
+          ],
+          [
+            "Israel/Gaza",
+            "Pressão FPA",
+            "Transparência no conflito"
+          ],
+          [
+            "Sérvia",
+            "13 mortos",
+            "Risco de infraestrutura crítica"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Diplomacia Brasileira no G20",
+            "fact": "Lula embarca para Miami para cúpula do G20 com foco em reuniões bilaterais com Xi Jinping.",
+            "mechanism": "Antes: Brasil mantinha neutralidade pragmática. Agora: Busca de investimentos diretos. O mecanismo envolve a negociação de parcerias tecnológicas e infraestrutura, onde o Brasil oferece commodities e a China capital e tecnologia.",
+            "analysis": "O encontro sinaliza a tentativa de Lula de equilibrar a influência dos EUA com o poder econômico chinês, em um momento de transição política global.",
+            "impact": "Possível atração de investimentos em infraestrutura, mas com risco de atrito com a política externa americana.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Crise de Acesso em Gaza",
+            "fact": "Associação da Imprensa Estrangeira exige ao novo premiê Gadi Eisenkot acesso livre a Gaza.",
+            "mechanism": "Antes: Acesso restrito por segurança militar. Agora: Exigência de transparência internacional. O mecanismo funciona via pressão diplomática sobre a legitimidade das operações militares israelenses.",
+            "analysis": "A pressão sobre Eisenkot testa a capacidade do novo governo israelense de manter o suporte internacional enquanto conduz operações de alta intensidade.",
+            "impact": "Aumento da pressão global sobre a narrativa de guerra de Israel, afetando o suporte político ocidental.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/13/imprensa-estrangeira-pede-a-eisenkot-retorno-do-acesso-a-gaza.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Instabilidade na Sérvia",
+            "fact": "Explosões em fábrica de explosivos deixam 13 mortos e mais de 1.700 feridos; sabotagem investigada.",
+            "mechanism": "Antes: Operação industrial padrão. Agora: Investigação de sabotagem. O mecanismo de segurança falhou, resultando em crise humanitária e logística em região sensível da Europa.",
+            "analysis": "A possibilidade de sabotagem em um país estrategicamente posicionado entre a UE e a Rússia eleva o risco de instabilidade regional.",
+            "impact": "Possível interrupção de cadeias de suprimentos industriais e aumento de tensões de segurança na região balcânica.",
+            "source_name": "BBC",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
+          }
+        ],
+        "connections": [
+          "A instabilidade na Sérvia pode forçar a UE a desviar recursos de segurança, enquanto a cúpula do G20 define o tom do comércio global para 2027."
+        ],
+        "memory_radar": [
+          {
+            "title": "Dívida Venezuela",
+            "rule": "242% do PIB, maior dívida externa mundial",
+            "status": "Crise de solvência"
+          },
+          {
+            "title": "Super El Niño",
+            "rule": "Impacto climático extremo em sistemas produtivos",
+            "status": "Monitoramento científico"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "13/12",
+            "event": "Cúpula do G20 em Miami"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é o foco principal da agenda de Lula no G20?",
+              "hint": "Encontro com Xi Jinping."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a investigação de sabotagem na Sérvia pode afetar a percepção de segurança industrial europeia?",
+              "hint": "Aumenta risco de instabilidade."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Se a pressão da FPA for bem-sucedida, como isso altera a margem de manobra militar de Eisenkot?",
+              "hint": "Reduz controle da narrativa."
+            }
+          ]
+        },
+        "generated_by": "gemini-3.1-flash-lite",
+        "mode_label": "🔎 Auditoria Semanal & Preparação"
+      },
+      "created_at": "2026-12-13T12:11:48.662499"
+    },
     {
       "id": 41,
       "category": "Brasil",
@@ -12,8 +351,7 @@
         "priming": [
           "**Ajuste Fiscal:** Emenda 143/2026 promulgada com gatilhos de contenção.",
           "**Financiamento:** PEC permite doações empresariais para campanhas eleitorais.",
-          "**Inovação:** Funttel destina R$ 1,43 bilhão para infraestrutura digital.",
-          "**Clima:** Alerta nacional para impactos do Super El Niño."
+          "**Legislativo:** Erundina encerra ciclo de 28 anos na Câmara."
         ],
         "panel_columns": [
           "Fato / Medida",
@@ -24,70 +362,60 @@
           [
             "Emenda 143/2026",
             "Promulgada",
-            "Corte de despesas vinculado à dívida/PIB"
+            "Contenção de despesas obrigatórias"
           ],
           [
-            "Doação Eleitoral",
+            "Doação Empresarial",
             "Aprovada em PEC",
-            "Retorno de capital privado em campanhas"
+            "Retorno do financiamento corporativo"
           ],
           [
-            "Funttel 2026",
-            "Recursos liberados",
-            "Investimento em telemedicina e data centers"
+            "Emendas Parlamentares",
+            "Em tramitação",
+            "Flexibilização durante períodos eleitorais"
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
             "title": "Promulgação da Emenda Constitucional 143/2026",
-            "fact": "O Congresso promulgou a EC 143, estabelecendo gatilhos automáticos de contenção de despesas quando a dívida pública cresce frente ao PIB.",
-            "mechanism": "Antes: Ausência de gatilhos automáticos vinculados à dívida. Agora: O teto de gastos é substituído por travas automáticas (congelamento de despesas) disparadas por indicadores fiscais. Quem paga: O setor público e beneficiários de gastos discricionários.",
-            "analysis": "O ajuste busca credibilidade fiscal para conter a dívida, mas gera críticas sobre a rigidez na execução de políticas públicas essenciais durante crises.",
-            "impact": "Redução da pressão sobre a dívida pública, com potencial economia de R$ 1 trilhão em 10 anos, afetando a execução orçamentária federal.",
+            "fact": "O Congresso promulgou a EC 143, estabelecendo gatilhos automáticos para corte de gastos quando a dívida pública subir em relação ao PIB.",
+            "mechanism": "Antes: gastos cresciam sem trava automática vinculada à dívida. Agora: o teto de gastos é substituído por gatilhos de contenção (suspensão de reajustes e contratações) ativados por indicadores fiscais. O mecanismo visa poupar R$ 1 trilhão em 10 anos.",
+            "analysis": "A medida traz previsibilidade ao mercado, mas enfrenta resistência política por limitar a discricionariedade do Executivo em anos de crise.",
+            "impact": "Redução da percepção de risco fiscal e possível estabilização da curva de juros a longo prazo.",
             "source_name": "Senado Federal",
             "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
           },
           {
             "tag": "POLÍTICA",
-            "title": "Retorno das Doações Empresariais em Campanhas",
-            "fact": "O texto aprovado da PEC do ajuste fiscal incluiu a permissão para que empresas voltem a financiar campanhas eleitorais.",
-            "mechanism": "Antes: Proibição de doações por pessoas jurídicas. Agora: Empresas podem aportar recursos diretamente. Mecanismo: O fluxo de caixa privado entra no sistema eleitoral sob novas regras de transparência ainda a serem detalhadas.",
-            "analysis": "A medida visa reduzir a dependência de fundos públicos, mas reabre o debate sobre o poder de influência do setor privado nas decisões legislativas.",
-            "impact": "Alteração estrutural no financiamento político brasileiro, aumentando o volume de recursos privados no pleito eleitoral.",
+            "title": "Retorno das Doações Empresariais",
+            "fact": "O texto aprovado da PEC do ajuste fiscal incluiu a permissão para doações de empresas a campanhas eleitorais.",
+            "mechanism": "Antes: doações empresariais eram proibidas desde 2015 (decisão STF). Agora: a PEC reintroduz a possibilidade de financiamento corporativo. O mecanismo altera a dinâmica de arrecadação, permitindo que empresas financiem candidatos sob novas regras de transparência.",
+            "analysis": "O tema é altamente controverso; defensores alegam transparência e combate ao caixa 2, enquanto críticos apontam risco de captura do poder público pelo poder econômico.",
+            "impact": "Mudança estrutural no financiamento das campanhas de 2028 e 2030, aumentando o custo e a influência corporativa.",
             "source_name": "Câmara dos Deputados",
             "source_url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais"
-          },
-          {
-            "tag": "ECONOMIA",
-            "title": "Funttel destina R$ 1,43 bilhão para Inovação",
-            "fact": "O Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel) liberou R$ 1,43 bilhão para projetos de infraestrutura digital.",
-            "mechanism": "Antes: Recursos retidos ou de uso restrito. Agora: Destinação direta para telemedicina, data centers e internet das coisas (comunicação entre objetos). Mecanismo: Subsídio estatal para expansão tecnológica.",
-            "analysis": "O investimento busca modernizar a infraestrutura de dados do país, essencial para a competitividade tecnológica e eficiência em saúde pública.",
-            "impact": "Aceleração da digitalização nacional e fortalecimento da infraestrutura de telecomunicações com capital público.",
-            "source_name": "Agência Brasil",
-            "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes"
           }
         ],
         "connections": [
-          "A Emenda 143/2026 (ajuste fiscal) cria um ambiente de restrição orçamentária que contrasta com a injeção de R$ 1,43 bilhão do Funttel, indicando priorização de investimentos tecnológicos em detrimento de gastos correntes."
+          "A Emenda 143/2026 (ajuste fiscal) cria o ambiente de austeridade que contrasta com a flexibilização das emendas parlamentares em período eleitoral."
         ],
         "memory_radar": [
           {
             "title": "Emenda 143/2026",
-            "rule": "Gatilhos de corte de gastos vinculados à dívida/PIB",
+            "rule": "Gatilhos automáticos de contenção de gastos",
             "status": "Promulgada"
           },
           {
-            "title": "Orçamento 2027",
-            "rule": "Definição de R$ 85,9 bilhões em emendas parlamentares",
-            "status": "Em análise"
+            "title": "Reforma Tributária",
+            "rule": "Transição de alíquotas sobre o consumo",
+            "status": "Em implementação"
           }
         ],
         "agenda": [
           {
-            "date": "11/12",
-            "event": "Promulgação da Emenda 143/2026"
+            "date": "13/12",
+            "event": "Conclusão da votação da PEC do ajuste fiscal na Câmara"
           }
         ],
         "inference_lab": {
@@ -96,27 +424,27 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual é o gatilho principal para o corte de despesas na nova Emenda 143/2026?",
-              "hint": "Dívida pública versus PIB"
+              "question": "Qual o objetivo fiscal da Emenda 143/2026 promulgada pelo Congresso?",
+              "hint": "Poupar um trilhão reais"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Como a permissão de doação empresarial pode alterar a dinâmica de votação de projetos de ajuste fiscal no futuro?",
-              "hint": "Influência privada na política"
+              "question": "Como a reintrodução de doações empresariais pode alterar o equilíbrio de poder nas próximas eleições?",
+              "hint": "Aumenta influência poder econômico"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Considerando o ajuste fiscal rigoroso, como o governo justifica o aporte de R$ 1,43 bilhão do Funttel?",
-              "hint": "Priorização de inovação tecnológica"
+              "question": "Existe uma contradição sistêmica entre a aprovação de gatilhos de corte de gastos e a permissão de repasse de emendas parlamentares em período eleitoral?",
+              "hint": "Conflito entre austeridade política"
             }
           ]
         },
         "generated_by": "gemini-3.1-flash-lite",
         "mode_label": "🔎 Auditoria Semanal & Preparação"
       },
-      "created_at": "2026-12-13T11:53:08.441063"
+      "created_at": "2026-12-13T12:11:43.124361"
     },
     {
       "id": 18,
