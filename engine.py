@@ -275,9 +275,9 @@ PERFIL COGNITIVO DO LEITOR (para calibrar o Laboratório de Inferências):
 - Pontos cegos recentes a atacar: {blind_spots_txt}
 
 REGRAS EDITORIAIS RIGOROSAS (SENSO CRÍTICO E PROFUNDIDADE — ZERO INFORMAÇÃO PELA METADE):
-1. PRIMING DO DIA (ESPECÍFICO, NUNCA GENÉRICO): 3 a 4 tópicos curtos trazendo o IDENTIFICADOR CONCRETO e o DADO CENTRAL (ex.: "**PEC 12/2026 (Doações):** Libera doação empresarial até X% para campanhas de 2028" — PROIBIDO escrever "PEC permite doações" sem dizer qual PEC ou qual regra).
+1. PRIMING DO DIA (ESPECÍFICO E 1-PARA-1 COM OS TÓPICOS): Gere EXATAMENTE 3 ou 4 tópicos completos em `topics`, e o array `priming` DEVE ter EXATAMENTE O MESMO NÚMERO de itens que `topics`, na mesma ordem (Priming #1 = Tópico #1, Priming #2 = Tópico #2, Priming #3 = Tópico #3...). É PROIBIDO colocar um assunto no `priming` sem gerar o tópico completo correspondente em `topics`! Traga o IDENTIFICADOR CONCRETO e o DADO CENTRAL em cada item do priming.
 2. PAINEL MOBILE (3 colunas curtas: {meta['panel_cols']}): coesão total entre linhas e colunas; use os números reais das cotações quando disponíveis.
-3. DENSIDADE REAL: 2 a 4 tópicos de alto impacto (NUNCA transforme feriados ou avisos simples em tópico).
+3. DENSIDADE REAL: Gere obrigatoriamente 3 a 4 tópicos completos em `topics` (todos correspondendo 1-para-1 ao `priming`; NUNCA deixe um item do priming órfão e NUNCA transforme feriados ou avisos simples em tópico).
 4. INTERROGATÓRIO CRÍTICO 5W1H (PROIBIDO TEXTO RASO): Nunca use "a PEC", "o projeto" ou "o pacote" no vazio. No campo "mechanism" ("⚙️ Do que se trata e como funciona na prática"), responda explicitamente com base no texto completo da matéria:
    - **Qual exatamente** é a norma/PEC/PL/medida (número e órgão);
    - **Quem entra e quem fica de fora** (ex.: quais empresas, setores ou exceções);
