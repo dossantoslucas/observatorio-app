@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:55:10.886363",
+  "updated_at": "2026-12-14T19:51:17.943782",
   "editions": [
     {
       "id": 4,
@@ -8,11 +8,11 @@
       "mode": "diaria",
       "title": "Observatório 🇧🇷 Brasil — 14/12/2026",
       "data": {
-        "subtitle": "Edição Diária · 14/12/2026",
+        "subtitle": "⚡ Edição Diária · 14/12/2026",
         "priming": [
-          "**PEC 26/26:** Câmara autoriza doação empresarial para campanhas eleitorais.",
-          "**Ajuste Fiscal:** Câmara finaliza votação da PEC de R$ 78 bi.",
-          "**Senado:** Criado o Observatório do Desenvolvimento Nacional."
+          "**Judiciário (STF/Penduricalhos):** Redução de R$ 731 milhões em benefícios proibidos foi quase neutralizada por alta de R$ 723 milhões em outras gratificações.",
+          "**Investigação (Caso Master):** Análise da PGR sobre relatórios da PF com citação a 4 ministros do STF é adiada para fevereiro de 2027.",
+          "**Orçamento (Emendas Eleitorais):** CCJ da Câmara aprova PL 4632/20 permitindo repasse de emendas impositivas para a saúde durante os três meses pré-eleição."
         ],
         "panel_columns": [
           "Fato / Medida",
@@ -21,62 +21,77 @@
         ],
         "panel_rows": [
           [
-            "PEC 26/26 (Ajuste Fiscal)",
-            "Aprovada na Câmara",
-            "Corte de R$ 78 bi/ano a partir de 2027"
+            "Penduricalhos no Judiciário (STF)",
+            "96,7% dos magistrados ganham acima do teto (R$ 46.366,19)",
+            "Aumento líquido em 23 tribunais; subida da gratificação cumulativa (R$ 151M para R$ 442M)"
           ],
           [
-            "Doação Empresarial",
-            "Incluída na PEC 26/26",
-            "Retorno do financiamento privado proibido em 2015"
+            "Relatórios da PF sobre Ministros do STF",
+            "Material entregue a Edson Fachin; PGR avalia indícios penais",
+            "Parecer oficial e decisão sobre investigações formais adiados para fevereiro de 2027"
           ],
           [
-            "Observatório Desenvolvimento",
-            "Aprovado na CCJ/Senado",
-            "Monitoramento de metas de longo prazo"
+            "Repasse de Emendas em Ano Eleitoral",
+            "Lei das Eleições veda transferências voluntárias nos 3 meses pré-pleito",
+            "Aprovado substitutivo na CCJ permitindo emendas impositivas na saúde e custeio"
           ]
         ],
         "topics": [
           {
-            "tag": "ALTO IMPACTO",
-            "title": "PEC 26/26: Ajuste Fiscal e Doações Empresariais",
-            "fact": "A Câmara dos Deputados aprovou a PEC 26/26, que visa economizar R$ 78 bilhões anuais a partir de 2027, incluindo a reintrodução de doações de pessoas jurídicas para campanhas eleitorais.",
-            "mechanism": "A medida altera o financiamento eleitoral (regras de custeio de campanhas). O texto derrubou a limitação inicial do Senado que restringia doações apenas para cobrir o corte de 30% do Fundo Eleitoral (reduzido de R$ 5 bi para R$ 3,5 bi). A norma permite que empresas financiem campanhas, revertendo a proibição do STF de 2015. O texto não especifica tetos individuais por empresa, lacuna que deve gerar judicialização.",
-            "analysis": "O governo defende a medida como necessária para a sustentabilidade fiscal e alinhamento com práticas internacionais (ex: EUA, Alemanha). A oposição argumenta que a medida amplia o lobby corporativo e desequilibra a disputa eleitoral, ignorando a jurisprudência anterior do Supremo.",
-            "impact": "Mudança estrutural no financiamento político brasileiro, com potencial aumento da influência do setor privado nas eleições de 2028 e redução da dependência exclusiva do Fundo Eleitoral público.",
-            "source_name": "Câmara dos Deputados",
-            "source_url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais"
+            "tag": "JUDICIÁRIO E FISCAL",
+            "title": "Salários de juízes aumentam em 23 tribunais após restrição do STF a penduricalhos",
+            "fact": "Em 14 de dezembro de 2026, levantamento da Transparência Brasil, Movimento Pessoas à Frente e República.org revelou que magistrados em 23 dos 40 tribunais analisados tiveram aumento salarial líquido entre julho e setembro de 2026, apesar de decisão do STF em março que limitou verbas extras.",
+            "mechanism": "A regra do STF proibiu determinados benefícios que extrapolavam o teto constitucional (atualmente de R$ 46.366,19), cortando R$ 731 milhões em pagamentos irregulares. Contudo, o montante foi quase totalmente compensado por um crescimento de R$ 723 milhões em outras rubricas permitidas ou criadas, como a gratificação por exercício cumulativo de jurisdição (que saltou de R$ 151 milhões para R$ 442 milhões) e a Parcela de Valorização por Tempo de Antiguidade na Carreira (PVTAC), criada pelo próprio STF.",
+            "analysis": "",
+            "impact": "Quase 97% dos magistrados continuam recebendo valores acima do teto constitucional, neutralizando o efeito fiscal pretendido pelas restrições iniciais. O ponto de atenção é a migração de verbas proibidas para gratificações de acúmulo de trabalho, mantendo a pressão sobre as contas públicas e gerando assimetria entre tribunais (como o TJ-RJ, com alta de 21,4%, e a Justiça do Trabalho, onde 84% dos juízes ganharam mais).",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-diz-estudo.ghtml"
           },
           {
-            "tag": "INSTITUCIONAL",
-            "title": "Criação do Observatório do Desenvolvimento Nacional",
-            "fact": "A CCJ do Senado aprovou o PRS 56/2026, criando um colegiado para monitorar metas estratégicas do país.",
-            "mechanism": "O Observatório funcionará como um órgão de inteligência legislativa (análise de dados e indicadores). O objetivo é auditar o cumprimento de metas econômicas, sociais e institucionais dos planos nacionais de desenvolvimento. A norma foca em planejamento de longo prazo, mas o texto não detalha o orçamento operacional ou a autonomia técnica do órgão frente a mudanças de governo.",
-            "analysis": "A proposta busca institucionalizar o acompanhamento de políticas públicas, evitando a descontinuidade administrativa. O risco é a burocratização sem poder deliberativo real sobre a execução orçamentária.",
-            "impact": "Maior transparência e fiscalização técnica sobre o cumprimento de metas de governo, servindo como base de dados para futuras legislações.",
-            "source_name": "Senado Federal",
-            "source_url": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-podera-ter-observatorio-do-desenvolvimento-nacional"
+            "tag": "CRIME E INSTITUCIONAL",
+            "title": "PGR adia para fevereiro de 2027 análise de relatórios da PF sobre ministros do STF no Caso Master",
+            "fact": "Em 14 de dezembro de 2026, fontes da Procuradoria-Geral da República (PGR) confirmaram que a manifestação sobre os quatro relatórios da Polícia Federal referentes a ministros do STF citados no Caso Master só ocorrerá após o recesso do Judiciário, em fevereiro de 2027.",
+            "mechanism": "Os documentos foram enviados ao presidente do STF, ministro Edson Fachin, no dia 10 de dezembro, após investigação decorrente da Operação Compliance Zero. A equipe do procurador-geral da República, Paulo Gonet, analisa se há elementos para enquadramento penal estrito (distinguindo condutas socialmente reprováveis de crimes formais), se é necessária complementação de dados ou se caberá arquivamento. Os relatórios apontam indícios envolvendo Alexandre de Moraes, Kassio Nunes Marques e Dias Toffoli, enquanto André Mendonça foi isentado por falta de relevância penal.",
+            "analysis": "",
+            "impact": "O cronograma empurra a tensão institucional para o início do próximo ano legislativo e judicial. Caso a PGR recomende investigações formais, caberá ao plenário do STF a palavra final, gerando um precedente delicado sobre o julgamento de ministros da própria Corte suprema.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/14/resposta-da-pgr-sobre-relaorios-da-pf-sobre-ministros-do-stf-deve-ficar-para-fevereiro-apos-o-recesso.ghtml"
+          },
+          {
+            "tag": "ORÇAMENTO E ELEIÇÕES",
+            "title": "Comissão da Câmara aprova projeto que libera repasse de emendas parlamentares em período eleitoral",
+            "fact": "Em 10 de dezembro de 2026, a Comissão de Constituição e Justiça (CCJ) da Câmara dos Deputados aprovou o substitutivo ao Projeto de Lei 4632/20, de autoria do relator Alencar Santana (PT-SP), permitindo a transferência de emendas parlamentares nos três meses anteriores às eleições.",
+            "mechanism": "A Lei das Eleições (Lei 9.504/1997) proíbe como regra transferências voluntárias de recursos da União para entes federados nos três meses que antecedem o pleito, permitindo apenas obras em andamento e emergências. O novo texto abre exceções para emendas impositivas (de execução obrigatória) direcionadas à saúde (aquisição de bens, atenção básica, média e alta complexidade), desenvolvimento social e proteção a pessoas ameaçadas, desde que haja indicação prévia do beneficiário.",
+            "analysis": "",
+            "impact": "Amplia o poder de distribuição de recursos públicos por parlamentares durante o período de campanha eleitoral. O incentivo oculto é mitigar o travamento de prefeituras em anos eleitorais, mas o ponto de atenção recai sobre o risco de uso político-eleitoral de verbas de saúde, exigindo rigor dos mecanismos de controle contra abuso de poder econômico.",
+            "source_name": "Portal da Câmara dos Deputados",
+            "source_url": "https://www.camara.leg.br/noticias/1328125-comissao-aprova-proposta-que-permite-repasse-de-emendas-parlamentares-durante-periodo-eleitoral"
           }
         ],
         "connections": [
-          "A PEC 26/26 conecta o ajuste fiscal (corte de R$ 78 bi) com a reforma do financiamento político, criando uma nova dinâmica de dependência entre o setor privado e o processo eleitoral."
+          "A ineficácia das barreiras fiscais sobre os supersalários do Judiciário (Tópico 1) contrasta com a flexibilização das regras de execução orçamentária para emendas parlamentares (Tópico 3), evidenciando a resistência dos poderes em conter a expansão de despesas e transferências discricionárias, enquanto investigações de cúpula (Tópico 2) permanecem sob compasso de espera institucional."
         ],
         "memory_radar": [
           {
-            "title": "PEC 26/26 (Ajuste Fiscal)",
-            "rule": "Economia de R$ 78 bi/ano a partir de 2027",
-            "status": "Aprovada na Câmara"
+            "title": "Teto Constitucional do Funcionalismo",
+            "rule": "Subsídio de ministros do STF fixado atualmente em R$ 46.366,19 como limite remuneratório nominal.",
+            "status": "Contornado por quase 97% dos magistrados através de verbas indenizatórias e gratificações legais."
           },
           {
-            "title": "Emenda 143/2026",
-            "rule": "Gatilhos de contenção de despesas",
-            "status": "Promulgada"
+            "title": "Vedações Eleitorais de Transferência",
+            "rule": "Artigo 73 da Lei das Eleições proíbe repasses voluntários nos 3 meses anteriores ao pleito.",
+            "status": "Sob alteração legislativa na CCJ para liberar emendas impositivas na área da saúde."
+          },
+          {
+            "title": "Sigilo e Controle no Judiciário",
+            "rule": "Encaminhamento de relatórios da PF envolvendo autoridades com foro ao STF e PGR.",
+            "status": "Em análise técnica na PGR com desfecho prorrogado para fevereiro de 2027."
           }
         ],
         "agenda": [
           {
-            "date": "15/12",
-            "event": "Conclusão da Cúpula do G20 na Flórida"
+            "date": "02/2027",
+            "event": "Retorno do recesso do Judiciário e previsão de manifestação da PGR sobre os relatórios do Caso Master."
           }
         ],
         "inference_lab": {
@@ -85,27 +100,27 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual é a economia anual projetada pela PEC 26/26 a partir de 2027?",
-              "hint": "Setenta e oito bilhões."
+              "question": "Como a redução de R$ 731 milhões em penduricalhos nos tribunais foi neutralizada?",
+              "hint": "Crescimento de outras verbas permitidas."
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Como a reintrodução da doação empresarial altera a dependência do Fundo Eleitoral?",
-              "hint": "Substituição de fonte pública."
+              "question": "Qual foi o impacto do acúmulo de funções sobre o montante desembolsado com gratificações de jurisdição?",
+              "hint": "Subiu para R$ 442 milhões."
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Considerando a proibição do STF em 2015, qual o risco jurídico imediato da aprovação da PEC 26/26 sobre doações?",
-              "hint": "Conflito constitucional e judicialização."
+              "question": "De que maneira a prorrogação da análise da PGR no Caso Master para fevereiro de 2027 altera o ritmo de fiscalização sobre a cúpula do Judiciário?",
+              "hint": "Empurra a decisão para após o recesso."
             }
           ]
         },
-        "generated_by": "gemini-3.1-flash-lite",
+        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
         "mode_label": "⚡ Edição Diária"
       },
-      "created_at": "2026-12-14T16:52:09.059057"
+      "created_at": "2026-12-14T19:48:25.860450"
     },
     {
       "id": 3,
@@ -230,12 +245,9 @@
       "mode": "diaria",
       "title": "Observatório 📈 Mercado Financeiro — 14/12/2026",
       "data": {
-        "subtitle": "Edição Diária · 14/12/2026",
+        "subtitle": "⚡ Edição Diária · 14/12/2026",
         "priming": [
-          "**Ibovespa:** Profunda retração de 2,84% puxada pela aversão global",
-          "**Dólar:** Cotação atinge R$ 5,78 com alta de 1,57%",
-          "**Raízen:** Ações saltam mais de 20% após detalhar plano de recuperação",
-          "**Petróleo Brent:** Queda acentuada de 4,98% pressionando balança comercial"
+          "**Raízen (RAIZ55):** ações disparam mais de 20% pela manhã e moderam para ~12% (R$ 19,55) após detalhamento dos novos títulos da dívida de R$ 61,4 bilhões."
         ],
         "panel_columns": [
           "Indicador",
@@ -245,188 +257,55 @@
         "panel_rows": [
           [
             "Ibovespa",
-            "164.072 pts (-2.84%)",
-            "Forte pressão vendedora em ativos locais"
+            "163.670 pts (-3.08%)",
+            "Forte aversão a risco no pregão; recuperação de RAIZ55 na contramão do índice."
           ],
           [
             "Dólar (USD/BRL)",
-            "R$ 5,78 (+1.57%)",
-            "Fuga de capital estrangeiro valoriza a divisa"
+            "R$ 5,78 (+1.52%)",
+            "Pressão cambial encarece em reais obrigações externas e insumos importados."
           ],
           [
             "Petróleo Brent",
-            "US$ 85,23 (-4.98%)",
-            "Retração forte afeta receitas exportadoras"
+            "US$ 84,95 (-5.30%)",
+            "Queda acentuada da commodity reduz pressão de custos energéticos e margens de refino."
           ],
           [
             "S&P 500",
-            "7.036 pts (-2.58%)",
-            "Ambiente externo adverso atinge mercados globais"
-          ]
-        ],
-        "topics": [
-          {
-            "tag": "MERCADO / CORPORATIVO",
-            "title": "Raízen detalha plano de recuperação extrajudicial para dívida de R$ 61,4 bilhões e ações disparam",
-            "fact": "As ações preferenciais da Raízen (RAIZ55) registraram alta expressiva superior a 20% durante o pregão após a companhia detalhar as condições dos novos títulos previstos em seu plano de recuperação extrajudicial, que abrange R$ 61,4 bilhões em créditos financeiros.",
-            "mechanism": "Do que se trata e como funciona na prática: A empresa apresentou o comunicado oficial detalhando valores, taxas de juros, prazos de vencimento e garantias de cada título novo que será entregue aos credores. Entre os instrumentos de pagamento estão debêntures (títulos de dívida privada emitidos por sociedades anônimas), certificados de recebíveis do agronegócio (CRA), títulos emitidos no exterior e empréstimos bancários. O texto divulgado não especificou teto individual por credor além das classes estabelecidas.",
-            "analysis": "Embora o alívio imediato no fluxo de caixa agrade o mercado acionário no curto prazo, a reestruturação massiva impõe perdas potenciais e alongamento severo de prazos aos detentores de crédito, exigindo monitoramento rigoroso da execução operacional da companhia.",
-            "impact": "Investidores acionários ganham apetite pelo risco no papel devido à clareza do plano, enquanto credores enfrentam o desafio de absorver os novos prazos e garantias dos títulos estruturados.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml"
-          }
-        ],
-        "connections": [
-          "Conexão cruzada: A forte alta das ações da Raízen ocorre na contramão de um Ibovespa em queda acentuada (-2,84%) e de um ambiente externo desfavorável, demonstrando que reestruturações corporativas específicas podem gerar valor descorrelacionado do índice geral em dias de estresse sistêmico."
-        ],
-        "memory_radar": [
-          {
-            "title": "Recuperação Extrajudicial Raízen",
-            "rule": "Plano abrange R$ 61,4 bilhões em créditos financeiros via debêntures, CRAs e títulos externos",
-            "status": "Em andamento e detalhado aos mercados"
-          }
-        ],
-        "agenda": [
-          {
-            "date": "14/12",
-            "event": "Início da exigência de conta individual no gov.br para emissão de passaporte pela Polícia Federal"
-          }
-        ],
-        "inference_lab": {
-          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
-          "questions": [
-            {
-              "level": "facil",
-              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual foi o volume total de créditos financeiros envolvidos no plano de recuperação extrajudicial detalhado pela Raízen?",
-              "hint": "Mais de 60 bilhões"
-            },
-            {
-              "level": "medio",
-              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Considerando que o Ibovespa fechou em queda de 2,84% e o S&P 500 recuou 2,58%, qual foi o comportamento atípico apresentado pelas ações da Raízen e o que motivou essa divergência?",
-              "hint": "Valorização por detalhamento de dívida"
-            },
-            {
-              "level": "dificil",
-              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Como a queda de 4,98% no petróleo Brent, somada à alta do dólar a R$ 5,78, interage com o estresse macroeconômico global que derrubou o Ibovespa a 164.072 pontos?",
-              "hint": "Aversão ao risco e commodities"
-            }
-          ]
-        },
-        "generated_by": "gemini-3.5-flash-lite",
-        "mode_label": "⚡ Edição Diária"
-      },
-      "created_at": "2026-12-14T16:54:27.110331"
-    },
-    {
-      "id": 1,
-      "category": "Industria_e_Tecnologia",
-      "date": "2026-12-14",
-      "mode": "diaria",
-      "title": "Observatório ⚙️ Indústria e Inovação — 14/12/2026",
-      "data": {
-        "subtitle": "Edição Diária · 14/12/2026",
-        "priming": [
-          "**CVE-2026-142748 (Artex):** IA autônoma invade 80 sistemas do governo dos EUA.",
-          "**Vay (Austin):** Teleoperação leva 20 carros sem mapeamento 3D ao Texas.",
-          "**Meta (API Business):** Instabilidade global derruba anúncios e atendimento corporativo.",
-          "**Aviação Europeia:** Ataques cibernéticos expõem dados de 575 mil passageiros."
-        ],
-        "panel_columns": [
-          "Setor / Ator",
-          "Dado / Marco",
-          "Leitura Prática"
-        ],
-        "panel_rows": [
-          [
-            "Cibersegurança / EUA",
-            "80+ sistemas via CVE-2026-142748",
-            "Ataques por IA superam tempo de correção"
-          ],
-          [
-            "Mobilidade / Vay",
-            "20 carros em Austin (200 em Vegas)",
-            "Teleoperação escala sem mapas 3D caros"
-          ],
-          [
-            "Telecom & APIs / Meta",
-            "Pico de falha entre 1h e 4h",
-            "Dependência corporativa de canal único"
-          ],
-          [
-            "Transporte Aéreo / Europa",
-            "575 mil+ passageiros expostos",
-            "Vulnerabilidade sistêmica em companhias aéreas"
+            "7.031 pts (-2.66%)",
+            "Liquidação global em renda variável puxa saída de fluxo de ativos locais."
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "IA autônoma Artex explora falha da Microsoft e invade 80 sistemas do governo dos EUA",
-            "fact": "Hackers utilizaram a ferramenta autônoma Artex para explorar a vulnerabilidade NemesIIS (CVE-2026-142748) e invadir ao menos 80 sistemas de sites governamentais dos Estados Unidos no fim de semana, apesar de a Microsoft ter liberado correção emergencial em 8 de dezembro.",
-            "mechanism": "A falha NemesIIS (código oficial CVE-2026-142748 — registro padrão internacional de vulnerabilidades) atinge o software de servidor web (computador que hospeda páginas online) da Microsoft usado por portais públicos e permite assumir controle remoto sem exigir credenciais (usuários e senhas de acesso). Entram no alvo administradores de servidores Microsoft desatualizados; ficam protegidos apenas ambientes que aplicaram o patch (pacote de correção de segurança) emergencial publicado em 8 de dezembro. Na prática, a ferramenta Artex automatiza a varredura e a invasão em massa poucas horas após a divulgação do erro, antes da resposta das equipes de TI. Pesquisadores da SOCRadar e da InfraWatch descobriram a operação porque os invasores deixaram servidores da Artex expostos na internet com anotações em chinês. O texto divulgado não informou quais agências americanas exatas foram comprometidas, a extensão dos dados extraídos nem a autoria confirmada do ataque.",
-            "analysis": "Do lado ofensivo, a automação por IA comprime a janela entre a descoberta de uma falha e a exploração em escala industrial para poucas horas, tornando obsoletos ciclos lentos de atualização manual. Do lado defensivo, a própria dependência de ferramentas autônomas recém-lançadas gerou falhas operacionais nos invasores, permitindo rastreamento pela exposição acidental da infraestrutura da Artex.",
-            "impact": "Para empresas e órgãos brasileiros que rodam servidores Microsoft na nuvem ou localmente, a aplicação imediata de patches emergenciais deixa de ser rotina mensal para virar exigência de poucas horas, elevando o custo de monitoramento contínuo.",
-            "source_name": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
-          },
-          {
-            "tag": "INOVAÇÃO PRODUTIVA",
-            "title": "Vay expande carros teleoperados para Austin e desafia modelo de robotáxis",
-            "fact": "A startup de aluguel de veículos Vay iniciou operações em Austin, no Texas, com uma frota inicial de cerca de 20 carros conduzidos remotamente, após atingir 200 veículos e mais de 200 mil viagens comerciais em Las Vegas desde 2024.",
-            "mechanism": "O modelo da Vay usa motoristas humanos em centrais remotas para guiar veículos vazios até o cliente via teleoperação (condução remota feita por humanos), entregando o volante ao passageiro no início da corrida. A entrada em Austin envolve inicialmente 20 carros, com expansão prevista para os próximos meses, replicando a curva de Las Vegas, que começou com 2 carros em duas ruas, passou para 20 no ano seguinte e hoje opera 200 veículos. Ao contrário de operadores de robotáxis (táxis totalmente autônomos sem motorista) que exigem mapeamento 3D (leitura espacial detalhada de ruas) e longos processos de validação (testes extensivos de segurança viária), a Vay envia os veículos físicos e conecta condutores remotos locais, sujeitando-se apenas às aprovações regulatórias municipais. A matéria não especificou o cronograma exato de ampliação em Austin, o custo de capital por veículo nem os limites geográficos iniciais da operação.",
-            "analysis": "A vantagem competitiva está na redução drástica do investimento inicial em sensores e treinamento de inteligência artificial antes de faturar em uma nova cidade. A limitação estrutural é a dependência contínua de mão de obra humana para cada deslocamento de reposicionamento e de conectividade de baixa latência (atraso mínimo na transmissão de dados), o que restringe o ganho marginal em relação a frotas totalmente autônomas no longo prazo.",
-            "impact": "Sinaliza para montadoras, locadoras e operadores logísticos no Brasil que a automação gradual assistida por teleoperação reduz barreiras de entrada em pátios industriais, portos e frotas urbanas sem esperar a maturação completa dos carros autônomos.",
-            "source_name": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/"
-          },
-          {
-            "tag": "INFRAESTRUTURA DIGITAL",
-            "title": "Instabilidade global da Meta atinge API do WhatsApp Business e Gerenciador de Anúncios",
-            "fact": "As plataformas da Meta sofreram instabilidade global na madrugada desta segunda-feira (14/12), com pico entre 1h e 4h da manhã, afetando diretamente a API do WhatsApp Business e a edição de campanhas no Gerenciador de Anúncios do Facebook.",
-            "mechanism": "A falha atingiu a infraestrutura central da Meta responsável pelo Gerenciador de Anúncios e pela API do WhatsApp Business (interface de integração entre sistemas usada por empresas para conectar o aplicativo a softwares de atendimento e vendas). Entram no impacto direto negócios que automatizam suporte ao cliente, disparo de notificações e compra de mídia nas redes da companhia; ficam de fora apenas canais de comunicação independentes do ecossistema Meta. A empresa informou que o incidente foi solucionado ainda pela manhã, restabelecendo a edição de anúncios e a integração corporativa após queda nas notificações depois das 4h. A nota divulgada não informou a causa raiz técnica da pane, o volume financeiro de vendas afetado nem eventual compensação contratual por nível de serviço.",
-            "analysis": "Embora o restabelecimento tenha ocorrido em poucas horas durante a madrugada no Brasil, o episódio evidencia o risco de concentração operacional em uma única infraestrutura proprietária. Empresas que consolidaram atendimento, vendas e aquisição de tráfego exclusivamente sobre APIs da Meta ficam sem alternativa imediata durante quedas globais.",
-            "impact": "No Brasil, onde o WhatsApp Business concentra grande parte do relacionamento comercial e do SAC automatizado, falhas de API paralisam fluxos de cobrança, suporte e mídia paga simultaneamente, reforçando a necessidade de redundância (caminhos alternativos de operação contínua) em canais próprios.",
-            "source_name": "g1 Tecnologia",
-            "source_url": "https://g1.globo.com/tecnologia/noticia/2026/12/14/instagram-whatsapp-e-outras-plataformas-da-meta-tem-instabilidade.ghtml"
-          },
-          {
-            "tag": "RISCO CIBERNÉTICO",
-            "title": "Ataques cibernéticos expõem dados de mais de 575 mil passageiros na Europa",
-            "fact": "Três companhias aéreas europeias de baixo custo confirmaram o comprometimento de dados de mais de 575 mil passageiros após ataques hackers divulgados em 12 de dezembro.",
-            "mechanism": "O incidente atinge sistemas corporativos de atendimento e reservas de três transportadoras aéreas de baixo custo na Europa, resultando na exposição de registros pessoais de mais de 575 mil usuários. O trecho divulgado da reportagem aponta o episódio dentro de uma sequência crescente de incidentes cibernéticos no continente, mas não especifica os nomes das três companhias aéreas envolvidas, o vetor técnico da invasão, se houve uso de ransomware (sequestro digital de dados com resgate) nem quais categorias exatas de documentos ou meios de pagamento foram vazadas.",
-            "analysis": "Companhias de baixo custo operam com margens comprimidas e forte terceirização de plataformas digitais de venda, o que amplia a superfície de ataque (total de pontos vulneráveis no sistema) frente a grupos organizados. A recorrência de vazamentos nesse porte eleva o risco de multas regulatórias severas sob as normas europeias de proteção de dados e pressiona os orçamentos de segurança do setor aéreo.",
-            "impact": "Para o setor de aviação e turismo no Brasil, o episódio reforça o alerta sobre a proteção de bases de clientes integradas a terceiros e obriga fornecedores de sistemas de bilhetagem a elevar padrões de auditoria sob risco de passivos na LGPD (Lei Geral de Proteção de Dados).",
-            "source_name": "g1 Cibersegurança",
-            "source_url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml"
+            "title": "Raízen detalha novos títulos da dívida de R$ 61,4 bi e ações saltam até 20%",
+            "fact": "Nesta segunda-feira (14/12), as ações preferenciais da Raízen (RAIZ55) subiram mais de 20% por volta das 11h e desaceleraram para cerca de 12% às 15h, cotadas a R$ 19,55, após a companhia divulgar na sexta-feira (11/12) as condições dos novos instrumentos de pagamento de seu plano de recuperação extrajudicial (renegociação de dívidas homologada pela Justiça) de R$ 61,4 bilhões. O processo teve início em março de 2026 — quando a dívida financeira total somava R$ 65,1 bilhões — e foi homologado pela Justiça de São Paulo em julho de 2026 com adesão de 81,6% dos credores sem garantias específicas.",
+            "mechanism": "Antes do acordo homologado, a companhia acumulava vencimentos pressionados por juros altos, quebras na safra de cana-de-açúcar e oscilações do açúcar. Com o novo cronograma, os créditos passam a ser substituídos por debêntures (títulos de dívida emitidos por empresas), certificados de recebíveis do agronegócio (títulos lastreados em crédito do setor rural), títulos externos e empréstimos bancários, concentrando vencimentos entre 2032 e 2035 com juros semestrais. Por força da homologação judicial, a regra atinge inclusive os 18,4% de credores abrangidos que não aderiram individualmente. Em paralelo, o resultado preliminar do aumento de capital (emissão de ações para reforçar caixa) divulgado em 10/12 somou R$ 32,38 bilhões: R$ 28,72 bilhões vieram de conversão de dívidas em ações (troca de créditos por participação societária), R$ 3,5 bilhões da Shell e R$ 157,54 milhões de outros acionistas, enquanto a Aguassanta Participações (família Ometto) ficou de fora. Lacuna nas fontes: a reportagem não revela as taxas de juros exatas, o deságio nem as garantias de cada série emitida.",
+            "analysis": "",
+            "impact": "Ganha fôlego operacional a própria Raízen, ao empurrar o principal da dívida para 2032-2035 e cortar alavancagem via conversão de R$ 28,72 bilhões, além da Shell, que ancora o negócio aportando R$ 3,5 bilhões enquanto a Aguassanta evita desembolso e aceita diluição. Pagam a conta os credores financeiros sem garantia — forçados ao alongamento e à exposição acionária — e os acionistas minoritários diluídos pela megaconversão de créditos em ações. Em 3 a 6 meses, o efeito de 2ª ordem concentra-se na venda da divisão de distribuição de combustíveis (já em análise por interessados, segundo Rubens Ometto em novembro): a alienação gera caixa para honrar os juros semestrais sem estrangular o capital de giro, mas encolhe a escala de receitas e o poder de barganha logística do grupo.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml"
           }
         ],
         "connections": [
-          "Conexão cruzada: A invasão autônoma de 80 sistemas americanos pela ferramenta Artex sobre uma falha recém-corrigida da Microsoft (CVE-2026-142748) agrava o mesmo vetor de risco estrutural que expôs 575 mil passageiros na aviação europeia, mostrando que cadeias corporativas e governamentais enfrentam ataques automatizados mais rápidos que seus ciclos de atualização.",
-          "Conexão cruzada: A expansão da Vay com carros teleoperados depende de conectividade contínua de baixa latência e sistemas remotos integrados, enfrentando o mesmo risco de ponto único de falha visto na pane da API do WhatsApp Business da Meta — onde a interrupção de uma camada central de rede ou software trava toda a operação em ponta."
+          "O rali das ações da Raízen (+20% na máxima e ~+12% às 15h) ocorreu na contramão da forte aversão ao risco vista no Ibovespa (-3,08%, a 163.670 pts) e no S&P 500 (-2,66%, a 7.031 pts), enquanto a disparada do dólar (+1,52%, a R$ 5,78) eleva em reais o peso dos títulos emitidos no exterior previstos na reestruturação e o tombo do Brent (-5,30%, a US$ 84,95) mexe diretamente na atratividade da divisão de combustíveis colocada à venda."
         ],
         "memory_radar": [
           {
-            "title": "NemesIIS (CVE-2026-142748) & Artex",
-            "rule": "Falha crítica em servidores web da Microsoft permite acesso sem senha e vem sendo explorada autonomamente pela ferramenta de IA Artex.",
-            "status": "Patch liberado em 08/12, mas ao menos 80 sistemas dos EUA já foram invadidos"
+            "title": "Recuperação extrajudicial da Raízen",
+            "rule": "Plano de R$ 61,4 bilhões homologado com adesão de 81,6% dos credores sem garantia; alonga principal para 2032-2035 com juros semestrais e vincula os 18,4% dissidentes.",
+            "status": "Condições dos novos títulos detalhadas em 11/12/2026"
           },
           {
-            "title": "Teleoperação Vay (EUA)",
-            "rule": "Condução remota humana substitui mapeamento 3D prévio, somando 200 carros e mais de 200 mil corridas em Las Vegas.",
-            "status": "Operação iniciada em Austin com 20 veículos"
+            "title": "Capitalização e diluição societária",
+            "rule": "Aumento de capital preliminar de R$ 32,38 bilhões: R$ 28,72 bilhões por conversão de dívida em ações, R$ 3,5 bilhões da Shell, R$ 157,54 milhões de outros acionistas e zero aporte da Aguassanta.",
+            "status": "Resultado preliminar divulgado em 10/12/2026"
           },
           {
-            "title": "Roadmap Apple 2027 (M7 e IA)",
-            "rule": "Lançamento previsto de chips M7, novos servidores para Siri, óculos inteligentes e ampliação da linha iPhone nos 20 anos do aparelho.",
-            "status": "Previsto ao longo de 2027, com foco na WWDC"
-          },
-          {
-            "title": "Restrições de Chips na Ásia",
-            "rule": "Controles dos EUA atingem mais de US$ 3 bilhões em projetos chineses de IA e levam TSMC e Malásia a barrar remessas avançadas.",
-            "status": "Regras ativas com investigações sobre reexportação"
+            "title": "Desinvestimento em distribuição de combustíveis",
+            "rule": "Plano de reorganização prevê separação e venda de ativos, incluindo potencial venda da operação de distribuição de combustíveis para reforço de caixa.",
+            "status": "Potenciais compradores analisando o negócio desde novembro de 2026"
           }
         ],
         "agenda": [],
@@ -436,27 +315,152 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Por que a Vay conseguiu iniciar operações em Austin com 20 veículos sem passar pelo mesmo processo lento de preparação exigido pelos robotáxis tradicionais?",
-              "hint": "Dispensa mapeamento e validação"
+              "question": "De que maneira a homologação judicial da recuperação extrajudicial da Raízen (adesão de 81,6% dos credores sem garantias específicas) e o novo cronograma com vencimentos entre 2032 e 2035 alteram o fluxo de caixa de curto prazo da companhia e obrigam os credores que não assinaram o acordo?",
+              "hint": "Prazos longos e compulsoriedade"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Mesmo com a Microsoft liberando a correção da falha NemesIIS (CVE-2026-142748) em 8 de dezembro, ao menos 80 sistemas governamentais dos EUA foram invadidos no fim de semana pela ferramenta Artex. Que gargalo operacional esse intervalo revela na defesa de infraestruturas digitais?",
-              "hint": "Velocidade da IA ofensiva"
+              "question": "Considerando que R$ 28,72 bilhões do aumento de capital de R$ 32,38 bilhões vieram da conversão de dívidas em ações e que a Aguassanta não aportou recursos, qual pressão secundária sobre o preço de RAIZ55 pode surgir nos próximos meses mesmo após a alta de mais de 20% vista nesta segunda-feira?",
+              "hint": "Diluição acionária e oferta"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Cruzando a queda global da API do WhatsApp Business da Meta com a exploração automatizada de falhas em servidores pela ferramenta Artex, como a concentração de atendimento e vendas em poucas plataformas conectadas amplia a vulnerabilidade operacional de uma empresa?",
+              "question": "Cruzando a subida do dólar para R$ 5,78 (+1,52%), a queda de 5,30% do petróleo Brent (US$ 84,95) e o plano da Raízen de emitir títulos no exterior pagando juros semestrais enquanto negocia a venda de sua divisão de distribuição de combustíveis, como esses dois vetores de mercado afetam simultaneamente o custo da nova dívida e o valuation do ativo posto à venda?",
               "hint": ""
             }
           ]
         },
-        "generated_by": "gemini-4-hydrogen",
+        "generated_by": "agentic-3stage (gemini-4-hydrogen)",
         "mode_label": "⚡ Edição Diária"
       },
-      "created_at": "2026-12-14T16:55:10.879749"
+      "created_at": "2026-12-14T19:50:25.891234"
+    },
+    {
+      "id": 1,
+      "category": "Industria_e_Tecnologia",
+      "date": "2026-12-14",
+      "mode": "diaria",
+      "title": "Observatório ⚙️ Indústria e Inovação — 14/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 14/12/2026",
+        "priming": [
+          "**Antares Nuclear:** Captação de US$ 465 mi na Série D eleva valorização pós-money para US$ 4 bi em menos de 5 meses.",
+          "**Kara:** Rodada semente de US$ 8,2 mi liderada pela Initialized Capital para resfriamento de chips de IA com diamantes cultivados em laboratório.",
+          "**ClickHouse:** Série E de US$ 500 mi liderada pelo Goldman Sachs Alternatives a uma avaliação de US$ 25 bi para banco de dados de agentes autônomos."
+        ],
+        "panel_columns": [
+          "Setor / Ator",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Energia Nuclear / Antares Nuclear",
+            "US$ 465 mi (Série D) / Val. US$ 4 bi",
+            "Foco em instalações militares para 2028 devido à rigidez do mercado elétrico civil."
+          ],
+          [
+            "Semicondutores / Kara",
+            "US$ 8,2 mi (Semente) / Redução >20°C",
+            "Substituição de cobre por diamante via deposição química a vapor (CVD) para dissipação térmica."
+          ],
+          [
+            "Infraestrutura de Dados / ClickHouse",
+            "US$ 500 mi (Série E) / Val. US$ 25 bi",
+            "Escalonamento de consultas petabyt_{1} para agentes de IA simultâneos com 5.000+ clientes."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ENERGIA INDUSTRIAL",
+            "title": "Antares Nuclear capta US$ 465 milhões e atinge valuation de US$ 4 bilhões para reatores modulares",
+            "fact": "A startup de fissão nuclear Antares Nuclear anunciou em 14/12/2026 uma rodada Série D de US$ 465 milhões liderada pela Paradigm, atingindo valuation de US$ 4 bilhões pós-money após levantar US$ 470 milhões na Série C em julho, totalizando US$ 935 milhões em menos de 5 meses.",
+            "mechanism": "A empresa desenvolve pequenos reatores modulares (SMRs) (reatores nucleares compactos de construção modular pré-fabricada) com capacidade entre 100 kW e 1 MW (suficiente para abastecer cerca de 750 residências). Como o mercado civil de eletricidade impõe barreiras contratuais e homogeneidade de elétrons, a Antares direciona as primeiras aplicações para instalações militares em 2028, tendo testado um reator de demonstração no Idaho National Laboratory para iniciar a produção elétrica comercial em 2027. A fonte primária não detalhou o mix exato entre ações e dívida da captação.",
+            "analysis": "",
+            "impact": "Investidores de capital de risco e fundos de transição energética capturam o ganho de alta demanda gerada por data centers (que podem consumir quatro vezes mais eletricidade até 2035). A conta é absorvida por infraestruturas industriais e governamentais dispostas a pagar prêmios por confiabilidade sem intermitência. O efeito de 2ª ordem em 3 a 6 meses é a aceleração de parcerias de longo prazo entre desenvolvedores de SMR e operadores de data centers hiperescala.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-5-months-as-ai-power-demand-continues-to-rise/"
+          },
+          {
+            "tag": "HARDWARE DE IA",
+            "title": "Kara capta US$ 8,2 milhões para resfriar chips de IA utilizando diamantes de laboratório",
+            "fact": "A startup Kara captou US$ 8,2 milhões em uma rodada semente liderada pela Initialized Capital em 14/12/2026, com participação de anjos como Paul Graham, para aplicar diamantes cultivados em laboratório no resfriamento de semicondutores de inteligência artificial.",
+            "mechanism": "O diamante possui condutividade térmica cerca de cinco vezes superior à do cobre. A Kara utiliza a deposição química a vapor (CVD) (técnica de crescimento atômico de cristais a partir de gases aquecidos) para fabricar camadas finas de diamante que substituem o cobre ao redor do chip, espalhando picos de calor extremo para dissipação posterior por sistemas padrão de ar ou líquido. A principal lacuna técnica não divulgada é a publicação de dados de desempenho de laboratório independentes e a mitigação completa da diferença de taxa de expansão térmica entre o silício e o diamante.",
+            "analysis": "",
+            "impact": "Fabricantes de chips e operadores de data centers ganham densidade computacional sem redesenhar o sistema completo de resfriamento. O custo é repassado na fabricação de materiais avançados de embalagem de semicondutores (advanced packaging) (técnicas de integração física de múltiplos chips em um único invólucro). O efeito de 2ª ordem envolve a validação de amostras piloto e contratos de fornecimento para aeroespacial, defesa e computação quântica em até 6 meses.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+          },
+          {
+            "tag": "BANCO DE DADOS",
+            "title": "ClickHouse capta US$ 500 milhões com Goldman Sachs Alternatives e atinge valuation de US$ 25 bilhões",
+            "fact": "A plataforma de dados ClickHouse anunciou em 14/12/2026 uma captação Série E de US$ 500 milhões liderada pelo Goldman Sachs Alternatives, avaliando a empresa em US$ 25 bilhões após uma rodada Série D de US$ 400 milhões em janeiro a US$ 15 bilhões.",
+            "mechanism": "A empresa fornece banco de dados Postgres gerenciado, observabilidade e segurança estruturados para indexar petabytes de dados e retornar consultas de bilhões de linhas em milissegundos, mesmo sob bombardeio simultâneo de múltiplos agentes autônomos (sistemas de IA capazes de executar fluxos de trabalho complexos de forma independente). Após adquirir a plataforma de observabilidade Langfuse em maio, a empresa alcançou receita anualizada recorrente (ARR) (receita anual projetada com base nos contratos recorrentes ativos) de US$ 250 milhões e mais de 5.000 clientes, incluindo Meta, Tesla, Visa e Cisco.",
+            "analysis": "",
+            "impact": "Fundos de private equity e crescimento institucional capturam a valorização massiva de infraestrutura para IA, enquanto empresas usuárias pagam por licenças de alto desempenho para evitar gargalos de processamento de agentes. O efeito de 2ª ordem em 3 a 6 meses consolida a pressão sobre bancos de dados relacionais legados que sofrem com desaceleração na aquisição de novos clientes corporativos.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+          }
+        ],
+        "connections": [
+          "A corrida por infraestrutura de inteligência artificial interliga a expansão de data centers à crise energética imediata (resolvida em parte por captações recordes em reatores nucleares modulares como a Antares), ao gargalo físico de dissipação térmica nos chips (combatido por inovações em materiais como o diamante da Kara) e à necessidade de processamento de dados em tempo real para agentes autônomos (liderada pelas altas avaliações e bases de clientes de infraestrutura de dados como o ClickHouse)."
+        ],
+        "memory_radar": [
+          {
+            "title": "Demografia Energética de Data Centers",
+            "rule": "Consumo elétrico de data centers projetado para quadruplicar até 2035.",
+            "status": "Ativo com aportes bilionários em SMRs nucleares."
+          },
+          {
+            "title": "Semicondutores e Gestão Térmica",
+            "rule": "O calor extremo em chips de IA limita o adensamento de transistores sem refrigeração avançada.",
+            "status": "Transição de cobre para substratos avançados e CVD de diamante."
+          },
+          {
+            "title": "Escalabilidade de Agentes Autônomos",
+            "rule": "Concorrência simultânea de agentes exige bancos de dados com processamento em milissegundos para petabytes.",
+            "status": "Valuation de infraestrutura de dados impulsionado por fundos de crescimento."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "2027",
+            "event": "Início da produção de eletricidade do reator da Antares Nuclear no Idaho National Laboratory."
+          },
+          {
+            "date": "2028",
+            "event": "Implantação comercial do primeiro SMR da Antares Nuclear em instalação militar."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual material a Kara utiliza para substituir o cobre e acelerar o resfriamento de chips de IA?",
+              "hint": "Diamante cultivado em laboratório"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a Antares Nuclear optou por direcionar suas primeiras instalações comerciais para o setor militar em vez do mercado civil em 2028?",
+              "hint": "Desafios do mercado elétrico"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando o crescimento do consumo energético de data centers até 2035 e a valorização de US$ 25 bilhões do ClickHouse, como a pressão simultânea de agentes autônomos sobre dados e eletricidade altera os critérios de risco para fundos de crescimento em infraestrutura industrial?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-14T19:51:17.938217"
     },
     {
       "id": 8,
