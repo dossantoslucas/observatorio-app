@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:30:06.176839",
+  "updated_at": "2026-12-14T13:19:21.910281",
   "flashcards": [
     {
       "id": 116,
@@ -1114,6 +1114,78 @@
       "hint": "Promulgada",
       "interval_days": 1,
       "next_review": "2026-12-13",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 142,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-14",
+      "front": "O que você precisa lembrar sobre: Apple Intelligence?",
+      "back": "Unificação de hardware e software via Siri — Status: Fase de escala massiva",
+      "hint": "Fase de escala massiva",
+      "interval_days": 1,
+      "next_review": "2026-12-14",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 141,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-14",
+      "front": "O que você precisa lembrar sobre: Restrições de Exportação de Chips?",
+      "back": "Proibição de venda de chips de IA avançados para China/entidades sancionadas — Status: Em expansão de fiscalização",
+      "hint": "Em expansão de fiscalização",
+      "interval_days": 1,
+      "next_review": "2026-12-14",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 140,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-14",
+      "front": "O que você precisa lembrar sobre: Focus (Inflação)?",
+      "back": "Projeções de IPCA e Selic para 2027 — Status: Revisão altista consolidada",
+      "hint": "Revisão altista consolidada",
+      "interval_days": 1,
+      "next_review": "2026-12-14",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 138,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-14",
+      "front": "O que você precisa lembrar sobre: Comissão de Inquérito 7/10?",
+      "back": "Investigação de falhas de segurança em Israel — Status: Aprovada pelo novo gabinete",
+      "hint": "Aprovada pelo novo gabinete",
+      "interval_days": 1,
+      "next_review": "2026-12-14",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 137,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-14",
+      "front": "O que você precisa lembrar sobre: Sanções UE-Rússia?",
+      "back": "Restrições a bancos e energia — Status: Em vigor e intensificadas",
+      "hint": "Em vigor e intensificadas",
+      "interval_days": 1,
+      "next_review": "2026-12-14",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 136,
+      "category": "Brasil",
+      "ref_date": "2026-12-14",
+      "front": "O que você precisa lembrar sobre: PEC 26/26 (Ajuste)?",
+      "back": "Corte de R$ 78 bi/ano — Status: Em fase final de votação",
+      "hint": "Em fase final de votação",
+      "interval_days": 1,
+      "next_review": "2026-12-14",
       "review_count": 0,
       "last_result": "new"
     }

@@ -1,6 +1,445 @@
 {
-  "updated_at": "2026-12-13T17:30:06.159454",
+  "updated_at": "2026-12-14T13:19:21.889754",
   "editions": [
+    {
+      "id": 53,
+      "category": "Industria_e_Tecnologia",
+      "date": "2026-12-14",
+      "mode": "diaria",
+      "title": "Observatório ⚙️ Indústria e Inovação — 14/12/2026",
+      "data": {
+        "subtitle": "Edição Diária · 14/12/2026",
+        "priming": [
+          "**Apple:** Expansão massiva de hardware e IA para 2027.",
+          "**Anthropic:** Usuários priorizam segurança sobre novas funcionalidades de IA.",
+          "**Geopolítica:** C4ADS expõe vulnerabilidade em cadeias de suprimento de chips."
+        ],
+        "panel_columns": [
+          "Setor / Ator",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Apple / Hardware",
+            "Ciclo 2027: iPhone 18, 20 e Smart Glasses",
+            "Frenesi de lançamentos focado em ecossistema Siri/IA."
+          ],
+          [
+            "Anthropic / IA",
+            "32% dos usuários exigem foco em segurança",
+            "Demanda por robustez supera a de novas funções."
+          ],
+          [
+            "C4ADS / Semicondutores",
+            "Megaspeed é 'ponta do iceberg'",
+            "Redes de contrabando de chips permanecem ativas."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Apple: O maior ciclo de lançamentos da história",
+            "fact": "Apple prepara o lançamento de 6 modelos de iPhone (18, 18e, Air 2, 20 Pro, 20 Pro Max, Duo 2) e seus primeiros smart glasses para 2027.",
+            "mechanism": "A estratégia baseia-se na integração profunda de 'Apple Intelligence' em todo o hardware (chips M7, novos MacBooks, AirPods com câmeras). O mecanismo de escala visa capturar o mercado de dispositivos vestíveis e IA local, com os smart glasses previstos para a WWDC 2027.",
+            "analysis": "A Apple aposta na diversificação extrema para manter o crescimento. O risco reside na complexidade de manter a privacidade (exigência central da marca) enquanto expande sensores em dispositivos pessoais.",
+            "impact": "Pressão sobre a cadeia de suprimentos global de semicondutores e aumento da demanda por chips de alta performance (M7) e sensores ópticos.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Segurança de IA como prioridade de mercado",
+            "fact": "Pesquisa da Anthropic com 490.074 usuários aponta que 32% priorizam o desenvolvimento seguro de IA, superando a demanda por facilidade de acesso (27%).",
+            "mechanism": "A Anthropic realizou o estudo via opt-in para usuários de Claude e Claude Code. O mecanismo de feedback indica que a base de usuários avançados está migrando de uma fase de 'curiosidade' para uma fase de 'exigência de governança'.",
+            "analysis": "Há um descolamento entre o marketing de 'novas funções' e a necessidade real do usuário corporativo/técnico, que teme riscos sistêmicos e alucinações em fluxos de trabalho.",
+            "impact": "Empresas de IA deverão realocar CAPEX (investimentos em ativos fixos) de novas funcionalidades para camadas de segurança e auditoria de modelos.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "C4ADS: O contrabando de chips é sistêmico",
+            "fact": "A organização C4ADS afirma que o caso Megaspeed (contrabando de chips Nvidia) é apenas o início de uma rede ilícita global de suprimentos.",
+            "mechanism": "O mecanismo de desvio envolve empresas de fachada em Singapura e redes de logística complexas para contornar restrições de exportação dos EUA. O C4ADS atua rastreando fluxos financeiros e logísticos de bens de uso dual (tecnologia civil/militar).",
+            "analysis": "A eficácia das sanções americanas é limitada pela sofisticação das redes de contrabando. A indústria de chips enfrenta um desafio de rastreabilidade (proveniência de componentes) sem precedentes.",
+            "impact": "Aumento do custo de conformidade (compliance) para fabricantes de hardware e maior escrutínio sobre distribuidores de chips em mercados emergentes.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+          }
+        ],
+        "connections": [
+          "A demanda por segurança na IA (Anthropic) e o contrabando de chips (C4ADS) convergem para a necessidade de maior controle sobre o ciclo de vida da tecnologia, da fabricação ao uso final."
+        ],
+        "memory_radar": [
+          {
+            "title": "Restrições de Exportação de Chips",
+            "rule": "Proibição de venda de chips de IA avançados para China/entidades sancionadas",
+            "status": "Em expansão de fiscalização"
+          },
+          {
+            "title": "Apple Intelligence",
+            "rule": "Unificação de hardware e software via Siri",
+            "status": "Fase de escala massiva"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "06/2027",
+            "event": "WWDC 2027 (Previsão de lançamento dos Smart Glasses Apple)"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é a principal demanda dos usuários da Anthropic em relação ao futuro da IA?",
+              "hint": "Segurança supera novas funções"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como o frenesi de lançamentos da Apple em 2027 pode afetar a disponibilidade de chips M7 para outros setores?",
+              "hint": "Demanda pressiona cadeia suprimentos"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Se o contrabando de chips é sistêmico, como a exigência de 'segurança' dos usuários de IA pode forçar uma mudança na rastreabilidade dos componentes de hardware?",
+              "hint": "Auditoria exige transparência total"
+            }
+          ]
+        },
+        "generated_by": "gemini-3.1-flash-lite",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-14T13:19:21.856591"
+    },
+    {
+      "id": 52,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-14",
+      "mode": "diaria",
+      "title": "Observatório 📈 Mercado Financeiro — 14/12/2026",
+      "data": {
+        "subtitle": "Edição Diária · 14/12/2026",
+        "priming": [
+          "**Risco Global:** S&P 500 recua 1,70% pressionando ativos de risco.",
+          "**Câmbio:** Dólar avança para R$ 5,77 com fuga de capital.",
+          "**Commodities:** Petróleo Brent cai 4,94% impactando balança comercial."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "163.983 pts",
+            "Queda de 2,89%"
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,77",
+            "Alta de 1,47%"
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 85,27",
+            "Queda de 4,94%"
+          ],
+          [
+            "S&P 500",
+            "7.099 pts",
+            "Queda de 1,70%"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Aversão ao risco global derruba ativos brasileiros",
+            "fact": "O Ibovespa fechou em 163.983 pontos, uma queda de 2,89%, acompanhando o movimento de baixa do S&P 500 (-1,70%).",
+            "mechanism": "O mecanismo de transmissão ocorre via fluxo de capitais (investimento estrangeiro saindo de mercados emergentes para o porto seguro do dólar). A queda do S&P 500 reduz o apetite global por risco, forçando a venda de ativos em países como o Brasil para cobrir posições ou realocar liquidez.",
+            "analysis": "A queda reflete um movimento de descompressão global. Enquanto o mercado busca proteção, o Brasil sofre duplamente: pela saída de capital estrangeiro e pela desvalorização de suas commodities, que compõem a maior parte do índice.",
+            "impact": "Aumento do custo de capital para empresas brasileiras e pressão inflacionária via câmbio (importação de bens dolarizados).",
+            "source_name": "Observatório de Mercado Financeiro",
+            "source_url": "https://observatorio.financeiro.exemplo"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Pressão cambial e desvalorização do Real",
+            "fact": "O Dólar encerrou o dia cotado a R$ 5,77, registrando uma alta de 1,47%.",
+            "mechanism": "A valorização do dólar frente ao real é impulsionada pela combinação de juros americanos elevados (que atraem capital para os EUA) e a queda do preço do petróleo (que reduz a entrada de dólares via exportações brasileiras).",
+            "analysis": "O patamar de R$ 5,77 indica uma resistência importante. O mercado precifica um cenário de maior incerteza fiscal interna somado a um ambiente externo de aversão ao risco, o que limita a capacidade de defesa do Banco Central.",
+            "impact": "Pressão direta sobre o IPCA (índice oficial de inflação) devido ao encarecimento de insumos importados e combustíveis.",
+            "source_name": "Observatório de Mercado Financeiro",
+            "source_url": "https://observatorio.financeiro.exemplo"
+          }
+        ],
+        "connections": [
+          "A queda de 4,94% no Petróleo Brent reduz a receita das exportadoras brasileiras, o que agrava a escassez de dólares e pressiona a cotação da moeda para cima (R$ 5,77)."
+        ],
+        "memory_radar": [
+          {
+            "title": "Curva DI",
+            "rule": "Taxas de juros futuros refletindo risco fiscal",
+            "status": "Em trajetória de alta persistente"
+          },
+          {
+            "title": "Focus (Inflação)",
+            "rule": "Projeções de IPCA e Selic para 2027",
+            "status": "Revisão altista consolidada"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "15/12",
+            "event": "Divulgação de dados de fluxo cambial semanal"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Como a queda do S&P 500 impacta diretamente o Ibovespa hoje?",
+              "hint": "Fuga de capital estrangeiro"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a queda do petróleo Brent a US$ 85,27 é um fator de pressão inflacionária no Brasil, apesar de parecer contraintuitivo?",
+              "hint": "Redução de entrada cambial"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando o dólar a R$ 5,77 e a queda das commodities, qual o efeito colateral esperado na curva de juros futuros (DI) nas próximas semanas?",
+              "hint": "Prêmio de risco elevado"
+            }
+          ]
+        },
+        "generated_by": "gemini-3.1-flash-lite",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-14T13:19:13.065173"
+    },
+    {
+      "id": 51,
+      "category": "Geopolitica",
+      "date": "2026-12-14",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 14/12/2026",
+      "data": {
+        "subtitle": "Edição Diária · 14/12/2026",
+        "priming": [
+          "**G20 Flórida:** Trump, Xi e Putin redefinem eixos diplomáticos.",
+          "**Israel:** Novo governo Eisenkot busca reaproximação com Brasil.",
+          "**Mercados:** Ibovespa e Petróleo em queda sob pressão global."
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "163.981 pts (-2.89%)",
+            "Aversão ao risco global"
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,77 (+1.43%)",
+            "Fuga de capital emergente"
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 85,27 (-4.94%)",
+            "Pressão deflacionária externa"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Cúpula do G20 na Flórida e Isolamento Russo",
+            "fact": "Trump sedia G20 com presença remota de Putin e exclusão da África do Sul.",
+            "mechanism": "O evento ocorre no Trump National Doral; a participação de Putin via vídeo rompe o isolamento diplomático imposto pelo Ocidente, enquanto a exclusão da África do Sul reflete tensões sobre Israel e direitos humanos.",
+            "analysis": "A presença de Putin valida a estratégia de Trump de 'realismo transacional', ignorando sanções europeias. A UE, em resposta, endurece sanções, criando um racha na coesão do bloco ocidental.",
+            "impact": "O Brasil, ao manter neutralidade e evitar o hotel de Trump, sinaliza autonomia, mas corre risco de isolamento em pautas comerciais com os EUA.",
+            "source_name": "g1",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/14/cupula-do-g20-trump-posa-ao-lado-de-xi-jinping-e-chanceler-da-russia.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Reorientação Diplomática: Israel e Brasil",
+            "fact": "Governo Gadi Eisenkot sinaliza retomada de laços com o Brasil após saída de Netanyahu.",
+            "mechanism": "O Ministério das Relações Exteriores de Israel respondeu positivamente à felicitação do Itamaraty ao novo PM. O mecanismo de restabelecimento envolve a nomeação de novos embaixadores, suspensos desde 2024.",
+            "analysis": "A mudança de liderança em Israel permite ao Brasil de Lula retomar uma agenda pragmática, afastando-se da retórica ideológica do período Netanyahu, embora o alinhamento com o Sul Global permaneça um desafio.",
+            "impact": "Possível normalização de fluxos comerciais e cooperação tecnológica, estagnados pela crise diplomática de 2024.",
+            "source_name": "g1",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/14/israel-fala-em-novo-capitulo-da-relacao-com-o-brasil-apos-saida-de-netanyahu-do-poder.ghtml"
+          }
+        ],
+        "connections": [
+          "A queda de 4.94% no petróleo Brent, somada à instabilidade política no G20, pressiona o Ibovespa (-2.89%) e força a alta do dólar (R$ 5,77) como ativo de refúgio."
+        ],
+        "memory_radar": [
+          {
+            "title": "Sanções UE-Rússia",
+            "rule": "Restrições a bancos e energia",
+            "status": "Em vigor e intensificadas"
+          },
+          {
+            "title": "Comissão de Inquérito 7/10",
+            "rule": "Investigação de falhas de segurança em Israel",
+            "status": "Aprovada pelo novo gabinete"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "15/12",
+            "event": "Encerramento da Cúpula do G20 na Flórida"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual a principal mudança na composição diplomática do G20 na Flórida em relação aos membros permanentes?",
+              "hint": "África do Sul excluída"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a queda de 4.94% no petróleo Brent afeta a balança comercial brasileira dado o câmbio de R$ 5,77?",
+              "hint": "Receita exportadora cai"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "A reaproximação Brasil-Israel sob Eisenkot pode ser interpretada como um movimento de Lula para se distanciar da política de isolamento russo de Trump?",
+              "hint": "Equilíbrio diplomático pragmático"
+            }
+          ]
+        },
+        "generated_by": "gemini-3.1-flash-lite",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-14T13:19:03.123090"
+    },
+    {
+      "id": 50,
+      "category": "Brasil",
+      "date": "2026-12-14",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 14/12/2026",
+      "data": {
+        "subtitle": "Edição Diária · 14/12/2026",
+        "priming": [
+          "**PEC 26/26:** Câmara aprova doações empresariais para campanhas eleitorais.",
+          "**Ajuste Fiscal:** Câmara finaliza votação da PEC de R$ 78 bi.",
+          "**Senado:** Criado o Observatório do Desenvolvimento Nacional."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "PEC 26/26 (Ajuste Fiscal)",
+            "Aprovada na Câmara",
+            "Corte de R$ 78 bi/ano a partir de 2027"
+          ],
+          [
+            "Doações Empresariais",
+            "Incluída na PEC 26/26",
+            "Fim da proibição de 2015 via STF"
+          ],
+          [
+            "Observatório do Desenvolvimento",
+            "Aprovado na CCJ",
+            "Monitoramento de metas de longo prazo"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "PEC 26/26: Reintrodução do Financiamento Empresarial",
+            "fact": "A Câmara dos Deputados aprovou a inclusão de doações de pessoas jurídicas a campanhas eleitorais dentro da PEC 26/26, derrubando a limitação de 30% do Fundo Eleitoral.",
+            "mechanism": "A medida altera o modelo de financiamento eleitoral vigente desde 2015 (proibição pelo STF). O mecanismo permite que empresas doem para campanhas, justificando a redução do Fundo Eleitoral de R$ 5 bi para R$ 3,5 bi. O texto não detalhou tetos individuais por empresa ou setores vedados.",
+            "analysis": "A medida busca alívio fiscal imediato no orçamento da União, mas reabre o debate sobre a influência do poder econômico no Legislativo. Defensores citam modelos internacionais; críticos apontam risco de captura de políticas públicas por interesses privados.",
+            "impact": "Mudança estrutural no financiamento político com potencial de alterar a correlação de forças nas eleições de 2028 e posteriores.",
+            "source_name": "Câmara dos Deputados",
+            "source_url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Conclusão da PEC do Ajuste Fiscal (PEC 26/26)",
+            "fact": "Câmara dos Deputados finaliza votação em 2º turno da PEC que visa economizar R$ 78 bilhões anuais a partir de 2027.",
+            "mechanism": "A PEC limita o crescimento de despesas públicas, corta custeio e reduz emendas parlamentares. O objetivo é o equilíbrio das contas públicas (ajuste fiscal) para 2027. A votação foi acelerada após a diplomação do presidente da República.",
+            "analysis": "O ajuste é a peça central da política econômica do governo para o próximo ciclo. A rapidez na aprovação sinaliza alinhamento entre Executivo e Legislativo, apesar das resistências sobre os cortes em emendas.",
+            "impact": "Redução estrutural do gasto público com impacto direto na capacidade de investimento estatal e na trajetória da dívida pública.",
+            "source_name": "Câmara dos Deputados",
+            "source_url": "https://www.camara.leg.br/noticias/1328622-hugo-motta-espera-concluir-votacao-da-pec-do-ajuste-fiscal-nesta-sexta"
+          }
+        ],
+        "connections": [
+          "A redução do Fundo Eleitoral na PEC 26/26 está diretamente atrelada à permissão de doações empresariais, criando um novo modelo de financiamento que compensa a perda orçamentária estatal."
+        ],
+        "memory_radar": [
+          {
+            "title": "Emenda 143/2026",
+            "rule": "Gatilhos de contenção de despesas",
+            "status": "Promulgada"
+          },
+          {
+            "title": "PEC 26/26 (Ajuste)",
+            "rule": "Corte de R$ 78 bi/ano",
+            "status": "Em fase final de votação"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "14/12",
+            "event": "Conclusão da votação da PEC 26/26 na Câmara"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é o valor total de economia anual pretendido com a PEC 26/26?",
+              "hint": "Setenta e oito bilhões"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a reintrodução de doações empresariais altera o cálculo de custo das campanhas eleitorais?",
+              "hint": "Substitui fundo público privado"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Se o STF proibiu doações empresariais em 2015, qual o risco jurídico da inclusão desse tema via PEC?",
+              "hint": "Conflito entre poder constituinte"
+            }
+          ]
+        },
+        "generated_by": "gemini-3.1-flash-lite",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-14T13:18:43.855890"
+    },
     {
       "id": 45,
       "category": "Industria_e_Tecnologia",
