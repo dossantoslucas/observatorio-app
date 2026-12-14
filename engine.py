@@ -74,7 +74,7 @@ def fetch_live_market_quotes():
     return "\n".join(lines)
 
 
-def fetch_article_text(url, max_chars=1800):
+def fetch_article_text(url, max_chars=3500):
     """Fetches and extracts readable paragraph text from an article URL so the AI has full details (numbers, rules, exceptions)."""
     if not url or not url.startswith("http"):
         return ""
@@ -113,7 +113,7 @@ def fetch_rss_news(category, max_items=10):
                 link = (item.findtext("link") or "").strip()
                 desc = re.sub(r"<[^>]+>", "", (item.findtext("description") or "")).strip()[:280]
                 if title:
-                    body = fetch_article_text(link, max_chars=1400) if len(items) < 6 else ""
+                    body = fetch_article_text(link, max_chars=3500) if len(items) < 7 else ""
                     detail = body if len(body) > len(desc) else desc
                     items.append(f"### {title}\nFonte: {link}\nConteúdo: {detail}")
         except Exception:
@@ -176,9 +176,9 @@ def call_gemini(prompt, use_search=False, expect_json=True):
     if not api_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
-    primary = db.get_setting("primary_model", "gemini-3.1-flash-lite").strip() or "gemini-3.1-flash-lite"
-    fallback = db.get_setting("fallback_model", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
-    models_to_try = list(dict.fromkeys([primary, fallback, "gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.8-flash"]))
+    primary = db.get_setting("primary_model", "gemini-3.5-flash").strip() or "gemini-3.5-flash"
+    fallback = db.get_setting("fallback_model", "gemini-3.1-flash-lite").strip() or "gemini-3.1-flash-lite"
+    models_to_try = list(dict.fromkeys([primary, fallback, "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.8-flash"]))
 
     last_err = None
     for model in models_to_try:
@@ -277,13 +277,12 @@ PERFIL COGNITIVO DO LEITOR (para calibrar o Laboratório de Inferências):
 REGRAS EDITORIAIS RIGOROSAS (SENSO CRÍTICO E PROFUNDIDADE — ZERO INFORMAÇÃO PELA METADE):
 1. PRIMING DO DIA (ESPECÍFICO E 1-PARA-1 COM OS TÓPICOS): A quantidade de notícias é DINÂMICA conforme a relevância real do dia (de 1 até 6 tópicos em `topics` — se o dia só teve 2 fatos fortes, gere só 2 sem encher linguiça; se teve 5 ou 6 fatos importantes, inclua todos!). O array `priming` DEVE ter EXATAMENTE O MESMO NÚMERO de itens que `topics`, na mesma ordem (Priming #1 = Tópico #1, Priming #2 = Tópico #2...). É PROIBIDO colocar um assunto no `priming` sem gerar o tópico completo correspondente em `topics`! Traga o IDENTIFICADOR CONCRETO e o DADO CENTRAL em cada item do priming.
 2. PAINEL MOBILE (3 colunas curtas: {meta['panel_cols']}): coesão total entre linhas e colunas; use os números reais das cotações quando disponíveis.
-3. DENSIDADE REAL: Inclua apenas fatos de alto impacto real (de 1 a 6 em `topics`, todos correspondendo 1-para-1 ao `priming`; NUNCA deixe um item do priming órfão e NUNCA transforme feriados ou avisos simples em tópico).
-4. INTERROGATÓRIO CRÍTICO 5W1H (PROIBIDO TEXTO RASO): Nunca use "a PEC", "o projeto" ou "o pacote" no vazio. No campo "mechanism" ("⚙️ Do que se trata e como funciona na prática"), responda explicitamente com base no texto completo da matéria:
-   - **Qual exatamente** é a norma/PEC/PL/medida (número e órgão);
-   - **Quem entra e quem fica de fora** (ex.: quais empresas, setores ou exceções);
-   - **Como funciona e quais os limites/valores/prazos**;
-   - **Quando passa a valer** e **por que está acontecendo agora** (o incentivo real por trás).
-   - Se a matéria original não informar algum desses detalhes, **aponte a lacuna abertamente** (ex.: "O texto divulgado não especificou o teto por empresa") em vez de disfarçar com frase genérica!
+3. DENSIDADE REAL E ANTI-DUPLICAÇÃO: Inclua apenas fatos de alto impacto real (de 1 a 6 em `topics`, todos correspondendo 1-para-1 ao `priming`). É PROIBIDO dividir o mesmo projeto/PEC/evento em 2 tópicos separados — consolide tudo sobre a mesma medida em 1 único tópico denso e completo!
+4. ESTRUTURA PROFUNDA EM 3 BLOCOS POR NOTÍCIA (ZERO ENCHEÇÃO DE LINGUIÇA):
+   - `fact` (**📄 Síntese da Notícia — 5W1H completo**): Conte a notícia de verdade em 1 parágrafo denso e informativo: qual exatamente é a norma/PEC/PL/fato (com número), quem decidiu, valores/prazos reais e o estágio atual.
+   - `mechanism` (**⚙️ Como funciona na prática**): Explique o mecanismo real por dentro com base no texto completo: Como era antes ➔ O que muda ➔ Quem entra e quem fica de fora (limites, alíquotas, exceções). Se a matéria omitir algum detalhe, aponte a lacuna abertamente.
+   - `impact` (**🎯 Impacto Prático e Ponto de Atenção — Por Trás da Cortina**): PROIBIDO clichês vazios ("governo celebra; oposição critica"). Responda de forma analítica: (a) Quem ganha e quem paga a conta; (b) Qual é o incentivo real, barganha política/econômica ou pegadinha oculta no texto; (c) Efeito prático de 2ª ordem em 3 a 6 meses (no bolso, trabalho, preços ou mercado).
+   - Deixe o campo `analysis` vazio (`""`) para não duplicar texto.
 5. ZERO CAUTELA ROBÓTICA: Não termine frases com obviedades como "não é projeção", "não é garantia". Use verbos precisos.
 6. MICRO-TRADUÇÃO: Sempre explique jargões técnicos pesados entre parênteses (4 a 7 palavras).
 7. RADAR DE MEMÓRIA: 3 a 4 fatos estruturais que continuam valendo por semanas (PROIBIDO placares de votação ou feriados).
