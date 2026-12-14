@@ -6,10 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
-
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -677,10 +673,10 @@ function renderReadView(view) {
     html += `<div class="card">
       <span class="topic-tag">${t.tag || 'DESTAQUE'}</span>
       <div class="topic-h">${idx + 1}. ${t.title}</div>
-      ${t.fact ? `<div class="sec-box"><strong>Fato & Estágio:</strong> ${fmtBold(t.fact)}</div>` : ""}
-      ${t.mechanism ? `<div class="mech-box"><strong>⚙️ Do que se trata e como funciona na prática:</strong><br>${fmtBold(t.mechanism)}</div>` : ""}
+      ${t.fact ? `<div class="sec-box"><strong>📄 Síntese da Notícia:</strong> ${fmtBold(t.fact)}</div>` : ""}
+      ${t.mechanism ? `<div class="mech-box"><strong>⚙️ Como funciona na prática:</strong><br>${fmtBold(t.mechanism)}</div>` : ""}
       ${t.analysis ? `<div class="sec-box"><strong>Análise Crítica:</strong> ${fmtBold(t.analysis)}</div>` : ""}
-      ${t.impact ? `<div class="sec-box"><strong>Impacto Prático:</strong> ${fmtBold(t.impact)}</div>` : ""}
+      ${t.impact ? `<div class="sec-box"><strong>🎯 Impacto Prático e Ponto de Atenção:</strong> ${fmtBold(t.impact)}</div>` : ""}
       <div class="topic-footer">
         ${t.source_url ? `<a class="src-link" href="${t.source_url}" target="_blank">🔗 ${t.source_name || 'Fonte primária'}</a>` : `<span></span>`}
         <button class="icon-btn" onclick="openAskModal('${titleSafe}', '${ctxSafe}')">💬 Aprofundar</button>
@@ -945,11 +941,6 @@ function closeModal(id) {
 }
 
 loadAll();
-  
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
-
 </script>
 </body>
 </html>
