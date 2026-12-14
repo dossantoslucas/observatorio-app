@@ -6,10 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
-
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -486,11 +482,9 @@ async function loadAll() {
     ]);
     STATE.isCloudStatic = false;
     const cloudEds = edRes.editions || [];
-    const cloudKeys = new Set(cloudEds.map(e => `${e.category}_${e.date}`));
-    const localEds = JSON.parse(localStorage.getItem("obs_local_editions") || "[]")
-      .filter(e => e && e.data && ((e.data.topics && e.data.topics.length) || (e.data.priming && e.data.priming.length)) && !cloudKeys.has(`${e.category}_${e.date}`));
-    localStorage.setItem("obs_local_editions", JSON.stringify(localEds));
-    STATE.editions = [...localEds, ...cloudEds];
+    // Clear any stale local drafts so only verified cloud editions with real RSS/quotes are shown
+    localStorage.removeItem("obs_local_editions");
+    STATE.editions = cloudEds;
     STATE.flashcards = fcRes.flashcards || [];
     STATE.profile = prRes.profile;
   } catch {
@@ -500,11 +494,9 @@ async function loadAll() {
       fetch("./data/flashcards.json").then(x => x.json()).catch(() => ({ flashcards: [] }))
     ]);
     const cloudEds = edRes.editions || [];
-    const cloudKeys = new Set(cloudEds.map(e => `${e.category}_${e.date}`));
-    const localEds = JSON.parse(localStorage.getItem("obs_local_editions") || "[]")
-      .filter(e => e && e.data && ((e.data.topics && e.data.topics.length) || (e.data.priming && e.data.priming.length)) && !cloudKeys.has(`${e.category}_${e.date}`));
-    localStorage.setItem("obs_local_editions", JSON.stringify(localEds));
-    STATE.editions = [...localEds, ...cloudEds];
+    // Clear any stale local drafts so only verified cloud editions with real RSS/quotes are shown
+    localStorage.removeItem("obs_local_editions");
+    STATE.editions = cloudEds;
     const savedFcState = JSON.parse(localStorage.getItem("obs_fc_state") || "{}");
     STATE.flashcards = (fcRes.flashcards || []).map(fc => ({ ...fc, ...(savedFcState[fc.id] || {}) }));
     STATE.profile = getLocalProfile();
@@ -922,30 +914,7 @@ async function triggerGenerate(cat) {
   st.textContent = `⏳ Buscando fontes oficiais e gerando Observatório ${cat.replace('_', ' ')}... (pode levar ~20s)`;
   try {
     if (STATE.isCloudStatic) {
-      const key = localStorage.getItem("obs_gemini_key") || "";
-      if (!key) {
-        st.textContent = "❌ Cole sua chave da Gemini API em ⚙️ Configurações primeiro.";
-        return;
-      }
-      const today = new Date().toISOString().slice(0, 10);
-      const prompt = `Gere o Observatório ${cat.replace('_', ' ')} de hoje (${today}) com busca real no Google. Retorne APENAS JSON válido: {"subtitle":"Edição ao Vivo · ${today}","mode_label":"⚡ Edição ao Vivo","priming":["**Tema:** resumo curto"],"panel_columns":["Fato/Indicador","Dado/Situação","Leitura Prática"],"panel_rows":[["...","...","..."]],"topics":[{"tag":"ALTO IMPACTO","title":"...","fact":"...","mechanism":"Como era antes -> O que muda -> Como funciona","analysis":"Dois lados","impact":"Impacto prático","source_name":"Fonte","source_url":"https://..."}],"memory_radar":[{"title":"...","rule":"...","status":"..."}],"inference_lab":{"stage_note":"Estágio 2","questions":[{"level":"facil","label":"🟢 Direto","question":"...","hint":"..."},{"level":"medio","label":"🟡 Analítico","question":"...","hint":"..."},{"level":"dificil","label":"🔴 Estratégico","question":"...","hint":""}]}}`;
-      const r = await callGeminiDirect(prompt, true);
-      let data = JSON.parse(r.text);
-      if (Array.isArray(data)) data = data[0] || {};
-      if (!data.topics || !data.topics.length) {
-        throw new Error("O modelo retornou uma edição vazia. Tente novamente.");
-      }
-      data.generated_by = r.model;
-      data.mode_label = data.mode_label || "⚡ Edição ao Vivo";
-      const newEd = { id: Date.now(), category: cat, date: today, mode: "diaria", title: `Observatório ${cat} — ${today}`, data };
-      const localEds = JSON.parse(localStorage.getItem("obs_local_editions") || "[]");
-      localEds.unshift(newEd);
-      localStorage.setItem("obs_local_editions", JSON.stringify(localEds.slice(0, 30)));
-      st.textContent = `✅ Gerado com sucesso via ${r.model}!`;
-      STATE.category = cat;
-      STATE.currentEditionId = newEd.id;
-      await loadAll();
-      setTimeout(() => closeModal("generateModal"), 1000);
+      st.innerHTML = `ℹ️ Para garantir <strong>notícias reais (RSS oficial + texto completo + cotações reais)</strong> sem invenção, a geração roda no motor Python na nuvem.<br><br><a href="https://github.com/dossantoslucas/observatorio-app/actions/workflows/observatorios.yml" target="_blank" style="display:inline-block; background:var(--accent); color:#0b1120; padding:8px 14px; border-radius:8px; font-weight:700; text-decoration:none;">🚀 Disparar Geração Real no GitHub Actions</a>`;
       return;
     }
     const res = await fetch("/api/generate", {
@@ -974,9 +943,4 @@ function closeModal(id) {
 loadAll();
 </script>
 </body>
-<script>
-  if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
-  }
-</script>
 </html>
