@@ -74,7 +74,7 @@ def fetch_live_market_quotes():
     return "\n".join(lines)
 
 
-def fetch_article_text(url, max_chars=3500):
+def fetch_article_text(url, max_chars=8000):
     """Fetches and extracts readable paragraph text from an article URL so the AI has full details (numbers, rules, exceptions)."""
     if not url or not url.startswith("http"):
         return ""
@@ -98,7 +98,7 @@ def fetch_article_text(url, max_chars=3500):
         return ""
 
 
-def fetch_rss_news(category, max_items=10):
+def fetch_rss_news(category, max_items=15):
     """Fetches real-time headlines AND full article excerpts from official/open RSS feeds."""
     urls = RSS_FEEDS.get(category, [])
     items = []
@@ -108,12 +108,12 @@ def fetch_rss_news(category, max_items=10):
             with urllib.request.urlopen(req, timeout=12) as resp:
                 xml_data = resp.read()
             root = ET.fromstring(xml_data)
-            for item in root.findall(".//item")[:4]:
+            for item in root.findall(".//item")[:6]:
                 title = (item.findtext("title") or "").strip()
                 link = (item.findtext("link") or "").strip()
-                desc = re.sub(r"<[^>]+>", "", (item.findtext("description") or "")).strip()[:280]
+                desc = re.sub(r"<[^>]+>", "", (item.findtext("description") or "")).strip()[:320]
                 if title:
-                    body = fetch_article_text(link, max_chars=3500) if len(items) < 7 else ""
+                    body = fetch_article_text(link, max_chars=8000) if len(items) < 12 else ""
                     detail = body if len(body) > len(desc) else desc
                     items.append(f"### {title}\nFonte: {link}\nConteúdo: {detail}")
         except Exception:
@@ -177,8 +177,8 @@ def call_gemini(prompt, use_search=False, expect_json=True):
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
     primary = db.get_setting("primary_model", "gemini-3.5-flash").strip() or "gemini-3.5-flash"
-    fallback = db.get_setting("fallback_model", "gemini-3.1-flash-lite").strip() or "gemini-3.1-flash-lite"
-    models_to_try = list(dict.fromkeys([primary, fallback, "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-3.8-flash"]))
+    fallback = db.get_setting("fallback_model", "gemini-3.8-flash").strip() or "gemini-3.8-flash"
+    models_to_try = list(dict.fromkeys([primary, fallback, "gemini-3.5-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]))
 
     last_err = None
     for model in models_to_try:
@@ -186,7 +186,8 @@ def call_gemini(prompt, use_search=False, expect_json=True):
         payload = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {
-                "temperature": 0.35
+                "temperature": 0.35,
+                "maxOutputTokens": 8192
             }
         }
         if expect_json and not use_search:
