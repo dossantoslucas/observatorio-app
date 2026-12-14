@@ -268,6 +268,57 @@ def extract_json_block(text):
     raise ValueError("Não foi possível extrair JSON válido da resposta da IA.")
 
 
+def agent_editor_in_chief(category, meta, date_br, mode_label, raw_headlines, recent_ctx):
+    """Stage 1 (Editor-Chefe): Curates only high-impact, non-duplicate topics within scope and formulates investigative search queries."""
+    prompt = f"""Você é o Editor-Chefe do Observatório {meta['label']} ({date_br} — {mode_label}).
+ESCOPO EXCLUSIVO: {meta['scope']}
+EDIÇÕES RECENTES (evite repetir sem fato novo): {recent_ctx or 'Nenhuma.'}
+
+MANCHETES BRUTAS COLETADAS AGORA:
+{raw_headlines}
+
+Sua tarefa como Editor-Chefe:
+1. Selecione APENAS os acontecimentos distintos de alto impacto real dentro do escopo exclusivo (quantidade livre: de 1 a 6; nunca divida o mesmo projeto/evento em dois tópicos; descarte ruído ou assuntos fora do escopo).
+2. Para cada assunto escolhido, formule 2 consultas curtas de investigação (3 a 6 palavras) para buscar os detalhes que normalmente faltam nas manchetes (número exato da norma/PEC, limites, valores, exceções, quem ganha/quem paga).
+
+Retorne APENAS JSON válido:
+{{
+  "selected_topics": [
+    {{
+      "headline": "Título da manchete escolhida",
+      "source_url": "URL original da manchete",
+      "why_it_matters": "Por que este fato importa de verdade",
+      "investigation_queries": ["consulta 1", "consulta 2"]
+    }}
+  ]
+}}"""
+    raw, _ = call_gemini(prompt, use_search=False, expect_json=True)
+    parsed = extract_json_block(raw)
+    return parsed.get("selected_topics", [])
+
+
+def agent_investigator(selected_topics):
+    """Stage 2 (Investigador): Reads full primary articles (up to 8000 chars) + runs the Editor-Chefe's custom investigative queries."""
+    dossiers = []
+    for idx, t in enumerate(selected_topics[:6], 1):
+        url = t.get("source_url", "")
+        full_text = fetch_article_text(url, max_chars=8000)
+        cross_notes = []
+        for q in (t.get("investigation_queries") or [])[:2]:
+            res = fetch_google_news_cross_sources(q, max_items=3)
+            if res:
+                cross_notes.append(f"Busca '{q}':\n{res}")
+        dossier = (
+            f"=== DOSSIÊ TÓPICO #{idx}: {t.get('headline', '')} ===\n"
+            f"Por que importa: {t.get('why_it_matters', '')}\n"
+            f"Fonte principal: {url}\n"
+            f"Texto completo extraído:\n{full_text or '(texto completo indisponível; use as fontes cruzadas)'}\n"
+            f"Investigações complementares:\n" + ("\n".join(cross_notes) or "(sem extras)")
+        )
+        dossiers.append(dossier)
+    return "\n\n".join(dossiers)
+
+
 def generate_observatorio(category):
     if category not in CATEGORY_META:
         raise ValueError(f"Categoria inválida: {category}")
@@ -279,110 +330,95 @@ def generate_observatorio(category):
     mode_code, mode_label = detect_calendar_mode(now)
     recent_ctx = db.get_recent_context(category, days=7)
     profile = db.get_cognitive_profile()
-
     blind_spots_txt = ", ".join(profile["blind_spots"]) if profile["blind_spots"] else "nenhum registrado ainda"
-    live_news = fetch_rss_news(category)
+
+    # Collect raw RSS headlines list for Stage 1
+    raw_items = []
+    for url in RSS_FEEDS.get(category, []):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "ObservatorioInteligente/1.0"})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                root = ET.fromstring(resp.read())
+            for item in root.findall(".//item")[:8]:
+                title = (item.findtext("title") or "").strip()
+                link = (item.findtext("link") or "").strip()
+                desc = re.sub(r"<[^>]+>", "", (item.findtext("description") or "")).strip()[:220]
+                if title:
+                    raw_items.append(f"- {title} | {desc} | URL: {link}")
+        except Exception:
+            continue
+    raw_headlines = "\n".join(raw_items[:24])
+
+    # STAGE 1: Editor-Chefe curates & plans investigation
+    try:
+        selected = agent_editor_in_chief(category, meta, date_br, mode_label, raw_headlines, recent_ctx)
+    except Exception:
+        selected = []
+
+    # STAGE 2: Investigador gathers full bodies + targeted cross-sources
+    if selected:
+        investigated_dossier = agent_investigator(selected)
+    else:
+        investigated_dossier = fetch_rss_news(category)
+
     live_quotes = fetch_live_market_quotes() if category in ("Mercado_Financeiro", "Geopolitica") else ""
     quotes_block = f"\nCOTAÇÕES REAIS DE MERCADO COLETADAS AGORA (USE ESTES NÚMEROS EXATOS NO PAINEL):\n{live_quotes}\n" if live_quotes else ""
 
-    prompt = f"""Você é o motor analítico de elite do **Observatório {meta['label']}** ({date_br} — Modo: {mode_label}).
-Analise as manchetes REAIS e RECENTES coletadas agora de fontes oficiais e abertas abaixo, filtre apenas os 3 a 4 fatos de maior impacto estrutural DENTRO DO ESCOPO EXCLUSIVO deste Observatório e produza o relatório:
+    # STAGE 3: Analista writes natural, high-density synthesis from investigated dossiers
+    prompt = f"""Você é o Analista Sênior do **Observatório {meta['label']}** ({date_br} — Modo: {mode_label}).
+O Editor-Chefe já filtrou os temas e o Investigador já reuniu os dossiês completos abaixo. Escreva uma análise clara, natural e de altíssima densidade informacional (cada frase carrega dado concreto, número, regra, exceção ou elo causal — zero frase de enchimento).
 {quotes_block}
-MANCHETES REAIS COLETADAS AGORA ({date_br}):
-{live_news or 'Sem feed disponível no momento; use o contexto recente.'}
+DOSSIÊS INVESTIGADOS ({date_br}):
+{investigated_dossier}
 
-ESCOPO EXCLUSIVO DESTE OBSERVATÓRIO:
-{meta['scope']}
+ESCOPO EXCLUSIVO: {meta['scope']}
+PERFIL COGNITIVO DO LEITOR: Estágio {profile['current_stage']} ({profile['stage_name']}) | Pontos cegos a atacar: {blind_spots_txt}
 
-CONTEXTO DAS ÚLTIMAS EDIÇÕES (para evitar repetição burra, mas SEMPRE mantendo autossuficiência explicativa quando um projeto continuar):
-{recent_ctx or 'Sem edições anteriores registradas.'}
+DIRETRIZES ESSENCIAIS:
+1. PARIDADE 1-PARA-1: Gere um tópico completo em `topics` para cada dossiê relevante (sem duplicar o mesmo projeto em dois tópicos) e coloque em `priming` EXATAMENTE os mesmos temas na mesma ordem, trazendo identificador concreto e dado central.
+2. PAINEL MOBILE (3 colunas: {meta['panel_cols']}): coeso e com cotações exatas quando disponíveis.
+3. 3 BLOCOS POR NOTÍCIA (deixe `analysis` vazio `""`):
+   - `fact` (Síntese da Notícia — 5W1H completo com números, norma, quem decidiu e estágio atual);
+   - `mechanism` (Como funciona na prática — antes -> o que muda -> quem entra/fica de fora, limites e exceções; aponte abertamente qualquer lacuna não informada nas fontes);
+   - `impact` (Impacto Prático e Ponto de Atenção — quem ganha, quem paga a conta, incentivo/barganha oculta e efeito de 2ª ordem em 3-6 meses; zero clichês).
+4. MICRO-TRADUÇÃO: explique jargões técnicos pesados entre parênteses (4 a 7 palavras).
+5. RADAR DE MEMÓRIA: 3 a 4 fatos estruturais duradouros (sem placares ou feriados).
+6. LABORATÓRIO DE INFERÊNCIAS: 3 perguntas ("facil", "medio", "dificil") 100% ancoradas nos números e direção REAIS desta edição (nunca invente cenários opostos à realidade do dia nem cobre o que não foi explicado).
 
-PERFIL COGNITIVO DO LEITOR (para calibrar o Laboratório de Inferências):
-- Estágio Atual: {profile['current_stage']} ({profile['stage_name']})
-- Pontos cegos recentes a atacar: {blind_spots_txt}
-
-REGRAS EDITORIAIS RIGOROSAS (SENSO CRÍTICO E PROFUNDIDADE — ZERO INFORMAÇÃO PELA METADE):
-1. PRIMING DO DIA (ESPECÍFICO E 1-PARA-1 COM OS TÓPICOS): A quantidade de notícias é DINÂMICA conforme a relevância real do dia (de 1 até 6 tópicos em `topics` — se o dia só teve 2 fatos fortes, gere só 2 sem encher linguiça; se teve 5 ou 6 fatos importantes, inclua todos!). O array `priming` DEVE ter EXATAMENTE O MESMO NÚMERO de itens que `topics`, na mesma ordem (Priming #1 = Tópico #1, Priming #2 = Tópico #2...). É PROIBIDO colocar um assunto no `priming` sem gerar o tópico completo correspondente em `topics`! Traga o IDENTIFICADOR CONCRETO e o DADO CENTRAL em cada item do priming.
-2. PAINEL MOBILE (3 colunas curtas: {meta['panel_cols']}): coesão total entre linhas e colunas; use os números reais das cotações quando disponíveis.
-3. DENSIDADE REAL E ANTI-DUPLICAÇÃO: Inclua apenas fatos de alto impacto real (de 1 a 6 em `topics`, todos correspondendo 1-para-1 ao `priming`). É PROIBIDO dividir o mesmo projeto/PEC/evento em 2 tópicos separados — consolide tudo sobre a mesma medida em 1 único tópico denso e completo!
-4. ESTRUTURA PROFUNDA EM 3 BLOCOS POR NOTÍCIA (ALTA DENSIDADE INFORMACIONAL — QUALIDADE, NUNCA QUANTIDADE):
-   - Densidade NÃO é escrever texto longo para bater número de linhas: é colocar o **máximo de fatos concretos, números, alíquotas, prazos, exceções e causalidade real** sem nenhuma frase de enchimento. Cada frase precisa carregar pelo menos uma informação nova ou um elo causal — se não trouxer, corte-a.
-   - `fact` (**📄 Síntese da Notícia — 5W1H completo**): Conte a notícia de verdade com todos os dados concretos: qual exatamente é a norma/PEC/PL/fato (com número), quem decidiu, valores/prazos reais e o estágio atual.
-   - `mechanism` (**⚙️ Como funciona na prática**): Explique o mecanismo real por dentro com base no texto completo: Como era antes ➔ O que muda ➔ Quem entra e quem fica de fora (limites, alíquotas, exceções). Se a matéria omitir algum detalhe, aponte a lacuna abertamente.
-   - `impact` (**🎯 Impacto Prático e Ponto de Atenção — Por Trás da Cortina**): PROIBIDO clichês vazios ("governo celebra; oposição critica"). Responda de forma analítica: (a) Quem ganha e quem paga a conta; (b) Qual é o incentivo real, barganha política/econômica ou pegadinha oculta no texto; (c) Efeito prático de 2ª ordem em 3 a 6 meses (no bolso, trabalho, preços ou mercado).
-   - Deixe o campo `analysis` vazio (`""`) para não duplicar texto.
-5. ZERO CAUTELA ROBÓTICA: Não termine frases com obviedades como "não é projeção", "não é garantia". Use verbos precisos.
-6. MICRO-TRADUÇÃO: Sempre explique jargões técnicos pesados entre parênteses (4 a 7 palavras).
-7. RADAR DE MEMÓRIA: 3 a 4 fatos estruturais que continuam valendo por semanas (PROIBIDO placares de votação ou feriados).
-8. LABORATÓRIO DE INFERÊNCIAS (ANCORADO 100% NA REALIDADE DO DIA):
-   - Gere 3 perguntas de inferência (1 por nível de dificuldade: "facil", "medio", "dificil") usando EXCLUSIVAMENTE os números e a direção REAIS dos fatos desta edição.
-   - PROIBIDO inventar cenários numéricos hipotéticos na direção oposta à realidade do dia.
-   - PROIBIDO cobrar mecanismos que não foram explicados no próprio relatório.
-
-RETORNE EXCLUSIVAMENTE UM JSON VÁLIDO (sem texto fora do JSON) seguindo exatamente esta estrutura:
+RETORNE EXCLUSIVAMENTE UM JSON VÁLIDO:
 {{
-  "subtitle": "Resumo curto da data e modo (ex.: Edição Diária · 12/12/2026)",
-  "priming": ["**Tema:** resumo curto em até 10 palavras"],
+  "subtitle": "{mode_label} · {date_br}",
+  "priming": ["**Identificador:** dado central objetivo"],
   "panel_columns": {json.dumps(meta['panel_cols'], ensure_ascii=False)},
-  "panel_rows": [
-    ["Coluna 1", "Coluna 2", "Coluna 3"]
-  ],
+  "panel_rows": [["Coluna 1", "Coluna 2", "Coluna 3"]],
   "topics": [
     {{
       "tag": "ALTO IMPACTO",
       "title": "Título direto e específico",
-      "fact": "Fato verificado e estágio atual com números reais.",
-      "mechanism": "Do que se trata e como funciona na prática (antes -> regra -> mecanismo).",
-      "analysis": "Análise crítica equilibrada (dois lados sem clichês).",
-      "impact": "Impacto prático no Brasil / no bolso / na operação.",
+      "fact": "Síntese 5W1H completa...",
+      "mechanism": "Como funciona na prática...",
+      "analysis": "",
+      "impact": "Quem ganha, quem paga, ponto de atenção e 2ª ordem...",
       "source_name": "Nome da fonte primária",
       "source_url": "https://..."
     }}
   ],
-  "connections": [
-    "Conexão cruzada: Como [Fato A] se conecta com [Fato B / outro setor]"
-  ],
-  "memory_radar": [
-    {{
-      "title": "Sigla ou Fato Estrutural",
-      "rule": "Mecanismo central e número relevante",
-      "status": "Estágio atual"
-    }}
-  ],
-  "agenda": [
-    {{
-      "date": "DD/MM",
-      "event": "Apenas eventos com data real confirmada"
-    }}
-  ],
+  "connections": ["Conexão causal entre temas do dia"],
+  "memory_radar": [{{"title": "Fato Estrutural", "rule": "Regra e número central", "status": "Estágio atual"}}],
+  "agenda": [{{"date": "DD/MM", "event": "Apenas eventos com data confirmada"}}],
   "inference_lab": {{
     "stage_note": "Estágio {profile['current_stage']} — {profile['stage_name']}",
     "questions": [
-      {{
-        "level": "facil",
-        "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-        "question": "Pergunta ancorada na realidade do dia...",
-        "hint": "Pista curta de 4 palavras"
-      }},
-      {{
-        "level": "medio",
-        "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-        "question": "Pergunta ancorada na realidade do dia...",
-        "hint": "Pista curta de 4 palavras"
-      }},
-      {{
-        "level": "dificil",
-        "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-        "question": "Pergunta avançada ancorada na realidade do dia...",
-        "hint": ""
-      }}
+      {{"level": "facil", "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)", "question": "...", "hint": "Pista de 4 palavras"}},
+      {{"level": "medio", "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)", "question": "...", "hint": "Pista de 4 palavras"}},
+      {{"level": "dificil", "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)", "question": "...", "hint": ""}}
     ]
   }}
 }}"""
 
     raw_text, used_model = call_gemini(prompt, use_search=False, expect_json=True)
     data = extract_json_block(raw_text)
-    data["generated_by"] = used_model
+    data["generated_by"] = f"agentic-3stage ({used_model})"
     data["mode_label"] = mode_label
 
     title = f"Observatório {meta['label']} — {date_br}"
