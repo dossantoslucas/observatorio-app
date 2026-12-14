@@ -15,6 +15,7 @@ import re
 import calendar
 import urllib.request
 import urllib.error
+import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime
 import db
@@ -98,8 +99,31 @@ def fetch_article_text(url, max_chars=8000):
         return ""
 
 
+def fetch_google_news_cross_sources(topic_title, max_items=3):
+    """Round 2 research: cross-checks a headline via Google News RSS (100% free, zero 429) to gather multiple perspectives/numbers."""
+    try:
+        # Take first 8 meaningful words of the title as search query
+        q = " ".join(re.findall(r"[A-Za-zÀ-ÿ0-9/]+", topic_title)[:8])
+        if not q:
+            return ""
+        url = f"https://news.google.com/rss/search?q={urllib.parse.quote(q)}&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        req = urllib.request.Request(url, headers={"User-Agent": "ObservatorioInteligente/1.0"})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            xml_data = resp.read()
+        root = ET.fromstring(xml_data)
+        extras = []
+        for item in root.findall(".//item")[:max_items]:
+            t = (item.findtext("title") or "").strip()
+            pub = (item.findtext("pubDate") or "").strip()
+            if t:
+                extras.append(f"  * [Fonte cruzada] {t} ({pub})")
+        return "\n".join(extras)
+    except Exception:
+        return ""
+
+
 def fetch_rss_news(category, max_items=15):
-    """Fetches real-time headlines AND full article excerpts from official/open RSS feeds."""
+    """Fetches real-time headlines, full article bodies (up to 8000 chars), AND Google News cross-sources."""
     urls = RSS_FEEDS.get(category, [])
     items = []
     for url in urls:
@@ -115,7 +139,9 @@ def fetch_rss_news(category, max_items=15):
                 if title:
                     body = fetch_article_text(link, max_chars=8000) if len(items) < 12 else ""
                     detail = body if len(body) > len(desc) else desc
-                    items.append(f"### {title}\nFonte: {link}\nConteúdo: {detail}")
+                    cross = fetch_google_news_cross_sources(title, max_items=3) if len(items) < 5 else ""
+                    cross_block = f"\nFontes cruzadas (Google Notícias):\n{cross}" if cross else ""
+                    items.append(f"### {title}\nFonte: {link}\nConteúdo: {detail}{cross_block}")
         except Exception:
             continue
         if len(items) >= max_items:
@@ -279,7 +305,8 @@ REGRAS EDITORIAIS RIGOROSAS (SENSO CRÍTICO E PROFUNDIDADE — ZERO INFORMAÇÃO
 1. PRIMING DO DIA (ESPECÍFICO E 1-PARA-1 COM OS TÓPICOS): A quantidade de notícias é DINÂMICA conforme a relevância real do dia (de 1 até 6 tópicos em `topics` — se o dia só teve 2 fatos fortes, gere só 2 sem encher linguiça; se teve 5 ou 6 fatos importantes, inclua todos!). O array `priming` DEVE ter EXATAMENTE O MESMO NÚMERO de itens que `topics`, na mesma ordem (Priming #1 = Tópico #1, Priming #2 = Tópico #2...). É PROIBIDO colocar um assunto no `priming` sem gerar o tópico completo correspondente em `topics`! Traga o IDENTIFICADOR CONCRETO e o DADO CENTRAL em cada item do priming.
 2. PAINEL MOBILE (3 colunas curtas: {meta['panel_cols']}): coesão total entre linhas e colunas; use os números reais das cotações quando disponíveis.
 3. DENSIDADE REAL E ANTI-DUPLICAÇÃO: Inclua apenas fatos de alto impacto real (de 1 a 6 em `topics`, todos correspondendo 1-para-1 ao `priming`). É PROIBIDO dividir o mesmo projeto/PEC/evento em 2 tópicos separados — consolide tudo sobre a mesma medida em 1 único tópico denso e completo!
-4. ESTRUTURA PROFUNDA EM 3 BLOCOS POR NOTÍCIA (ZERO ENCHEÇÃO DE LINGUIÇA):
+4. ESTRUTURA PROFUNDA EM 3 BLOCOS POR NOTÍCIA (ZERO ENCHEÇÃO DE LINGUIÇA, ZERO RESUMO TELEGRÁFICO):
+   - PROIBIDO escrever apenas 1 ou 2 frases secas por bloco! Cada bloco deve ter **densidade analítica real** (parágrafos completos de 4 a 7 linhas), cruzando todos os números, alíquotas, datas, nomes e exceções das matérias e fontes cruzadas.
    - `fact` (**📄 Síntese da Notícia — 5W1H completo**): Conte a notícia de verdade em 1 parágrafo denso e informativo: qual exatamente é a norma/PEC/PL/fato (com número), quem decidiu, valores/prazos reais e o estágio atual.
    - `mechanism` (**⚙️ Como funciona na prática**): Explique o mecanismo real por dentro com base no texto completo: Como era antes ➔ O que muda ➔ Quem entra e quem fica de fora (limites, alíquotas, exceções). Se a matéria omitir algum detalhe, aponte a lacuna abertamente.
    - `impact` (**🎯 Impacto Prático e Ponto de Atenção — Por Trás da Cortina**): PROIBIDO clichês vazios ("governo celebra; oposição critica"). Responda de forma analítica: (a) Quem ganha e quem paga a conta; (b) Qual é o incentivo real, barganha política/econômica ou pegadinha oculta no texto; (c) Efeito prático de 2ª ordem em 3 a 6 meses (no bolso, trabalho, preços ou mercado).
