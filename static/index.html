@@ -6,10 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
-
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -696,27 +692,25 @@ function renderReadView(view) {
     </div>`;
   }
 
-  // Inference Lab with Difficulty Choice
+  // Inference Lab: show ALL questions clearly, no hints, individual answer boxes & explicit verdict
   const qs = (d.inference_lab && d.inference_lab.questions) || [];
   if (qs.length) {
-    const activeQ = qs.find(q => q.level === STATE.selectedDiff) || qs[0];
     html += `<div class="card" style="border-color:var(--accent);">
-      <div class="card-title">🧠 Laboratório de Inferências <span style="font-size:0.72rem; color:var(--muted);">Escolha a dificuldade</span></div>
-      <div class="diff-tabs">
-        <button class="diff-btn ${activeQ.level === 'facil' ? 'active' : ''}" data-lvl="facil" onclick="STATE.selectedDiff='facil'; render();">🟢 Direto</button>
-        <button class="diff-btn ${activeQ.level === 'medio' ? 'active' : ''}" data-lvl="medio" onclick="STATE.selectedDiff='medio'; render();">🟡 Analítico</button>
-        <button class="diff-btn ${activeQ.level === 'dificil' ? 'active' : ''}" data-lvl="dificil" onclick="STATE.selectedDiff='dificil'; render();">🔴 Estratégico</button>
-      </div>
-      <p style="font-size:0.8rem; color:var(--accent); font-weight:700; margin-bottom:6px;">${activeQ.label}</p>
-      <p style="font-size:0.95rem; color:#fff; margin-bottom:8px;">${activeQ.question}</p>
-      ${activeQ.hint ? `<p style="font-size:0.78rem; color:var(--amber);">💡 Pista: ${activeQ.hint}</p>` : ""}
-      <textarea id="labAnswerInput" placeholder="Digite seu raciocínio aqui ou toque em 🎙️ Falar..."></textarea>
-      <div class="lab-actions">
-        <button class="icon-btn" onclick="startVoice('labAnswerInput')">🎙️ Responder por Voz</button>
-        <button class="icon-btn primary" style="flex:1;" onclick="submitInference(${activeEd.id}, '${activeEd.category}', '${activeEd.date}', '${activeQ.level}', '${encodeURIComponent(activeQ.question)}')">Avaliar Raciocínio</button>
-      </div>
-      <div id="labFeedbackArea"></div>
-    </div>`;
+      <div class="card-title">🧠 Laboratório de Inferências <span style="font-size:0.74rem; color:var(--muted);">${qs.length} questões</span></div>`;
+    qs.forEach((q, qIdx) => {
+      const lvlColor = q.level === 'facil' ? 'var(--green)' : (q.level === 'medio' ? 'var(--amber)' : 'var(--red)');
+      html += `<div style="background:var(--card-soft); border:1px solid var(--border); border-left:3px solid ${lvlColor}; border-radius:10px; padding:12px; margin-bottom:12px;">
+        <p style="font-size:0.78rem; color:${lvlColor}; font-weight:700; margin-bottom:6px;">${qIdx + 1}/${qs.length} · ${q.label}</p>
+        <p style="font-size:0.94rem; color:#fff; margin-bottom:8px;">${q.question}</p>
+        <textarea id="labAnswerInput_${qIdx}" placeholder="Digite seu raciocínio aqui ou toque em 🎙️ Voz..."></textarea>
+        <div class="lab-actions">
+          <button class="icon-btn" onclick="startVoice('labAnswerInput_${qIdx}')">🎙️ Voz</button>
+          <button class="icon-btn primary" style="flex:1;" onclick="submitInference(${activeEd.id}, '${activeEd.category}', '${activeEd.date}', '${q.level}', '${encodeURIComponent(q.question)}', ${qIdx})">Avaliar Resposta</button>
+        </div>
+        <div id="labFeedbackArea_${qIdx}"></div>
+      </div>`;
+    });
+    html += `</div>`;
   }
 
   view.innerHTML = html;
@@ -785,10 +779,10 @@ async function rateCard(id, result) {
   loadAll();
 }
 
-async function submitInference(editionId, cat, dateStr, diff, encQ) {
-  const answer = document.getElementById("labAnswerInput").value.trim();
+async function submitInference(editionId, cat, dateStr, diff, encQ, qIdx = 0) {
+  const answer = (document.getElementById(`labAnswerInput_${qIdx}`)?.value || "").trim();
   if (!answer) return toast("Escreva ou fale sua resposta primeiro.");
-  const area = document.getElementById("labFeedbackArea");
+  const area = document.getElementById(`labFeedbackArea_${qIdx}`);
   area.innerHTML = `<div class="feedback-box">⏳ Avaliando seu raciocínio com rigor lógico...</div>`;
 
   const activeEd = STATE.editions.find(e => e.id === editionId);
@@ -798,9 +792,10 @@ async function submitInference(editionId, cat, dateStr, diff, encQ) {
     let ev;
     if (STATE.isCloudStatic) {
       const p = getLocalProfile();
-      const prompt = `Avalie com rigor lógico a resposta do leitor.\nCONTEXTO: ${ctxSummary.slice(0, 2500)}\nPERGUNTA (${diff}): ${decodeURIComponent(encQ)}\nRESPOSTA: ${answer}\nRetorne JSON: {"score":8.0,"what_was_strong":"...","missing_piece":"...","model_explanation":"...","detected_blind_spot":"...","detected_strength":"..."}`;
+      const prompt = `Você é um mentor analítico rigoroso e direto. Avalie a resposta do leitor.\nCONTEXTO: ${ctxSummary.slice(0, 3500)}\nPERGUNTA (${diff}): ${decodeURIComponent(encQ)}\nRESPOSTA DO LEITOR: ${answer}\nRetorne APENAS JSON válido: {"verdict":"CORRETO|INCOMPLETO|INCORRETO","score":8.0,"what_was_strong":"O que o leitor acertou claramente","missing_piece":"O que estava incompleto ou errado (seja explícito)","model_explanation":"Resposta completa esperada explicando o mecanismo real","detected_blind_spot":"Ponto cego em 3-6 palavras ou vazio","detected_strength":"Ponto forte em 3-6 palavras"}`;
       const r = await callGeminiDirect(prompt, true);
       ev = JSON.parse(r.text);
+      if (Array.isArray(ev)) ev = ev[0] || {};
       ev.used_model = r.model;
       if (ev.detected_blind_spot && !p.blind_spots.includes(ev.detected_blind_spot)) p.blind_spots.push(ev.detected_blind_spot);
       if (ev.detected_strength && !p.strengths.includes(ev.detected_strength)) p.strengths.push(ev.detected_strength);
@@ -818,16 +813,22 @@ async function submitInference(editionId, cat, dateStr, diff, encQ) {
       if (!res.ok) throw new Error(res.error);
       ev = res.evaluation;
     }
-    area.innerHTML = `<div class="feedback-box">
-      <div style="font-weight:700; color:var(--accent); margin-bottom:8px;">Avaliação (${ev.used_model}) · Nota: ${ev.score}/10</div>
-      <p style="margin-bottom:8px;"><strong>✅ O que foi forte:</strong> ${ev.what_was_strong}</p>
-      <p style="margin-bottom:8px;"><strong>🔍 Peça que faltou:</strong> ${ev.missing_piece}</p>
-      <p style="margin-bottom:8px;"><strong>⚙️ Mecanismo completo:</strong> ${ev.model_explanation}</p>
-      ${ev.detected_blind_spot ? `<p style="color:var(--amber); font-size:0.82rem;">🎯 Ponto cego salvo no seu perfil: <strong>${ev.detected_blind_spot}</strong></p>` : ""}
+    const score = Number(ev.score ?? 0);
+    const verdict = ev.verdict || (score >= 8 ? "CORRETO" : (score >= 5 ? "INCOMPLETO" : "INCORRETO"));
+    const vColor = verdict === "CORRETO" ? "var(--green)" : (verdict === "INCOMPLETO" ? "var(--amber)" : "var(--red)");
+    const vIcon = verdict === "CORRETO" ? "✅" : (verdict === "INCOMPLETO" ? "🟡" : "❌");
+    area.innerHTML = `<div class="feedback-box" style="border-color:${vColor};">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <span style="font-weight:800; font-size:0.95rem; color:${vColor};">${vIcon} ${verdict}</span>
+        <span style="font-size:0.8rem; color:var(--muted);">Nota: <strong style="color:#fff;">${score}/10</strong> · ${ev.used_model || ''}</span>
+      </div>
+      <p style="margin-bottom:8px;"><strong>✅ O que você acertou:</strong> ${ev.what_was_strong || '—'}</p>
+      <p style="margin-bottom:8px;"><strong>⚠️ O que estava incompleto ou errado:</strong> ${ev.missing_piece || '—'}</p>
+      <p style="margin-bottom:8px;"><strong>🧠 Resposta completa esperada:</strong> ${ev.model_explanation || '—'}</p>
+      ${ev.detected_blind_spot ? `<p style="color:var(--amber); font-size:0.8rem; margin-top:6px;">🎯 Ponto cego registrado no perfil: <strong>${ev.detected_blind_spot}</strong></p>` : ""}
     </div>`;
-    loadAll();
   } catch (e) {
-    area.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro: ${e.message}</div>`;
+    area.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro ao avaliar: ${e.message}</div>`;
   }
 }
 
@@ -945,10 +946,6 @@ function closeModal(id) {
 }
 
 loadAll();
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
-
 </script>
 </body>
 </html>
