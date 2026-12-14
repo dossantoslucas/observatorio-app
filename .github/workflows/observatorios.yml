@@ -8,7 +8,7 @@ on:
       - '.github/workflows/observatorios.yml'
   schedule:
     # 05:30 Brasília (UTC-3) = 08:30 UTC -> Todos os 4 Observatórios
-    - cron: '30 8 * * *'
+    - cron: '17 8 * * *'
   workflow_dispatch:
     inputs:
       slot:
