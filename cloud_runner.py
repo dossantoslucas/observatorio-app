@@ -9,6 +9,7 @@ Cloud Runner for GitHub Actions (Phase 2).
 import os
 import sys
 import json
+import time
 import argparse
 from datetime import datetime
 
@@ -76,7 +77,10 @@ def main():
 
     if args.slot != "export-only":
         categories = SLOTS[args.slot]
-        for cat in categories:
+        for idx, cat in enumerate(categories):
+            if idx > 0:
+                print("[CloudRunner] Aguardando 25s para respeitar limite RPM gratuito do Gemini...")
+                time.sleep(25)
             print(f"[CloudRunner] Gerando {cat}...")
             try:
                 res = engine.generate_observatorio(cat)
