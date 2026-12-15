@@ -6,12 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-  
-<link rel="apple-touch-icon" href="./icon-192.png">
-
-
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -325,7 +319,7 @@
     </div>
   </div>
   <div class="header-actions">
-    <button class="icon-btn primary" id="btnGenToday" onclick="oneClickCloudGenerate()">✨ Gerar Hoje</button>
+    <button class="icon-btn primary" id="btnGenToday" onclick="openGenerateModal()">✨ Gerar Hoje</button>
     <button class="icon-btn" onclick="openSettingsModal()">⚙️</button>
   </div>
 </header>
@@ -392,14 +386,15 @@
 <!-- Generate Modal -->
 <div class="modal-bg" id="generateModal">
   <div class="modal">
-    <h2 style="font-size:1.05rem; margin-bottom:10px;">✨ Gerar Novo Observatório em Tempo Real</h2>
-    <p style="font-size:0.84rem; color:var(--muted); margin-bottom:14px;">Usa busca do Google em fontes oficiais + seu Perfil Cognitivo + histórico dos últimos 7 dias.</p>
+    <h2 style="font-size:1.05rem; margin-bottom:8px;">✨ Gerar / Atualizar na Nuvem</h2>
+    <p style="font-size:0.82rem; color:var(--muted); margin-bottom:14px;">Escolha apenas 1 Observatório (~1 min) ou todos os 4 (~6 min). Roda direto na nuvem sem sair do app.</p>
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
-      <button class="icon-btn" onclick="triggerGenerate('Brasil')">🇧🇷 Brasil</button>
-      <button class="icon-btn" onclick="triggerGenerate('Geopolitica')">🌍 Geopolítica</button>
-      <button class="icon-btn" onclick="triggerGenerate('Mercado_Financeiro')">📈 Mercado</button>
-      <button class="icon-btn" onclick="triggerGenerate('Industria_e_Tecnologia')">⚙️ Indústria & Tech</button>
+      <button class="icon-btn" onclick="chooseGenerateSlot('Brasil')">🇧🇷 Só Brasil</button>
+      <button class="icon-btn" onclick="chooseGenerateSlot('Geopolitica')">🌍 Só Geopolítica</button>
+      <button class="icon-btn" onclick="chooseGenerateSlot('Mercado_Financeiro')">📈 Só Mercado</button>
+      <button class="icon-btn" onclick="chooseGenerateSlot('Industria_e_Tecnologia')">⚙️ Só Indústria</button>
     </div>
+    <button class="icon-btn primary" style="width:100%; margin-top:10px; padding:10px;" onclick="chooseGenerateSlot('all')">🚀 Gerar / Atualizar Todos os 4</button>
     <p id="genStatus" style="font-size:0.82rem; color:var(--amber); margin-top:12px;"></p>
     <div style="display:flex; justify-content:flex-end; margin-top:14px;">
       <button class="icon-btn" onclick="closeModal('generateModal')">Fechar</button>
@@ -975,24 +970,35 @@ if (savedGhInit) pollCloudRunStatus(savedGhInit); }, 1500);
   CLOUD_POLL_TIMER = setInterval(checkOnce, 15000);
 }
 
-async function oneClickCloudGenerate() {
+function chooseGenerateSlot(slot) {
+  if (!STATE.isCloudStatic) {
+    if (slot === "all") return toast("No modo local, escolha 1 categoria por vez.");
+    triggerGenerate(slot);
+    return;
+  }
+  closeModal("generateModal");
+  oneClickCloudGenerate(slot);
+}
+
+async function oneClickCloudGenerate(slot = "all") {
   if (!STATE.isCloudStatic) {
     openGenerateModal();
     return;
   }
   const ghToken = localStorage.getItem("obs_gh_token") || "";
   if (!ghToken) {
-    toast("Cole seu Token do GitHub em ⚙️ Configurações (só 1 vez) para gerar com 1 clique!");
+    toast("Cole seu Token do GitHub em ⚙️ Configurações (só 1 vez) para gerar na nuvem!");
     openSettingsModal();
     return;
   }
+  const slotLabel = slot === "all" ? "os 4 Observatórios" : slot.replace("_", " ");
   const banner = document.getElementById("cloudBanner");
   const btn = document.getElementById("btnGenToday");
   btn.disabled = true;
   btn.textContent = "⏳ Gerando...";
   banner.style.display = "block";
   banner.style.color = "var(--accent)";
-  banner.textContent = "🚀 Disparando geração real dos 4 Observatórios na nuvem (GitHub Actions)...";
+  banner.textContent = `🚀 Disparando ${slotLabel} na nuvem (GitHub Actions)...`;
 
   try {
     const resp = await fetch("https://api.github.com/repos/dossantoslucas/observatorio-app/actions/workflows/observatorios.yml/dispatches", {
@@ -1002,14 +1008,15 @@ async function oneClickCloudGenerate() {
         "Accept": "application/vnd.github+json",
         "Content-Type": "application/json"
       },
-      body: JSON.stringify({ ref: "main", inputs: { slot: "all" } })
+      body: JSON.stringify({ ref: "main", inputs: { slot } })
     });
     if (resp.status !== 204) {
       const errTxt = await resp.text();
       throw new Error(`HTTP ${resp.status}: ${errTxt.slice(0, 120)}`);
     }
-    banner.textContent = "⏳ Geração iniciada na nuvem (~6–8 min). Mesmo se atualizar a página, o status continua aparecendo!";
-    setTimeout(() => pollCloudRunStatus(ghToken), 5000);
+    const est = slot === "all" ? "~6 min" : "~1–2 min";
+    banner.textContent = `⏳ Gerando ${slotLabel} na nuvem (${est}). Acompanhando automaticamente...`;
+    setTimeout(() => pollCloudRunStatus(ghToken), 8000);
   } catch (e) {
     btn.disabled = false;
     btn.textContent = "✨ Gerar Hoje";
@@ -1059,12 +1066,6 @@ function closeModal(id) {
 loadAll();
 const savedGhInit = localStorage.getItem("obs_gh_token");
 if (savedGhInit) pollCloudRunStatus(savedGhInit);
-
-
-if ("serviceWorker" in navigator) { navigator.serviceWorker.register("./sw.js").catch(() => {}); }
-
 </script>
-  
 </body>
-
 </html>
