@@ -6,8 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -658,8 +656,9 @@ function renderReadView(view) {
 
   // Priming
   if (d.priming && d.priming.length) {
+    const modelTag = d.generated_by ? `<span style="font-size:0.7rem; background:rgba(56,189,248,0.14); color:var(--accent); padding:2px 7px; border-radius:999px; font-weight:600;">🤖 ${d.generated_by.replace('agentic-3stage ', '').replace(/[()]/g, '')}</span>` : "";
     html += `<div class="card">
-      <div class="card-title">⚡ Priming do Dia <span style="font-size:0.74rem; color:var(--muted);">${d.subtitle || activeEd.date}</span></div>
+      <div class="card-title">⚡ Priming do Dia <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">${modelTag}<span style="font-size:0.74rem; color:var(--muted);">${d.subtitle || activeEd.date}</span></div></div>
       <ul class="priming-list">${d.priming.map(p => `<li>${fmtBold(p)}</li>`).join("")}</ul>
     </div>`;
   }
@@ -1054,9 +1053,6 @@ function closeModal(id) {
 loadAll();
 const savedGhInit = localStorage.getItem("obs_gh_token");
 if (savedGhInit) pollCloudRunStatus(savedGhInit);
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
 </script>
 </body>
 </html>
