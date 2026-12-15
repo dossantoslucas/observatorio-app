@@ -197,15 +197,40 @@ def detect_calendar_mode(dt=None):
     return "diaria", "⚡ Edição Diária"
 
 
-def call_gemini(prompt, use_search=False, expect_json=True):
+MODEL_RANK = {
+    "gemini-4-hydrogen": 4,
+    "gemini-3.8-flash": 3,
+    "gemini-3.5-flash": 2,
+    "gemini-3.5-flash-lite": 1,
+    "gemini-3.1-flash-lite": 0,
+}
+MODEL_LADDER = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
+
+
+def get_existing_today_model_rank(category, date_str):
+    """Returns the quality rank of the model that already generated today's edition, or -1 if none exists."""
+    eds = db.list_editions(category=category, limit=5)
+    for ed in eds:
+        if ed["date"] == date_str:
+            gen_by = ed.get("data", {}).get("generated_by", "")
+            for m, rk in MODEL_RANK.items():
+                if m in gen_by:
+                    return rk
+    return -1
+
+
+def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0):
     api_key = db.get_setting("gemini_api_key", "").strip()
     if not api_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
-    import time
-    model = "gemini-4-hydrogen"
+    # Only try models strictly better than or equal to min_rank (never downgrade an existing edition!)
+    models_to_try = [m for m in MODEL_LADDER if MODEL_RANK.get(m, 0) >= min_rank]
+    if not models_to_try:
+        models_to_try = ["gemini-4-hydrogen"]
+
     last_err = None
-    for attempt in range(1, 5):
+    for model in models_to_try:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         payload = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -226,7 +251,7 @@ def call_gemini(prompt, use_search=False, expect_json=True):
             method="POST"
         )
         try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
+            with urllib.request.urlopen(req, timeout=75) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             candidates = body.get("candidates", [])
             if not candidates:
@@ -238,17 +263,13 @@ def call_gemini(prompt, use_search=False, expect_json=True):
             return text, model
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="ignore")
-            last_err = f"Tentativa {attempt}/4 HTTP {e.code} ({model}): {err_body[:250]}"
-            if attempt < 4:
-                time.sleep(20)
+            last_err = f"HTTP {e.code} ({model}): {err_body[:220]}"
             continue
         except Exception as e:
-            last_err = f"Tentativa {attempt}/4 ({model}): {str(e)}"
-            if attempt < 4:
-                time.sleep(20)
+            last_err = f"({model}): {str(e)}"
             continue
 
-    raise RuntimeError(f"Falha ao consultar {model} após 4 tentativas ({last_err})")
+    raise RuntimeError(f"Nenhum modelo disponível >= rank {min_rank} respondeu ({last_err})")
 
 
 def extract_json_block(text):
@@ -418,7 +439,11 @@ RETORNE EXCLUSIVAMENTE UM JSON VÁLIDO:
   }}
 }}"""
 
-    raw_text, used_model = call_gemini(prompt, use_search=False, expect_json=True)
+    existing_rank = get_existing_today_model_rank(category, date_str)
+    # If today already exists, only allow strictly superior models (or hydrogen if already hydrogen)
+    min_rank = min(4, existing_rank + 1) if existing_rank >= 0 else 0
+
+    raw_text, used_model = call_gemini(prompt, use_search=False, expect_json=True, min_rank=min_rank)
     data = extract_json_block(raw_text)
     data["generated_by"] = f"agentic-3stage ({used_model})"
     data["mode_label"] = mode_label
