@@ -202,9 +202,9 @@ def call_gemini(prompt, use_search=False, expect_json=True):
     if not api_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
-    primary = db.get_setting("primary_model", "gemini-3.5-flash").strip() or "gemini-3.5-flash"
-    fallback = db.get_setting("fallback_model", "gemini-3.8-flash").strip() or "gemini-3.8-flash"
-    models_to_try = list(dict.fromkeys([primary, fallback, "gemini-3.5-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]))
+    primary = db.get_setting("primary_model", "gemini-4-hydrogen").strip() or "gemini-4-hydrogen"
+    fallback = db.get_setting("fallback_model", "gemini-3.5-flash").strip() or "gemini-3.5-flash"
+    models_to_try = list(dict.fromkeys([primary, fallback, "gemini-4-hydrogen", "gemini-3.5-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]))
 
     last_err = None
     for model in models_to_try:
