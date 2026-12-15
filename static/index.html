@@ -6,12 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-  
-<link rel="apple-touch-icon" href="./icon-192.png">
-
-
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -325,10 +319,12 @@
     </div>
   </div>
   <div class="header-actions">
-    <button class="icon-btn primary" onclick="openGenerateModal()">✨ Gerar Hoje</button>
+    <button class="icon-btn primary" id="btnGenToday" onclick="oneClickCloudGenerate()">✨ Gerar Hoje</button>
     <button class="icon-btn" onclick="openSettingsModal()">⚙️</button>
   </div>
 </header>
+
+<div id="cloudBanner" style="display:none; background:#1e293b; border-bottom:1px solid var(--accent); padding:10px 16px; font-size:0.84rem; color:var(--accent); text-align:center;"></div>
 
 <div class="toast" id="toast"></div>
 
@@ -355,8 +351,13 @@
     <h2 style="font-size:1.05rem; margin-bottom:12px;">⚙️ Configurações do Motor Gemini</h2>
     <div class="field">
       <label>Chave da Gemini API (gratuita em aistudio.google.com/apikey)</label>
-      <input type="password" id="setApiKey" placeholder="Cole sua chave AIza... aqui">
+      <input type="password" id="setApiKey" placeholder="Cole sua chave AIza... ou AQ... aqui">
       <small id="apiKeyStatus" style="color:var(--muted); font-size:0.75rem;"></small>
+    </div>
+    <div class="field">
+      <label>Token do GitHub (para 1-clique em ✨ Gerar Hoje na nuvem)</label>
+      <input type="password" id="setGhToken" placeholder="Cole seu token github_pat_... ou ghp_...">
+      <small id="ghTokenStatus" style="color:var(--muted); font-size:0.75rem;"></small>
     </div>
     <div class="field">
       <label>Modelo Principal</label>
@@ -881,12 +882,15 @@ async function submitDeepDive() {
 }
 
 async function openSettingsModal() {
+  const gh = localStorage.getItem("obs_gh_token") || "";
+  document.getElementById("setGhToken").value = "";
+  document.getElementById("ghTokenStatus").textContent = gh ? `Token salvo neste dispositivo (${gh.slice(0,8)}...)` : "Sem token salvo (necessário para 1-clique em ✨ Gerar Hoje).";
   if (STATE.isCloudStatic) {
     const k = localStorage.getItem("obs_gemini_key") || "";
     document.getElementById("setApiKey").value = "";
     document.getElementById("apiKeyStatus").textContent = k ? `Chave salva neste dispositivo (${k.slice(0,6)}...${k.slice(-4)})` : "Nenhuma chave configurada ainda.";
-    document.getElementById("setPrimaryModel").value = localStorage.getItem("obs_primary_model") || "gemini-4-hydrogen";
-    document.getElementById("setFallbackModel").value = localStorage.getItem("obs_fallback_model") || "gemini-3.5-flash-lite";
+    document.getElementById("setPrimaryModel").value = localStorage.getItem("obs_primary_model") || "gemini-3.5-flash";
+    document.getElementById("setFallbackModel").value = localStorage.getItem("obs_fallback_model") || "gemini-3.1-flash-lite";
   } else {
     const s = await fetch("/api/settings").then(r => r.json());
     document.getElementById("setApiKey").value = "";
@@ -899,9 +903,11 @@ async function openSettingsModal() {
 
 async function saveSettings() {
   const key = document.getElementById("setApiKey").value.trim();
+  const gh = document.getElementById("setGhToken").value.trim();
   const pm = document.getElementById("setPrimaryModel").value;
   const fm = document.getElementById("setFallbackModel").value;
   if (key) localStorage.setItem("obs_gemini_key", key);
+  if (gh) localStorage.setItem("obs_gh_token", gh);
   localStorage.setItem("obs_primary_model", pm);
   localStorage.setItem("obs_fallback_model", fm);
   if (!STATE.isCloudStatic) {
@@ -913,6 +919,80 @@ async function saveSettings() {
   }
   closeModal("settingsModal");
   toast("Configurações salvas!");
+}
+
+async function oneClickCloudGenerate() {
+  if (!STATE.isCloudStatic) {
+    openGenerateModal();
+    return;
+  }
+  const ghToken = localStorage.getItem("obs_gh_token") || "";
+  if (!ghToken) {
+    toast("Cole seu Token do GitHub em ⚙️ Configurações (só 1 vez) para gerar com 1 clique!");
+    openSettingsModal();
+    return;
+  }
+  const banner = document.getElementById("cloudBanner");
+  const btn = document.getElementById("btnGenToday");
+  btn.disabled = true;
+  btn.textContent = "⏳ Gerando...";
+  banner.style.display = "block";
+  banner.textContent = "🚀 Disparando geração real dos 4 Observatórios na nuvem (GitHub Actions)...";
+
+  try {
+    const resp = await fetch("https://api.github.com/repos/dossantoslucas/observatorio-app/actions/workflows/observatorios.yml/dispatches", {
+      method: "POST",
+      headers: {
+        "Authorization": `Bearer ${ghToken}`,
+        "Accept": "application/vnd.github+json",
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ ref: "main", inputs: { slot: "all" } })
+    });
+    if (resp.status !== 204) {
+      const errTxt = await resp.text();
+      throw new Error(`HTTP ${resp.status}: ${errTxt.slice(0, 120)}`);
+    }
+    banner.textContent = "⏳ Geração iniciada na nuvem! Os 4 Observatórios levam ~3–5 min. Acompanhando automaticamente...";
+    let checks = 0;
+    const timer = setInterval(async () => {
+      checks++;
+      try {
+        const r = await fetch("https://api.github.com/repos/dossantoslucas/observatorio-app/actions/runs?per_page=1", {
+          headers: { "Authorization": `Bearer ${ghToken}`, "Accept": "application/vnd.github+json" }
+        });
+        const data = await r.json();
+        const run = data.workflow_runs?.[0];
+        if (run) {
+          if (run.status === "completed") {
+            clearInterval(timer);
+            btn.disabled = false;
+            btn.textContent = "✨ Gerar Hoje";
+            if (run.conclusion === "success") {
+              banner.style.color = "var(--green)";
+              banner.textContent = "✅ Novos Observatórios publicados! Recarregando...";
+              setTimeout(() => { banner.style.display = "none"; loadAll(); }, 1500);
+            } else {
+              banner.style.color = "var(--red)";
+              banner.textContent = `❌ A execução terminou com status: ${run.conclusion}.`;
+            }
+          } else {
+            banner.textContent = `⏳ Nuvem trabalhando (${run.status})... aguarde (~${Math.max(1, 5 - Math.floor(checks / 4))} min).`;
+          }
+        }
+      } catch {}
+      if (checks > 40) {
+        clearInterval(timer);
+        btn.disabled = false;
+        btn.textContent = "✨ Gerar Hoje";
+      }
+    }, 15000);
+  } catch (e) {
+    btn.disabled = false;
+    btn.textContent = "✨ Gerar Hoje";
+    banner.style.color = "var(--red)";
+    banner.textContent = "❌ Erro ao disparar: " + e.message;
+  }
 }
 
 function openGenerateModal() {
@@ -952,14 +1032,6 @@ function closeModal(id) {
 }
 
 loadAll();
-
-  
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
-  
 </script>
-
-
 </body>
 </html>
