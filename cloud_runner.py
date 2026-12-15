@@ -25,6 +25,10 @@ SLOTS = {
     "morning": ["Brasil", "Geopolitica"],
     "evening": ["Mercado_Financeiro", "Industria_e_Tecnologia"],
     "all": ["Brasil", "Geopolitica", "Mercado_Financeiro", "Industria_e_Tecnologia"],
+    "Brasil": ["Brasil"],
+    "Geopolitica": ["Geopolitica"],
+    "Mercado_Financeiro": ["Mercado_Financeiro"],
+    "Industria_e_Tecnologia": ["Industria_e_Tecnologia"],
 }
 
 
@@ -53,7 +57,7 @@ def export_static_json():
 
 def main():
     parser = argparse.ArgumentParser(description="Observatório Inteligente Cloud Runner")
-    parser.add_argument("--slot", choices=["morning", "evening", "all", "export-only"], default="export-only")
+    parser.add_argument("--slot", choices=list(SLOTS.keys()) + ["export-only"], default="export-only")
     args = parser.parse_args()
 
     db.init_db()
