@@ -202,12 +202,10 @@ def call_gemini(prompt, use_search=False, expect_json=True):
     if not api_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
-    primary = db.get_setting("primary_model", "gemini-4-hydrogen").strip() or "gemini-4-hydrogen"
-    fallback = db.get_setting("fallback_model", "gemini-3.5-flash").strip() or "gemini-3.5-flash"
-    models_to_try = list(dict.fromkeys([primary, fallback, "gemini-4-hydrogen", "gemini-3.5-flash", "gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]))
-
+    import time
+    model = "gemini-4-hydrogen"
     last_err = None
-    for model in models_to_try:
+    for attempt in range(1, 5):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         payload = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -228,7 +226,7 @@ def call_gemini(prompt, use_search=False, expect_json=True):
             method="POST"
         )
         try:
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with urllib.request.urlopen(req, timeout=120) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             candidates = body.get("candidates", [])
             if not candidates:
@@ -240,13 +238,17 @@ def call_gemini(prompt, use_search=False, expect_json=True):
             return text, model
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="ignore")
-            last_err = f"HTTP {e.code} ({model}): {err_body[:300]}"
+            last_err = f"Tentativa {attempt}/4 HTTP {e.code} ({model}): {err_body[:250]}"
+            if attempt < 4:
+                time.sleep(20)
             continue
         except Exception as e:
-            last_err = f"{model}: {str(e)}"
+            last_err = f"Tentativa {attempt}/4 ({model}): {str(e)}"
+            if attempt < 4:
+                time.sleep(20)
             continue
 
-    raise RuntimeError(f"Falha ao consultar Gemini ({last_err})")
+    raise RuntimeError(f"Falha ao consultar {model} após 4 tentativas ({last_err})")
 
 
 def extract_json_block(text):
