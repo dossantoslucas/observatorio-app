@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:54:58.913064",
+  "updated_at": "2026-12-15T22:00:51.900354",
   "editions": [
     {
       "id": 59,
@@ -163,7 +163,7 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 15/12/2026",
         "priming": [
-          "**Banco Central:** Ajuste nas estimativas de inflação e manutenção da postura rígida na política monetária."
+          "**Armani / L'Oréal e EssilorLuxottica:** venda de 15% da grife italiana avança a um valuation de € 5,3 bilhões (R$ 33 bilhões)."
         ],
         "panel_columns": [
           "Indicador",
@@ -173,90 +173,95 @@
         "panel_rows": [
           [
             "Ibovespa",
-            "163.550 pts (-3.15%)",
-            "Forte correção na Bolsa brasileira pressionada pelo reajuste das projeções de inflação e aversão global ao risco."
+            "162.466 pts (-3.14%)",
+            "Forte aversão a risco acompanha liquidação acionária externa."
           ],
           [
             "Dólar (USD/BRL)",
-            "R$ 5,77 (+1.07%)",
-            "Valorização cambial impulsionada pela cautela doméstica com juros e fuga de capital externo."
+            "R$ 5,78 (+1.25%)",
+            "Busca por proteção cambial pressiona moeda brasileira."
           ],
           [
             "Petróleo Brent",
-            "US$ 82,60 (-8.41%)",
-            "Queda acentuada pressionando o setor de óleo e gás e aliviando custos globais de energia."
+            "US$ 81,84 (-9.25%)",
+            "Tombo próximo de 10% sinaliza temor sobre demanda global."
           ],
           [
             "S&P 500",
-            "6.985 pts (-3.29%)",
-            "Despenca no mercado internacional refletindo o pessimismo global e reavaliação de ativos de risco."
+            "6.893 pts (-5.01%)",
+            "Queda severa em Nova York comprime múltiplos de ações globais."
+          ],
+          [
+            "M&A Armani (15%)",
+            "€ 800 mi (R$ 5 bi)",
+            "Negócio avalia grupo em € 5,3 bi, no piso da faixa estimada."
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "Banco Central aponta crescimento nas estimativas de inflação e volta a pregar firmeza",
-            "fact": "Em 15/12/2026, o Banco Central reportou novas altas em suas estimativas oficiais para a inflação (IPCA - Índice de Preços ao Consumidor Amplo, que mede a inflação oficial do país), sinalizando a necessidade de manter uma postura rígida na condução da política monetária (conjunto de ações para controlar a quantidade de dinheiro em circulação e a taxa de juros).",
-            "mechanism": "A dinâmica funciona da seguinte forma: quando as projeções de inflação sobem, a autoridade monetária eleva ou mantém em patamares restritivos a taxa Selic (taxa básica de juros da economia) para conter o consumo e desacelerar a alta de preços. Na prática, isso encarece o crédito corporativo e de consumo, eleva a rentabilidade de títulos de renda fixa indexados ao CDI (Certificado de Depósito Interbancário, taxa que remunera empréstimos entre bancos) e reduz a atratividade do mercado acionário. A lacuna não informada nas fontes oficiais reside na magnitude exata do reajuste das projeções e no horizonte temporal detalhado pelo Copom (Comitê de Política Monetária, órgão do BC que define os juros).",
+            "title": "L'Oréal e EssilorLuxottica negociam 12% da Armani em venda avaliada em R$ 33 bilhões",
+            "fact": "Acionistas da Giorgio Armani aproximam-se de fechar nesta terça-feira (15/12) a venda de 15% da grife italiana por cerca de € 800 milhões (US$ 858,5 milhões ou R$ 5 bilhões), segundo fontes ouvidas pela Reuters, com anúncio previsto para quarta-feira (16/12). O acordo avalia o grupo inteiro em € 5,3 bilhões (US$ 5,7 bilhões ou R$ 33 bilhões) e cumpre a primeira etapa do testamento de Giorgio Armani, falecido em setembro de 2025, que determinou a venda de até 70% da companhia supervisionada pela Fondazione Giorgio Armani; a L'Oréal negocia 10%, a EssilorLuxottica 2% e herdeiros tratam os 3% restantes.",
+            "mechanism": "Antes da operação, a Armani operava fechada sob controle testamentário, com receita de € 2,2 bilhões (-2,8% sem variação cambial) e EBITDA (geração operacional de caixa antes de impostos) de € 153 milhões (+3,2%) em 2025, além de lucro operacional de € 52,6 milhões. Com a primeira etapa — exigida entre 12 e 18 meses após a morte do fundador — entram duas parceiras comerciais listadas em bolsa (L'Oréal com 10% e EssilorLuxottica com 2%) e herdeiros (3%), enquanto a gigante LVMH desistiu da disputa. Na segunda etapa, o testamento prevê a venda de 30% a 54,9% adicionais ao mesmo comprador ou um IPO (primeira oferta pública de ações em bolsa). As fontes não informaram o cronograma exato da segunda fase, os termos de governança da fundação sobre o conselho nem eventuais cláusulas de preferência sobre a fatia remanescente.",
             "analysis": "",
-            "impact": "Quem ganha são os investidores alocados em renda fixa pós-fixada atrelada ao CDI e títulos públicos prefixados de alta taxa. Quem paga a conta são as empresas listadas em Bolsa (especialmente as cíclicas e alavancadas) e os tomadores de crédito. O incentivo oculto direciona o capital institucional para a segurança da renda fixa, drenando liquidez do mercado de capitais. Como efeito de 2ª ordem em 3 a 6 meses, a retração do crédito corporativo desacelera investimentos industriais, reduz margens operacionais e pressiona o valuation (valor justo de uma empresa calculado pelo fluxo de caixa futuro) das ações no Ibovespa.",
-            "source_name": "G1 Economia",
-            "source_url": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml"
+            "impact": "L'Oréal e EssilorLuxottica travam acesso societário a uma marca cujo faturamento depende estruturalmente de seus contratos de licenciamento (válidos até 2050 na beleza e até 2037 em óculos), pois documentos indicam que a Armani teria prejuízo sem os royalties (pagamentos pelo uso comercial da marca). Já os herdeiros evitam entregar o controle a um único conglomerado como a LVMH e preservam espaço para um IPO futuro, embora paguem o custo da retração do setor de luxo ao aceitar um valuation (cálculo do valor de mercado empresarial) de € 5,3 bilhões, próximo do piso de € 5 bilhões a € 7 bilhões estimado por bancos. Em 3 a 6 meses, esse múltiplo conservador tende a servir de referência de desconto para avaliações de M&A (operações de fusões e aquisições empresariais) em empresas de luxo listadas e pode dificultar a precificação de uma oferta em bolsa caso a aversão a risco persista.",
+            "source_name": "G1 / Reuters",
+            "source_url": "https://g1.globo.com/economia/negocios/noticia/2026/12/15/loreal-e-essilorluxottica-negociam-fatia-da-armani.ghtml"
           }
         ],
         "connections": [
-          "A revisão altista das estimativas de inflação pelo Banco Central eleva a curva de juros futuros (DI), o que encarece o custo de capital das empresas, resultando na forte queda do Ibovespa (-3.15%) e na valorização do Dólar (R$ 5,77) em meio ao ambiente de aversão ao risco."
+          "O valuation da Armani próximo ao piso da banda estimada (€ 5,3 bilhões frente ao teto de € 7 bilhões) reflete a compressão de múltiplos em ativos de risco no mesmo pregão em que o S&P 500 recua 5,01% (6.893 pts), o Ibovespa cai 3,14% (162.466 pts), o Brent desaba 9,25% (US$ 81,84) e o dólar sobe 1,25% para R$ 5,78."
         ],
         "memory_radar": [
           {
-            "title": "Postura Rígida do Banco Central",
-            "rule": "Manutenção de juros elevados frente a pressões inflacionárias persistentes.",
-            "status": "Em vigor"
+            "title": "Sucessão Testamentária da Giorgio Armani",
+            "rule": "Venda obrigatória de até 70% em duas fases: 15% iniciais (entre 12 e 18 meses pós-setembro/2025) e 30% a 54,9% adicionais ou IPO.",
+            "status": "1ª etapa (15% por € 800 mi) perto de anúncio."
           },
           {
-            "title": "Sensibilidade da Curva DI",
-            "rule": "Reações imediatas na precificação de juros futuros baseadas no IPCA projetado.",
-            "status": "Ativo"
+            "title": "Dependência de Licenciamentos no Luxo",
+            "rule": "Contratos da L'Oréal (até 2050) e EssilorLuxottica (até 2037) sustentam o lucro da Armani; sem eles, a operação teria prejuízo.",
+            "status": "Parceiros viram acionistas minoritários (10% e 2%)."
           },
           {
-            "title": "Migração de Fluxo de Risco",
-            "rule": "Saída de capital da Bolsa rumo à renda fixa de alta rentabilidade pós-fixada.",
-            "status": "Contínuo"
+            "title": "Base Operacional da Armani (2025)",
+            "rule": "Receita de € 2,2 bilhões (-2,8% ex-câmbio), EBITDA de € 153 milhões (+3,2%) e lucro operacional de € 52,6 milhões.",
+            "status": "Múltiplo implícito de € 5,3 bi no piso de € 5-7 bi."
           }
         ],
         "agenda": [
           {
             "date": "16/12",
-            "event": "Divulgação de atas e notas secundárias de política monetária"
+            "event": "Previsão de anúncio oficial do acordo de venda de 15% da Giorgio Armani para L'Oréal (10%), EssilorLuxottica (2%) e herdeiros (3%), caso detalhes finais sejam fechados."
           }
         ],
         "inference_lab": {
-          "stage_note": "Estágio 2 — Cadeia de 2ª Ordens e Efeitos Colaterais",
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
           "questions": [
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Como a revisão para cima nas estimativas de inflação pelo Banco Central impacta diretamente a atratividade do Ibovespa e da renda fixa?",
-              "hint": "Migração para renda fixa."
+              "question": "Como será distribuída a fatia inicial de 15% da Armani avaliada em € 800 milhões (R$ 5 bilhões) e por que L'Oréal e EssilorLuxottica têm interesse estratégico nessa compra mesmo já possuindo contratos válidos até 2050 e 2037?",
+              "hint": "Fatia, compradores e royalties."
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Qual é o efeito de 2ª ordem nos investimentos industriais corporativos provocado pela manutenção de juros restritivos ao longo de 3 a 6 meses?",
-              "hint": "Retração do crédito corporativo."
+              "question": "Por que a desistência da LVMH e a entrada pulverizada de L'Oréal (10%), EssilorLuxottica (2%) e herdeiros (3%) favorecem o plano dos sucessores para a 2ª etapa do testamento, e qual o efeito colateral do preço de € 5,3 bilhões sobre o setor de luxo?",
+              "hint": "Independência, IPO e piso."
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "De que maneira a desvalorização do S&P 500 (-3.29%) e a queda do Petróleo Brent (-8.41%) cruzam com a alta do dólar a R$ 5,77 para moldar o fluxo de capitais estrangeiros na Bolsa brasileira?",
+              "question": "Cruzando o valuation da Armani no piso de € 5,3 bilhões com a forte queda das bolsas no dia (S&P 500 a 6.893 pts com -5,01% e Ibovespa a 162.466 pts com -3,14%), qual o principal risco financeiro para a execução da segunda etapa de 30% a 54,9% via IPO?",
               "hint": ""
             }
           ]
         },
-        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
+        "generated_by": "agentic-3stage (gemini-4-hydrogen)",
         "mode_label": "⚡ Edição Diária"
       },
-      "created_at": "2026-12-15T11:52:52.805713"
+      "created_at": "2026-12-15T21:58:03.983735"
     },
     {
       "id": 57,
@@ -267,10 +272,11 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 15/12/2026",
         "priming": [
-          "**EUA e Índia:** Acordo comercial na cúpula do G20 fixa meta de US$ 500 bilhões até 2030 com tarifa-base de 17% sobre produtos indianos",
-          "**Brasil, México e Canadá:** Encontro trilateral no G20 articula acordos comerciais para contornar o protecionismo e os tarifaços dos EUA",
-          "**Coreia do Norte:** Anúncio de aceleração de atividades nucleares e novas ogivas em resposta aos exercícios militares de Washington e Seul",
-          "**Rússia e Europa:** Kremlin rebate críticas europeias proferidas no G20 sobre a guerra na Ucrânia e condena o envio contínuo de armas a Kiev"
+          "**Declaração de Doral (G20):** texto dos EUA omite guerra na Ucrânia e Brasil recusa assinatura.",
+          "**Eixo Brasília–Pequim:** Lula e Xi miram blindagem comercial após comércio bilateral superar US$ 175 bilhões.",
+          "**Troca Rússia–Ucrânia:** operação em Belarus inicia liberação de mais de 3.000 prisioneiros apesar de ataque a Kiev.",
+          "**Pressão sobre Cuba:** bloqueio de combustível e planos militares em análise elevam risco no Caribe.",
+          "**Autonomia Espacial da UE:** ESA recebe sinal verde para plano de €10 bilhões sem NASA ou SpaceX."
         ],
         "panel_columns": [
           "Foco Geopolítico",
@@ -279,96 +285,118 @@
         ],
         "panel_rows": [
           [
-            "Bolsa de Valores (Ibovespa)",
-            "163.550 pts (-3.15%)",
-            "Aversão global ao risco pressiona o mercado acionário brasileiro em dia de forte volatilidade."
+            "Petróleo Brent",
+            "US$ 81,84 (-9.25%)",
+            "Alívio no prêmio de risco energético com foco do G20 em rotas marítimas e troca na Ucrânia."
           ],
           [
-            "Câmbio (Dólar Comercial)",
-            "R$ 5,77 (+1.07%)",
-            "Apreciação da divisa norte-americana reflete a busca por liquidez e o ambiente protecionista."
+            "S&P 500 (EUA)",
+            "6.893 pts (-5.01%)",
+            "Forte aversão a risco em Wall Street sob atrito comercial e tensão no G20."
           ],
           [
-            "Commodities (Petróleo Brent)",
-            "US$ 82,59 (-8.42%)",
-            "Forte queda nos preços do petróleo pressiona ações de energia e desalinha receitas fiscais."
+            "Ibovespa / Dólar",
+            "162.466 pts (-3.14%) · R$ 5,78 (+1.25%)",
+            "Saída de capital e ruído diplomático entre Brasília e Washington pressionam ativos locais."
           ],
           [
-            "Mercado Externo (S&P 500)",
-            "6.985 pts (-3.29%)",
-            "Despencar dos índices americanos acompanha o tombo global diante de impasses tarifários e geopolíticos."
+            "Declaração de Doral (G20)",
+            "Sem menção à Ucrânia · Brasil fora",
+            "Washington isola Kiev na pauta oficial e expõe racha com Europa e Brasília."
+          ],
+          [
+            "Comércio Brasil–China",
+            "> US$ 175 bilhões no ano",
+            "Aproximação estratégica busca amortecer tarifas propostas pelos EUA em novembro."
+          ],
+          [
+            "Troca em Belarus",
+            "500 + 500 hoje (> 3.000 previstos)",
+            "Canal mediado em Abu Dhabi avança mesmo sob bombardeios balísticos russos."
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "EUA e Índia fecham acordo comercial provisório na cúpula do G20 com meta de US$ 500 bilhões até 2030",
-            "fact": "Em 15/12/2026, durante a cúpula do G20 em Miami (EUA), o presidente Donald Trump e o primeiro-ministro Narendra Modi firmaram um acordo comercial provisório que estabelece a meta de dobrar o comércio bilateral para US$ 500 bilhões até 2030, aplicando uma tarifa-base de 17% sobre produtos indianos em troca da redução de barreiras de Nova Délhi a mercadorias e aeronaves Boeing norte-americanas.",
-            "mechanism": "O pacto prevê que a Índia reduza ou elimine tarifas sobre todos os produtos industriais e uma ampla gama de itens agrícolas dos EUA, além de comprar US$ 500 bilhões em produtos norte-americanos nos próximos cinco anos (incluindo energia, motores de aeronaves, GPUs e carvão coqueificável). Em contrapartida, produtos indianos cruciais como smartphones e medicamentos genéricos mantêm acesso isento de tarifas ao mercado americano, e setores têxteis ganham tratamento preferencial. O texto exige análise jurídica interna estimada em dois meses e meio antes de entrar plenamente em vigor. Lacuna não informada nas fontes: o mecanismo exato de salvaguardas para proteger agricultores indianos e o cronograma detalhado das compras de tecnologia.",
+            "title": "Declaração de Doral omite guerra na Ucrânia e racha G20 com recusa do Brasil",
+            "fact": "Ao encerrar a cúpula do G20 em seu resort em Miami (14 e 15/12/2026), o presidente dos EUA, Donald Trump, divulgou a Declaração de Doral sem citar a guerra entre Rússia e Ucrânia, prestes a completar cinco anos. O documento foca em desburocratização, inteligência artificial, combate ao narcotráfico e segurança da navegação no Estreito de Ormuz, no Estreito de Bab al-Mandab e no Mar Negro. Trump excluiu o presidente ucraniano Volodymyr Zelensky do encontro e convidou Vladimir Putin por videoconferência, gerando confronto direto dos líderes de Reino Unido, França, Itália, Canadá, Austrália e União Europeia, enquanto o Brasil recusou assinar o texto após criticar a pauta americana.",
+            "mechanism": "Antes, os comunicados do G20 buscavam consenso textual condenando a agressão ou citando a integridade territorial ucraniana; agora, a presidência americana impôs um texto centrado em interesses comerciais e na redução de atritos com Moscou, tratando guerras apenas como choques econômicos genéricos. O Reino Unido, que assumirá a presidência rotativa do G20 em 2027 com o premiê Andy Burnham, e a França de Emmanuel Macron cobraram que eventuais tréguas festivas evoluam para um armistício (acordo formal de suspensão definitiva de combates). A cobertura não informa quais outros países, além do Brasil, deixaram de subscrever o comunicado nem detalha as metas operacionais de IA e desregulamentação do texto.",
             "analysis": "",
-            "impact": "Quem ganha são os fabricantes de aeronaves e tecnologia dos EUA e os exportadores indianos de eletrônicos e fármacos; quem paga a conta são os setores industriais indianos que enfrentarão tarifas MFN (regra de nação mais favorecida, tratamento tarifário igualitário entre parceiros comerciais) mais elevadas e concorrentes globais em desvantagem. O incentivo oculto é afastar a Índia da dependência energética russa. O efeito de de 2ª ordem em 3 a 6 meses será a reconfiguração das cadeias globais de suprimento de semicondutores e centros de dados na Ásia.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml"
+            "impact": "Moscou ganha legitimidade diplomática ao discursar diretamente às potências ocidentais sem condenação formal no comunicado final, enquanto Trump reforça o controle sobre a agenda do bloco. O Brasil paga o custo de atrito direto com a Casa Branca, mas preserva capital político no Sul Global ao se recusar a validar uma pauta desenhada unilateralmente por Washington. Em 3 a 6 meses, o esvaziamento do consenso multilateral deve acelerar arranjos regionais defensivos e acirrar a disputa sobre quem ditará os termos da presidência britânica em 2027.",
+            "source_name": "G1 / Reuters",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/15/declaracao-final-do-g20-nao-menciona-guerra-entre-ucrania-e-russia.ghtml"
           },
           {
-            "tag": "ESTRATÉGICO",
-            "title": "Lula articula acordo com Canadá e México no G20 para blindar exportações brasileiras contra o tarifaço dos EUA",
-            "fact": "Em 15/12/2026, na cúpula do G20 na Flórida, o presidente brasileiro Luiz Inácio Lula da Silva, a presidente mexicana Claudia Sheinbaum e o primeiro-ministro canadense Mark Carney realizam um encontro trilateral para estruturar acordos comerciais bilaterais, buscando mitigar os impactos das barreiras protecionistas e investigações unilaterais impostas pelo governo de Donald Trump.",
-            "mechanism": "O governo brasileiro negocia um acordo de livre comércio com o Canadá projetado para ser concluído em até seis meses (tratando de forma individual um tema que antes englobava o Mercosul), com foco em um mercado canadense cujo PIB atingiu US$ 2,3 trilhões em 2025 e que importou US$ 7,2 bilhões do Brasil. Com o México, as conversas ocorrem em nível técnico, limitadas pela forte dependência mexicana em relação aos EUA e acordos automotivos vigentes. Lacuna não informada nas fontes: os termos exatos de compensação tarifária agrícola entre o Mercosul e o Canadá.",
+            "tag": "BRASIL NO TABULEIRO",
+            "title": "Lula e Xi Jinping ampliam eixo estratégico em Miami após recorde comercial de US$ 175 bilhões",
+            "fact": "À margem do G20 em Miami, nesta terça-feira (15/12/2026), os presidentes Luiz Inácio Lula da Silva e Xi Jinping acertaram o aprofundamento da parceria bilateral após o intercâmbio Brasil–China atingir o recorde anual acima de US$ 175 bilhões. A pauta abrangeu investimentos em minerais críticos (insumos essenciais para transição energética e defesa), inteligência artificial via Organização Mundial de Cooperação em Inteligência Artificial (WAICO), ciência e tecnologia e saúde. Lula confirmou presença na Cúpula do BRICS na China em 2027, com previsão de missão empresarial bilateral.",
+            "mechanism": "Sob o efeito das novas tarifas propostas por Trump em novembro de 2026 contra produtos brasileiros e chineses — avaliadas por Brasília como proteção às big techs americanas —, os dois governos usam a diversificação para reduzir vulnerabilidade ao mercado dos EUA. Na esfera diplomática, ambos reforçaram a declaração de paz da reunião trilateral China–EUA–Rússia ocorrida em Shenzhen em novembro e o apoio a uma mulher latino-americana na secretaria-geral da ONU. As notas oficiais não especificam valores de novos contratos, alíquotas compensatórias ou metas de volume para minerais críticos.",
             "analysis": "",
-            "impact": "Quem ganha é o agronegócio e a indústria aeronáutica brasileira (exportadores de ouro, alumina, açúcar, café e aviões para o Canadá, e carnes e soja para o México); quem paga a conta são os exportadores focados exclusivamente no mercado dos EUA, alvos de ameaças de tarifas adicionais de 10%. A barganha oculta é a criação de um bloco alternativo nas Américas movimentando um PIB combinado de US$ 6,3 trilhões. O efeito de 2ª ordem em 3 a 6 meses será a consolidação de rotas comerciais autônomas ao USMCA (Acordo Estados Unidos-México-Canadá, tratado de livre comércio norte-americano).",
+            "impact": "Produtores de commodities, infraestrutura e fornecedores de minerais críticos ganham previsibilidade de demanda asiática, enquanto empresas brasileiras expostas ao mercado americano ficam mais vulneráveis a retaliações tarifárias de Washington. O incentivo oculto de Pequim é ancorar a maior economia sul-americana em seus padrões tecnológicos de IA e cadeias de suprimento antes da Cúpula do BRICS de 2027. Nos próximos 3 a 6 meses, a reação americana pode vir na forma de barreiras setoriais adicionais ou exigências de conteúdo local para restringir insumos chineses exportados via América Latina.",
             "source_name": "G1",
-            "source_url": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml"
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/15/lula-se-encontra-com-xi-jinping-nos-estados-unidos.ghtml"
           },
           {
-            "tag": "SEGURANÇA INTERNACIONAL",
-            "title": "Coreia do Norte anuncia aceleração de atividades nucleares e rejeita pressões de Washington por desnuclearização",
-            "fact": "Em 15/12/2026, a Coreia do Norte oficializou, através de comunicado do alto funcionário Kim Jong Sik, a aceleração de suas atividades nucleares e a expansão de seu arsenal atômico, após visitas de Kim Jong-un a instalações de enriquecimento de urânio e testes consecutivos de mísseis balísticos realizados em resposta a exercícios militares conjuntos entre EUA e Coreia do Sul.",
-            "mechanism": "Pyongyang intensifica a produção de ogivas e o enriquecimento de material c fissível em múltiplas frentes, com novas metas ambiciosas a serem ratificadas na reunião plenária do Partido dos Trabalhadores no final de dezembro. O regime norte-coreano descarta qualquer negociação que ponha em risco seu status de potência nuclear, que considera inviolável. Lacuna não informada nas fontes: a capacidade técnica real de ogivas miniaturizadas prontas para lançamento intercontinental.",
+            "tag": "CONFLITO E DIPLOMACIA",
+            "title": "Rússia e Ucrânia iniciam maior troca de prisioneiros da guerra em meio a bombardeios em Kiev",
+            "fact": "Moscou e Kiev concluíram nesta terça-feira (15/12/2026) em Belarus a primeira etapa da maior troca de prisioneiros desde fevereiro de 2022, liberando 500 pessoas de cada lado, com previsão de superar 3.000 libertados após nova leva na quarta-feira (16/12). O acordo — 78ª troca do conflito — foi fechado nas negociações trilaterais entre Rússia, Ucrânia e EUA em Abu Dhabi em novembro e destravado após telefonema entre Trump e Putin no fim de semana, contando com a presença esperada dos enviados americanos Steve Witkoff e Jared Kushner. No mesmo dia, ataques russos com mísseis balísticos contra Kiev mataram ao menos sete pessoas, feriram dez e provocaram apagões.",
+            "mechanism": "As trocas de prisioneiros operam como o único canal técnico contínuo entre os beligerantes, agora atrelado à mediação paralela dos EUA e dos Emirados Árabes Unidos fora dos fóruns europeus tradicionais. Na segunda-feira (14/12), a Rússia também confirmou três tréguas separadas de dois dias para o Natal católico, o Ano Novo e o Natal ortodoxo, buscando testar distensão tática sem suspender ofensivas aéreas fora dessas janelas. O relato não detalha a proporção exata entre militares e civis no total de mais de 3.000 nomes nem define observadores independentes para fiscalizar os cessar-fogos breves.",
             "analysis": "",
-            "impact": "Quem ganha é a cúpula militar norte-coreana, que consolida regime de coerção interna e externa; quem paga a conta são a Coreia do Sul e o Japão, submetidos a risco iminente de escalada militar regional. A barganha oculta é forçar os EUA a aceitar Pyongyang como potência atômica legítima em eventuais diálogos futuros. O efeito de 2ª ordem em 3 a 6 meses será o aumento de sanções preventivas do Conselho de Segurança da ONU e o reforço do escudo antimísseis ocidental na Ásia Oriental.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/15/coreia-do-norte-anuncia-aceleracao-de-atividades-nucleares-para-lidar-com-eua-e-aliados.ghtml"
+            "impact": "Trump, Witkoff e Kushner colhem entregas humanitárias concretas que sustentam a tese americana de negociação direta bilateral e trilateral, enquanto o mercado reduz o prêmio de risco energético e empurra o Brent a US$ 81,84 (-9,25%). A população ucraniana paga a conta da dissociação entre gestos diplomáticos e realidade militar, sofrendo destruição elétrica no inverno durante as conversas. Em 3 a 6 meses, o sucesso ou colapso das tréguas de dezembro e janeiro definirá se Washington pressionará Kiev por concessões territoriais ou retomará pacotes militares.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "tag": "DIPLOMACIA",
-            "title": "Kremlin rebate críticas europeias no G20 e afirma que repúdio ocidental sabota negociações de paz na Ucrânia",
-            "fact": "Em 15/12/2026, o porta-voz do Kremlin, Dmitry Peskov, classificou como previsível a rejeição total da Europa à participação do presidente Vladimir Putin na cúpula do G20 nos EUA, rebatendo acusações de líderes como Emmanuel Macron e Andy Burnham e sustentando que o apoio militar contínuo a Kiev inviabiliza acordos de paz.",
-            "mechanism": "A Rússia utiliza o palanque do G20 — para o qual Putin discursou por videoconferência — para contrapor a linha dura da União Europeia, que imputa a Moscou a responsabilidade exclusiva pelo conflito que se aproxima de completar cinco anos em fevereiro de 2027. O Kremlin condiciona qualquer avanço de paz à aceitação de seus termos territoriais e políticos e ao fim do envio de armas ocidentais à Ucrânia. Lacuna não informada nas fontes: os termos exatos propostos por canais diplomáticos reservados entre Moscou e Washington.",
+            "tag": "RISCO HEMISFÉRICO",
+            "title": "Bloqueio energético e alerta de Trump elevam risco de crise aguda e intervenção em Cuba",
+            "fact": "O presidente Donald Trump descartou agir militarmente contra Cuba antes do fim de 2026, mas advertiu que 'algo provavelmente irá acontecer em um futuro não muito distante', enquanto a imprensa americana revelou planos militares aguardando aprovação de Trump e do secretário de Estado Marco Rubio. Washington já impôs um bloqueio quase total de combustível, sancionou os setores petrolífero e tecnológico em novembro, indiciou Raúl Castro por assassinato e teria oferecido exílio na Turquia a dirigentes cubanos. O presidente Miguel Díaz-Canel alertou que qualquer ataque americano provocará um 'banho de sangue com consequências incalculáveis'.",
+            "mechanism": "A Casa Branca replica contra Havana a doutrina de 'máxima pressão' (cerco econômico total visando colapso interno) aplicada ao Irã em 2018 e restaurada em fevereiro de 2025 antes dos ataques EUA–Israel contra alvos iranianos. Com 50 mil soldados ativos, equipamentos soviéticos obsoletos e marinha restrita a patrulhas costeiras, Cuba não tem defesa convencional e aposta na estratégia de guerrilha de resistência prolongada adotada desde os anos 1990; embora Rússia envie volumes limitados de petróleo e a China apoie energia renovável, nenhuma das duas enfrentaria os EUA militarmente no Caribe. As fontes não informam o prazo da oferta de exílio na Turquia nem o volume diário remanescente de combustível importado pela ilha.",
             "analysis": "",
-            "impact": "Quem ganha é a máquina militar russa, que ganha tempo no front interno e externo; quem paga a conta é a estabilidade geopolítica europeia e a economia ucraniana. A barganha oculta é testar a coesão entre os EUA de Trump e os aliados europeus na gestão do conflito. O efeito de 2ª ordem em 3 a 6 meses será aprofundar o isolamento diplomático da UE em fóruns multilaterais e prolongar a guerra de atrito no Leste Europeu.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/15/russia-rebate-criticas-europeus-g20.ghtml"
+            "impact": "A ala linha-dura em Washington liderada por Rubio ganha tração política ao enquadrar Cuba em uma rede hemisférica de adversários, enquanto o regime cubano enfrenta erosão acelerada da lealdade interna baseada em benefícios materiais, não em ideologia. Quem paga a conta imediata é a população civil sob escassez severa, com risco direto de crise de refugiados e desestabilização marítima no Caribe que afetaria países vizinhos e rotas comerciais. Em 3 a 6 meses, se o asfixiamento energético não gerar ruptura interna ou saída negociada para a Turquia, cresce a probabilidade de ação cinética cirúrgica americana contra alvos militares em Havana.",
+            "source_name": "BBC News Brasil",
+            "source_url": "https://www.bbc.com/portuguese/articles/cw0k60xk6dnmo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "AUTONOMIA ESTRATÉGICA",
+            "title": "Europa aprova plano de €10 bilhões para enviar astronautas sem depender de NASA ou SpaceX",
+            "fact": "Ministros europeus aprovaram nesta terça-feira (15/12/2026) a autorização para que a Agência Espacial Europeia (ESA) estruture um programa espacial tripulado independente, avaliado em €10 bilhões (£8,4 bilhões) ao longo de dez anos, com decisão financeira final prevista para daqui a dois anos. O projeto prevê veículos próprios de transporte de tripulação e foguetes de carga pesada para órbita baixa da Terra (faixa orbital até 2.000 km), Lua e Marte, já que o atual foguete europeu Ariane 6 não é certificado para levar astronautas. A guinada decorre de cancelamentos unilaterais pela NASA de parcerias como a estação orbital lunar Lunar Gateway, na qual a ESA detinha €790 milhões em contratos.",
+            "mechanism": "Até hoje, a Europa opera como passageira dependente de lançadores dos EUA e da SpaceX de Elon Musk para acessar o espaço tripulado e contratos lunares; a resolução manda a direção de Josef Aschbacher detalhar engenharia de cápsulas e propulsão pesada próprias. O financiamento dependerá de aportes dos Estados-membros, criando atrito no Reino Unido, cuja estratégia espacial publicada em setembro prioriza defesa e crescimento econômico — sem verba nova, aderir exigiria cortar projetos atuais de observação da Terra. A resolução ainda não fixa a cota de contribuição por país nem o calendário de voo inaugural do novo veículo.",
+            "analysis": "",
+            "impact": "O setor aeroespacial continental europeu conquista um contrato estruturante de longo prazo e reduz o poder de veto tecnológico de Washington e da SpaceX sobre missões europeias. Em contrapartida, programas científicos tradicionais no Reino Unido e contribuintes europeus enfrentam disputa orçamentária sob pressão já elevada por gastos de defesa. Nos próximos 3 a 6 meses, a definição das cotas industriais entre França, Alemanha, Itália e Reino Unido determinará se o programa avança como consórcio unificado da UE ou exclui parceiros focados apenas em defesa orbital.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
           }
         ],
         "connections": [
-          "A cúpula do G20 nos EUA funciona como o epicentro global onde o protecionismo de Donald Trump redesenha alianças simultâneas: força acordos bilaterais punitivos ou integrados com a Índia e empurra o Brasil a buscar rotas comerciais alternativas com Canadá e México, enquanto potências europeias e a Rússia colidem diretamente sobre a guerra na Ucrânia e a Coreia do Norte desafia o eixo de segurança ocidental."
+          "A omissão da Ucrânia na Declaração de Doral e a abertura das trocas de prisioneiros em Belarus refletem a mesma estratégia da Casa Branca: centralizar negociações diretas com Moscou e Abu Dhabi à margem das alianças europeias tradicionais, fator que também acelerou a decisão europeia de buscar autonomia espacial de €10 bilhões frente à NASA e à SpaceX.",
+          "A recusa do Brasil em assinar o texto do G20 em Miami caminha em paralelo ao reforço do comércio bilateral com a China acima de US$ 175 bilhões, expondo a escolha de Brasília de ancorar reservas comerciais e minerais críticos em Pequim diante das tarifas propostas por Trump em novembro."
         ],
         "memory_radar": [
           {
-            "title": "Guerra da Ucrânia e Sanções Energéticas",
-            "rule": "Conflito completo se aproxima de 5 anos em fevereiro de 2027, mantendo o teto de preços do petróleo russo e restrições comerciais europeias.",
-            "status": "Ativo com impasse diplomático endurecido no G20"
+            "title": "Presidência rotativa do G20",
+            "rule": "Reino Unido assume a liderança do bloco em 2027 após a gestão dos EUA (2026).",
+            "status": "Em transição pós-Declaração de Doral"
           },
           {
-            "title": "Política Protecionista dos EUA (Tarifaços)",
-            "rule": "Uso sistemático de tarifas alfandegárias unilaterais (de 10% a 25%) pelo governo Trump como arma de pressão geopolítica e comercial.",
-            "status": "Em expansão com novos acordos provisórios e retaliações cruzadas"
+            "title": "Capacidade militar de Cuba",
+            "rule": "Forças armadas contam com cerca de 50 mil soldados ativos e arsenal soviético anterior a 1991.",
+            "status": "Sob bloqueio quase total de combustível dos EUA"
           },
           {
-            "title": "Proliferação Nuclear na Península Coreana",
-            "rule": "Rejeição total de Pyongyang à desnuclearização e aceleração de enriquecimento de urânio frente a exercícios militares navais dos EUA e aliados.",
-            "status": "Crítico com escalada de testes de mísseis balísticos"
+            "title": "Trocas de prisioneiros Rússia–Ucrânia",
+            "rule": "78ª operação acordada em canal trilateral com os EUA em Abu Dhabi, superando 3.000 pessoas nesta leva.",
+            "status": "Em execução em Belarus (etapa 1 concluída)"
+          },
+          {
+            "title": "Programa espacial tripulado da ESA",
+            "rule": "Orçamento projetado de €10 bilhões em 10 anos após cancelamento do Lunar Gateway (€790 milhões).",
+            "status": "Autorizado para detalhamento técnico; voto final em 2 anos"
           }
         ],
         "agenda": [
           {
-            "date": "15/12",
-            "event": "Encontro trilateral entre Brasil (Lula), México (Sheinbaum) e Canadá (Carney) na cúpula do G20"
-          },
-          {
-            "date": "31/12",
-            "event": "Reunião plenária do Partido dos Trabalhadores da Coreia do Norte para fixar novas metas nucleares"
+            "date": "16/12",
+            "event": "Segunda etapa da troca de prisioneiros Rússia–Ucrânia em Belarus com presença prevista dos enviados dos EUA Steve Witkoff e Jared Kushner."
           }
         ],
         "inference_lab": {
@@ -377,27 +405,27 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual é a principal meta comercial estabelecida pelo acordo entre EUA e Índia para o ano de 2030?",
-              "hint": "Dobar o comércio bilateral"
+              "question": "Por que o cancelamento da estação Lunar Gateway pela NASA funcionou como gatilho direto para o plano de €10 bilhões da ESA, e qual limitação técnica impede a Europa de usar o Ariane 6 imediatamente para esse fim?",
+              "hint": "Contratos perdidos e certificação"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Por que o governo do México adota uma postura mais cautelosa nas negociações comerciais trilateral com o Brasil comparado ao Canadá?",
-              "hint": "Dependência econômica dos EUA"
+              "question": "Considerando que o Brasil superou US$ 175 bilhões em comércio com a China ao mesmo tempo em que recusou a Declaração de Doral nos EUA e viu o dólar subir a R$ 5,78 (+1,25%), qual risco de 2ª ordem recai sobre exportadores brasileiros que dependem do mercado americano nos próximos 3 a 6 meses?",
+              "hint": "Retaliação tarifária e câmbio"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "De que maneira a imposição de tarifas de 17% e as exigências de compra de energia e aeronaves dos EUA pela Índia impactam indiretamente a eficácia das sanções ocidentais contra a Rússia?",
-              "hint": "Pressiona fluxos de petróleo russo"
+              "question": "Cruze a queda de 9,25% do petróleo Brent (US$ 81,84) e o avanço da troca de >3.000 prisioneiros em Belarus com o recrudescimento do bloqueio de combustível sobre Cuba e a omissão da Ucrânia em Doral: como a estratégia de negociação bilateral de Washington redistribui pressão geopolítica da Eurásia para o Caribe?",
+              "hint": ""
             }
           ]
         },
-        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
+        "generated_by": "agentic-3stage (gemini-4-hydrogen)",
         "mode_label": "⚡ Edição Diária"
       },
-      "created_at": "2026-12-15T11:51:16.123130"
+      "created_at": "2026-12-15T21:56:51.212864"
     },
     {
       "id": 56,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:54:58.918685",
+  "updated_at": "2026-12-15T22:00:51.906546",
   "flashcards": [
     {
       "id": 151,
@@ -1306,6 +1306,90 @@
       "hint": "Em expansão de fiscalização",
       "interval_days": 1,
       "next_review": "2026-12-14",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 170,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Base Operacional da Armani (2025)?",
+      "back": "Receita de € 2,2 bilhões (-2,8% ex-câmbio), EBITDA de € 153 milhões (+3,2%) e lucro operacional de € 52,6 milhões. — Status: Múltiplo implícito de € 5,3 bi no piso de € 5-7 bi.",
+      "hint": "Múltiplo implícito de € 5,3 bi no piso de € 5-7 bi.",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 169,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Dependência de Licenciamentos no Luxo?",
+      "back": "Contratos da L'Oréal (até 2050) e EssilorLuxottica (até 2037) sustentam o lucro da Armani; sem eles, a operação teria prejuízo. — Status: Parceiros viram acionistas minoritários (10% e 2%).",
+      "hint": "Parceiros viram acionistas minoritários (10% e 2%).",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 168,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Sucessão Testamentária da Giorgio Armani?",
+      "back": "Venda obrigatória de até 70% em duas fases: 15% iniciais (entre 12 e 18 meses pós-setembro/2025) e 30% a 54,9% adicionais ou IPO. — Status: 1ª etapa (15% por € 800 mi) perto de anúncio.",
+      "hint": "1ª etapa (15% por € 800 mi) perto de anúncio.",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 167,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Programa espacial tripulado da ESA?",
+      "back": "Orçamento projetado de €10 bilhões em 10 anos após cancelamento do Lunar Gateway (€790 milhões). — Status: Autorizado para detalhamento técnico; voto final em 2 anos",
+      "hint": "Autorizado para detalhamento técnico; voto final em 2 anos",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 166,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Trocas de prisioneiros Rússia–Ucrânia?",
+      "back": "78ª operação acordada em canal trilateral com os EUA em Abu Dhabi, superando 3.000 pessoas nesta leva. — Status: Em execução em Belarus (etapa 1 concluída)",
+      "hint": "Em execução em Belarus (etapa 1 concluída)",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 165,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Capacidade militar de Cuba?",
+      "back": "Forças armadas contam com cerca de 50 mil soldados ativos e arsenal soviético anterior a 1991. — Status: Sob bloqueio quase total de combustível dos EUA",
+      "hint": "Sob bloqueio quase total de combustível dos EUA",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 164,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Presidência rotativa do G20?",
+      "back": "Reino Unido assume a liderança do bloco em 2027 após a gestão dos EUA (2026). — Status: Em transição pós-Declaração de Doral",
+      "hint": "Em transição pós-Declaração de Doral",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
       "review_count": 0,
       "last_result": "new"
     },
