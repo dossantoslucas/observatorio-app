@@ -1,6 +1,509 @@
 {
-  "updated_at": "2026-12-14T19:51:17.943782",
+  "updated_at": "2026-12-15T11:54:58.913064",
   "editions": [
+    {
+      "id": 59,
+      "category": "Industria_e_Tecnologia",
+      "date": "2026-12-15",
+      "mode": "diaria",
+      "title": "Observatório ⚙️ Indústria e Inovação — 15/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 15/12/2026",
+        "priming": [
+          "**Shine Fusion:** US$ 300M captados para fusão voltada a isótopos médicos e reciclagem nuclear",
+          "**Oracle:** Financiamento garantido até 2030 para data centers de IA e revenda rápida de GPUs",
+          "**Kodiak AI:** Início de operação comercial regular de caminhões autônomos para a Ikea em rodovias do Texas",
+          "**Perplexity:** Avaliação de US$ 35B alcançada com aporte da Nvidia e foco em agentes corporativos",
+          "**OpenAI Skydive:** Lançamento de controle computacional por voz com velocidade até 26x maior no ChatGPT Pro"
+        ],
+        "panel_columns": [
+          "Setor / Ator",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Energia / Shine Fusion",
+            "US$ 300M (Série F + empréstimo DOE)",
+            "Monetização de fusão via isótopos (molibdênio-99) antes de usinas comerciais."
+          ],
+          [
+            "Infra / Oracle",
+            "RPO de US$ 638B e capex de US$ 70B",
+            "Engenharia financeira com passivos de fornecedores para manter expansão até 2030."
+          ],
+          [
+            "Logística / Kodiak AI",
+            "1 caminhão sem motorista diário para Ikea (I-45)",
+            "Transição de testes para frete comercial contínuo em rodovia pública no Texas."
+          ],
+          [
+            "IA Corporativa / Perplexity",
+            "Avaliação de US$ 35B com Nvidia",
+            "Consolidação de receita empresarial (48%) impulsionada por automação via agentes."
+          ],
+          [
+            "Software / OpenAI Skydive",
+            "300 cliques/min (26x mais rápido)",
+            "Interface de voz por computação autônoma de alta latência restrita a planos de US$ 100-500/mês."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Shine Fusion capta mais de US$ 300 milhões para rota comercial alternativa em fusão nuclear",
+            "fact": "Em 15/12/2026, a startup norte-americana Shine Fusion anunciou uma captação de US$ 300 milhões — dividida em US$ 187 milhões de capital acionário (Série F liderada por Fidelity, Deerfield, Baillie Gifford, Tees River e Oaktree) e US$ 130 milhões em dívida — combinada a um empréstimo de US$ 263 milhões do Departamento de Energia (DOE). O montante viabiliza a conclusão da instalação Chrysalis em Wisconsin para produzir molibdênio-99 (isótopo médico) via reações induzidas por fusão em urânio de baixo enriquecimento (LEU).",
+            "mechanism": "A empresa adota uma rota comercial reversa: em vez de construir usinas elétricas demonstrativas na década de 2030 sem receita prévia, a Shine fabrica máquinas compactas de fusão que geram isótopos médicos com redução de 80% nos custos em relação aos métodos tradicionais de fissão. O fluxo de caixa obtido nesse mercado de US$ 3 bilhões financia a escala iterativa de hardware (cujo custo cai por um fator de dez a cada quatro anos) e o desenvolvimento futuro de tecnologia de reciclagem de combustíveis nucleares gastos (onde 1 MW de fusão geraria 1 GW de calor por fissão). As fontes não detalham o cronograma exato de transição da linha médica para a geração de eletricidade em larga escala.",
+            "analysis": "",
+            "impact": "Empresas farmacêuticas de diagnóstico por imagem ganham um fornecedor de base com pegada ambiental reduzida, enquanto investidores dividem o risco entre dívida estruturada e equity. O ponto de atenção reside na dependência da execução do empréstimo governamental do DOE para finalizar o complexo Chrysalis. Em 3 a 6 meses, o modelo valida se a geração de receita intermediária em setores industriais regulados é o único caminho economicamente viável para destravar capital privado em fusão nuclear antes da viabilidade das usinas de energia.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/"
+          },
+          {
+            "tag": "INFRAESTRUTURA",
+            "title": "Oracle garante financiamento até 2030 para data centers de IA e absorve rápida revenda de GPUs",
+            "fact": "Em relatório do segundo trimestre fiscal de 2027 divulgado em 14/12/2026, a Oracle reportou receita de US$ 22.1 bilhões (alta de 38% ano a ano), superando os US$ 21.3 bilhões esperados, e um RPO (Remaining Performance Obligations — receita contratada de serviços em nuvem ainda não reconhecida) de US$ 638 bilhões. A companhia confirmou financiamento integral para seu ciclo de investimentos de data centers de IA até o ano fiscal de 2030, incluindo a conclusão antecipada do campus de Abilene (Texas) e a rápida colocação no mercado de GPUs abandonadas pela Microsoft.",
+            "mechanism": "Para sustentar a expansão sem exaurir o fluxo de caixa operacional do negócio tradicional de banco de dados e SaaS corporativo, a Oracle recorreu a engenharia financeira complexa: captação prévia de US$ 20 bilhões em 2026 (metade dívida, metade equity), além de diferir US$ 110 bilhões em desembolsos iniciais por meio de US$ 40 bilhões em adiantamentos de clientes, US$ 45 bilhões em hardware fornecido por clientes e US$ 25 bilhões em financiamento de fornecedores (incluindo uma linha de crédito comprometida de US$ 15.7 bilhões cujo credor não foi nomeado). O resultado foi um fluxo de caixa livre negativo de US$ 24.4 bilhões no trimestre devido à aceleração das obras civis. A fonte não especifica os termos contratuais exatos ou a identidade do parceiro por trás da linha de US$ 15.7 bilhões.",
+            "analysis": "",
+            "impact": "A Oracle consolida seu papel de fiel da balança na infraestrutura de IA corporativa (atendendo majoritariamente a OpenAI), transferindo riscos de capital via garantias de fornecedores e prepagamentos. O ponto de atenção recai sobre o fluxo de caixa livre fortemente negativo e a dependência da capacidade de entrega e solvência dos clientes contratantes. Em 3 a 6 meses, qualquer desaceleração na demanda final por computação da OpenAI testará a rigidez dessas obrigações contratuais de longo prazo.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+          },
+          {
+            "tag": "LOGÍSTICA AUTÔNOMA",
+            "title": "Kodiak AI inicia operação comercial regular de caminhões sem motorista em rodovias públicas para a Ikea",
+            "fact": "Em 14/12/2026, a startup Kodiak AI iniciou o transporte diário de cargas comerciais para a Ikea utilizando um caminhão pesado sem operador de segurança humano na cabine, operando na Interstate 45 entre Dallas e Houston (Texas). A empresa planeja expandir a frota rodoviária sem motorista para cinco caminhões até o final de 2026, competindo diretamente com a Aurora no frete autônomo de longa distância no estado.",
+            "mechanism": "O marco coroa um processo de quatro anos com a Ikea, período em que os caminhões da Kodiak rodaram mais de 800.000 milhas e entregaram cerca de 1.400 cargas sempre com motoristas de segurança até 05/12/2026. A Kodiak opera sob dois modelos de negócio: o TaaS (Trucking-as-a-Service — prestação de serviços de transporte terceirizado com frotas próprias, usado pela Ikea, Roehl e Werner) e o Driver-as-a-Service (licenciamento de tecnologia e cobrança por milha rodada com frotas do cliente, adotado pela Atlas Energy Solutions no Permian Basin e contratado pela DTL Transport para 2028). A validação técnica superou barreiras regulatórias e metodológicas para sistemas não determinísticos (sistemas cuja saída não pode ser estritamente prevista por regras fixas). As fontes não revelam os custos operacionais por milha rodada em regime totalmente autônomo.",
+            "analysis": "",
+            "impact": "Grandes varejistas e frotistas comerciais reduzem custos unitários de frete de longa distância com eliminação gradual da diária de motoristas humanos. O ponto de atenção é a restrição geográfica inicial a rotas texanas específicas devido à regulamentação estadual favorável. Em 3 a 6 meses, a expansão da frota para cinco unidades medirá a confiabilidade operacional mecânica e de software sob condições climáticas e de tráfego variado.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+          },
+          {
+            "tag": "IA CORPORATIVA",
+            "title": "Perplexity atinge avaliação de US$ 35 bilhões com aporte estratégico da Nvidia e forte tração corporativa",
+            "fact": "Em anúncio feito em 14/12/2026 pelo CEO Aravind Srinivas, a Perplexity fechou uma nova rodada de captação elevando sua avaliação de mercado para US$ 35 bilhões, contando com participação substancial da Nvidia. O movimento sucede uma rodada de US$ 200 milhões a US$ 20 bilhões realizada em setembro de 2025, impulsionada por uma guinada bem-sucedida para o segmento corporativo impulsionado por FDEs (Forward Deployed Engineers — engenheiros de campo focados em integração de software empresarial).",
+            "mechanism": "A empresa reportou que o ecossistema corporativo já representa 48% de sua receita total, atendendo a 52 empresas da lista Fortune 100. No acumulado do ano, a plataforma processou mais de um quadrilhão de tokens (unidades fundamentais de texto processadas por modelos de linguagem), sendo que 74% dessas requisições correspondem a tarefas executadas por agentes autônomos em computadores ou ferramentas colaborativas (Teammates). A estratégia mitiga a erosão de margens enfrentada no mercado consumidor de navegadores de IA. A fonte omite o valor financeiro exato injetado pela Nvidia e pelos demais coinvestidores na rodada.",
+            "analysis": "",
+            "impact": "Fabricantes de semicondutores como a Nvidia fortalecem ecossistemas verticais de software que garantem demanda contínua por poder de computação corporativa. O ponto de atenção reside na sustentabilidade das margens operacionais frente ao custo de processamento de tokens por agentes autônomos. Em 3 a 6 meses, a expansão da base Fortune 100 consolidará a transição da Perplexity de ferramenta de busca para camada operacional de automação de escritórios.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+          },
+          {
+            "tag": "INTERFACES DE VOZ",
+            "title": "OpenAI lança Skydive, ferramenta de controle computacional por voz de alta velocidade para o aplicativo desktop do ChatGPT",
+            "fact": "Em 14/12/2026, a OpenAI lançou o Skydive, um recurso integrado ao aplicativo desktop do ChatGPT voltado para controle de computadores por comandos de voz em tempo real. No modo de execução mais rápido demonstrado por engenheiros, o sistema é capaz de realizar até 300 cliques por minuto — marca 26 vezes superior à velocidade do modelo anterior Terra e 17 vezes mais rápida que a oferta padrão de voz da empresa.",
+            "mechanism": "O Skydive combina infraestrutura de modelos de ponta (como a arquitetura Astra) com redes de baixa latência e clientes otimizados. Devido à alta velocidade e complexidade das interações em tempo real, a OpenAI desenvolveu uma nova pilha de segurança composta por um sistema de dois estágios: uma sonda baseada nas ativações internas do modelo (análise matemática do estado neural interno do modelo) que examina e sinaliza comportamentos indesejados, seguida por um segundo sistema de raciocínio de rápida resposta para validação antes de ações críticas como pagamentos. O serviço é altamente intensivo em computação: disponível para usuários Pro, consome toda a cota semanal de uso em poucas horas (5 horas por semana no plano de US$ 100/mês ou 25 horas no plano de US$ 500/mês). As fontes não detalham o impacto térmico e energético do uso contínuo dessa interface nos servidores da OpenAI.",
+            "analysis": "",
+            "impact": "Profissionais de alta performance e usuários com limitações motoras ganham uma interface de produtividade com velocidade superior ao teclado e mouse tradicionais. O ponto de atenção é o custo proibitivo em termos de consumo de tokens, limitando o uso corporativo diário a rajadas pontuais. Em 3 a 6 meses, a adoção em massa dependerá da otimização de infraestrutura para reduzir o custo computacional por sessão de voz.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-raises-openais-high-speed-voice-controlled-computer-use/"
+          }
+        ],
+        "connections": [
+          "A injeção de capital da Nvidia na Perplexity (US$ 35B) e o plano de financiamento de data centers da Oracle até 2030 (US$ 638B em RPO) demonstram a interdependência entre fabricantes de chips, operadores de infraestrutura em nuvem e plataformas corporativas de agentes de IA."
+        ],
+        "memory_radar": [
+          {
+            "title": "Demanda por Infraestrutura de IA e Capex",
+            "rule": "Comprometimento plurianual de financiamento e RPO multibilionário em nuvem (ex: Oracle até 2030)",
+            "status": "Em expansão acelerada com uso intensivo de financiamento de fornecedores e adiantamentos"
+          },
+          {
+            "title": "Autonomia Logística Rodoviária",
+            "rule": "Operação comercial de caminhões sem motorista de segurança em rodovias interestaduais dos EUA",
+            "status": "Transição de testes plurianuais para frotas comerciais diárias em rotas específicas (Texas)"
+          },
+          {
+            "title": "Agentes Autônomos de Alta Velocidade",
+            "rule": "Interfaces multimodais de voz e computador com baixa latência e consumo intensivo de tokens",
+            "status": "Lançamento de ferramentas comerciais em planos de alta assinatura (ex: Skydive e Perplexity FDE)"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "2028",
+            "event": "Início da entrega de 75 caminhões autônomos da Kodiak AI para a DTL Transport em rotas interestaduais"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é a principal fonte de receita atual utilizada pela Shine Fusion para financiar sua rota rumo à energia comercial de fusão?",
+              "hint": "Produção de isótopos médicos"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a Oracle estruturou seu modelo financeiro para sustentar US$ 70 bilhões em despesas líquidas de capex anual sem esgotar o caixa do negócio tradicional?",
+              "hint": "Apoiando-se em prepagamentos e fornecedores"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Cruzando o lançamento do Skydive pela OpenAI e o avanço da Perplexity com agentes corporativos, qual é o principal gargalo econômico que limita a adoção contínua dessas ferramentas nos fluxos diários de escritório?",
+              "hint": "O altíssimo consumo de tokens computacionais restringe o uso a poucas horas semanais nos planos caros."
+            }
+          ]
+        },
+        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-15T11:54:58.908454"
+    },
+    {
+      "id": 58,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-15",
+      "mode": "diaria",
+      "title": "Observatório 📈 Mercado Financeiro — 15/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 15/12/2026",
+        "priming": [
+          "**Banco Central:** Ajuste nas estimativas de inflação e manutenção da postura rígida na política monetária."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "163.550 pts (-3.15%)",
+            "Forte correção na Bolsa brasileira pressionada pelo reajuste das projeções de inflação e aversão global ao risco."
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,77 (+1.07%)",
+            "Valorização cambial impulsionada pela cautela doméstica com juros e fuga de capital externo."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 82,60 (-8.41%)",
+            "Queda acentuada pressionando o setor de óleo e gás e aliviando custos globais de energia."
+          ],
+          [
+            "S&P 500",
+            "6.985 pts (-3.29%)",
+            "Despenca no mercado internacional refletindo o pessimismo global e reavaliação de ativos de risco."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Banco Central aponta crescimento nas estimativas de inflação e volta a pregar firmeza",
+            "fact": "Em 15/12/2026, o Banco Central reportou novas altas em suas estimativas oficiais para a inflação (IPCA - Índice de Preços ao Consumidor Amplo, que mede a inflação oficial do país), sinalizando a necessidade de manter uma postura rígida na condução da política monetária (conjunto de ações para controlar a quantidade de dinheiro em circulação e a taxa de juros).",
+            "mechanism": "A dinâmica funciona da seguinte forma: quando as projeções de inflação sobem, a autoridade monetária eleva ou mantém em patamares restritivos a taxa Selic (taxa básica de juros da economia) para conter o consumo e desacelerar a alta de preços. Na prática, isso encarece o crédito corporativo e de consumo, eleva a rentabilidade de títulos de renda fixa indexados ao CDI (Certificado de Depósito Interbancário, taxa que remunera empréstimos entre bancos) e reduz a atratividade do mercado acionário. A lacuna não informada nas fontes oficiais reside na magnitude exata do reajuste das projeções e no horizonte temporal detalhado pelo Copom (Comitê de Política Monetária, órgão do BC que define os juros).",
+            "analysis": "",
+            "impact": "Quem ganha são os investidores alocados em renda fixa pós-fixada atrelada ao CDI e títulos públicos prefixados de alta taxa. Quem paga a conta são as empresas listadas em Bolsa (especialmente as cíclicas e alavancadas) e os tomadores de crédito. O incentivo oculto direciona o capital institucional para a segurança da renda fixa, drenando liquidez do mercado de capitais. Como efeito de 2ª ordem em 3 a 6 meses, a retração do crédito corporativo desacelera investimentos industriais, reduz margens operacionais e pressiona o valuation (valor justo de uma empresa calculado pelo fluxo de caixa futuro) das ações no Ibovespa.",
+            "source_name": "G1 Economia",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml"
+          }
+        ],
+        "connections": [
+          "A revisão altista das estimativas de inflação pelo Banco Central eleva a curva de juros futuros (DI), o que encarece o custo de capital das empresas, resultando na forte queda do Ibovespa (-3.15%) e na valorização do Dólar (R$ 5,77) em meio ao ambiente de aversão ao risco."
+        ],
+        "memory_radar": [
+          {
+            "title": "Postura Rígida do Banco Central",
+            "rule": "Manutenção de juros elevados frente a pressões inflacionárias persistentes.",
+            "status": "Em vigor"
+          },
+          {
+            "title": "Sensibilidade da Curva DI",
+            "rule": "Reações imediatas na precificação de juros futuros baseadas no IPCA projetado.",
+            "status": "Ativo"
+          },
+          {
+            "title": "Migração de Fluxo de Risco",
+            "rule": "Saída de capital da Bolsa rumo à renda fixa de alta rentabilidade pós-fixada.",
+            "status": "Contínuo"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "16/12",
+            "event": "Divulgação de atas e notas secundárias de política monetária"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordens e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Como a revisão para cima nas estimativas de inflação pelo Banco Central impacta diretamente a atratividade do Ibovespa e da renda fixa?",
+              "hint": "Migração para renda fixa."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Qual é o efeito de 2ª ordem nos investimentos industriais corporativos provocado pela manutenção de juros restritivos ao longo de 3 a 6 meses?",
+              "hint": "Retração do crédito corporativo."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "De que maneira a desvalorização do S&P 500 (-3.29%) e a queda do Petróleo Brent (-8.41%) cruzam com a alta do dólar a R$ 5,77 para moldar o fluxo de capitais estrangeiros na Bolsa brasileira?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-15T11:52:52.805713"
+    },
+    {
+      "id": 57,
+      "category": "Geopolitica",
+      "date": "2026-12-15",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 15/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 15/12/2026",
+        "priming": [
+          "**EUA e Índia:** Acordo comercial na cúpula do G20 fixa meta de US$ 500 bilhões até 2030 com tarifa-base de 17% sobre produtos indianos",
+          "**Brasil, México e Canadá:** Encontro trilateral no G20 articula acordos comerciais para contornar o protecionismo e os tarifaços dos EUA",
+          "**Coreia do Norte:** Anúncio de aceleração de atividades nucleares e novas ogivas em resposta aos exercícios militares de Washington e Seul",
+          "**Rússia e Europa:** Kremlin rebate críticas europeias proferidas no G20 sobre a guerra na Ucrânia e condena o envio contínuo de armas a Kiev"
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Bolsa de Valores (Ibovespa)",
+            "163.550 pts (-3.15%)",
+            "Aversão global ao risco pressiona o mercado acionário brasileiro em dia de forte volatilidade."
+          ],
+          [
+            "Câmbio (Dólar Comercial)",
+            "R$ 5,77 (+1.07%)",
+            "Apreciação da divisa norte-americana reflete a busca por liquidez e o ambiente protecionista."
+          ],
+          [
+            "Commodities (Petróleo Brent)",
+            "US$ 82,59 (-8.42%)",
+            "Forte queda nos preços do petróleo pressiona ações de energia e desalinha receitas fiscais."
+          ],
+          [
+            "Mercado Externo (S&P 500)",
+            "6.985 pts (-3.29%)",
+            "Despencar dos índices americanos acompanha o tombo global diante de impasses tarifários e geopolíticos."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "EUA e Índia fecham acordo comercial provisório na cúpula do G20 com meta de US$ 500 bilhões até 2030",
+            "fact": "Em 15/12/2026, durante a cúpula do G20 em Miami (EUA), o presidente Donald Trump e o primeiro-ministro Narendra Modi firmaram um acordo comercial provisório que estabelece a meta de dobrar o comércio bilateral para US$ 500 bilhões até 2030, aplicando uma tarifa-base de 17% sobre produtos indianos em troca da redução de barreiras de Nova Délhi a mercadorias e aeronaves Boeing norte-americanas.",
+            "mechanism": "O pacto prevê que a Índia reduza ou elimine tarifas sobre todos os produtos industriais e uma ampla gama de itens agrícolas dos EUA, além de comprar US$ 500 bilhões em produtos norte-americanos nos próximos cinco anos (incluindo energia, motores de aeronaves, GPUs e carvão coqueificável). Em contrapartida, produtos indianos cruciais como smartphones e medicamentos genéricos mantêm acesso isento de tarifas ao mercado americano, e setores têxteis ganham tratamento preferencial. O texto exige análise jurídica interna estimada em dois meses e meio antes de entrar plenamente em vigor. Lacuna não informada nas fontes: o mecanismo exato de salvaguardas para proteger agricultores indianos e o cronograma detalhado das compras de tecnologia.",
+            "analysis": "",
+            "impact": "Quem ganha são os fabricantes de aeronaves e tecnologia dos EUA e os exportadores indianos de eletrônicos e fármacos; quem paga a conta são os setores industriais indianos que enfrentarão tarifas MFN (regra de nação mais favorecida, tratamento tarifário igualitário entre parceiros comerciais) mais elevadas e concorrentes globais em desvantagem. O incentivo oculto é afastar a Índia da dependência energética russa. O efeito de de 2ª ordem em 3 a 6 meses será a reconfiguração das cadeias globais de suprimento de semicondutores e centros de dados na Ásia.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml"
+          },
+          {
+            "tag": "ESTRATÉGICO",
+            "title": "Lula articula acordo com Canadá e México no G20 para blindar exportações brasileiras contra o tarifaço dos EUA",
+            "fact": "Em 15/12/2026, na cúpula do G20 na Flórida, o presidente brasileiro Luiz Inácio Lula da Silva, a presidente mexicana Claudia Sheinbaum e o primeiro-ministro canadense Mark Carney realizam um encontro trilateral para estruturar acordos comerciais bilaterais, buscando mitigar os impactos das barreiras protecionistas e investigações unilaterais impostas pelo governo de Donald Trump.",
+            "mechanism": "O governo brasileiro negocia um acordo de livre comércio com o Canadá projetado para ser concluído em até seis meses (tratando de forma individual um tema que antes englobava o Mercosul), com foco em um mercado canadense cujo PIB atingiu US$ 2,3 trilhões em 2025 e que importou US$ 7,2 bilhões do Brasil. Com o México, as conversas ocorrem em nível técnico, limitadas pela forte dependência mexicana em relação aos EUA e acordos automotivos vigentes. Lacuna não informada nas fontes: os termos exatos de compensação tarifária agrícola entre o Mercosul e o Canadá.",
+            "analysis": "",
+            "impact": "Quem ganha é o agronegócio e a indústria aeronáutica brasileira (exportadores de ouro, alumina, açúcar, café e aviões para o Canadá, e carnes e soja para o México); quem paga a conta são os exportadores focados exclusivamente no mercado dos EUA, alvos de ameaças de tarifas adicionais de 10%. A barganha oculta é a criação de um bloco alternativo nas Américas movimentando um PIB combinado de US$ 6,3 trilhões. O efeito de 2ª ordem em 3 a 6 meses será a consolidação de rotas comerciais autônomas ao USMCA (Acordo Estados Unidos-México-Canadá, tratado de livre comércio norte-americano).",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml"
+          },
+          {
+            "tag": "SEGURANÇA INTERNACIONAL",
+            "title": "Coreia do Norte anuncia aceleração de atividades nucleares e rejeita pressões de Washington por desnuclearização",
+            "fact": "Em 15/12/2026, a Coreia do Norte oficializou, através de comunicado do alto funcionário Kim Jong Sik, a aceleração de suas atividades nucleares e a expansão de seu arsenal atômico, após visitas de Kim Jong-un a instalações de enriquecimento de urânio e testes consecutivos de mísseis balísticos realizados em resposta a exercícios militares conjuntos entre EUA e Coreia do Sul.",
+            "mechanism": "Pyongyang intensifica a produção de ogivas e o enriquecimento de material c fissível em múltiplas frentes, com novas metas ambiciosas a serem ratificadas na reunião plenária do Partido dos Trabalhadores no final de dezembro. O regime norte-coreano descarta qualquer negociação que ponha em risco seu status de potência nuclear, que considera inviolável. Lacuna não informada nas fontes: a capacidade técnica real de ogivas miniaturizadas prontas para lançamento intercontinental.",
+            "analysis": "",
+            "impact": "Quem ganha é a cúpula militar norte-coreana, que consolida regime de coerção interna e externa; quem paga a conta são a Coreia do Sul e o Japão, submetidos a risco iminente de escalada militar regional. A barganha oculta é forçar os EUA a aceitar Pyongyang como potência atômica legítima em eventuais diálogos futuros. O efeito de 2ª ordem em 3 a 6 meses será o aumento de sanções preventivas do Conselho de Segurança da ONU e o reforço do escudo antimísseis ocidental na Ásia Oriental.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/15/coreia-do-norte-anuncia-aceleracao-de-atividades-nucleares-para-lidar-com-eua-e-aliados.ghtml"
+          },
+          {
+            "tag": "DIPLOMACIA",
+            "title": "Kremlin rebate críticas europeias no G20 e afirma que repúdio ocidental sabota negociações de paz na Ucrânia",
+            "fact": "Em 15/12/2026, o porta-voz do Kremlin, Dmitry Peskov, classificou como previsível a rejeição total da Europa à participação do presidente Vladimir Putin na cúpula do G20 nos EUA, rebatendo acusações de líderes como Emmanuel Macron e Andy Burnham e sustentando que o apoio militar contínuo a Kiev inviabiliza acordos de paz.",
+            "mechanism": "A Rússia utiliza o palanque do G20 — para o qual Putin discursou por videoconferência — para contrapor a linha dura da União Europeia, que imputa a Moscou a responsabilidade exclusiva pelo conflito que se aproxima de completar cinco anos em fevereiro de 2027. O Kremlin condiciona qualquer avanço de paz à aceitação de seus termos territoriais e políticos e ao fim do envio de armas ocidentais à Ucrânia. Lacuna não informada nas fontes: os termos exatos propostos por canais diplomáticos reservados entre Moscou e Washington.",
+            "analysis": "",
+            "impact": "Quem ganha é a máquina militar russa, que ganha tempo no front interno e externo; quem paga a conta é a estabilidade geopolítica europeia e a economia ucraniana. A barganha oculta é testar a coesão entre os EUA de Trump e os aliados europeus na gestão do conflito. O efeito de 2ª ordem em 3 a 6 meses será aprofundar o isolamento diplomático da UE em fóruns multilaterais e prolongar a guerra de atrito no Leste Europeu.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/15/russia-rebate-criticas-europeus-g20.ghtml"
+          }
+        ],
+        "connections": [
+          "A cúpula do G20 nos EUA funciona como o epicentro global onde o protecionismo de Donald Trump redesenha alianças simultâneas: força acordos bilaterais punitivos ou integrados com a Índia e empurra o Brasil a buscar rotas comerciais alternativas com Canadá e México, enquanto potências europeias e a Rússia colidem diretamente sobre a guerra na Ucrânia e a Coreia do Norte desafia o eixo de segurança ocidental."
+        ],
+        "memory_radar": [
+          {
+            "title": "Guerra da Ucrânia e Sanções Energéticas",
+            "rule": "Conflito completo se aproxima de 5 anos em fevereiro de 2027, mantendo o teto de preços do petróleo russo e restrições comerciais europeias.",
+            "status": "Ativo com impasse diplomático endurecido no G20"
+          },
+          {
+            "title": "Política Protecionista dos EUA (Tarifaços)",
+            "rule": "Uso sistemático de tarifas alfandegárias unilaterais (de 10% a 25%) pelo governo Trump como arma de pressão geopolítica e comercial.",
+            "status": "Em expansão com novos acordos provisórios e retaliações cruzadas"
+          },
+          {
+            "title": "Proliferação Nuclear na Península Coreana",
+            "rule": "Rejeição total de Pyongyang à desnuclearização e aceleração de enriquecimento de urânio frente a exercícios militares navais dos EUA e aliados.",
+            "status": "Crítico com escalada de testes de mísseis balísticos"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "15/12",
+            "event": "Encontro trilateral entre Brasil (Lula), México (Sheinbaum) e Canadá (Carney) na cúpula do G20"
+          },
+          {
+            "date": "31/12",
+            "event": "Reunião plenária do Partido dos Trabalhadores da Coreia do Norte para fixar novas metas nucleares"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é a principal meta comercial estabelecida pelo acordo entre EUA e Índia para o ano de 2030?",
+              "hint": "Dobar o comércio bilateral"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que o governo do México adota uma postura mais cautelosa nas negociações comerciais trilateral com o Brasil comparado ao Canadá?",
+              "hint": "Dependência econômica dos EUA"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "De que maneira a imposição de tarifas de 17% e as exigências de compra de energia e aeronaves dos EUA pela Índia impactam indiretamente a eficácia das sanções ocidentais contra a Rússia?",
+              "hint": "Pressiona fluxos de petróleo russo"
+            }
+          ]
+        },
+        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-15T11:51:16.123130"
+    },
+    {
+      "id": 56,
+      "category": "Brasil",
+      "date": "2026-12-15",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 15/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 15/12/2026",
+        "priming": [
+          "**PEC do Ajuste Fiscal (PEC 26/26):** Câmara aprova doação de pessoas jurídicas a campanhas ao derrubar restrição do Senado e reduzir o Fundo Eleitoral de R$ 5 bilhões para R$ 3,5 bilhões.",
+          "**Escândalo Banco Master:** PGR solicita ao STF o bloqueio de mais de R$ 15 bilhões em fundos ligados à estrutura Astralo nas Bahamas, com base na delação premiada de João Carlos Mansur (Reag)."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "PEC do Ajuste Fiscal (PEC 26/26)",
+            "Câmara aprovou em Plenário (11/12) a reintrodução de doações empresariais para campanhas, derrubando o limite de restrição que havia sido imposto pelo Senado.",
+            "Reduz o Fundo Especial de Financiamento de Campanha (FEFC) de R$ 5 bilhões para R$ 3,5 bilhões, abrindo espaço para o financiamento privado e reconfigurando o lobby corporativo nos mandatos."
+          ],
+          [
+            "Bloqueio de Ativos do Banco Master",
+            "PGR encaminhou pedido de bloqueio superior a R$ 15 bilhões ao Banco Central e à CVM após delação de João Carlos Mansur (Reag) homologada pelo STF.",
+            "Atinge a estrutura de fundos Astralo (com cotista final nas Bahamas), bens e ativos ligados a Daniel Vorcaro e operadores financeiros para assegurar a recuperação de proveitos ilícitos."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Câmara aprova doação de empresas a campanhas na PEC do ajuste fiscal e reduz Fundo Eleitoral para R$ 3,5 bilhões",
+            "fact": "Em votação de Plenário realizada em 11 de dezembro de 2026, os deputados aprovaram a autorização para doações de pessoas jurídicas a campanhas eleitorais dentro da PEC do ajuste fiscal (Proposta de Emenda à Constituição 26/26), relatada pelo deputado Silvio Costa Filho (Republicanos-PE), derrubando a trava imposta pelo Senado que restringia o financiamento privado estritamente à cobertura de um corte de 30% no Fundo Especial de Financiamento de Campanha (FEFC).",
+            "mechanism": "Antes, o financiamento empresarial era vedado desde a decisão do Supremo Tribunal Federal (STF) em 2015. Com a nova regra aprovada na Câmara, o FEFC é reduzido de R$ 5 bilhões para R$ 3,5 bilhões, e a diferença de recursos passa a ser buscada diretamente na iniciativa privada, modelo que replica parcialmente jurisdições estrangeiras. A norma altera o modelo de arrecadação eleitoral ao permitir aporte corporativo direto, embora o texto final enviado à promulgação ainda precise superar eventuais revisões regimentais.",
+            "analysis": "",
+            "impact": "Empresas e grandes corporações ganham canal direto de influência financeira nos pleitos, enquanto partidos dependentes de recursos públicos enfrentam retração nominal de R$ 1,5 bilhão no fundo estatal. Como efeito colateral de 2ª ordem em 3 a 6 meses, o redesenho do teto de gastos eleitorais eleva a disputa judicial em torno dos limites de gastos por candidato e intensifica o escrutínio do Tribunal Superior Eleitoral (TSE) sobre a origem cruzada dos aportes corporativos.",
+            "source_name": "Agência Câmara de Notícias",
+            "source_url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-campanhas-eleitorais"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "PGR pede o bloqueio de R$ 15 bilhões de fundos do Banco Master com base em delação premiada homologada pelo STF",
+            "fact": "A Procuradoria-Geral da República (PGR) protocolou, em 15 de dezembro de 2026, um pedido de bloqueio superior a R$ 15 bilhões de fundos de investimento ligados aos investigados no escândalo do Banco Master, direcionando a solicitação ao Banco Central e à Comissão de Valores Mobiliários (CVM) sob a chancela do presidente do STF, ministro Edson Fachin.",
+            "mechanism": "O rastreamento financeiro foi viabilizado pela colaboração premiada de João Carlos Mansur, fundador da gestora Reag, homologada no mês passado. A delação mapeou a estrutura offshore denominada Astralo — ativa desde 2021 com cotista final nas Bahamas (paraíso fiscal) —, além de transações atribuídas ao empresário Daniel Vorcaro (preso desde março) e ao advogado e operador financeiro Daniel Monteiro, abrangendo também a apreensão de cerca de R$ 80 milhões vinculados a Augusto Lima.",
+            "analysis": "",
+            "impact": "O sistema financeiro e os fundos de investimento sob gestão da Reag sofrem estrangulamento de liquidez com o congelamento em larga escala de ativos móveis, imóveis e digitais. O efeito de 2ª ordem atinge diretamente a governança de fundos estruturados no mercado de capitais brasileiro, impondo maior rigor regulatório preventivo por parte da CVM sobre gestoras independentes.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/15/pgr-pede-o-bloqueio-de-mais-de-r-15-bilhoes-de-fundos-ligados-ao-banco-master.ghtml"
+          }
+        ],
+        "connections": [
+          "A discussão sobre o financiamento privado de campanhas na PEC do ajuste fiscal esbarra diretamente nas investigações de lavagem de dinheiro e corrupção sistêmica reveladas no escândalo do Banco Master, onde operadores financeiros e empresários utilizavam complexas estruturas de fundos para canalizar recursos ilegais à atividade política."
+        ],
+        "memory_radar": [
+          {
+            "title": "Proibição de Doação Empresarial pelo STF",
+            "rule": "O Supremo Tribunal Federal declarou inconstitucional o financiamento empresarial de campanhas eleitorais no ano de 2015.",
+            "status": "Em rota de alteração constitucional pela PEC 26/26"
+          },
+          {
+            "title": "Fundo Especial de Financiamento de Campanha (FEFC)",
+            "rule": "Mecanismo público de custeio eleitoral estabelecido pela legislação brasileira para substituir as doações de pessoas jurídicas.",
+            "status": "Com teto reduzido de R$ 5 bilhões para R$ 3,5 bilhões na Câmara"
+          },
+          {
+            "title": "Operação e Liquidação do Banco Master",
+            "rule": "Processo de apuração de fraudes financeiras e lavagem de dinheiro envolvendo gestoras de fundos e autoridades com foro privilegiado.",
+            "status": "Sob relatoria no STF e bloqueios massivos ordenados pela PGR"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "16/12",
+            "event": "Continuidade do julgamento no STF sobre o marco de regras orçamentárias e desdobramentos das delações premiadas"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual foi a alteração promovida pela Câmara na PEC do ajuste fiscal em relação ao valor do Fundo Eleitoral?",
+              "hint": "Redução para R$ 3,5 bilhões"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De acordo com as investigações da PGR baseadas na delação de João Carlos Mansur, onde se localiza o cotista final da estrutura de fundos Astralo?",
+              "hint": "Paraíso fiscal nas Bahamas"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como a reintrodução das doações empresariais na PEC 26/26 interage com o histórico de escândalos de lavagem de dinheiro investigados no caso Banco Master?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-15T11:48:07.498025"
+    },
     {
       "id": 4,
       "category": "Brasil",

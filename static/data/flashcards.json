@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:51:17.950561",
+  "updated_at": "2026-12-15T11:54:58.918685",
   "flashcards": [
     {
       "id": 151,
@@ -1306,6 +1306,150 @@
       "hint": "Em expansão de fiscalização",
       "interval_days": 1,
       "next_review": "2026-12-14",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 163,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Agentes Autônomos de Alta Velocidade?",
+      "back": "Interfaces multimodais de voz e computador com baixa latência e consumo intensivo de tokens — Status: Lançamento de ferramentas comerciais em planos de alta assinatura (ex: Skydive e Perplexity FDE)",
+      "hint": "Lançamento de ferramentas comerciais em planos de alta assinatura (ex: Skydive e Perplexity FDE)",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 162,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Autonomia Logística Rodoviária?",
+      "back": "Operação comercial de caminhões sem motorista de segurança em rodovias interestaduais dos EUA — Status: Transição de testes plurianuais para frotas comerciais diárias em rotas específicas (Texas)",
+      "hint": "Transição de testes plurianuais para frotas comerciais diárias em rotas específicas (Texas)",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 161,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Demanda por Infraestrutura de IA e Capex?",
+      "back": "Comprometimento plurianual de financiamento e RPO multibilionário em nuvem (ex: Oracle até 2030) — Status: Em expansão acelerada com uso intensivo de financiamento de fornecedores e adiantamentos",
+      "hint": "Em expansão acelerada com uso intensivo de financiamento de fornecedores e adiantamentos",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 160,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Migração de Fluxo de Risco?",
+      "back": "Saída de capital da Bolsa rumo à renda fixa de alta rentabilidade pós-fixada. — Status: Contínuo",
+      "hint": "Contínuo",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 159,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Sensibilidade da Curva DI?",
+      "back": "Reações imediatas na precificação de juros futuros baseadas no IPCA projetado. — Status: Ativo",
+      "hint": "Ativo",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 158,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Postura Rígida do Banco Central?",
+      "back": "Manutenção de juros elevados frente a pressões inflacionárias persistentes. — Status: Em vigor",
+      "hint": "Em vigor",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 157,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Proliferação Nuclear na Península Coreana?",
+      "back": "Rejeição total de Pyongyang à desnuclearização e aceleração de enriquecimento de urânio frente a exercícios militares navais dos EUA e aliados. — Status: Crítico com escalada de testes de mísseis balísticos",
+      "hint": "Crítico com escalada de testes de mísseis balísticos",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 156,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Política Protecionista dos EUA (Tarifaços)?",
+      "back": "Uso sistemático de tarifas alfandegárias unilaterais (de 10% a 25%) pelo governo Trump como arma de pressão geopolítica e comercial. — Status: Em expansão com novos acordos provisórios e retaliações cruzadas",
+      "hint": "Em expansão com novos acordos provisórios e retaliações cruzadas",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 155,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Guerra da Ucrânia e Sanções Energéticas?",
+      "back": "Conflito completo se aproxima de 5 anos em fevereiro de 2027, mantendo o teto de preços do petróleo russo e restrições comerciais europeias. — Status: Ativo com impasse diplomático endurecido no G20",
+      "hint": "Ativo com impasse diplomático endurecido no G20",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 154,
+      "category": "Brasil",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Operação e Liquidação do Banco Master?",
+      "back": "Processo de apuração de fraudes financeiras e lavagem de dinheiro envolvendo gestoras de fundos e autoridades com foro privilegiado. — Status: Sob relatoria no STF e bloqueios massivos ordenados pela PGR",
+      "hint": "Sob relatoria no STF e bloqueios massivos ordenados pela PGR",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 153,
+      "category": "Brasil",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Fundo Especial de Financiamento de Campanha (FEFC)?",
+      "back": "Mecanismo público de custeio eleitoral estabelecido pela legislação brasileira para substituir as doações de pessoas jurídicas. — Status: Com teto reduzido de R$ 5 bilhões para R$ 3,5 bilhões na Câmara",
+      "hint": "Com teto reduzido de R$ 5 bilhões para R$ 3,5 bilhões na Câmara",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 152,
+      "category": "Brasil",
+      "ref_date": "2026-12-15",
+      "front": "O que você precisa lembrar sobre: Proibição de Doação Empresarial pelo STF?",
+      "back": "O Supremo Tribunal Federal declarou inconstitucional o financiamento empresarial de campanhas eleitorais no ano de 2015. — Status: Em rota de alteração constitucional pela PEC 26/26",
+      "hint": "Em rota de alteração constitucional pela PEC 26/26",
+      "interval_days": 1,
+      "next_review": "2026-12-15",
       "review_count": 0,
       "last_result": "new"
     }
