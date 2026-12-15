@@ -6,12 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-  
-<link rel="apple-touch-icon" href="./icon-192.png">
-
-
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -790,6 +784,8 @@ async function rateCard(id, result) {
   }
   toast("Revisão agendada!");
   loadAll();
+const savedGhInit = localStorage.getItem("obs_gh_token");
+if (savedGhInit) pollCloudRunStatus(savedGhInit);
 }
 
 async function submitInference(editionId, cat, dateStr, diff, encQ, qIdx = 0) {
@@ -927,6 +923,50 @@ async function saveSettings() {
   toast("Configurações salvas!");
 }
 
+let CLOUD_POLL_TIMER = null;
+
+function pollCloudRunStatus(ghToken) {
+  if (CLOUD_POLL_TIMER) clearInterval(CLOUD_POLL_TIMER);
+  const banner = document.getElementById("cloudBanner");
+  const btn = document.getElementById("btnGenToday");
+  const checkOnce = async () => {
+    try {
+      const r = await fetch("https://api.github.com/repos/dossantoslucas/observatorio-app/actions/runs?per_page=1", {
+        headers: { "Authorization": `Bearer ${ghToken}`, "Accept": "application/vnd.github+json" }
+      });
+      const data = await r.json();
+      const run = data.workflow_runs?.[0];
+      if (!run) return;
+      if (run.status === "in_progress" || run.status === "queued") {
+        btn.disabled = true;
+        btn.textContent = "⏳ Gerando...";
+        banner.style.display = "block";
+        banner.style.color = "var(--accent)";
+        const mins = Math.max(0, Math.floor((Date.now() - new Date(run.created_at).getTime()) / 60000));
+        banner.textContent = `⏳ Nuvem gerando os 4 Observatórios (Run #${run.run_number} · ${run.status} há ${mins} min)...`;
+      } else if (run.status === "completed") {
+        if (CLOUD_POLL_TIMER) { clearInterval(CLOUD_POLL_TIMER); CLOUD_POLL_TIMER = null; }
+        btn.disabled = false;
+        btn.textContent = "✨ Gerar Hoje";
+        if (banner.style.display === "block") {
+          if (run.conclusion === "success") {
+            banner.style.color = "var(--green)";
+            banner.textContent = `✅ Run #${run.run_number} concluído! Carregando novas edições...`;
+            setTimeout(() => { banner.style.display = "none"; loadAll();
+const savedGhInit = localStorage.getItem("obs_gh_token");
+if (savedGhInit) pollCloudRunStatus(savedGhInit); }, 1500);
+          } else {
+            banner.style.color = "var(--red)";
+            banner.textContent = `❌ Run #${run.run_number} terminou com status: ${run.conclusion}.`;
+          }
+        }
+      }
+    } catch {}
+  };
+  checkOnce();
+  CLOUD_POLL_TIMER = setInterval(checkOnce, 15000);
+}
+
 async function oneClickCloudGenerate() {
   if (!STATE.isCloudStatic) {
     openGenerateModal();
@@ -943,6 +983,7 @@ async function oneClickCloudGenerate() {
   btn.disabled = true;
   btn.textContent = "⏳ Gerando...";
   banner.style.display = "block";
+  banner.style.color = "var(--accent)";
   banner.textContent = "🚀 Disparando geração real dos 4 Observatórios na nuvem (GitHub Actions)...";
 
   try {
@@ -959,40 +1000,8 @@ async function oneClickCloudGenerate() {
       const errTxt = await resp.text();
       throw new Error(`HTTP ${resp.status}: ${errTxt.slice(0, 120)}`);
     }
-    banner.textContent = "⏳ Geração iniciada na nuvem! Os 4 Observatórios levam ~3–5 min. Acompanhando automaticamente...";
-    let checks = 0;
-    const timer = setInterval(async () => {
-      checks++;
-      try {
-        const r = await fetch("https://api.github.com/repos/dossantoslucas/observatorio-app/actions/runs?per_page=1", {
-          headers: { "Authorization": `Bearer ${ghToken}`, "Accept": "application/vnd.github+json" }
-        });
-        const data = await r.json();
-        const run = data.workflow_runs?.[0];
-        if (run) {
-          if (run.status === "completed") {
-            clearInterval(timer);
-            btn.disabled = false;
-            btn.textContent = "✨ Gerar Hoje";
-            if (run.conclusion === "success") {
-              banner.style.color = "var(--green)";
-              banner.textContent = "✅ Novos Observatórios publicados! Recarregando...";
-              setTimeout(() => { banner.style.display = "none"; loadAll(); }, 1500);
-            } else {
-              banner.style.color = "var(--red)";
-              banner.textContent = `❌ A execução terminou com status: ${run.conclusion}.`;
-            }
-          } else {
-            banner.textContent = `⏳ Nuvem trabalhando (${run.status})... aguarde (~${Math.max(1, 5 - Math.floor(checks / 4))} min).`;
-          }
-        }
-      } catch {}
-      if (checks > 40) {
-        clearInterval(timer);
-        btn.disabled = false;
-        btn.textContent = "✨ Gerar Hoje";
-      }
-    }, 15000);
+    banner.textContent = "⏳ Geração iniciada na nuvem (~6–8 min). Mesmo se atualizar a página, o status continua aparecendo!";
+    setTimeout(() => pollCloudRunStatus(ghToken), 5000);
   } catch (e) {
     btn.disabled = false;
     btn.textContent = "✨ Gerar Hoje";
@@ -1027,6 +1036,8 @@ async function triggerGenerate(cat) {
     STATE.category = cat;
     STATE.currentEditionId = null;
     await loadAll();
+const savedGhInit = localStorage.getItem("obs_gh_token");
+if (savedGhInit) pollCloudRunStatus(savedGhInit);
     setTimeout(() => closeModal("generateModal"), 1000);
   } catch (e) {
     st.textContent = "❌ " + e.message;
@@ -1038,9 +1049,8 @@ function closeModal(id) {
 }
 
 loadAll();
-  
-if ("serviceWorker" in navigator) { navigator.serviceWorker.register("./sw.js").catch(() => {}); }
-
+const savedGhInit = localStorage.getItem("obs_gh_token");
+if (savedGhInit) pollCloudRunStatus(savedGhInit);
 </script>
 </body>
 </html>
