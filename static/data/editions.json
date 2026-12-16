@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-16T14:59:58.328868",
+  "updated_at": "2026-12-16T15:19:19.053563",
   "editions": [
+    {
+      "id": 63,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-16",
+      "mode": "diaria",
+      "title": "Observatório 📈 Mercado Financeiro — 16/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 16/12/2026",
+        "priming": [
+          "**Azul (AZUL4):** Acordo de interline com Air France-KLM para 20 destinos no Brasil.",
+          "**Mercado Financeiro:** Ibovespa em queda de 3,31% sob pressão de aversão ao risco global."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "162.546 pts (-3.31%)",
+            "Correção técnica acentuada"
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,77 (+1.68%)",
+            "Fuga para liquidez (ativos seguros)"
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 83,78 (-1.17%)",
+            "Pressão baixista por demanda"
+          ],
+          [
+            "S&P 500",
+            "6.922 pts (-4.63%)",
+            "Risco sistêmico em Wall Street"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Azul (AZUL4) firma acordo de interline com Air France-KLM",
+            "fact": "A Azul Linhas Aéreas oficializou em 16/12/2026 um acordo de interline (venda de bilhetes conectados entre companhias) com o grupo Air France-KLM, abrangendo 20 destinos brasileiros, incluindo hubs em Campinas, Belo Horizonte e Recife.",
+            "mechanism": "O modelo de interline permite a emissão de bilhete único para voos de diferentes empresas, sem a integração profunda de sistemas do codeshare (venda de assentos em voos de terceiros). A Azul amplia sua capilaridade regional para passageiros europeus, enquanto a Air France-KLM mantém o fluxo em Guarulhos, Fortaleza, Salvador e Galeão.",
+            "analysis": "",
+            "impact": "A Azul ganha receita em moeda forte (Euro/Dólar) e aumenta a ocupação de voos regionais. O risco reside na dependência de parceiros que também operam com a rival Gol, limitando o poder de barganha da Azul. Em 3-6 meses, o efeito esperado é a melhora na margem operacional, embora o impacto no preço da ação (AZUL4) seja mitigado pelo cenário macroeconômico adverso de alta do dólar.",
+            "source_name": "G1 Economia",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml"
+          }
+        ],
+        "connections": [
+          "A desvalorização do Real (R$ 5,77) encarece o leasing de aeronaves da Azul, pressionando o fluxo de caixa apesar do novo acordo comercial."
+        ],
+        "memory_radar": [
+          {
+            "title": "Dependência Cambial",
+            "rule": "Setor aéreo brasileiro possui 70% dos custos dolarizados (combustível e leasing).",
+            "status": "Crítico com dólar acima de R$ 5,70"
+          },
+          {
+            "title": "Concentração de Mercado",
+            "rule": "Azul e Gol detêm 60% do market share doméstico.",
+            "status": "Estável"
+          },
+          {
+            "title": "Regra de Interline",
+            "rule": "Acordo comercial sem compartilhamento de código (codeshare).",
+            "status": "Operacional"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "17/12",
+            "event": "Divulgação de dados de fluxo cambial semanal pelo Banco Central"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual a principal diferença operacional entre o acordo de interline da Azul e um codeshare?",
+              "hint": "Venda de assentos integrada"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a alta do dólar para R$ 5,77 anula os benefícios de receita do novo acordo da Azul?",
+              "hint": "Custos operacionais dolarizados sobem"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Por que a parceria com a Air France-KLM, que já atua com a Gol, limita o potencial de crescimento da Azul?",
+              "hint": "Concorrência por parceiros internacionais"
+            }
+          ]
+        },
+        "generated_by": "agentic-3stage (gemini-3.1-flash-lite)",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-16T15:19:19.048865"
+    },
     {
       "id": 62,
       "category": "Brasil",

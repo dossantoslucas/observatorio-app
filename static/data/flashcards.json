@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:59:58.342905",
+  "updated_at": "2026-12-16T15:19:19.059372",
   "flashcards": [
     {
       "id": 151,
@@ -1534,6 +1534,42 @@
       "hint": "Em rota de alteração constitucional pela PEC 26/26",
       "interval_days": 1,
       "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 177,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Regra de Interline?",
+      "back": "Acordo comercial sem compartilhamento de código (codeshare). — Status: Operacional",
+      "hint": "Operacional",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 176,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Concentração de Mercado?",
+      "back": "Azul e Gol detêm 60% do market share doméstico. — Status: Estável",
+      "hint": "Estável",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 175,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Dependência Cambial?",
+      "back": "Setor aéreo brasileiro possui 70% dos custos dolarizados (combustível e leasing). — Status: Crítico com dólar acima de R$ 5,70",
+      "hint": "Crítico com dólar acima de R$ 5,70",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
       "review_count": 0,
       "last_result": "new"
     },
