@@ -10,6 +10,7 @@ Uses Gemini REST API directly (zero external dependencies) with:
 - Adaptive Inference Lab evaluator & Cognitive Profile updater
 """
 
+import os
 import json
 import re
 import calendar
@@ -266,18 +267,29 @@ def get_existing_today_model_rank(category, date_str):
 
 
 def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_usage=False):
-    check_monthly_budget_hard_stop()
-    api_key = db.get_setting("gemini_api_key", "").strip()
-    if not api_key:
+    free_key = db.get_setting("gemini_api_key", "").strip()
+    paid_key = os.environ.get("GEMINI_PAID_API_KEY", "").strip() or db.get_setting("gemini_paid_api_key", "").strip()
+    if not free_key and not paid_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
-    # Only try models strictly better than or equal to min_rank (never downgrade an existing edition!)
-    models_to_try = [m for m in MODEL_LADDER if MODEL_RANK.get(m, 0) >= min_rank]
-    if not models_to_try:
-        models_to_try = ["gemini-4-argon", "gemini-4-neon", "gemini-4-hydrogen"]
+    # Phase A: Try FREE key first (cost R$ 0,00) across free-tier eligible models
+    free_ladder = [m for m in ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"] if MODEL_RANK.get(m, 0) >= min_rank]
+    if not free_ladder:
+        free_ladder = ["gemini-4-hydrogen"]
+
+    # Phase B: Only if FREE key fails completely AND paid_key is configured, use PAID key (with hard monthly budget stop)
+    paid_ladder = [m for m in MODEL_LADDER if MODEL_RANK.get(m, 0) >= min_rank] or ["gemini-4-argon", "gemini-4-neon", "gemini-4-hydrogen"]
+
+    attempts = []
+    if free_key:
+        attempts.extend([(free_key, m, False) for m in free_ladder])
+    if paid_key:
+        attempts.extend([(paid_key, m, True) for m in paid_ladder])
 
     last_err = None
-    for model in models_to_try:
+    for api_key, model, is_paid in attempts:
+        if is_paid:
+            check_monthly_budget_hard_stop()
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         payload = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -310,23 +322,24 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_u
             um = body.get("usageMetadata") or {}
             in_tok = int(um.get("promptTokenCount") or 0)
             out_tok = int(um.get("candidatesTokenCount") or 0)
-            cost_usd, cost_brl = calc_cost_brl(model, in_tok, out_tok)
+            cost_usd, cost_brl = calc_cost_brl(model, in_tok, out_tok) if is_paid else (0.0, 0.0)
             usage = {
                 "input_tokens": in_tok,
                 "output_tokens": out_tok,
                 "total_tokens": in_tok + out_tok,
                 "cost_usd": cost_usd,
-                "cost_brl": cost_brl
+                "cost_brl": cost_brl,
+                "tier": "paid" if is_paid else "free"
             }
             if return_usage:
                 return text, model, usage
             return text, model
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="ignore")
-            last_err = f"HTTP {e.code} ({model}): {err_body[:220]}"
+            last_err = f"HTTP {e.code} ({model}/{'paid' if is_paid else 'free'}): {err_body[:200]}"
             continue
         except Exception as e:
-            last_err = f"({model}): {str(e)}"
+            last_err = f"({model}/{'paid' if is_paid else 'free'}): {str(e)}"
             continue
 
     raise RuntimeError(f"Nenhum modelo disponível >= rank {min_rank} respondeu ({last_err})")
