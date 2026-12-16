@@ -1,14 +1,9 @@
 name: Observatórios Diários (Automático 05h30)
 
 on:
-  push:
-    branches: ['main']
-    paths:
-      - 'static/**'
-      - '.github/workflows/observatorios.yml'
   schedule:
     # 05:30 Brasília (UTC-3) = 08:30 UTC -> Todos os 4 Observatórios
-    - cron: '17 8 * * *'
+    - cron: '30 8 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -24,6 +19,11 @@ on:
           - Industria_e_Tecnologia
           - morning
           - evening
+      force:
+        description: 'Forçar recriação do zero (substituir edição de hoje)?'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -36,7 +36,6 @@ concurrency:
 
 jobs:
   generate-and-publish:
-    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repositório
@@ -56,8 +55,12 @@ jobs:
           else
             SLOT="all"
           fi
-          echo "Executando slot: $SLOT"
-          python cloud_runner.py --slot "$SLOT"
+          FORCE_FLAG=""
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            FORCE_FLAG="--force"
+          fi
+          echo "Executando slot: $SLOT $FORCE_FLAG"
+          python cloud_runner.py --slot "$SLOT" $FORCE_FLAG
 
       - name: Salvar novas edições no repositório
         run: |
@@ -69,7 +72,6 @@ jobs:
 
   deploy-pages:
     needs: generate-and-publish
-    if: ${{ !cancelled() && (needs.generate-and-publish.result == 'success' || needs.generate-and-publish.result == 'skipped') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -77,11 +79,6 @@ jobs:
     steps:
       - name: Checkout atualizado
         uses: actions/checkout@v4
-      - name: Gerar ícones PNG do PWA
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin
-          rsvg-convert -w 192 -h 192 static/icon.svg -o static/icon-192.png
-          rsvg-convert -w 512 -h 512 static/icon.svg -o static/icon-512.png
       - name: Upload PWA (pasta static)
         uses: actions/upload-pages-artifact@v3
         with:
