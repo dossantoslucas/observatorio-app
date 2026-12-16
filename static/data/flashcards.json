@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:29:11.344844",
+  "updated_at": "2026-12-16T23:37:07.193298",
   "flashcards": [
     {
       "id": 151,
@@ -1534,6 +1534,42 @@
       "hint": "Em rota de alteração constitucional pela PEC 26/26",
       "interval_days": 1,
       "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 204,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Segurança Jurídica em Decisões Singulares?",
+      "back": "Choques de liminares entre ministros da Suprema Corte e conflitos de competência regimental. — Status: Sob pressão institucional e necessidade de arbitragem da presidência.",
+      "hint": "Sob pressão institucional e necessidade de arbitragem da presidência.",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 203,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Julgamentos da Trama Golpista no STF?",
+      "back": "Ações penais e dosimetrias aplicadas pela Primeira Turma a civis e militares envolvidos em 2022. — Status: Em fase de recursos de dosimetria e petições individuais.",
+      "hint": "Em fase de recursos de dosimetria e petições individuais.",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 202,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Arcabouço Fiscal e Vetos Presidenciais?",
+      "back": "Limitação de gastos públicos e restrição a reajustes de fundos partidários acima da inflação. — Status: Vigente com monitoramento contínuo pelo Executivo.",
+      "hint": "Vigente com monitoramento contínuo pelo Executivo.",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
       "review_count": 0,
       "last_result": "new"
     },

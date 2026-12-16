@@ -1,6 +1,171 @@
 {
-  "updated_at": "2026-12-16T23:29:11.336058",
+  "updated_at": "2026-12-16T23:37:07.187850",
   "editions": [
+    {
+      "id": 72,
+      "category": "Brasil",
+      "date": "2026-12-16",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 16/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 16/12/2026",
+        "priming": [
+          "**Câmara (PL PPEs):** Proibição de recusa de contas bancárias a investigados com multa de R$ 10 mil/dia por atraso e envio à sanção presidencial.",
+          "**STF (Deltan/Fux/Dino):** Choque de liminares individuais suspende e libera diplomação em meio a conflito regimental e pauta urgente no TSE.",
+          "**Câmara (Fundo Partidário):** Rejeição de urgência em projeto que migra orçamento do fundo da Justiça Eleitoral para o Poder Executivo.",
+          "**STF (Braga Netto):** Defesa protocola pedido de redução de pena de 26 para 14 anos com base na Lei da Dosimetria aprovada em setembro de 2025.",
+          "**Câmara (Estatuto do Aprendiz):** Aprovação de cotas de 5% com multas de R$ 1,5 mil por vaga não preenchida e envio à sanção de Lula."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Contas a Políticos (PL PPEs)",
+            "Bancos avaliam risco e rejeitam clientes expostos politicamente",
+            "Proibição de recusa a investigados com contas essenciais e multas de R$ 10 mil/dia"
+          ],
+          [
+            "Diplomação de Deltan (STF/TSE)",
+            "Conflito de liminares entre Flávio Dino e Luiz Fux no Supremo",
+            "Insegurança jurídica com julgamento de registro pautado no TSE para esta quinta-feira"
+          ],
+          [
+            "Fundo Partidário (Orçamento)",
+            "Recursos vinculados ao teto restrito da Justiça Eleitoral (R$ 1,2 bi em 2026)",
+            "Rejeição de urgência freia manobra para vincular verbas ao Executivo e ampliar teto"
+          ],
+          [
+            "Dosimetria Braga Netto (STF)",
+            "Condenação de 26 anos imposta pela Primeira Turma do STF em setembro de 2025",
+            "Defesa exige aplicação da Lei da Dosimetria para somatório e atenuante de multidão, reduzindo pena a 14 anos"
+          ],
+          [
+            "Estatuto do Aprendiz (CLT)",
+            "Contratação de jovens regida por regras esparsas na CLT com multas variáveis",
+            "Nova lei unifica regras, exige cota de 5% e multa R$ 1,5 mil por aprendiz não contratado"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Câmara aprova projeto que proíbe recusa de contas e crédito a políticos investigados",
+            "fact": "A Câmara dos Deputados aprovou, em 16/12/2026, com relatoria de Elmar Nascimento (União-BA), o projeto de lei que proíbe instituições financeiras e administradoras de cartões de recusarem a abertura de contas e concessão de crédito a Pessoas Politicamente Expostas (PPEs), incluindo réus e investigados em inquéritos civis, penais ou administrativos; o texto seguiu diretamente para sanção presidencial.",
+            "mechanism": "O banco fica proibido de negar serviços exclusivamente por o cliente ser PPE. Caso ocorra recusa, ela deve ser justificada por escrito em até 5 dias úteis com base técnica e objetiva (sem citar o Coaf). O cliente tem 30 dias úteis para recorrer, e o banco deve responder em 15 dias úteis, sob pena de multa diária de R$ 10 mil por atraso. A proteção estende-se a parentes até segundo grau e empresas controladas, garantindo acesso a serviços essenciais. A lacuna reside na definição exata dos parâmetros técnicos de recusa que escaparão da punição administrativa.",
+            "analysis": "",
+            "impact": "Beneficia políticos e investigados ao blindar o acesso ao sistema financeiro tradicional. Pagadores da conta em termos de imagem são o mercado nacional e o erário internacional, visto que entidades civis alertam para o risco de o Brasil reentrar na 'lista cinza' do GAFI (Grupo de Ação Financeira Internacional), encarecendo transações cambiais. Como efeito de 2ª ordem em 3 to 6 meses, bancos endurecerão exigências documentais formais para cumprir a burocracia sem incorrer na multa direta.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml"
+          },
+          {
+            "tag": "CRISE INSTITUCIONAL",
+            "title": "Decisão de Fux suspende ordem de Dino e libera diplomação de Deltan em meio a impasse no STF",
+            "fact": "Em 16/12/2026, o ministro Luiz Fux concedeu liminar suspendendo decisão do colega Flávio Dino — que havia barrado a diplomação de Deltan Dallagnol (Novo) — e determinou que a Justiça Eleitoral do Paraná proceda à diplomação do senador eleito, enquanto o presidente do TSE, Nunes Marques, agendou para o dia 17/12 o julgamento definitivo do registro de candidatura a pedido de Edson Fachin.",
+            "mechanism": "O regimento interno do STF não prevê que um ministro derrube a decisão de outro da mesma hierarquia, gerando um impasse neutralizado apenas pela execução da ordem mais recente. Fux despachou o pedido em menos de 10 minutos e submeteu o tema à Segunda Turma, onde André Mendonça pediu vista imediata para blindar a liminar, enquanto a Primeira Turma já formava maioria para confirmar o veto de Dino. A lacuna envolve a ausência de um mecanismo regimental prévio para dirimir conflitos de competência entre turmas em pedidos de urgência eleitoral.",
+            "analysis": "",
+            "impact": "Beneficia o mandato de Deltan Dallagnol no curto prazo, mas impõe severo ônus à segurança jurídica e à previsibilidade das decisões da Suprema Corte. A barganha oculta revela a estratégia das defesas de direcionar pleitos a gabinetes específicos. Como efeito colateral, a decisão acirra a divisão interna no STF e pressiona o TSE a definir a jurisprudência sobre inelegibilidades supervenientes antes da posse.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/decisao-de-fux-sobre-diplomacao-de-deltan-e-novo-episodio-da-guerra-de-decisoes-individuais-entre-ministros-stf.ghtml"
+          },
+          {
+            "tag": "ORÇAMENTÁRIO",
+            "title": "Câmara rejeita urgência de projeto que buscava transferir Fundo Partidário para o Executivo",
+            "fact": "A Câmara dos Deputados rejeitou, em 16/12/2026, por meio de votação simbólica orientada contrariamente por todos os partidos, o requerimento de urgência para o projeto de lei apresentado pelo líder do Republicanos, Augusto Coutinho (PE), que alterava a dotação orçamentária do Fundo Partidário.",
+            "mechanism": "O texto previa migrar o Fundo Partidário — que em 2026 movimentou R$ 1,2 bilhão — das rubricas da Justiça Eleitoral para o orçamento do Poder Executivo (ministérios). Como a máquina do Executivo possui um teto orçamentário global imensamente superior ao da Justiça Eleitoral, a medida abriria espaço legal para futuros congressistas aprovarem valores muito mais elevados sem esbarrar nas traves técnicas anteriores, mantendo a distribuição sob controle do TSE. A urgência foi abandonada por líderes para evitar desgaste público na mesma semana da votação do Orçamento de 2027.",
+            "analysis": "",
+            "impact": "Beneficia o controle fiscal de curto prazo ao evitar a expansão descontrolada do financiamento público de campanhas em momento de aperto fiscal. A conta recairia sobre outras áreas discricionárias do Orçamento federal caso a manobra prosperasse. Como efeito de 2ª ordem, a articulação subterrânea migra para negociações de bastidor na Comissão Mista de Orçamento (CMO) para tentar emendas alternativas.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml"
+          },
+          {
+            "tag": "JUSTIÇA",
+            "title": "Defesa de Braga Netto protocola no STF pedido de redução de pena para 14 anos com base na Lei da Dosimetria",
+            "fact": "Os advogados do general da reserva Walter Braga Netto protocolaram, em 16/12/2026, petição ao STF exigindo a aplicação retroativa da Lei da Dosimetria (validada pelo tribunal em setembro de 2025) para reduzir sua pena de 26 anos de prisão, imposta em setembro de 2025 pela Primeira Turma por participação em trama golpista, para 14 anos e 1 mês.",
+            "mechanism": "A defesa baseia o pleito em duas frentes legais: a unificação do somatório de crimes de golpe de Estado e abolição violenta do Estado Democrático de Direito ocorridos no mesmo contexto (aplicando acréscimo mínimo de um sexto) e a concessão da redução máxima de dois terços por ter o delito ocorrido em suposto contexto de multidão. Soma-se a isso a invocação de condições pessoais favoráveis (70 anos de idade, 40 anos de serviços militares e bom comportamento prisional desde a prisão preventiva em 14/12/2024).",
+            "analysis": "",
+            "impact": "Beneficia diretamente o ex-ministro e abre precedente jurídico de forte impacto para os demais condenados do núcleo golpista de 2022 que buscam atenuantes penais. O ônus recai sobre a coerência punitiva da Primeira Turma do STF. Como efeito de 2ª ordem, a decisão sobre o pedido servirá de termômetro definitivo para as defesas dos demais oficiais generais condenados nos inquéritos do Supremo.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml"
+          },
+          {
+            "tag": "TRABALHISTA",
+            "title": "Câmara aprova Estatuto do Aprendiz fixando multa de R$ 1,5 mil por descumprimento de cota",
+            "fact": "A Câmara dos Deputados aprovou, em 16/12/2026, o projeto de lei que institui o Estatuto do Aprendiz, estabelecendo multa mínima de R$ 1,5 mil por vaga não preenchida em relação à cota obrigatória de 5% de funcionários, seguindo o texto para sanção presidencial de Luiz Inácio Lula da Silva (PT).",
+            "mechanism": "O texto unifica as normas de contratação de jovens de 14 a 24 anos (com preferência para a faixa de 14 a 18 anos e inscritos no CadÚnico). A multa de R$ 1,5 mil (reduzida pela metade em relação aos R$ 3 mil aprovados inicialmente no Senado) é multiplicada pelo número de aprendizes faltantes e pelos meses de infração (limite de 5 meses). Desrespeitar outras regras do estatuto gera multa isolada de R$ 3 mil, corrigidas anualmente pela inflação. Micro e pequenas empresas do Simples Nacional, órgãos públicos e locais com menos de 7 empregados estão isentos da obrigatoriedade.",
+            "analysis": "",
+            "impact": "Beneficia jovens em vulnerabilidade social ao formalizar direitos trabalhistas (férias coincidentes com o calendário escolar, jornada máxima de 6 horas ou 8 horas para quem completou a educação básica, e vale-transporte). As empresas arcam com o custo de conformidade ou com as multas fiscalizadas pelo Ministério do Trabalho e Emprego. Como efeito de 2ª ordem, o Ministério do Trabalho deverá emitir o primeiro Censo de Aprendizagem Profissional em ciclo quinquenal previsto na nova lei.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-estatuto-do-aprendiz-com-multa-de-r-15-mil-para-empresas-que-cumprirem-cota.ghtml"
+          }
+        ],
+        "connections": [
+          "A flexibilização das regras financeiras para políticos (PL PPEs) na Câmara e a rejeição da urgência do Fundo Partidário refletem a movimentação do Congresso para blindar interesses político-partidários na reta final do ano legislativo."
+        ],
+        "memory_radar": [
+          {
+            "title": "Arcabouço Fiscal e Vetos Presidenciais",
+            "rule": "Limitação de gastos públicos e restrição a reajustes de fundos partidários acima da inflação.",
+            "status": "Vigente com monitoramento contínuo pelo Executivo."
+          },
+          {
+            "title": "Julgamentos da Trama Golpista no STF",
+            "rule": "Ações penais e dosimetrias aplicadas pela Primeira Turma a civis e militares envolvidos em 2022.",
+            "status": "Em fase de recursos de dosimetria e petições individuais."
+          },
+          {
+            "title": "Segurança Jurídica em Decisões Singulares",
+            "rule": "Choques de liminares entre ministros da Suprema Corte e conflitos de competência regimental.",
+            "status": "Sob pressão institucional e necessidade de arbitragem da presidência."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "17/12",
+            "event": "Julgamento do registro de candidatura de Deltan Dallagnol no Plenário do TSE"
+          },
+          {
+            "date": "17/12",
+            "event": "Votação do Orçamento de 2027 e dotações do Fundo Partidário na CMO e Congresso"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é o valor diário da multa imposta aos bancos em caso de atraso na justificativa de recusa de conta a pessoas politicamente expostas?",
+              "hint": "Dez mil reais diários"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a mudança da dotação do Fundo Partidário da Justiça Eleitoral para o Poder Executivo facilitaria o aumento dos repasses aos partidos?",
+              "hint": "Orçamento do Executivo maior"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como a decisão do ministro Luiz Fux em liberar a diplomação de Deltan interage diretamente com o julgamento pautado pelo ministro Nunes Marques no TSE?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 11229,
+          "output_tokens": 3885,
+          "total_tokens": 15114,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-16T23:37:07.183299"
+    },
     {
       "id": 67,
       "category": "Industria_e_Tecnologia",
@@ -424,152 +589,6 @@
         }
       },
       "created_at": "2026-12-16T23:25:11.999725"
-    },
-    {
-      "id": 64,
-      "category": "Brasil",
-      "date": "2026-12-16",
-      "mode": "diaria",
-      "title": "Observatório 🇧🇷 Brasil — 16/12/2026",
-      "data": {
-        "subtitle": "⚡ Edição Diária · 16/12/2026",
-        "priming": [
-          "**Compliance Bancário e PEPs:** Câmara aprova PL que proíbe recusa de conta a investigados sob multa de R$ 10 mil por dia",
-          "**Controle Jurisdicional Eleitoral:** TSE pauta julgamento definitivo de Deltan após embate monocrático entre Dino e Fux no STF",
-          "**Regulação Concorrencial Digital:** Senado envia à sanção o PL 4.675/2025 que dá poderes prévios ao Cade sobre big techs",
-          "**Financiamento Partidário:** Câmara barra urgência de projeto que transfere base do Fundo Partidário para o Executivo"
-        ],
-        "panel_columns": [
-          "Fato / Medida",
-          "Situação Hoje",
-          "Impacto Prático"
-        ],
-        "panel_rows": [
-          [
-            "Proibição de veto bancário a Pessoas Politicamente Expostas (PEPs)",
-            "Instituições aplicam filtros autônomos de compliance e podem recusar clientes de risco",
-            "Bancos são obrigados a justificar recusa em 5 dias sob pena de multa diária de R$ 10 mil"
-          ],
-          [
-            "Definição da diplomação de Deltan Dallagnol ao Senado",
-            "Guerra de liminares entre Flávio Dino e Luiz Fux gerou ordens conflitantes no mesmo dia",
-            "Plenário do TSE assume a deliberação com foco em pacificar a competência da Justiça Eleitoral"
-          ],
-          [
-            "Marco concorrencial das grandes plataformas digitais",
-            "Cade atua de forma repressiva após a comprovação de infrações à ordem econômica",
-            "Cade passa a exigir obrigações preventivas de grupos sistêmicos com vacância de 60 dias"
-          ],
-          [
-            "Transferência da dotação orçamentária do Fundo Partidário",
-            "Recursos do fundo estão vinculados ao teto orçamentário restrito da Justiça Eleitoral",
-            "Rejeição da urgência preserva tramitação ordinária e barra expansão imediata no Orçamento 2027"
-          ]
-        ],
-        "topics": [
-          {
-            "tag": "ALTO IMPACTO",
-            "title": "Câmara aprova projeto que veta recusa de serviços bancários a políticos e investigados",
-            "fact": "Segundo reportou o portal G1, a Câmara dos Deputados aprovou em 16/12/2026 o projeto de lei que proíbe instituições financeiras de negarem abertura de conta corrente ou concessão de crédito a Pessoas Politicamente Expostas (agentes públicos com prerrogativas de decisão), inclusive investigados. O relator, deputado Elmar Nascimento (União-BA), restabeleceu o trecho que veda a exclusão de cidadãos sob inquéritos policiais, procedimentos civis ou termos circunstanciados, revertendo supressão feita previamente pelo Senado Federal. O texto final segue agora para a sanção do presidente da República.",
-            "mechanism": "Antes da matéria, as regras de compliance (conformidade preventiva contra delitos financeiros) conferiam aos bancos liberdade negocial para rejeitar clientes classificados como alto risco de lavagem de dinheiro. Com o texto aprovado, a recusa passa a ser excepcional e precisa ser fundamentada formalmente em até cinco dias úteis com embasamento técnico e objetivo, sem expor relatórios enviados ao Conselho de Controle de Atividades Financeiras (órgão federal de inteligência financeira). O cliente tem direito a recurso no prazo de 30 dias úteis, com réplica obrigatória da instituição em 15 dias úteis, sujeitando a instituição a uma multa de R$ 10 mil por dia de descumprimento de prazos. A cobertura estende-se expressamente a cônjuges, companheiros, pais, filhos, netos, enteados, estreitos colaboradores e pessoas jurídicas controladas por essas figuras.",
-            "analysis": "",
-            "impact": "A medida protege parlamentares e familiares contra cancelamentos e vetos operacionais unilaterais das redes bancárias, transferindo para o sistema financeiro o ônus do risco regulatório e a obrigação de manutenção de contas essenciais. Por outro lado, entidades do setor financeiro e organizações anticorrupção alertam que o dispositivo constrange a autonomia preventiva dos departamentos de compliance e amplia o risco de o Brasil ser rebaixado para a lista cinza do Grupo de Ação Financeira Internacional (organismo global de combate à lavagem). No horizonte de médio prazo, o setor bancário pode recorrer à via judicial de controle de constitucionalidade ou encarecer as operações de crédito via tarifas de conformidade para compensar a contingência de multas diárias.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml"
-          },
-          {
-            "tag": "ALTO IMPACTO",
-            "title": "TSE pauta julgamento de Deltan após intervenção de Fachin diante de impasse no STF",
-            "fact": "De acordo com informações apuradas pela TV Globo e divulgadas pelo portal G1, o presidente do Tribunal Superior Eleitoral, ministro Kassio Nunes Marques, marcou para 17/12/2026, às 10h, o julgamento em plenário sobre a validade do registro de candidatura do senador eleito pelo Paraná, Deltan Dallagnol (Novo). O agendamento decorreu de manifestação oficial do presidente do Supremo Tribunal Federal, ministro Edson Fachin, após decisões individuais antagônicas no STF: Flávio Dino havia determinado a suspensão da diplomação até deliberação do TSE, enquanto Luiz Fux revogou a ordem monocrática anterior e ordenou a continuidade dos procedimentos de diplomação no Tribunal Regional Eleitoral do Paraná.",
-            "mechanism": "O conflito teve origem na divergência sobre o rito jurisdicional eleitoral após o ministro Floriano de Azevedo Marques reformar monocraticamente a vitória de Deltan no TRE-PR (onde o registro fora aprovado por 4 a 3). Nunes Marques concedeu liminar eleitoral validando os 2,9 milhões de votos do candidato (25,1% dos votos válidos) até julgamento final. No STF, medidas cautelares sucessivas criaram ordens contraditórias sobre a competência para sustar a diplomação. A iniciativa de Fachin buscou frear a escalada de liminares individuais afirmando que a análise de elegibilidade ou inelegibilidade é atribuição primária e privativa da Justiça Eleitoral.",
-            "analysis": "",
-            "impact": "A inclusão célere em pauta visa assegurar estabilidade institucional antes do encerramento do ano judiciário, definindo se a segunda cadeira do Paraná no Senado será formalmente ocupada pelo ex-procurador ou se haverá retotalização de votos com posse do suplente imediato. O Ministério Público Eleitoral já emitiu parecer favorável à validação do registro. Contudo, caso o plenário do TSE vote pela invalidação da candidatura sob o fundamento de violação à Lei da Ficha Limpa (norma que veda candidatura de demissionários sob investigação), o tema fatalmente retornará ao Plenário do STF via recurso extraordinário, mantendo aceso o teste de autoridade entre colegiados judiciais nos primeiros meses de 2027.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/nunes-marques-atende-pedido-de-fachin-e-vai-incluir-o-caso-do-deltan-na-pauta-de-quinta-do-tse.ghtml"
-          },
-          {
-            "tag": "REGULAÇÃO",
-            "title": "Senado aprova regulação concorrencial de mercados digitais e remete PL à sanção",
-            "fact": "Conforme noticiou a Agência Senado, o Plenário aprovou em 16/12/2026, por 39 votos favoráveis a 34 contrários, o Projeto de Lei 4.675/2025, de autoria do Poder Executivo, que disciplina a concorrência nos mercados digitais e concede poderes de atuação preventiva ao Conselho Administrativo de Defesa Econômica (Cade). O relator da matéria, senador Veneziano Vital do Rêgo (MDB-PB), manteve o texto consolidado pela Câmara dos Deputados e rejeitou todas as emendas de plenário. A proposta segue para a sanção presidencial com prazo de 60 dias após a publicação oficial para entrada em vigor.",
-            "mechanism": "A legislação modifica a Lei de Defesa da Concorrência ao instituir dentro da estrutura atual do Cade a Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Consumidor em Mercados Digitais. A unidade será chefiada por servidor indicado pelo presidente da República e sabatinado pelo Senado para mandato de dois anos, permitida uma recondução. O Tribunal do Cade ganha poder de enquadrar de cinco a dez plataformas digitais com relevância sistêmica, podendo impor previamente obrigações como portabilidade direta de dados, proibição de venda casada e veto ao autofavorecimento de serviços próprios. O texto veda expressamente qualquer intervenção na moderação de conteúdos de usuários e exige representação jurídica permanente no país sob multa de até R$ 5 milhões.",
-            "analysis": "",
-            "impact": "Pequenos desenvolvedores, empresas dependentes de ecossistemas digitais e setores representados por CNI e Febraban ganham barreiras de proteção antitruste contra práticas abusivas de ecossistemas fechados de tecnologia. As empresas de grande porte classificadas no regime arcarão com custos operacionais de adaptação de sistemas, auditorias de algoritmos concorrenciais e risco sancionatório perante o Cade. Em contrapartida, parlamentares da oposição alertaram para a delegação de poderes discricionários excessivos a um colegiado administrativo composto por indicados políticos, antecipando uma onda de judicializações assim que os primeiros atos normativos da nova superintendência forem publicados em 2027.",
-            "source_name": "Agência Senado",
-            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/regulamentacao-dos-mercados-digitais-vai-a-sancao"
-          },
-          {
-            "tag": "PODER LEGISLATIVO",
-            "title": "Câmara rejeita urgência de proposta que alteraria teto do Fundo Partidário",
-            "fact": "Segundo reportado pelo portal G1, o Plenário da Câmara dos Deputados rejeitou em votação simbólica em 16/12/2026 o requerimento de urgência para o projeto de lei de autoria do deputado Augusto Coutinho (Republicanos-PE), que pretendia alterar a fonte orçamentária do Fundo Especial de Assistência Financeira aos Partidos Políticos. A votação contou com orientação contrária de todas as bancadas partidárias, conduzida pelo presidente da Casa, Hugo Motta (Republicanos-PB). Com a rejeição do rito abreviado, o texto permanece aguardando tramitação regular pelas comissões temáticas permanentes.",
-            "mechanism": "O dispositivo legal em debate transfere a vinculação dos recursos do Fundo Partidário das verbas próprias da Justiça Eleitoral para a base orçamentária geral do Poder Executivo. Como a dotação global do Executivo é significativamente maior, a mudança elevaria substancialmente o teto de gastos que os parlamentares poderiam destinar às agremiações partidárias na Lei Orçamentária Anual. A proposta mantinha o Tribunal Superior Eleitoral exclusivamente na função de distribuir os valores entre os diretórios. Em 2026, o fundo distribuiu R$ 1,2 bilhão após vetos do Poder Executivo fundamentados em regras fiscais.",
-            "analysis": "",
-            "impact": "A bancada de líderes barrou o requerimento de urgência para estancar desgastes de imagem pública simultâneos à aprovação recente do retorno de doações empresariais de campanha e às negociações orçamentárias finais na Comissão Mista de Orçamento. Ganha a previsibilidade das contas públicas no curto prazo, impedindo a realocação imediata de verbas de ministérios finalísticos para custeio partidário em 2027. Contudo, como o mérito não foi rejeitado em definitivo, as cúpulas partidárias preservam o projeto como ativo de barganha para ser rearticulado em momento de menor pressão das votações de ajuste fiscal.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml"
-          }
-        ],
-        "connections": [
-          "A pressão sobre o sistema institucional manifestou-se de forma coordenada entre os Poderes: enquanto o Legislativo protegeu sua própria esfera ao aprovar o PL contra vetos bancários a políticos e manteve em reserva o projeto do Fundo Partidário, o Judiciário enfrentou tensões no controle de elegibilidade de parlamentares com o embate entre Dino e Fux desaguando no plenário do TSE.",
-          "O Congresso reforçou sua atuação regulatória de final de ano avançando matérias setoriais complexas por vias céleres: aplicou regras rígidas sobre as instituições financeiras na tutela de clientes políticos e aprovou o PL 4.675/2025 para regular preventivamente as big techs via Cade, em ambos os casos subordinando práticas corporativas privadas à supervisão estatal direta."
-        ],
-        "memory_radar": [
-          {
-            "title": "Blindagem de PEPs no Sistema Bancário",
-            "rule": "Instituições financeiras são proibidas de recusar conta a políticos e investigados; resposta obrigatória em 5 dias sob multa de R$ 10 mil diários",
-            "status": "Aprovado pelo Congresso; aguardando sanção presidencial"
-          },
-          {
-            "title": "Marco Concorrencial de Mercados Digitais",
-            "rule": "Criação de superintendência especial no Cade com poder de impor obrigações preventivas a 5 a 10 big techs de relevância sistêmica",
-            "status": "Aprovado no Senado por 39 a 34; encaminhado à sanção"
-          },
-          {
-            "title": "Base de Cálculo do Fundo Partidário",
-            "rule": "Tentativa de transferir dotação da Justiça Eleitoral para o Poder Executivo para expandir teto financeiro dos partidos",
-            "status": "Urgência rejeitada na Câmara; tramita em rito ordinário"
-          }
-        ],
-        "agenda": [
-          {
-            "date": "17/12",
-            "event": "Sessão plenária do Tribunal Superior Eleitoral às 10h para julgamento do registro de candidatura e diplomação de Deltan Dallagnol"
-          }
-        ],
-        "inference_lab": {
-          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
-          "questions": [
-            {
-              "level": "facil",
-              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual é o prazo estabelecido para que as instituições bancárias justifiquem formalmente a recusa de atendimento a pessoas politicamente expostas e qual a penalidade pecuniária diária em caso de atraso?",
-              "hint": "Cinco dias, dez mil"
-            },
-            {
-              "level": "medio",
-              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "De que forma a transferência da dotação orçamentária do Fundo Partidário da Justiça Eleitoral para o Poder Executivo viabilizaria um montante global maior repassado aos partidos políticos?",
-              "hint": "Teto orçamentário mais amplo"
-            },
-            {
-              "level": "dificil",
-              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Considerando os critérios aprovados no PL 4.675/2025 para a atuação da nova superintendência do Cade e os temores de inclusão do Brasil na lista cinza do Gafi pelo PL das PEPs, quais vulnerabilidades regulatórias o país atrai perante organismos internacionais e investidores ao alterar simultaneamente o direito concorrencial e os protocolos de compliance financeiro?",
-              "hint": ""
-            }
-          ]
-        },
-        "generated_by": "agentic-3stage (gemini-3.8-flash)",
-        "mode_label": "⚡ Edição Diária",
-        "usage": {
-          "input_tokens": 8747,
-          "output_tokens": 3960,
-          "total_tokens": 12707,
-          "cost_usd": 0.0,
-          "cost_brl": 0.0,
-          "tier": "free"
-        }
-      },
-      "created_at": "2026-12-16T23:24:01.543232"
     },
     {
       "id": 59,
