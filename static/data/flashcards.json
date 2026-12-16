@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:46:24.350837",
+  "updated_at": "2026-12-16T00:30:27.653634",
   "flashcards": [
     {
       "id": 151,
@@ -1534,6 +1534,54 @@
       "hint": "Em rota de alteração constitucional pela PEC 26/26",
       "interval_days": 1,
       "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 174,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: PL 4.133/2023 (Compras Públicas e Reciprocidade)?",
+      "back": "Margem de preferência de até 20% (geral) e 30% (sustentabilidade/inovação local); licitações exclusivas para capital nacional e retaliações comerciais. — Status: Aprovado no Senado; aguarda sanção presidencial",
+      "hint": "Aprovado no Senado; aguarda sanção presidencial",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 173,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: PL 1.361/2025 (Lei de Incentivo à Reciclagem)?",
+      "back": "Torna permanente a Lei 14.260/2021 e amplia teto de dedução do IR devido de 1% para 4%. — Status: Aprovado no Senado; aguarda sanção presidencial",
+      "hint": "Aprovado no Senado; aguarda sanção presidencial",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 172,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: MP do Desenrola Brasil 3.0 + Gás do Povo?",
+      "back": "Compra de R$ 150 bi em dívidas de até R$ 10 mil com deságio de 90% (R$ 15 bi da União); +R$ 750 mi no FGHab; Gás do Povo prorrogado por 5 anos. — Status: Texto-base aprovado na Câmara; prazo até março de 2027",
+      "hint": "Texto-base aprovado na Câmara; prazo até março de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 171,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: PL das PEPs (Acesso Bancário a Políticos)?",
+      "back": "Veda recusa só por exposição política; multa de R$ 10 mil/dia por atraso em justificativa; prazo de PEP reduzido de 5 anos para 180 dias. — Status: Aprovado no Senado (42x30); retorna à Câmara",
+      "hint": "Aprovado no Senado (42x30); retorna à Câmara",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
       "review_count": 0,
       "last_result": "new"
     }

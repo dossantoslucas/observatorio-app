@@ -1,6 +1,145 @@
 {
-  "updated_at": "2026-12-15T23:46:24.344689",
+  "updated_at": "2026-12-16T00:30:27.646031",
   "editions": [
+    {
+      "id": 62,
+      "category": "Brasil",
+      "date": "2026-12-16",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 16/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 16/12/2026",
+        "priming": [
+          "**PL das PEPs (Senado, 42x30):** proíbe bancos de negar conta ou crédito só por exposição política e reduz quarentena de 5 anos para 180 dias.",
+          "**MP do Desenrola 3.0 (Câmara):** autoriza compra de R$ 150 bilhões em dívidas por R$ 15 bilhões (deságio de 90%) e prorroga Gás do Povo por 5 anos.",
+          "**PL 1.361/2025 (Senado → Sanção):** quadruplica teto de dedução do IR na reciclagem (de 1% para 4%) e torna o benefício permanente.",
+          "**PL 4.133/2023 (Senado → Sanção):** eleva margem de preferência nacional em licitações a até 30% e amplia retaliações comerciais."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Veto à recusa bancária de PEPs",
+            "Aprovado no Senado (42x30); volta à Câmara",
+            "Multa de R$ 10 mil/dia por atraso em justificativa; risco Gafi se deputados restaurarem prisão"
+          ],
+          [
+            "MP do Desenrola 3.0 + Gás do Povo",
+            "Texto-base aprovado na Câmara; faltam destaques",
+            "Desembolso de R$ 15 bi por R$ 150 bi em dívidas; +R$ 750 mi no FGHab e gás até 2031"
+          ],
+          [
+            "PL 1.361/2025 (Incentivo à Reciclagem)",
+            "Aprovado no Senado; segue para sanção",
+            "Teto de dedução do IR sobe de 1% para 4% em caráter definitivo"
+          ],
+          [
+            "PL 4.133/2023 (Compras Públicas e Reciprocidade)",
+            "Aprovado no Senado; segue para sanção",
+            "União pode pagar até 30% mais caro por produto nacional e restringir capital estrangeiro"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Senado veda recusa bancária a políticos e corta quarentena de PEP para 180 dias",
+            "fact": "O Plenário do Senado aprovou nesta terça-feira (15/12/2026), por 42 votos a 30, o projeto relatado por Cid Gomes (PSB-CE) e lido por Dr. Hiran (PP-RR) que proíbe bancos, administradoras de cartão e meios de pagamento de recusar conta ou crédito exclusivamente pela condição de Pessoa Politicamente Exposta (PEP). Pautado em 4/12 pelo presidente da Casa, Davi Alcolumbre (União Brasil-AP), diretamente em Plenário sem passar pelas comissões temáticas, o texto foi alterado em relação à versão da Câmara e retorna agora para análise final dos deputados.",
+            "mechanism": "Hoje, normas de prevenção à lavagem de dinheiro exigem monitoramento reforçado de PEPs, mas permitem a recusa comercial pela instituição. Pelo texto do Senado, a negativa só por exposição política fica vetada, devendo eventual recusa ser justificada por escrito em até 5 dias úteis com base técnica objetiva — sem expor comunicações ao Coaf (órgão brasileiro de inteligência financeira) —, com prazo de 30 dias úteis para recurso e 15 dias úteis para resposta em segunda instância, sob multa de R$ 10 mil por dia de atraso revertida a um novo fundo do Banco Central. Após pressão de entidades civis e emendas de Alessandro Vieira (MDB-SE) e Vanderlan Cardoso (PSD-GO), o relator excluiu a pena de prisão de dirigentes bancários e retirou a proteção a investigados e réus sem condenação definitiva; já uma mudança de última hora de Dr. Hiran reduziu o prazo de enquadramento como PEP de 5 anos para 180 dias após a saída do cargo. A regra abrange mandatários eletivos, ministros, membros de tribunais e do MP, cúpulas partidárias, autoridades estrangeiras, familiares até o segundo grau, estreitos colaboradores e empresas controladas por eles, com vigência em 180 dias após publicação. As fontes não informam o número oficial do projeto nem a data da votação original na Câmara.",
+            "analysis": "",
+            "impact": "Ganham políticos, parentes e empresas vinculadas ao assegurarem acesso obrigatório a conta de serviços essenciais e barreira jurídica contra cancelamentos unilaterais (como o caso citado por Jaques Wagner envolvendo recusa na plataforma Wise); perdem os bancos e fintechs — representados por Febraban, ABBC, Abecs, Abipag, Abranet e Zetta — que passam a arcar com custos de compliance (conformidade às normas legais e internas) e contencioso administrativo sob risco de multa diária. O ponto crítico de 2ª ordem em 3 a 6 meses está na volta à Câmara: como os deputados dão a palavra final, podem restaurar a criminalização de bancários e a blindagem a réus, expondo o Brasil à 'lista cinza' do Gafi (órgão global contra lavagem de dinheiro) — que já reúne 18 jurisdições em outubro de 2026 —, o que encareceria operações financeiras externas e afastaria capital estrangeiro.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-proibe-bancos-de-recusar-abertura-de-conta-e-credito-a-politicos.ghtml"
+          },
+          {
+            "tag": "ORÇAMENTO E CRÉDITO",
+            "title": "Câmara aprova texto-base do Desenrola 3.0 com deságio de 90% e prorroga Gás do Povo",
+            "fact": "A Câmara dos Deputados aprovou nesta terça-feira (15/12/2026) o texto-base da medida provisória enviada pelo governo federal em setembro que cria o Desenrola Brasil 3.0, restando ainda a votação dos destaques antes de a matéria seguir ao Senado. Relatada pelo senador Cid Gomes (PSB-CE), a MP precisa ser convertida em lei pelo Congresso até março de 2027 para não perder a validade.",
+            "mechanism": "O programa mira um estoque de R$ 300 bilhões em dívidas de até R$ 10 mil com até 4 anos e meio de atraso, buscando alcançar 50% desse total (R$ 150 bilhões) por meio de quitação à vista ou parcelada. Na operação central, a União comprará as carteiras de crédito diretamente dos bancos com deságio (desconto sobre o valor original da dívida) de 90%, estimando desembolso de R$ 15 bilhões para adquirir os R$ 150 bilhões em créditos podres. Além do desenho original, Cid Gomes incorporou dois jabutis (trechos estranhos inseridos em outro projeto): autorizou um novo aporte de R$ 750 milhões no FGHab (fundo garantidor de crédito habitacional popular) com regulamentação de riscos por ato conjunto da Fazenda e das Cidades, e prorrogou o programa Gás do Povo por mais cinco anos, condicionando a despesa à disponibilidade orçamentária. As fontes não informam o número da MP, o placar da votação na Câmara nem o cronograma dos destaques.",
+            "analysis": "",
+            "impact": "Devedores de baixa renda ganham liquidação de passivos de até R$ 10 mil e bancos recebem R$ 15 bilhões à vista para limpar balanços de créditos de difícil recuperação; a conta imediata recai sobre o Tesouro Nacional (R$ 15 bilhões no Desenrola e R$ 750 milhões no FGHab), além da pressão fiscal futura da prorrogação quinquenal do Gás do Povo. A barganha política explícita trocou a celeridade do programa de crédito pela garantia de continuidade de subsídios habitacionais e energéticos; como efeito de 2ª ordem até março de 2027, o adiamento de ajustes orçamentários para o Executivo e a dependência de dotações futuras tendem a ampliar a disputa por espaço fiscal no Orçamento de 2027.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml"
+          },
+          {
+            "tag": "POLÍTICA FISCAL",
+            "title": "Senado aprova e envia à sanção aumento de 1% para 4% na dedução de IR da reciclagem",
+            "fact": "O Senado Federal aprovou nesta terça-feira (15/12/2026) o PL 1.361/2025, que altera a Lei de Incentivo à Reciclagem (Lei 14.260/2021) para tornar permanentes os benefícios fiscais do setor e quadruplicar o limite de abatimento do Imposto de Renda de empresas patrocinadoras. Como já havia passado pela Câmara, a proposta segue diretamente para sanção presidencial.",
+            "mechanism": "A legislação de 2021 previa caráter temporário e limitava em 1% o teto de dedução do IR devido pelas pessoas jurídicas financiadoras de projetos ligados à cadeia de reciclagem. Com a aprovação do PL 1.361/2025, o benefício perde o prazo de validade e o teto de abatimento sobe para 4% do imposto devido. O áudio oficial do Senado e a fonte extraída não informam o placar da votação, o nome do relator no texto principal, as regras de enquadramento dos projetos beneficiados nem a estimativa oficial de renúncia fiscal (tributo que o Estado deixa de arrecadar) anual com a ampliação da alíquota.",
+            "analysis": "",
+            "impact": "Indústrias recicladoras e empresas tributadas pelo lucro real ganham previsibilidade permanente e um incentivo fiscal quatro vezes maior para direcionar parte do IR devido a projetos próprios ou de terceiros, enquanto a União e os fundos constitucionais (FPE e FPM, alimentados pela arrecadação de IR) pagam a conta via queda na receita líquida. Em 3 a 6 meses após eventual sanção, a permanência do benefício sem teto global explícito nas fontes tende a intensificar a competição entre setores por renúncias tributárias no Congresso, dificultando metas de consolidação fiscal em um cenário de despesas crescentes.",
+            "source_name": "Senado Federal",
+            "source_url": "https://www12.senado.leg.br/noticias/audios/2026/12/incentivos-fiscais-permanentes-para-a-industria-da-reciclagem-vao-a-sancao"
+          },
+          {
+            "tag": "COMPRAS PÚBLICAS",
+            "title": "PL das compras públicas vai à sanção com margem de até 30% e veto a estrangeiras",
+            "fact": "O Plenário do Senado aprovou nesta terça-feira (15/12/2026) o PL 4.133/2023, de autoria do deputado Heitor Schuch (PSB-RS) e relatado por Flávio Arns (PSB-PR) — após passagem pela relatoria de Cid Gomes na CAE —, consolidando um novo marco de política industrial, compras públicas e retaliação comercial. Prioridade do governo para o fim do ano legislativo, o texto segue para sanção presidencial mesmo sob protesto do líder da oposição, Rogerio Marinho (PL-RN).",
+            "mechanism": "O projeto altera a Lei de Licitações, as normas de concessões, PPPs e comércio exterior em três frentes: 1) eleva a margem de preferência nas licitações para até 20% a bens e serviços nacionais e até 30% quando envolverem sustentabilidade ou desenvolvimento tecnológico local (antes, o limite de 20% restringia-se a inovação/tecnologia ou dependia de regulamentação); 2) permite editais exclusivos para bens nacionais ou para empresas de capital nacional cujo controle efetivo pertença permanentemente a residentes no Brasil ou entidades públicas, com extinção contratual em caso de troca de controle, sob justificativa de segurança nacional, ordem pública ou setor estratégico; e 3) autoriza o Executivo a impor restrições comerciais, financeiras, tributárias e patrimoniais — além de barrar acesso a capital, licitações e subsídios — contra países que adotem barreiras unilaterais ao Brasil. A política industrial deverá ser apresentada no 1º ano de cada mandato, avaliada a cada dois anos e exigir demonstrativos anuais das beneficiadas, que perdem o incentivo por 1 a 3 anos se descumprirem metas (salvo força maior). As fontes não informam o placar da votação nem o impacto fiscal estimado da margem de 20% a 30% sobre o orçamento de compras da União.",
+            "analysis": "",
+            "impact": "Fornecedores locais dos setores naval, petróleo e gás, energias renováveis e infraestrutura digital ganham reserva de mercado e proteção de preço frente a importados, ao passo que o contribuinte e os órgãos compradores arcam com sobrepreço potencial de até 30% nas contratações e menor concorrência em PPPs e concessões. Como alerta de 2ª ordem em 3 a 6 meses, o uso discricionário das cláusulas de exclusividade de capital nacional e das retaliações financeiras pode provocar contenciosos na OMC, medidas recíprocas de parceiros comerciais e retração de investidores estrangeiros em licitações de infraestrutura.",
+            "source_name": "Senado Federal",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/medidas-de-apoio-a-industria-nacional-seguem-para-sancao"
+          }
+        ],
+        "connections": [
+          "Eixo de relatoria concentrado: o senador Cid Gomes (PSB-CE) atuou como peça-chave nos três principais pacotes econômicos e institucionais do dia — relatando o PL das PEPs no Plenário do Senado, a MP do Desenrola 3.0 (com os jabutis do FGHab e Gás do Povo) e o PL 4.133/2023 na CAE — funcionando como fiador de acordos transversais entre Planalto e Congresso no encerramento do ano legislativo.",
+          "Pressão fiscal e parafiscal em cascata: em um único dia, o Legislativo avançou simultaneamente com R$ 15 bilhões de desembolso previsto no Desenrola 3.0, R$ 750 milhões extras no FGHab, extensão de cinco anos do Gás do Povo, quadruplicação permanente da renúncia de IR para reciclagem (1% para 4%) e autorização para a União pagar até 30% a mais em compras públicas nacionais.",
+          "Atrito com o capital internacional e risco regulatório: a soma entre o afrouxamento das regras de compliance bancário para PEPs (com risco de 'lista cinza' do Gafi se a Câmara endurecer o texto) e a autorização para restringir licitações a empresas de capital nacional e retaliar fluxos de capital estrangeiro eleva o prêmio de risco regulatório percebido por investidores externos."
+        ],
+        "memory_radar": [
+          {
+            "title": "PL das PEPs (Acesso Bancário a Políticos)",
+            "rule": "Veda recusa só por exposição política; multa de R$ 10 mil/dia por atraso em justificativa; prazo de PEP reduzido de 5 anos para 180 dias.",
+            "status": "Aprovado no Senado (42x30); retorna à Câmara"
+          },
+          {
+            "title": "MP do Desenrola Brasil 3.0 + Gás do Povo",
+            "rule": "Compra de R$ 150 bi em dívidas de até R$ 10 mil com deságio de 90% (R$ 15 bi da União); +R$ 750 mi no FGHab; Gás do Povo prorrogado por 5 anos.",
+            "status": "Texto-base aprovado na Câmara; prazo até março de 2027"
+          },
+          {
+            "title": "PL 1.361/2025 (Lei de Incentivo à Reciclagem)",
+            "rule": "Torna permanente a Lei 14.260/2021 e amplia teto de dedução do IR devido de 1% para 4%.",
+            "status": "Aprovado no Senado; aguarda sanção presidencial"
+          },
+          {
+            "title": "PL 4.133/2023 (Compras Públicas e Reciprocidade)",
+            "rule": "Margem de preferência de até 20% (geral) e 30% (sustentabilidade/inovação local); licitações exclusivas para capital nacional e retaliações comerciais.",
+            "status": "Aprovado no Senado; aguarda sanção presidencial"
+          }
+        ],
+        "agenda": [],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "No desenho aprovado pela Câmara para o Desenrola 3.0, por que a União estima gastar R$ 15 bilhões para retirar até R$ 150 bilhões em dívidas do mercado, e qual foi o custo adicional incluído pelo relator para o FGHab?",
+              "hint": "Deságio de 90% e aporte"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Embora o Senado tenha retirado a prisão de bancários e a proteção a réus no PL das PEPs, por que o setor financeiro e entidades de transparência ainda apontam risco de o Brasil entrar na 'lista cinza' do Gafi?",
+              "hint": "Retorno à Câmara original"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando juntos a margem de preferência de até 30% em licitações (PL 4.133/2023), o novo teto permanente de 4% no IR da reciclagem (PL 1.361/2025) e os desembolsos e prorrogações da MP do Desenrola 3.0, qual é a tensão fiscal e regulatória de médio prazo criada para a execução do Orçamento de 2027 e para a atração de capital estrangeiro?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-3stage (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária"
+      },
+      "created_at": "2026-12-16T00:30:27.640009"
+    },
     {
       "id": 59,
       "category": "Industria_e_Tecnologia",
