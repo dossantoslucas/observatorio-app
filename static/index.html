@@ -6,8 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -930,7 +928,7 @@ async function saveSettings() {
 
 let CLOUD_POLL_TIMER = null;
 
-function pollCloudRunStatus(ghToken) {
+function pollCloudRunStatus(ghToken, minCreatedMs = 0) {
   if (CLOUD_POLL_TIMER) clearInterval(CLOUD_POLL_TIMER);
   const banner = document.getElementById("cloudBanner");
   const btn = document.getElementById("btnGenToday");
@@ -942,6 +940,10 @@ function pollCloudRunStatus(ghToken) {
       const data = await r.json();
       const run = data.workflow_runs?.[0];
       if (!run) return;
+      const createdMs = new Date(run.created_at).getTime();
+      if (minCreatedMs && createdMs < minCreatedMs) {
+        return; // Ignore older completed runs from before user clicked!
+      }
       if (run.status === "in_progress" || run.status === "queued") {
         btn.disabled = true;
         btn.textContent = "⏳ Gerando...";
@@ -1016,9 +1018,10 @@ async function oneClickCloudGenerate(slot = "all") {
       const errTxt = await resp.text();
       throw new Error(`HTTP ${resp.status}: ${errTxt.slice(0, 120)}`);
     }
+    const dispatchedAt = Date.now() - 5000;
     const est = slot === "all" ? "~6 min" : "~1–2 min";
     banner.textContent = `⏳ Gerando ${slotLabel} na nuvem (${est}). Acompanhando automaticamente...`;
-    setTimeout(() => pollCloudRunStatus(ghToken), 8000);
+    setTimeout(() => pollCloudRunStatus(ghToken, dispatchedAt), 10000);
   } catch (e) {
     btn.disabled = false;
     btn.textContent = "✨ Gerar Hoje";
@@ -1068,9 +1071,6 @@ function closeModal(id) {
 loadAll();
 const savedGhInit = localStorage.getItem("obs_gh_token");
 if (savedGhInit) pollCloudRunStatus(savedGhInit);
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
 </script>
 </body>
 </html>
