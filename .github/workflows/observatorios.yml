@@ -1,9 +1,14 @@
 name: Observatórios Diários (Automático 05h30)
 
 on:
+  push:
+    branches: ['main']
+    paths:
+      - 'static/**'
+      - '.github/workflows/observatorios.yml'
   schedule:
     # 05:30 Brasília (UTC-3) = 08:30 UTC -> Todos os 4 Observatórios
-    - cron: '30 8 * * *'
+    - cron: '17 8 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -36,6 +41,7 @@ concurrency:
 
 jobs:
   generate-and-publish:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repositório
@@ -72,6 +78,7 @@ jobs:
 
   deploy-pages:
     needs: generate-and-publish
+    if: ${{ !cancelled() && (needs.generate-and-publish.result == 'success' || needs.generate-and-publish.result == 'skipped') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -79,6 +86,11 @@ jobs:
     steps:
       - name: Checkout atualizado
         uses: actions/checkout@v4
+      - name: Gerar ícones PNG do PWA
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin
+          rsvg-convert -w 192 -h 192 static/icon.svg -o static/icon-192.png
+          rsvg-convert -w 512 -h 512 static/icon.svg -o static/icon-512.png
       - name: Upload PWA (pasta static)
         uses: actions/upload-pages-artifact@v3
         with:
