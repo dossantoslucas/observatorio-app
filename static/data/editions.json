@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T23:37:07.187850",
+  "updated_at": "2026-12-16T23:41:11.453174",
   "editions": [
     {
-      "id": 72,
+      "id": 73,
       "category": "Brasil",
       "date": "2026-12-16",
       "mode": "diaria",
@@ -10,11 +10,9 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 16/12/2026",
         "priming": [
-          "**Câmara (PL PPEs):** Proibição de recusa de contas bancárias a investigados com multa de R$ 10 mil/dia por atraso e envio à sanção presidencial.",
-          "**STF (Deltan/Fux/Dino):** Choque de liminares individuais suspende e libera diplomação em meio a conflito regimental e pauta urgente no TSE.",
-          "**Câmara (Fundo Partidário):** Rejeição de urgência em projeto que migra orçamento do fundo da Justiça Eleitoral para o Poder Executivo.",
-          "**STF (Braga Netto):** Defesa protocola pedido de redução de pena de 26 para 14 anos com base na Lei da Dosimetria aprovada em setembro de 2025.",
-          "**Câmara (Estatuto do Aprendiz):** Aprovação de cotas de 5% com multas de R$ 1,5 mil por vaga não preenchida e envio à sanção de Lula."
+          "**Câmara (PL Bancário):** Aprovação da proibição de recusa de contas e crédito a políticos e investigados, seguindo para sanção presidencial.",
+          "**Câmara (Eleição da Mesa):** Bloco de 15 partidos consolida 366 deputados em torno da candidatura de Hugo Motta para a presidência da Casa em 01/02/2027.",
+          "**TSE/STF (Caso Deltan Dallagnol):** Nunes Marques pauta julgamento no TSE para quinta-feira (17) após conflito de liminares entre Flávio Dino e Luiz Fux."
         ],
         "panel_columns": [
           "Fato / Medida",
@@ -23,101 +21,71 @@
         ],
         "panel_rows": [
           [
-            "Contas a Políticos (PL PPEs)",
-            "Bancos avaliam risco e rejeitam clientes expostos politicamente",
-            "Proibição de recusa a investigados com contas essenciais e multas de R$ 10 mil/dia"
+            "Proibição de Recusa Bancária a Políticos (Câmara)",
+            "Bancos avaliam risco livremente e podem recusar clientes PEP (Pessoa Exposta Politicamente).",
+            "Bancos ficam proibidos de negar conta ou crédito exclusivamente por status político, sob pena de multa diária de R$ 10 mil."
           ],
           [
-            "Diplomação de Deltan (STF/TSE)",
-            "Conflito de liminares entre Flávio Dino e Luiz Fux no Supremo",
-            "Insegurança jurídica com julgamento de registro pautado no TSE para esta quinta-feira"
+            "Bloco de Apoio a Hugo Motta (Câmara)",
+            "Disputa fragmentada por espaço na Mesa Diretora e presidência de comissões permanentes.",
+            "Formação de bloco com 15 partidos e 366 deputados garante maioria qualificada e isola a oposição para a eleição em 01/02/2027."
           ],
           [
-            "Fundo Partidário (Orçamento)",
-            "Recursos vinculados ao teto restrito da Justiça Eleitoral (R$ 1,2 bi em 2026)",
-            "Rejeição de urgência freia manobra para vincular verbas ao Executivo e ampliar teto"
-          ],
-          [
-            "Dosimetria Braga Netto (STF)",
-            "Condenação de 26 anos imposta pela Primeira Turma do STF em setembro de 2025",
-            "Defesa exige aplicação da Lei da Dosimetria para somatório e atenuante de multidão, reduzindo pena a 14 anos"
-          ],
-          [
-            "Estatuto do Aprendiz (CLT)",
-            "Contratação de jovens regida por regras esparsas na CLT com multas variáveis",
-            "Nova lei unifica regras, exige cota de 5% e multa R$ 1,5 mil por aprendiz não contratado"
+            "Julgamento de Deltan Dallagnol (TSE)",
+            "Guerra de liminares entre ministros do STF (Dino suspende diplomação; Fux derruba e libera).",
+            "Plenário do TSE julgará em definitivo o registro e a elegibilidade do senador eleito pelo Paraná nesta quinta-feira (17)."
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "Câmara aprova projeto que proíbe recusa de contas e crédito a políticos investigados",
-            "fact": "A Câmara dos Deputados aprovou, em 16/12/2026, com relatoria de Elmar Nascimento (União-BA), o projeto de lei que proíbe instituições financeiras e administradoras de cartões de recusarem a abertura de contas e concessão de crédito a Pessoas Politicamente Expostas (PPEs), incluindo réus e investigados em inquéritos civis, penais ou administrativos; o texto seguiu diretamente para sanção presidencial.",
-            "mechanism": "O banco fica proibido de negar serviços exclusivamente por o cliente ser PPE. Caso ocorra recusa, ela deve ser justificada por escrito em até 5 dias úteis com base técnica e objetiva (sem citar o Coaf). O cliente tem 30 dias úteis para recorrer, e o banco deve responder em 15 dias úteis, sob pena de multa diária de R$ 10 mil por atraso. A proteção estende-se a parentes até segundo grau e empresas controladas, garantindo acesso a serviços essenciais. A lacuna reside na definição exata dos parâmetros técnicos de recusa que escaparão da punição administrativa.",
+            "title": "Câmara aprova projeto que proíbe recusa de contas e crédito a políticos e investigados",
+            "fact": "A Câmara dos Deputados aprovou, em 16/12/2026, o projeto de lei que proíbe instituições financeiras e administradoras de cartões de recusarem abertura de contas ou concessão de crédito a pessoas politicamente expostas (PEP), incluindo expressamente investigados, réus e alvos de inquéritos civis, penais ou administrativos. O relator Elmar Nascimento (União-BA) reincluiu o trecho sobre investigados que havia sido suprimido pelo Senado. O texto segue diretamente para sanção presidencial.",
+            "mechanism": "Antes da norma, os bancos usavam diretrizes globais de compliance (regras de conformidade corporativa e prevenção a crimes financeiros) para recusar clientes de alto risco sem justificativa detalhada. Com a nova regra, a recusa passa a ser vedada como prática automática; se um banco recusar o atendimento, terá de apresentar justificativa formal por escrito em até 5 dias úteis (vedado revelar comunicações ao Coaf). O cliente terá 30 dias úteis para recorrer, e o banco precisará responder em até 15 dias úteis. Atrasos geram multa administrativa de R$ 10 mil por dia. A proteção estende-se a parentes até o segundo grau e estreitos colaboradores.",
             "analysis": "",
-            "impact": "Beneficia políticos e investigados ao blindar o acesso ao sistema financeiro tradicional. Pagadores da conta em termos de imagem são o mercado nacional e o erário internacional, visto que entidades civis alertam para o risco de o Brasil reentrar na 'lista cinza' do GAFI (Grupo de Ação Financeira Internacional), encarecendo transações cambiais. Como efeito de 2ª ordem em 3 to 6 meses, bancos endurecerão exigências documentais formais para cumprir a burocracia sem incorrer na multa direta.",
+            "impact": "Quem ganha são os agentes políticos e seus círculos familiares, que ganham garantia de acesso ao sistema financeiro nacional. Quem paga a conta operacional e de risco reputacional são os bancos, que ficam expostos a sanções severas caso tentem mitigar riscos de lavagem de dinheiro. O efeito de 2ª ordem em 3 a 6 meses reside no risco potencial de o Brasil sofrer maior escrutínio por parte do GAFI (Grupo de Ação Financeira Internacional), organismo que avalia o combate à lavagem de dinheiro, podendo elevar custos de transações internacionais para todo o país.",
             "source_name": "G1",
             "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml"
           },
           {
-            "tag": "CRISE INSTITUCIONAL",
-            "title": "Decisão de Fux suspende ordem de Dino e libera diplomação de Deltan em meio a impasse no STF",
-            "fact": "Em 16/12/2026, o ministro Luiz Fux concedeu liminar suspendendo decisão do colega Flávio Dino — que havia barrado a diplomação de Deltan Dallagnol (Novo) — e determinou que a Justiça Eleitoral do Paraná proceda à diplomação do senador eleito, enquanto o presidente do TSE, Nunes Marques, agendou para o dia 17/12 o julgamento definitivo do registro de candidatura a pedido de Edson Fachin.",
-            "mechanism": "O regimento interno do STF não prevê que um ministro derrube a decisão de outro da mesma hierarquia, gerando um impasse neutralizado apenas pela execução da ordem mais recente. Fux despachou o pedido em menos de 10 minutos e submeteu o tema à Segunda Turma, onde André Mendonça pediu vista imediata para blindar a liminar, enquanto a Primeira Turma já formava maioria para confirmar o veto de Dino. A lacuna envolve a ausência de um mecanismo regimental prévio para dirimir conflitos de competência entre turmas em pedidos de urgência eleitoral.",
+            "tag": "ARTICULAÇÃO POLÍTICA",
+            "title": "Quinze partidos declaram apoio a Hugo Motta na eleição para a Presidência da Câmara",
+            "fact": "Quinze partidos políticos (PT, PSD, Republicanos, Solidariedade, Avante, Podemos, PSDB, PP, União, PV, PRD, PCdoB, PSB, PDT e MDB) formalizaram, em 16/12/2026, apoio à candidatura do atual presidente Hugo Motta (Republicanos-PB) para o comando da Câmara dos Deputados no primeiro biênio da próxima legislatura, cuja eleição ocorrerá em 01/02/2027.",
+            "mechanism": "O bloco suprapartidário construído em torno da liderança de Motta reúne 366 deputados federais eleitos, superando com folga os 257 votos exigidos constitucionalmente como maioria absoluta para garantir a vitória em primeiro turno. A arquitetura do acordo prevê a distribuição proporcional dos cargos da Mesa Diretora e das presidências das comissões permanentes de maior peso político — a exemplo da Comissão de Constituição e Justiça (CCJ) e da Comissão de Segurança Pública — entre as legendas aliadas, isolando o PL.",
             "analysis": "",
-            "impact": "Beneficia o mandato de Deltan Dallagnol no curto prazo, mas impõe severo ônus à segurança jurídica e à previsibilidade das decisões da Suprema Corte. A barganha oculta revela a estratégia das defesas de direcionar pleitos a gabinetes específicos. Como efeito colateral, a decisão acirra a divisão interna no STF e pressiona o TSE a definir a jurisprudência sobre inelegibilidades supervenientes antes da posse.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/decisao-de-fux-sobre-diplomacao-de-deltan-e-novo-episodio-da-guerra-de-decisoes-individuais-entre-ministros-stf.ghtml"
+            "impact": "O principal beneficiado é o Palácio do Planalto, que assegura previsibilidade na tramitação de pautas fiscais e orçamentárias com a blindagem do Colégio de Líderes. O efeito de 2ª ordem consiste na centralização do poder legislativo em um bloco hegemônico, reduzindo o espaço de manobra da oposição na obstrução de matérias e na condução de investigações parlamentares nos próximos dois anos.",
+            "source_name": "Portal da Câmara dos Deputados",
+            "source_url": "https://www.camara.leg.br/noticias/1330294-quinze-partidos-declaram-apoio-a-hugo-motta-na-eleicao-para-a-presidencia-da-camara"
           },
           {
-            "tag": "ORÇAMENTÁRIO",
-            "title": "Câmara rejeita urgência de projeto que buscava transferir Fundo Partidário para o Executivo",
-            "fact": "A Câmara dos Deputados rejeitou, em 16/12/2026, por meio de votação simbólica orientada contrariamente por todos os partidos, o requerimento de urgência para o projeto de lei apresentado pelo líder do Republicanos, Augusto Coutinho (PE), que alterava a dotação orçamentária do Fundo Partidário.",
-            "mechanism": "O texto previa migrar o Fundo Partidário — que em 2026 movimentou R$ 1,2 bilhão — das rubricas da Justiça Eleitoral para o orçamento do Poder Executivo (ministérios). Como a máquina do Executivo possui um teto orçamentário global imensamente superior ao da Justiça Eleitoral, a medida abriria espaço legal para futuros congressistas aprovarem valores muito mais elevados sem esbarrar nas traves técnicas anteriores, mantendo a distribuição sob controle do TSE. A urgência foi abandonada por líderes para evitar desgaste público na mesma semana da votação do Orçamento de 2027.",
+            "tag": "IMPASSE INSTITUCIONAL",
+            "title": "Nunes Marques pauta julgamento de Deltan Dallagnol no TSE após conflito de liminares no STF",
+            "fact": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, pautou para esta quinta-feira (17/12/2026) o julgamento definitivo sobre a validade do registro de candidatura e a diplomação do senador eleito Deltan Dallagnol (Novo-PR). A decisão atende a um apelo do presidente do STF, ministro Edson Fachin, formulado após uma nova colisão de medidas cautelares entre os ministros Flávio Dino (que suspendeu a diplomação) e Luiz Fux (que derrubou a suspensão).",
+            "mechanism": "A controvérsia jurídica gira em torno da aplicação da Lei da Ficha Limpa. Dallagnol teve seu registro inicialmente cassado pelo TSE em 2023 por suposta fraude decorrente de sua saída do Ministério Público Federal enquanto respondia a procedimentos administrativos. No pleito de 2026, obteve mais de 2,9 milhões de votos (25,1% dos válidos), elegendo-se para o Senado pelo Paraná. Diante do choque de entendimentos entre ministros da Suprema Corte quanto à execução imediata de decisões de inelegibilidade, o presidente do STF interveio para forçar um veredicto colegiado e definitivo no plenário do TSE.",
             "analysis": "",
-            "impact": "Beneficia o controle fiscal de curto prazo ao evitar a expansão descontrolada do financiamento público de campanhas em momento de aperto fiscal. A conta recairia sobre outras áreas discricionárias do Orçamento federal caso a manobra prosperasse. Como efeito de 2ª ordem, a articulação subterrânea migra para negociações de bastidor na Comissão Mista de Orçamento (CMO) para tentar emendas alternativas.",
+            "impact": "O vencedor jurídico imediato será definido pela maioria do plenário do TSE, que decidirá se a cadeira do Paraná será ocupada por Dallagnol ou se haverá anulação dos votos. O efeito de 2ª ordem atinge diretamente a jurisprudência sobre o ativismo de liminares individuais no STF e o respeito à autonomia das decisões da Justiça Eleitoral.",
             "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml"
-          },
-          {
-            "tag": "JUSTIÇA",
-            "title": "Defesa de Braga Netto protocola no STF pedido de redução de pena para 14 anos com base na Lei da Dosimetria",
-            "fact": "Os advogados do general da reserva Walter Braga Netto protocolaram, em 16/12/2026, petição ao STF exigindo a aplicação retroativa da Lei da Dosimetria (validada pelo tribunal em setembro de 2025) para reduzir sua pena de 26 anos de prisão, imposta em setembro de 2025 pela Primeira Turma por participação em trama golpista, para 14 anos e 1 mês.",
-            "mechanism": "A defesa baseia o pleito em duas frentes legais: a unificação do somatório de crimes de golpe de Estado e abolição violenta do Estado Democrático de Direito ocorridos no mesmo contexto (aplicando acréscimo mínimo de um sexto) e a concessão da redução máxima de dois terços por ter o delito ocorrido em suposto contexto de multidão. Soma-se a isso a invocação de condições pessoais favoráveis (70 anos de idade, 40 anos de serviços militares e bom comportamento prisional desde a prisão preventiva em 14/12/2024).",
-            "analysis": "",
-            "impact": "Beneficia diretamente o ex-ministro e abre precedente jurídico de forte impacto para os demais condenados do núcleo golpista de 2022 que buscam atenuantes penais. O ônus recai sobre a coerência punitiva da Primeira Turma do STF. Como efeito de 2ª ordem, a decisão sobre o pedido servirá de termômetro definitivo para as defesas dos demais oficiais generais condenados nos inquéritos do Supremo.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml"
-          },
-          {
-            "tag": "TRABALHISTA",
-            "title": "Câmara aprova Estatuto do Aprendiz fixando multa de R$ 1,5 mil por descumprimento de cota",
-            "fact": "A Câmara dos Deputados aprovou, em 16/12/2026, o projeto de lei que institui o Estatuto do Aprendiz, estabelecendo multa mínima de R$ 1,5 mil por vaga não preenchida em relação à cota obrigatória de 5% de funcionários, seguindo o texto para sanção presidencial de Luiz Inácio Lula da Silva (PT).",
-            "mechanism": "O texto unifica as normas de contratação de jovens de 14 a 24 anos (com preferência para a faixa de 14 a 18 anos e inscritos no CadÚnico). A multa de R$ 1,5 mil (reduzida pela metade em relação aos R$ 3 mil aprovados inicialmente no Senado) é multiplicada pelo número de aprendizes faltantes e pelos meses de infração (limite de 5 meses). Desrespeitar outras regras do estatuto gera multa isolada de R$ 3 mil, corrigidas anualmente pela inflação. Micro e pequenas empresas do Simples Nacional, órgãos públicos e locais com menos de 7 empregados estão isentos da obrigatoriedade.",
-            "analysis": "",
-            "impact": "Beneficia jovens em vulnerabilidade social ao formalizar direitos trabalhistas (férias coincidentes com o calendário escolar, jornada máxima de 6 horas ou 8 horas para quem completou a educação básica, e vale-transporte). As empresas arcam com o custo de conformidade ou com as multas fiscalizadas pelo Ministério do Trabalho e Emprego. Como efeito de 2ª ordem, o Ministério do Trabalho deverá emitir o primeiro Censo de Aprendizagem Profissional em ciclo quinquenal previsto na nova lei.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-estatuto-do-aprendiz-com-multa-de-r-15-mil-para-empresas-que-cumprirem-cota.ghtml"
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/nunes-marques-atende-pedido-de-fachin-e-vai-incluir-o-caso-do-deltan-na-pauta-de-quinta-do-tse.ghtml"
           }
         ],
         "connections": [
-          "A flexibilização das regras financeiras para políticos (PL PPEs) na Câmara e a rejeição da urgência do Fundo Partidário refletem a movimentação do Congresso para blindar interesses político-partidários na reta final do ano legislativo."
+          "A consolidação do bloco de 366 deputados em torno de Hugo Motta na Câmara (Tópico 2) garante a governabilidade institucional necessária para amortizar eventuais resistências a projetos de controle fiscal e bancário, como o recém-aprovado PL que protege políticos e investigados no sistema financeiro (Tópico 1)."
         ],
         "memory_radar": [
           {
-            "title": "Arcabouço Fiscal e Vetos Presidenciais",
-            "rule": "Limitação de gastos públicos e restrição a reajustes de fundos partidários acima da inflação.",
-            "status": "Vigente com monitoramento contínuo pelo Executivo."
+            "title": "Rito de Sanção Presidencial",
+            "rule": "O Executivo dispõe de 15 dias úteis para sancionar ou vetar projetos aprovados pelo Congresso Nacional.",
+            "status": "Em vigor"
           },
           {
-            "title": "Julgamentos da Trama Golpista no STF",
-            "rule": "Ações penais e dosimetrias aplicadas pela Primeira Turma a civis e militares envolvidos em 2022.",
-            "status": "Em fase de recursos de dosimetria e petições individuais."
+            "title": "Maioria Absoluta na Câmara",
+            "rule": "A eleição para a Mesa Diretora da Câmara dos Deputados exige o quórum mínimo de 257 votos favoráveis.",
+            "status": "Ativo para 01/02/2027"
           },
           {
-            "title": "Segurança Jurídica em Decisões Singulares",
-            "rule": "Choques de liminares entre ministros da Suprema Corte e conflitos de competência regimental.",
-            "status": "Sob pressão institucional e necessidade de arbitragem da presidência."
+            "title": "Competência Eleitoral Originária",
+            "rule": "Questões sobre elegibilidade e diplomação de parlamentares federais cabem privativamente ao Tribunal Superior Eleitoral.",
+            "status": "Sob jurisdição do TSE"
           }
         ],
         "agenda": [
@@ -126,8 +94,8 @@
             "event": "Julgamento do registro de candidatura de Deltan Dallagnol no Plenário do TSE"
           },
           {
-            "date": "17/12",
-            "event": "Votação do Orçamento de 2027 e dotações do Fundo Partidário na CMO e Congresso"
+            "date": "01/02",
+            "event": "Eleição da Mesa Diretora e posse da nova legislatura na Câmara dos Deputados"
           }
         ],
         "inference_lab": {
@@ -136,19 +104,19 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual é o valor diário da multa imposta aos bancos em caso de atraso na justificativa de recusa de conta a pessoas politicamente expostas?",
-              "hint": "Dez mil reais diários"
+              "question": "Qual é a penalidade financeira diária imposta aos bancos que atrasarem a entrega da justificativa escrita para a recusa de serviços a pessoas politicamente expostas?",
+              "hint": "Multa de dez mil reais"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Por que a mudança da dotação do Fundo Partidário da Justiça Eleitoral para o Poder Executivo facilitaria o aumento dos repasses aos partidos?",
-              "hint": "Orçamento do Executivo maior"
+              "question": "Como a formação de um bloco com 366 deputados em torno de Hugo Motta afeta diretamente o poder de barganha da oposição na distribuição de comissões permanentes?",
+              "hint": "Reduz o espaço proporcional oposicionista"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Como a decisão do ministro Luiz Fux em liberar a diplomação de Deltan interage diretamente com o julgamento pautado pelo ministro Nunes Marques no TSE?",
+              "question": "De que maneira a intervenção do presidente do STF, Edson Fachin, para pautar o caso de Deltan no TSE busca mitigar o desgaste institucional provocado pelo choque de liminares entre ministros da Suprema Corte?",
               "hint": ""
             }
           ]
@@ -156,15 +124,15 @@
         "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
         "mode_label": "⚡ Edição Diária",
         "usage": {
-          "input_tokens": 11229,
-          "output_tokens": 3885,
-          "total_tokens": 15114,
+          "input_tokens": 8229,
+          "output_tokens": 2778,
+          "total_tokens": 11007,
           "cost_usd": 0.0,
           "cost_brl": 0.0,
           "tier": "free"
         }
       },
-      "created_at": "2026-12-16T23:37:07.183299"
+      "created_at": "2026-12-16T23:41:11.447886"
     },
     {
       "id": 67,

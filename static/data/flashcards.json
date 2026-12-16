@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:37:07.193298",
+  "updated_at": "2026-12-16T23:41:11.459764",
   "flashcards": [
     {
       "id": 151,
@@ -1534,6 +1534,42 @@
       "hint": "Em rota de alteração constitucional pela PEC 26/26",
       "interval_days": 1,
       "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 207,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Competência Eleitoral Originária?",
+      "back": "Questões sobre elegibilidade e diplomação de parlamentares federais cabem privativamente ao Tribunal Superior Eleitoral. — Status: Sob jurisdição do TSE",
+      "hint": "Sob jurisdição do TSE",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 206,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Maioria Absoluta na Câmara?",
+      "back": "A eleição para a Mesa Diretora da Câmara dos Deputados exige o quórum mínimo de 257 votos favoráveis. — Status: Ativo para 01/02/2027",
+      "hint": "Ativo para 01/02/2027",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 205,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Rito de Sanção Presidencial?",
+      "back": "O Executivo dispõe de 15 dias úteis para sancionar ou vetar projetos aprovados pelo Congresso Nacional. — Status: Em vigor",
+      "hint": "Em vigor",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
       "review_count": 0,
       "last_result": "new"
     },
