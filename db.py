@@ -126,6 +126,13 @@ def set_setting(key, value):
     conn.close()
 
 
+def delete_edition(category, date_str):
+    conn = get_conn()
+    conn.execute("DELETE FROM editions WHERE category = ? AND date = ?", (category, date_str))
+    conn.commit()
+    conn.close()
+
+
 def save_edition(category, date_str, mode, title, data_dict):
     conn = get_conn()
     now = datetime.now().isoformat()

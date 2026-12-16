@@ -58,6 +58,7 @@ def export_static_json():
 def main():
     parser = argparse.ArgumentParser(description="Observatório Inteligente Cloud Runner")
     parser.add_argument("--slot", choices=list(SLOTS.keys()) + ["export-only"], default="export-only")
+    parser.add_argument("--force", action="store_true", help="Delete today's existing edition before regenerating from scratch")
     args = parser.parse_args()
 
     db.init_db()
@@ -81,10 +82,14 @@ def main():
 
     if args.slot != "export-only":
         categories = SLOTS[args.slot]
+        today_str = datetime.now().strftime("%Y-%m-%d")
         for idx, cat in enumerate(categories):
             if idx > 0:
                 print("[CloudRunner] Aguardando 25s para respeitar limite RPM gratuito do Gemini...")
                 time.sleep(25)
+            if args.force:
+                print(f"[CloudRunner] --force ativo: removendo edição anterior de {cat} ({today_str})...")
+                db.delete_edition(cat, today_str)
             print(f"[CloudRunner] Gerando {cat}...")
             try:
                 res = engine.generate_observatorio(cat)
