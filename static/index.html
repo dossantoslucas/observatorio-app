@@ -6,8 +6,6 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./icon-192.png">
 <title>Observatório Inteligente</title>
 <style>
   :root {
@@ -390,6 +388,10 @@
   <div class="modal">
     <h2 style="font-size:1.05rem; margin-bottom:8px;">✨ Gerar / Atualizar na Nuvem</h2>
     <p style="font-size:0.82rem; color:var(--muted); margin-bottom:14px;">Escolha apenas 1 Observatório (~1 min) ou todos os 4 (~6 min). Roda direto na nuvem sem sair do app.</p>
+    <label style="display:flex; align-items:center; gap:8px; font-size:0.82rem; color:#e2e8f0; margin-bottom:12px; cursor:pointer; background:var(--card-soft); padding:9px 10px; border-radius:8px; border:1px solid var(--border);">
+      <input type="checkbox" id="chkForceRegen" style="width:16px; height:16px; accent-color:var(--accent);">
+      <span>🔄 Forçar recriação do zero (substituir edição de hoje)</span>
+    </label>
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
       <button class="icon-btn" onclick="chooseGenerateSlot('Brasil')">🇧🇷 Só Brasil</button>
       <button class="icon-btn" onclick="chooseGenerateSlot('Geopolitica')">🌍 Só Geopolítica</button>
@@ -982,11 +984,12 @@ function chooseGenerateSlot(slot) {
     triggerGenerate(slot);
     return;
   }
+  const force = Boolean(document.getElementById("chkForceRegen")?.checked);
   closeModal("generateModal");
-  oneClickCloudGenerate(slot);
+  oneClickCloudGenerate(slot, force);
 }
 
-async function oneClickCloudGenerate(slot = "all") {
+async function oneClickCloudGenerate(slot = "all", force = false) {
   if (!STATE.isCloudStatic) {
     openGenerateModal();
     return;
@@ -1014,7 +1017,7 @@ async function oneClickCloudGenerate(slot = "all") {
         "Accept": "application/vnd.github+json",
         "Content-Type": "application/json"
       },
-      body: JSON.stringify({ ref: "main", inputs: { slot } })
+      body: JSON.stringify({ ref: "main", inputs: { slot, force } })
     });
     if (resp.status !== 204) {
       const errTxt = await resp.text();
@@ -1073,9 +1076,6 @@ function closeModal(id) {
 loadAll();
 const savedGhInit = localStorage.getItem("obs_gh_token");
 if (savedGhInit) pollCloudRunStatus(savedGhInit);
-    if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
 </script>
 </body>
 </html>
