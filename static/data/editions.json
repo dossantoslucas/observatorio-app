@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:32:50.785493",
+  "updated_at": "2026-12-16T23:29:11.336058",
   "editions": [
     {
       "id": 67,
@@ -10,10 +10,10 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 16/12/2026",
         "priming": [
-          "**Goodfire:** captação de US$ 200 mi a valuation de US$ 2,1 bi para auditoria de IA",
-          "**Halter:** aporte de US$ 255 mi eleva valuation a US$ 5,3 bi em IoT pecuário",
-          "**Marco da IA (BR):** prazo de 730 dias para adequação e 180 dias para veto a riscos excessivos",
-          "**Allstate:** ataque cibernético via IA gera compensação de US$ 500 a US$ 15 mil por agente"
+          "**Tesla / Mobilidade Autônoma:** Solicitação formal à DMV da Califórnia para testes sem motorista de segurança em vias públicas.",
+          "**Google / Cibersegurança:** Lançamento do Titanium, modelo de fronteira focado em defesa que detectou mais de 100 vulnerabilidades de dia zero em 48 horas.",
+          "**Tributação / Economia Digital:** Sanção da Cide-Digital com alíquota de até 5% sobre receitas de big techs a partir de abril de 2027.",
+          "**Meta / Dispositivos Conectados:** Integração do agente multimodal Muse em óculos inteligentes com processamento contínuo em segundo plano."
         ],
         "panel_columns": [
           "Setor / Ator",
@@ -22,93 +22,97 @@
         ],
         "panel_rows": [
           [
-            "Segurança de IA / Goodfire",
-            "US$ 200 mi (Valuation US$ 2,1 bi)",
-            "Auditoria embarcada e interpretabilidade mecanística ganham tração comercial em grandes LLMs."
+            "Tesla / DMV-CA",
+            "Pedido de permissão sem motorista em análise",
+            "Transição de testes supervisionados para validação regulatória sem condutor humano na Califórnia."
           ],
           [
-            "Agrotech / Halter",
-            "US$ 255 mi (Valuation US$ 5,3 bi)",
-            "Coleiras inteligentes consolidam automação IoT no agronegócio de precisão."
+            "Google / Titanium",
+            ">100 zero-days identificados em 48h de testes",
+            "Modelo dedicado a 7 eixos defensivos com acesso restrito a operadores de infraestrutura crítica."
           ],
           [
-            "Regulação / Marco da IA",
-            "730 dias de transição (180 dias p/ riscos)",
-            "Obrigação de rotulagem em chatbots e direito à revisão humana em contratações automatizadas."
+            "Brasil / Cide-Digital",
+            "Alíquota até 5% para receita global ≥€ 750M",
+            "Impacto fiscal projetado de R$ 22 bi em 2027 sobre serviços digitais, intermediação e publicidade."
           ],
           [
-            "Cibersegurança / Allstate",
-            "US$ 500 a US$ 15 mil por agência",
-            "Ataques orquestrados por IA paralisam seguradoras e expõem gargalos na notificação SEC."
+            "Meta / Smart Glasses",
+            "Rollout beta do agente Muse nos EUA",
+            "Migração de comandos de voz reativos para agentes autônomos que operam a bordo de vestíveis."
           ]
         ],
         "topics": [
           {
-            "tag": "SEGURANÇA DE IA",
-            "title": "Goodfire capta US$ 200 milhões a valuation de US$ 2,1 bilhões para auditoria de modelos",
-            "fact": "A startup de segurança de IA Goodfire captou US$ 200 milhões em rodada Series C liderada pela NEA, atingindo valuation de US$ 2,1 bilhões em 15/12/2026. Fundada em junho de 2024, a empresa atua na interpretabilidade mecanística (análise direta dos sinais numéricos internos das redes neurais) e foi contratada pela OpenAI em novembro de 2026, juntamente com Apollo Research, METR e Transluce, para auditar a composição e o comportamento de modelos avançados.",
-            "mechanism": "Antes, a avaliação de alinhamento de IA dependia de testes ex-post de caixa-preta baseados apenas em entradas e saídas de texto. A Goodfire embarca seus engenheiros diretamente nas infraestruturas dos laboratórios para mapear as ativações dos parâmetros durante a fase de treinamento, identificando desalinhamentos no momento exato de sua formação. Ficam de fora da auditoria profunda as operações de desenvolvedores de aplicações sem acesso aos pesos internos do modelo; o dossiê não detalha a margem exata de precisão dessas ferramentas em arquiteturas não baseadas em Transformers.",
+            "tag": "ALTO IMPACTO",
+            "title": "Tesla protocola pedido de testes sem condutor na Califórnia e inicia corrida por licença comercial",
+            "fact": "Em 16 de dezembro de 2026, o Departamento de Veículos Motores da Califórnia (DMV) confirmou o recebimento do pedido da Tesla para obter a licença de testes de veículos autônomos sem condutor de segurança em vias públicas, tornando-se o único processo dessa categoria em análise ativa pelo órgão no estado.",
+            "mechanism": "Atualmente, a Tesla detém apenas a autorização da DMV para testes autônomos com motorista humano ao volante e uma permissão TCP (licença para serviços pré-agendados de transporte com motorista contratado) outorgada pela CPUC (Comissão de Serviços Públicos da Califórnia) em 2025. Para operar um serviço comercial de robotáxi, o processo regulatório exige três etapas sucessivas: obter a licença de testes sem motorista na DMV, obter a autorização de implantação comercial (deployment permit) da DMV — já concedida a Waymo, Zoox, Nuro e Mercedes-Benz — e receber a licença de transporte remunerado por aplicativo autônomo emitida pela CPUC. A fonte não especifica os prazos regimentais para a resposta da DMV à solicitação atual.",
             "analysis": "",
-            "impact": "Laboratórios de IA de ponta ganham validação de conformidade prévia e blindagem reputacional perante reguladores; concorrentes sem auditoria independente embarcada enfrentam maior escrutínio legal. O ponto de atenção é a escassez e alta concentração de talentos de interpretabilidade em auditoras privadas de elite. Em 3 a 6 meses, prevê-se que seguradoras de infraestrutura de TI exijam laudos de interpretabilidade para precificar apólices de responsabilidade civil para modelos generativos.",
+            "impact": "A medida posiciona a frota de Cybercabs e Model Ys frente ao escrutínio operacional e de sinistralidade da Califórnia, pressionando concorrentes com operações comerciais já ativas no estado. O custo regulatório e de adequação de teleoperação recai sobre a montadora, enquanto o mercado aguarda se a frota replicará a ausência de intervenções humanas exigida pelo estado; no horizonte de 3 a 6 meses, a deliberação da DMV determinará se a Tesla poderá iniciar testes desacompanhados ou se enfrentará exigências adicionais de telemetria.",
             "source_name": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+            "source_url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
           },
           {
-            "tag": "AUTOMAÇÃO AGRÍCOLA",
-            "title": "Halter atinge valuation de US$ 5,3 bilhões após captação de US$ 255 milhões em IoT pecuário",
-            "fact": "A agtech Halter captou US$ 255 milhões em uma nova rodada de investimento em 15/12/2026, elevando sua avaliação de mercado para US$ 5,3 bilhões. A empresa desenvolve e opera coleiras inteligentes voltadas para a automação do manejo de gado, permitindo o direcionamento remoto de rebanhos, pastoreio virtual e monitoramento de saúde animal sem o uso de cercamento físico tradicional.",
-            "mechanism": "O sistema substitui infraestruturas físicas de contenção por delimitações georreferenciadas enviadas via rádio para coleiras com emissores de estímulos sonoros e vibratórios no gado. O modelo reduz custos com mão de obra operacional e otimiza a rotação de pastagens em tempo real; contudo, propriedades rurais sem cobertura de redes de telecomunicações de baixa potência (LPWAN) ficam impossibilitadas de adotar o sistema. As fontes disponíveis não cobrem a taxa de substituição de baterias nem a durabilidade do hardware contra desgaste físico em campo.",
+            "tag": "ALTO IMPACTO",
+            "title": "Google apresenta Titanium, modelo de fronteira voltado à ciberdefesa de infraestrutura crítica",
+            "fact": "Em 16 de dezembro de 2026, o Google lançou o Titanium, seu primeiro modelo de fronteira (sistema de inteligência artificial de capacidade avançada) desenhado especificamente para segurança ofensiva controlada e defesa cibernética, disponibilizado a um grupo restrito de pesquisadores e operadores de infraestrutura.",
+            "mechanism": "O Titanium atua em sete domínios técnicos: descoberta de vulnerabilidades, exploração, testes de intrusão, correção de falhas de código, engenharia reversa de malwares, apoio a operações de segurança e formação de equipes vermelhas (simulações de ataques adversariais para auditoria). Em fase de testes controlados com cinco grupos de pesquisa, o sistema localizou mais de 100 falhas de dia zero (vulnerabilidades não documentadas pelo fabricante do software) em 48 horas, superando os modelos GPT Astra (OpenAI) e Claude Fable (Anthropic) em benchmarks como WebExploitBench, SRE Bench e SEC-bench Pro. O acesso comercial é segregado pelo programa Fairwind Beacon, restrito a entidades governamentais e provedores essenciais.",
             "analysis": "",
-            "impact": "Pecuaristas de grande escala ganham redução direta nos custos operacionais com mão de obra de manejo e cercamento; fornecedores de cercas tradicionais e insumos de contenção perdem participação no mercado produtivo. O ponto de atenção é o risco de dependência de fornecedor único (vendor lock-in) para o gerenciamento de ativos biológicos. Em 3 a 6 meses, o custo por cabeça conectada tende a virar indicador de eficiência exigido por fundos de crédito agrícola ESG.",
-            "source_name": "Estadão Blue Studio / TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/15/halters-smart-collars-now-have-it-valued-at-5-3b/"
+            "impact": "A indústria de software ganha ferramenta automatizada para acelerar a geração de correções de código antes da exploração adversarial, mas a assimetria tecnológica eleva os custos de defesa para empresas fora do círculo restrito de clientes de modelos de fronteira. Em 3 a 6 meses, a automação da detecção de brechas deve reduzir o tempo médio de mitigação (MTTR) em redes homologadas, forçando fornecedores de software legado a lidar com um volume sem precedentes de notificações de falhas críticas simultâneas.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
           },
           {
-            "tag": "REGULAÇÃO & COMPLIANCE",
-            "title": "Marco da IA no Brasil prevê rotulagem de robôs e direito a parecer humano em 12 setores",
-            "fact": "O Marco Regulatório da IA no Brasil (PL 2338/2023), sob relatoria do deputado Aguinaldo Ribeiro na Câmara dos Deputados, estabelece a obrigação de identificação visual ou sonora em interações automatizadas por assistentes virtuais ou centrais telefônicas. O texto aprovado no Senado prevê prazo geral de transição de 730 dias pós-sanção para conformidade total e 180 dias para a proibição de aplicações classificadas como de risco excessivo.",
-            "mechanism": "A regra obriga a inserção de ícones padronizados em interfaces de chat (como negociações de dívidas no WhatsApp) e avisos sonoros no início de chamadas telefônicas automatizadas. Em 12 situações de alto risco (incluindo processos seletivos de emprego e concessão de crédito), o afetado ganha o direito de solicitar explicações gratuitas e requerer a revisão da decisão por uma pessoa física. Ficam de fora da exigência de identificação as centrais URA tradicionais (unidades de resposta audível com menus pré-gravados) e sistemas exclusivos de defesa cibernética. O texto ainda apresenta a lacuna de não definir os limites da participação humana quando o atendente apenas lê respostas formuladas pela máquina.",
+            "tag": "ALTO IMPACTO",
+            "title": "Governo sanciona criação da Cide-Digital com alíquota de até 5% sobre big techs a partir de 2027",
+            "fact": "O governo federal sancionou sem vetos a lei que cria a Cide-Digital, tributo que incidirá com alíquota de até 5% sobre a receita bruta no Brasil de grandes empresas de tecnologia, publicado no Diário Oficial da União em 16 de dezembro de 2026.",
+            "mechanism": "A regra alcança grupos econômicos com faturamento global consolidado a partir de 750 milhões de euros e faturamento bruto local mínimo de R$ 100 milhões em atividades de publicidade online, intermediação de plataformas digitais e exploração de dados de usuários. A lei prevê um redutor de até 75% da alíquota aplicável caso a corporação comprove contratação intensiva de postos de trabalho formais diretos no país. A cobrança entra em vigor em abril de 2027, e os valores arrecadados financiarão segurança cibernética de dados, combate a fraudes e digitalização de serviços públicos. A metodologia detalhada de cálculo do redutor empregatício ainda depende de decreto regulamentador posterior.",
             "analysis": "",
-            "impact": "Consumidores e trabalhadores ganham instrumentos jurídicos para contestar decisões algorítmicas discriminatórias; bancos, companhias aéreas e varejistas pagam a conta de reestruturação de sistemas de atendimento e treinamento de auditores internos. O ponto de atenção é a tentativa de arbitragem regulatória por meio do uso de 'humanos de fachada' para esvaziar a norma. Em 3 a 6 meses pós-aprovação, fornecedores de CRM de atendimento deverão lançar módulos nativos de identificação e registro de auditoria.",
+            "impact": "O setor público estima arrecadar parte do pacote de R$ 22 bilhões previstos para 2027, enquanto as plataformas multinacionais de nuvem, anúncios e marketplaces arcam com o recolhimento inicial, repassando o aumento tributário aos contratantes de infraestrutura corporativa e serviços digitais no Brasil. Em 3 a 6 meses, grandes multinacionais deverão acelerar contratos locais de trabalho celetista ou terceirização para auditar se atingem a faixa de 75% de desconto da alíquota antes da vigência oficial.",
             "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml"
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml"
           },
           {
-            "tag": "CIBERSEGURANÇA INDUSTRIAL",
-            "title": "Allstate admite que apagão operacional foi causado por ataques ciberataques movidos por IA",
-            "fact": "Em 15/12/2026, a seguradora norte-americana Allstate protocolou formulário 8-K na SEC admitindo que a paralisação em seus sistemas operacionais iniciada em 18/11/2026 foi causada por ciberataques movidos por IA. A empresa abriu uma linha de compensação financeira para suas agências franqueadas variando de US$ 500 a US$ 15.000 (média de US$ 2.000 por agente), enquanto concorrentes do setor financeiro como Athene, MetLife e Principal Financial também registraram violações por vetores automatizados no mesmo período.",
-            "mechanism": "O ataque utilizou agentes autônomos de IA para identificar e explorar vulnerabilidades em cadeia, forçando a desativação preventiva de servidores centrais. A regulamentação da SEC exige a notificação de incidentes relevantes em até 4 dias úteis após a constatação da materialidade; a Allstate atrasou o reporte argumentando ausência de impacto financeiro direto relevante, contudo a paralisação impediu a emissão de apólices e deixou agentes sem acesso a dados de clientes.",
+            "tag": "MÉDIO IMPACTO",
+            "title": "Meta inicia distribuição do agente Muse para óculos inteligentes com execução multitarefa",
+            "fact": "A Meta liberou em 16 de dezembro de 2026 a versão beta do Muse, seu agente autônomo baseado em IA, para os óculos inteligentes Ray-Ban Meta nos Estados Unidos, permitindo acionamento contínuo por voz e acesso contextual direto a sensores visuais e auditivos.",
+            "mechanism": "Diferente dos modelos de interação por comando pontual, o Muse mantém persistência de estado (histórico contextual compartilhado entre múltiplos dispositivos) e opera em segundo plano usando microfones e câmera integrados para executar tarefas como agendamentos, monitoramento físico e identificação de objetos visíveis sem necessidade de interação tátil no celular. Para mitigar violações de privacidade, o firmware desativa o sensor de imagem caso a luz de LED frontal de gravação seja obstruída, embora o acesso a dados transacionais críticos continue exigindo que o smartphone conectado esteja desbloqueado.",
             "analysis": "",
-            "impact": "Empresas de cibersegurança especializadas em defesa contra agentes autônomos ganham demanda corporativa imediata; agências parceiras e corretores pagam a conta do custo operacional não coberto e da perda de clientes. O ponto de atenção é o acirramento de litígios de acionistas contra conselhos de administração por violação do prazo de notificação da SEC. Em 3 a 6 meses, a resiliência a ataques por agentes de IA passará a ser exigência formal em auditorias de governança de seguradoras.",
+            "impact": "Fabricantes de semicondutores para computação vestível e desenvolvedores de conectores de terceiros ganham uma camada de aplicação que dispensa a tela, transferindo o tráfego de interface para a borda do ecossistema móvel. Os custos regulatórios e riscos de compliance aumentam diante de ações judiciais em andamento nos EUA sobre privacidade e rotulagem de dados multimídia capturados; em 3 a 6 meses, o desempenho do hardware quanto ao consumo térmico e duração de bateria sob uso contínuo de câmera ditará o ritmo de adoção fora do mercado norte-americano.",
             "source_name": "TechCrunch",
-            "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+            "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
           }
         ],
         "connections": [
-          "O avanço de ciberataques impulsionados por agentes autônomos de IA (sofridos por Allstate e MetLife) acelera a demanda por auditorias de interpretabilidade como as da Goodfire para mapear vulnerabilidades na origem do treinamento dos modelos.",
-          "A exigência de identificação obrigatoria e revisão humana previstas no Marco da IA brasileiro alinha-se ao movimento global de governança corporativa gerado pelos custos operacionais de falhas e ataques de sistemas automatizados."
+          "A proliferação de agentes autônomos multimodais e computação embarcada nos novos dispositivos de ponta (como o Meta Muse e os veículos sem condutor da Tesla) gera um aumento exponencial na superfície de ataque de software de borda, tornando mandatório o uso de modelos especializados em varredura automatizada de vulnerabilidades como o Google Titanium.",
+          "A elevação de barreiras operacionais e fiscais sobre grandes grupos de tecnologia — evidenciada pela Cide-Digital de até 5% no Brasil e pelos múltiplos estágios regulatórios de homologação autônoma da DMV/CPUC na Califórnia — eleva os custos de capex e compliance das big techs justamente no momento em que elas investem na expansão de frotas comerciais e infraestruturas avançadas de IA."
         ],
         "memory_radar": [
           {
-            "title": "Prazos de adequação do Marco da IA (BR)",
-            "rule": "730 dias para adequação geral e 180 dias para banimento de aplicações de risco excessivo",
-            "status": "Em análise na Câmara dos Deputados"
+            "title": "Validação de Robotáxis na Califórnia",
+            "rule": "Exige 3 etapas: teste sem motorista (DMV), permissão de implantação comercial (DMV) e transporte por aplicativo (CPUC)",
+            "status": "Tesla protocolou 1ª fase; Waymo e Zoox detêm implantação plena"
           },
           {
-            "title": "Janela de Notificação Cibernética da SEC",
-            "rule": "Obrigação de envio do Formulário 8-K em até 4 dias úteis após a confirmação de materialidade do incidente",
-            "status": "Vigente sob contestação corporativa quanto ao critério de materialidade"
+            "title": "Cide-Digital sobre Economia Digital no Brasil",
+            "rule": "Alíquota de até 5% para empresas com faturamento global ≥€ 750M e local ≥R$ 100M, com abatimento de até 75% por empregos formais",
+            "status": "Sancionada sem vetos; entra em vigor em abril de 2027"
           },
           {
-            "title": "Auditoria de Alinhamento via Interpretabilidade",
-            "rule": "Acesso embarcado aos sinais numéricos internos das redes neurais durante o treinamento de LLMs",
-            "status": "Modelo operacional adotado pela OpenAI em nov/2026"
+            "title": "Modelos de Fronteira Especializados em Cibersegurança",
+            "rule": "Distribuição controlada sob programas corporativos fechados para mitigar uso ofensivo de zero-days descobertos",
+            "status": "Google lançou Titanium via Fairwind Beacon em dezembro de 2026"
           }
         ],
         "agenda": [
           {
-            "date": "18/12/2026",
-            "event": "Previsão de encerramento das votações no Congresso Nacional antes do recesso parlamentar (pauta do Marco da IA)"
+            "date": "31/12",
+            "event": "Prazo final de emissão e integralização de títulos (LCI/LCA/CRI/CRA) com preservação da isenção tributária anterior à nova legislação"
+          },
+          {
+            "date": "01/04",
+            "event": "Entrada em vigor da cobrança da Cide-Digital e do aumento da alíquota da CSLL para instituições financeiras no Brasil"
           }
         ],
         "inference_lab": {
@@ -117,27 +121,35 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual o valor médio de compensação financeira anunciado pela Allstate para mitigar os custos operacionais de suas agências parceiras durante o ataque cibernético?",
-              "hint": "Cerca de US$ 2.000"
+              "question": "Quais são as etapas regulatórias sequenciais que a Tesla precisa cumprir após a aprovação do pedido de testes sem condutor pela DMV para poder faturar comercialmente com corridas de robotáxi na Califórnia?",
+              "hint": "Deployment DMV e CPUC"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Como a isenção de identificação para centrais de atendimento telefônico tradicionais (URAs baseadas em menus gravados) no Marco da IA pode desincentivar a migração completa de empresas para agentes de IA generativa?",
-              "hint": "Custo de conformidade regulatória"
+              "question": "Como a regra de abatimento de até 75% da alíquota da Cide-Digital pode alterar a estratégia de alocação de mão de obra de empresas multinacionais de tecnologia que operam data centers e serviços digitais no Brasil?",
+              "hint": "Troca de terceirização celetista"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Considerando o valuation da Goodfire e a ocultação inicial da Allstate sobre ataques de IA, qual é a principal contradição entre a avaliação de materialidade financeira das empresas e os novos riscos operacionais do ecossistema?",
-              "hint": "Atraso no reporte legal"
+              "question": "Considerando que o Google Titanium detectou mais de 100 vulnerabilidades de dia zero em 48 horas e teve distribuição restrita a governos e infraestrutura crítica, que gargalo estrutural surge para as cadeias industriais de software de médio porte que fornecem componentes a esses mesmos setores?",
+              "hint": ""
             }
           ]
         },
-        "generated_by": "agentic-3stage (gemini-3.5-flash)",
-        "mode_label": "⚡ Edição Diária"
+        "generated_by": "agentic-3stage (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 6642,
+          "output_tokens": 3377,
+          "total_tokens": 10019,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
       },
-      "created_at": "2026-12-16T15:32:50.776871"
+      "created_at": "2026-12-16T23:29:11.329252"
     },
     {
       "id": 66,
@@ -148,7 +160,8 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 16/12/2026",
         "priming": [
-          "**Azul e Air France-KLM:** Acordo de interline em 4 aeroportos (GRU, GIG, FOR, SSA) conecta 20 destinos e avança sobre malha histórica da rival Gol."
+          "**Camex prorroga imposto de petróleo:** alíquota de 12% sobre exportação de óleo bruto é mantida por mais 60 dias após arrecadar R$ 7,9 bilhões.",
+          "**Braskem obtém blindagem até 2027:** 2ª Vara de Falências do TJ-SP estende stay period por 180 dias e dá 30 dias corridos para plano de recuperação extrajudicial."
         ],
         "panel_columns": [
           "Indicador",
@@ -158,61 +171,79 @@
         "panel_rows": [
           [
             "Ibovespa",
-            "162.511 pts (-3,33%)",
-            "Forte correção puxada pela liquidação em Nova York e aversão generalizada ao risco emergente."
+            "163.610 pts (-2.68%)",
+            "Aversão global a risco derruba índice doméstico com pressão sobre petroleiras e blue chips."
           ],
           [
             "Dólar Comercial",
-            "R$ 5,77 (+1,59%)",
-            "Fuga para liquidez em moeda americana encarece custos dolarizados do setor aéreo (leasing e querosene)."
+            "R$ 5,76 (+1.49%)",
+            "Fuga para liquidez externa e fortalecimento da moeda americana ante divisas emergentes."
           ],
           [
             "Petróleo Brent",
-            "US$ 83,95 (-0,97%)",
-            "Leve alívio nas cotações da commodity é anulado no Brasil pela depreciação cambial do Real."
+            "US$ 84,94 (+0.20%)",
+            "Estabilidade relativa no barril não compensa compressão tributária nas exportadoras locais."
           ],
           [
             "S&P 500",
-            "6.927 pts (-4,56%)",
-            "Movimento severo de realização de lucros em Wall Street contamina praças globais de ações."
+            "6.974 pts (-3.91%)",
+            "Forte correção técnica em Nova York pressiona mercados acionários globais."
           ]
         ],
         "topics": [
           {
-            "tag": "AVIAÇÃO & BOLSA",
-            "title": "Azul Fecha Interline com Air France-KLM e Desafia Hegemonia da Gol em Feeds Internacionais",
-            "fact": "A Azul Linhas Aéreas firmou nesta quarta-feira (16/12/2026) um acordo de interline com o grupo europeu Air France-KLM para integrar voos internacionais e domésticos a partir de quatro hubs (Guarulhos, Galeão, Fortaleza e Salvador). A parceria abrange 20 destinos (19 cidades brasileiras e Montevidéu), permitindo emissão de passagens sob bilhete único. O movimento ocorre em paralelo ao plano da Air France-KLM de expandir sua oferta para até 60 frequências semanais entre Brasil e Europa no pico da temporada de 2027.",
-            "mechanism": "No acordo de interline (acordo operacional simplificado de bilhete único e bagagem despachada até o destino final), as aéreas europeias vendem conexões para voos da Azul em seus próprios canais comerciais. Ao contrário do codeshare (compartilhamento de código onde companhias comercializam assentos alheios sob seu próprio código de voo), o modelo não exige integração profunda de sistemas ou fusão de programas de fidelidade. As partes não divulgaram o percentual de repartição de receita por trecho vendido.",
+            "tag": "ALTO IMPACTO",
+            "title": "Camex prorroga por mais dois meses imposto de 12% sobre exportação de petróleo bruto",
+            "fact": "O Comitê-Executivo de Gestão (Gecex) da Câmara de Comércio Exterior (Camex), órgão vinculado ao MDIC, prorrogou por mais 60 dias a alíquota de 12% do imposto sobre a exportação de óleos brutos de petróleo e minerais betuminosos nesta terça-feira (16/12/2026), mantendo a tributação criada em março para tentar mitigar a volatilidade internacional de preços aos consumidores.",
+            "mechanism": "Antes de março de 2026, a exportação de óleo bruto operava sob alíquota zero; com a extensão da regra, exportadoras seguem obrigadas a recolher 12% sobre o valor aduaneiro embarcado. A medida atinge todas as produtoras com atuação no país (como Petrobras, Prio e Brava Energia), sem isenção por volume ou tipo de contrato de partilha/concessão. A prorrogação ocorre após o TRF-1 derrubar a liminar da ABEP obtida na Justiça Federal do DF. As resoluções do Gecex não especificam cronograma para extinção definitiva da tarifa além dos 60 dias adicionais.",
             "analysis": "",
-            "impact": "A Azul incrementa sua receita média por assento (RASK — Revenue per Available Seat Kilometer) ao abastecer suas rotas regionais com passageiros de alto valor da Europa, avançando sobre parcerias históricas da Gol — processo similar ao aporte recente de US$ 100 milhões obtido da American Airlines. Em 3 a 6 meses, a perda progressiva de exclusividade sobre alimentadores internacionais pressiona as margens operacionais da Gol enquanto reorganiza dívidas. O ponto de atenção é o custo do leasing de aeronaves e do combustível de aviação (QAV), ambos pressionados pelo dólar a R$ 5,77.",
-            "source_name": "g1 Economia",
-            "source_url": "https://g1.globo.com/economia/noticia/2026/12/16/azul-acordo-air-france-klm.ghtml"
+            "impact": "A União preserva fonte de receita extraordinária (que somou R$ 7,9 bilhões até setembro), enquanto as petroleiras arcam com margens Ebitda comprimidas e menor fluxo de caixa livre descontado. Em 3 a 6 meses, a repetição sucessiva de prorrogações bimestrais eleva o custo de capital próprio (taxa mínima de retorno exigida pelo acionista) para novos projetos offshore, desincentivando investimentos em campos marginais e pressionando a distribuição de dividendos na B3.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/16/camex-prorroga-por-mais-dois-meses-imposto-de-12percent-de-exportacao-para-petroleo.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "TJ-SP estende blindagem da Braskem contra credores até junho de 2027 e fixa prazo de 30 dias",
+            "fact": "O juiz Henrique Inoue, da 2ª Vara de Falências e Recuperações Judiciais do TJ-SP, estendeu por 180 dias o stay period (suspensão temporária de cobranças e execuções de dívidas) da Braskem até 20 de junho de 2027 e fixou prazo peremptório de 30 dias corridos para a entrega do plano definitivo de recuperação extrajudicial, mantendo a proteção contratual enquanto formaliza apoio de credores negociado em 23 de novembro.",
+            "mechanism": "A decisão abrange a holding Braskem S.A., Braskem Netherlands Finance, Braskem Trading & Shipping e Braskem Netherlands Inc., além de restabelecer o efeito não retroativo para a subsidiária holandesa Braskem Netherlands. Fica de fora a Braskem America Finance, que depende de recurso sobre a base de cálculo de quórum de credores. O magistrado vetou expressamente a prorrogação do prazo legal de 90 dias para coleta de novas adesões, restringindo a janela de 30 dias apenas à formalização documental do acordo já firmado.",
+            "analysis": "",
+            "impact": "A Braskem ganha fôlego de liquidez de curto prazo ao travar bloqueios judiciais e arrestos de recebíveis, enquanto detentores de debêntures e bônus externos permanecem sem fluxo de pagamento imediato. O ponto crítico reside na execução: sem prazo para novos apoios, qualquer impugnação de credores dissidentes nos 30 dias pode forçar a migração para recuperação judicial contenciosa, elevando o spread de risco (diferencial de juros cobrado pelo mercado) sobre os papéis BRKM5.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/16/justica-prorroga-ate-junho-de-2027-suspensao-de-cobrancas-contra-a-braskem.ghtml"
           }
         ],
         "connections": [
-          "A alta de 1,59% do dólar para R$ 5,77 eleva a estrutura de custos fixos dolarizados das companhias aéreas domésticas, exigindo parcerias de interline com grupos estrangeiros para captar receita de passageiros em moeda forte."
+          "A manutenção da tarifa de 12% sobre óleo bruto pela Camex reduz a rentabilidade líquida da cadeia de óleo e gás brasileira, enquanto petroquímicas intensivas em derivados como a Braskem continuam sob estresse de capital e reestruturação judicial, ampliando a pressão vendedora de investidores institucionais sobre o Ibovespa (-2,68%)."
         ],
         "memory_radar": [
           {
-            "title": "Estrutura do Mercado Aerocomercial",
-            "rule": "Azul e Gol detêm conjuntamente cerca de 60% da capacidade do mercado doméstico brasileiro (~30% cada).",
-            "status": "Vigente"
+            "title": "Imposto de Exportação de Petróleo Bruto",
+            "rule": "Alíquota de 12% gerida pela Camex/Gecex",
+            "status": "Prorrogada por 60 dias até meados de fevereiro de 2027"
           },
           {
-            "title": "Dolarização de Custos Aéreos",
-            "rule": "Aproximadamente 50% a 60% dos custos operacionais das aéreas (combustível QAV e leasing) são cotados em dólar.",
-            "status": "Sob monitoramento"
+            "title": "Stay Period da Braskem (TJ-SP)",
+            "rule": "Suspensão de execuções com limite único de renovação de 180 dias",
+            "status": "Vigente até 20 de junho de 2027 com plano exigido em 30 dias"
           },
           {
-            "title": "Regulamentação de Interline vs Codeshare",
-            "rule": "Acordos de interline prescindem de aprovação antitruste complexa do CADE por não envolverem compartilhamento direto de códigos de voo.",
-            "status": "Estável"
+            "title": "Recuperação Extrajudicial Braskem S.A.",
+            "rule": "Exigência de homologação com adesões fechadas até 23/11",
+            "status": "Fase de entrega definitiva de documentos sem direito a novas adesões"
           }
         ],
         "agenda": [
           {
-            "date": "17/12/2026",
-            "event": "Divulgação do relatório mensal de tráfego aéreo de passageiros pela ANAC."
+            "date": "15/01/2027",
+            "event": "Encerramento do prazo de 30 dias corridos para a Braskem apresentar plano definitivo de recuperação extrajudicial no TJ-SP"
+          },
+          {
+            "date": "16/02/2027",
+            "event": "Término da vigência da prorrogação de dois meses da alíquota de 12% de exportação de petróleo na Camex"
+          },
+          {
+            "date": "20/06/2027",
+            "event": "Encerramento formal do período de blindagem (stay period) concedido à Braskem pela 2ª Vara de Falências"
           }
         ],
         "inference_lab": {
@@ -221,27 +252,35 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "De que forma o acordo de interline difere do codeshare no fluxo operacional entre Azul e Air France-KLM?",
-              "hint": "Bilhete único versus código"
+              "question": "Como a manutenção da alíquota de 12% da Camex afeta diretamente o cálculo de receita líquida das petroleiras exportadoras brasileiras?",
+              "hint": "Dedução direta no embarque"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Como o dólar cotado a R$ 5,77 interfere nos benefícios financeiros trazidos pelo novo acordo para a Azul?",
-              "hint": "Custo dólar versus receita"
+              "question": "Qual é a vulnerabilidade jurídica da Braskem ao ter o prazo de novas adesões negado pelo TJ-SP, mesmo com o stay period estendido até 2027?",
+              "hint": "Apoio travado em novembro"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Quais os impactos de 2ª ordem para a taxa de ocupação e o poder de precificação da Gol nos grandes hubs brasileiros com a perda de exclusividade de parceiros internacionais?",
-              "hint": "Perda de feeder internacional"
+              "question": "De que maneira a queda do Ibovespa para 163.610 pontos e a alta do Dólar para R$ 5,76 interagem com a prorrogação do imposto de exportação de petróleo no resultado operacional das petroleiras juniores?",
+              "hint": ""
             }
           ]
         },
-        "generated_by": "agentic-3stage (gemini-3.5-flash)",
-        "mode_label": "⚡ Edição Diária"
+        "generated_by": "agentic-3stage (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 5030,
+          "output_tokens": 2308,
+          "total_tokens": 7338,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
       },
-      "created_at": "2026-12-16T15:30:45.519644"
+      "created_at": "2026-12-16T23:27:47.350352"
     },
     {
       "id": 65,
@@ -252,11 +291,9 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 16/12/2026",
         "priming": [
-          "**Zelensky/G20:** Ruptura diplomática entre Kiev e Washington sobre paz.",
-          "**Brasil/EUA:** Lula isola Brasil no G20 e enfrenta risco de tarifaços.",
-          "**Israel/ONU:** Incidente militar na Síria gera crise diplomática.",
-          "**Ruanda/UE:** Sanções minerais escalam tensões na África Central.",
-          "**Rússia/Brasil:** Brasileiros presos usados como moeda de troca por espião."
+          "**Dissuasão Nuclear Europeia:** Delegação alemã integra como observadora o exercício Poker na França sob a doutrina de dissuasão avançada.",
+          "**Assentamentos na Cisjordânia:** Conselho Superior de Planejamento de Israel aprova 3.104 residências em território palestino ocupado.",
+          "**Diplomacia Caribenha:** Havana concede indulto a 709 presos via mediação do Vaticano para aliviar cerco energético imposto por Washington."
         ],
         "panel_columns": [
           "Foco Geopolítico",
@@ -265,102 +302,91 @@
         ],
         "panel_rows": [
           [
-            "Ibovespa",
-            "162.646 pts (-3.25%)",
-            "Aversão ao risco pós-G20"
+            "Defesa Franco-Alemã",
+            "Exercício Poker (4x/ano)",
+            "Berlim ensaia transição da tutela nuclear americana para a francesa."
           ],
           [
-            "Dólar (USD/BRL)",
-            "R$ 5,77 (+1.68%)",
-            "Prêmio de risco fiscal/geopolítico"
+            "Expansão Territorial Israelense",
+            "3.104 casas na Cisjordânia",
+            "Gabinete Eisenkot mantém colonização e amplia fricção internacional."
           ],
           [
-            "Petróleo Brent",
-            "US$ 83,82 (-1.12%)",
-            "Demanda global sob pressão"
+            "Barganha Humanitária em Cuba",
+            "709 indultos presidenciais",
+            "Regime busca alívio em sanções e desbloqueio de cargas petrolíferas."
           ],
           [
-            "S&P 500",
-            "6.923 pts (-4.62%)",
-            "Desvalorização por incerteza macro"
+            "Mercados e Energia",
+            "Petróleo Brent: US$ 84,90 (+0,15%)",
+            "Prêmio de risco geopolítico sustenta barril enquanto bolsas recuam."
+          ],
+          [
+            "Ações e Câmbio Global",
+            "S&P 500: 6.974 pts (-3,91%) | Dólar: R$ 5,76",
+            "Aversão a risco retira liquidez de emergentes e pressiona o Ibovespa."
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "Ruptura no G20: Zelensky, Trump e o impasse da paz",
-            "fact": "Zelensky condicionou sua renúncia ao fim da guerra em 16/12, após o G20 expor divergências profundas entre Washington e Kiev sobre os termos de negociação com a Rússia.",
-            "mechanism": "A estratégia de Trump de forçar um acordo rápido choca-se com a soberania ucraniana; o mecanismo de pressão envolve a redução de ajuda militar (alavancagem financeira) para forçar concessões territoriais.",
+            "title": "Alemanha integra exercício nuclear francês sob doutrina de dissuasão avançada",
+            "fact": "Em 15 e 16 de dezembro de 2026, uma delegação alemã de oficiais e especialistas militares participou pela primeira vez como observadora da Operação Poker, simulação de ataque nuclear aéreo conduzida pelas Forças Aéreas Estratégicas e pela Marinha da França sobre espaço aéreo gaulês, sem uso de ogivas reais. O movimento foi formalizado pela ministra das Forças Armadas francesa, Catherine Vautrin, como parte da política de 'dissuasão avançada' de Emmanuel Macron, da qual participam dez parceiros europeus (Alemanha, Dinamarca, Holanda, Reino Unido, Polônia, Bélgica, Grécia, Suécia, Noruega e Finlândia).",
+            "mechanism": "Historicamente, Berlim ancorava sua segurança nuclear exclusivamente no compartilhamento da OTAN sob ogivas americanas B61. Pelo mecanismo de dissuasão avançada (compartilhamento de planejamento estratégico sem cessão de ogivas), a França convida parceiros não detentores de armas atômicas a voos de reabastecimento, interoperabilidade tática de caças Rafale e Luftwaffe e acompanhamento de doutrina de tiro estratégico. O modelo preserva o controle exclusivo da chave de lançamento nas mãos da presidência francesa, mas insere formalmente vizinhos desnuclearizados na arquitetura de comando convencional integrada. Os relatórios não detalham os custos financeiros repassados a Berlim por essa cooperação.",
             "analysis": "",
-            "impact": "O isolamento de Kiev enfraquece a posição ucraniana em 2027; a 2ª ordem é a possível fragmentação da OTAN caso Trump consolide o 'acordo de paz' unilateralmente.",
-            "source_name": "G1 / RTP",
-            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/16/zelensky-renunciaria-se-russa-acabar-com-guerra-e-eua-estao-ajudando-putin-a-se-salvar.ghtml"
+            "impact": "Paris ganha peso político para disputar a liderança da segurança comum europeia e diluir custos de prontidão estratégica; Berlim adquire blindagem parcial contra eventuais rupturas unilaterais do guarda-chuva nuclear americano pela Casa Branca. Em contrapartida, Moscou passa a catalogar bases e caças alemães de suporte como alvos legítimos de retaliação atômica preventiva. Em 3 a 6 meses, a iniciativa forçará a OTAN a redefinir parâmetros de comando integrado, sob risco de duplicidade de estruturas militares entre Washington e a União Europeia.",
+            "source_name": "G1 Mundo",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/16/alemanha-participa-como-observadora-de-simulacao-de-ataque-nuclear-na-franca.ghtml"
           },
           {
-            "tag": "RISCO COMERCIAL",
-            "title": "Lula vs. Trump: O isolamento brasileiro no G20",
-            "fact": "Brasil foi o único país a não assinar a declaração final do G20 em Miami, após Lula recusar jantar com Trump e criticar a política americana.",
-            "mechanism": "O 'tarifaço' (imposição de taxas alfandegárias punitivas) é a ferramenta de retaliação de Trump; o Brasil corre risco de sobretaxas em aeronaves (Embraer) e açúcar a partir de janeiro.",
+            "tag": "ALTO IMPACTO",
+            "title": "Governo de Israel aprova construção de 3.104 casas em assentamentos na Cisjordânia",
+            "fact": "O Conselho Superior de Planejamento de Israel, órgão subordinado ao Ministério da Defesa, aprovou em 16 de dezembro de 2026 o avanço para a construção de 3.104 unidades habitacionais em assentamentos na Cisjordânia ocupada, segundo auditoria territorial da organização Peace Now. O titular da Defesa, Avigdor Lieberman — residente de colônia no território —, validou os planos para atender à demanda habitacional dos cerca de 500 mil colonos que vivem dispersos entre 3 milhões de palestinos, sob a gestão do primeiro-ministro Gadi Eisenkot.",
+            "mechanism": "A aprovação contorna compromissos discursivos de moderação externa assumidos pelo chanceler Yair Lapid e segue o rito de licenciamento militar em Área C (zona sob total controle militar e civil de Israel). O mecanismo autoriza loteamentos e obras de infraestrutura que fracionam a continuidade geográfica de distritos palestinos. O governo Eisenkot aplica uma diferenciação pragmática: sinaliza repressão policial pontual contra colonos violentos que atacam civis, mas mantém intacta a máquina de Estado responsável pela expansão habitacional estrutural, consolidando o controle sobre a terra sem decretar anexação jurídica formal.",
             "analysis": "",
-            "impact": "O setor exportador paga a conta da retaliação; a 2ª ordem é a perda de competitividade brasileira frente a parceiros que alinharam-se a Washington.",
-            "source_name": "G1 / CNN Brasil",
-            "source_url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/16/lula-paga-para-ver-ao-assumir-confronto-com-trump-empresarios-temem-reação-do-americano.ghtml"
+            "impact": "Colonizadores e partidos de base nacionalista consolidam ganhos territoriais irreversíveis e barram a viabilidade prática de um Estado palestino soberano; a população palestina local enfrenta novas desapropriações, restrições viárias e expropriação de recursos hídricos. A concessão amplia o atrito de Israel com governos ocidentais e inviabiliza avanços imediatos de integração regional com nações árabes signatárias dos Acordos de Abraão. Em 3 a 6 meses, a medida incentivará capitais europeias a debater restrições alfandegárias a mercadorias originadas nessas novas zonas industriais.",
+            "source_name": "G1 Mundo / Peace Now",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/16/israel-aprova-expansao-de-assentamentos-na-cisjordania-considerados-ilegais-pela-comunidade-internacional.ghtml"
           },
           {
-            "tag": "SEGURANÇA",
-            "title": "Israel atinge posto da ONU na Síria",
-            "fact": "Exército de Israel admitiu erro em ataque de artilharia contra posto da ONU no sul da Síria, resultando em 2 mortes confirmadas pela imprensa local.",
-            "mechanism": "O incidente ocorre em zona de segurança (área de exclusão militar); a investigação interna israelense busca mitigar danos diplomáticos com o Conselho de Segurança da ONU.",
+            "tag": "MÉDIO IMPACTO",
+            "title": "Cuba liberta 709 prisioneiros antes do Natal sob mediação do Vaticano e pressão dos EUA",
+            "fact": "O Ministério das Relações Exteriores de Cuba oficializou em 16 de dezembro de 2026 o indulto presidencial a 709 detentos antes do término de suas penas, executando a terceira rodada de solturas do ano após acordos triangulados com o Vaticano e a administração dos Estados Unidos. Organizações civis confirmaram a libertação gradual de pelo menos 10 a 11 participantes das manifestações antigovernamentais de julho de 2021, enquanto o governo de Havana vinculou as elegibilidades a análises de bom comportamento e estado de saúde.",
+            "mechanism": "O regime opera uma libertação escalonada: concede anistia a condenados por crimes comuns de menor potencial ofensivo e inclui um percentual restrito de dissidentes de alta visibilidade internacional para atender às exigências mínimas do Vaticano e do governo americano. Em contrapartida, preserva centenas de presos políticos em regime fechado como estoque de barganha para rodadas futuras. O processo ocorre sob o pano de fundo do bloqueio imposto pela Casa Branca a petroleiros destinados à ilha, o que estrangulou a geração termelétrica cubana e gerou apagões crônicos.",
             "analysis": "",
-            "impact": "Aumento da pressão internacional sobre Israel; a 2ª ordem é a possível restrição de movimentos das forças de paz na fronteira síria.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/16/exercito-de-israel-diz-que-atacou-posto-da-onu-na-siria-por-engano-imprensa-fala-em-2-mortos.ghtml"
-          },
-          {
-            "tag": "GEOPOLÍTICA",
-            "title": "Ruanda e UE: Sanções e minerais estratégicos",
-            "fact": "Presidente Paul Kagame rejeitou sanções da UE contra a ministra de Mineração, Alice Uwase, acusada de lucrar com o conflito no Congo (M23).",
-            "mechanism": "A UE utiliza sanções (restrições financeiras e comerciais) para controlar cadeias de suprimento (fluxo de recursos minerais); Ruanda alega soberania e perseguição política.",
-            "analysis": "",
-            "impact": "O setor de minerais estratégicos africano entra em instabilidade; a 2ª ordem é a reorientação de exportações ruandesas para mercados não-europeus (China/Ásia).",
-            "source_name": "BBC",
-            "source_url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do"
-          },
-          {
-            "tag": "DIPLOMACIA",
-            "title": "Brasileiros presos na Rússia como moeda de troca",
-            "fact": "Moscou condiciona a soltura de brasileiros condenados (tráfico/drogas) à extradição de Sergey Cherkasov, espião russo detido no Brasil.",
-            "mechanism": "A diplomacia de troca (negociação de prisioneiros por ativos de inteligência) é o método russo; o STF analisa a legalidade da reciprocidade no processo de extradição.",
-            "analysis": "",
-            "impact": "O Itamaraty enfrenta um dilema jurídico-humanitário; a 2ª ordem é a politização de processos criminais comuns em disputas de espionagem internacional.",
-            "source_name": "BBC Brasil",
-            "source_url": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko"
+            "impact": "O Palácio de la Revolución ganha tempo e abre canal humanitário para pleitear autorizações excepcionais de fornecimento de óleo combustível e remessas financeiras; Washington valida perante eleitores conservadores a eficácia da coerção econômica máxima. Em contrapartida, dissidentes libertados continuam sob vigilância policial e risco de revogação do indulto. Nos próximos 3 a 6 meses, a manutenção dos cortes de energia testará o limite dessa estratégia, empurrando Havana a novas concessões prisionais para evitar colapso total da malha elétrica urbana.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "connections": [
-          "O isolamento do Brasil no G20 limita a margem de manobra de Lula para negociar casos consulares com a Rússia e evitar retaliações comerciais dos EUA."
+          "A retração dos compromissos multilaterais dos Estados Unidos força reorganizações paralelas nas três frentes: acelera a autonomia nuclear europeia via eixo Paris-Berlim, encoraja Israel a expandir assentamentos sem temer sanções de Washington e constrange Cuba a liberar dissidentes em troca de sobrevida energética."
         ],
         "memory_radar": [
           {
-            "title": "Doutrina Trump",
-            "rule": "Prioridade de acordos bilaterais sobre multilaterais",
-            "status": "Ativo"
+            "title": "Doutrina de Dissuasão Avançada Francesa",
+            "rule": "Único arsenal nuclear da UE compartilhado via doutrina militar sem transferência de ogivas",
+            "status": "10 países integrados aos exercícios táticos convencionais e de observação"
           },
           {
-            "title": "Conflito M23",
-            "rule": "Instabilidade no Leste do Congo",
-            "status": "Crítico"
+            "title": "Demografia da Cisjordânia Ocupada",
+            "rule": "500 mil colonos israelenses distribuídos em colônias em meio a 3 milhões de palestinos",
+            "status": "3.104 novas casas aprovadas pelo Conselho Superior de Planejamento"
           },
           {
-            "title": "Espionagem Rússia-Brasil",
-            "rule": "Caso Sergey Cherkasov no STF",
-            "status": "Em curso"
+            "title": "Barganha Prisional Cuba-Vaticano",
+            "rule": "Mais de 11.000 solturas graduais concedidas pelo regime cubano desde 2011",
+            "status": "709 anistias autorizadas na terceira rodada de 2026 sob bloqueio de combustíveis"
           }
         ],
         "agenda": [
           {
-            "date": "01/01",
-            "event": "Prazo para decisão dos EUA sobre tarifas de importação"
+            "date": "17/12",
+            "event": "TSE julga recurso eleitoral sobre diplomação parlamentar no Paraná"
+          },
+          {
+            "date": "25/12",
+            "event": "Data-limite para a conclusão dos trâmites de soltura dos 709 indultados em Cuba"
           }
         ],
         "inference_lab": {
@@ -369,27 +395,35 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual é a principal ferramenta de retaliação que Trump pode usar contra o Brasil?",
-              "hint": "Aumento de taxas alfandegárias"
+              "question": "Qual é a limitação central imposta aos países parceiros que integram a iniciativa francesa de dissuasão avançada durante o exercício Poker?",
+              "hint": "Controle nuclear permanece exclusivo"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Por que a recusa de Lula em assinar o G20 pode prejudicar a soltura de brasileiros na Rússia?",
-              "hint": "Perda de capital diplomático"
+              "question": "Como a dissociação adotada pelo gabinete Eisenkot — reprimindo colonos violentos individuais, mas liberando 3.104 habitações — neutraliza a eficácia diplomática do chanceler Lapid?",
+              "hint": "Expansão territorial anula moderação"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Como a instabilidade no Congo (M23) afeta a estratégia de minerais estratégicos da União Europeia?",
-              "hint": "Sanções bloqueiam cadeias suprimento"
+              "question": "Considerando a pressão de Washington sobre petroleiros para Cuba e a aversão a risco refletida na queda do S&P 500 (-3,91%) e na alta do Brent (US$ 84,90), como a escassez global de refino reduz a eficácia humanitária das 709 solturas de Havana?",
+              "hint": ""
             }
           ]
         },
-        "generated_by": "agentic-3stage (gemini-3.1-flash-lite)",
-        "mode_label": "⚡ Edição Diária"
+        "generated_by": "agentic-3stage (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 6800,
+          "output_tokens": 2925,
+          "total_tokens": 9725,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
       },
-      "created_at": "2026-12-16T15:27:36.619879"
+      "created_at": "2026-12-16T23:25:11.999725"
     },
     {
       "id": 64,
@@ -400,10 +434,10 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 16/12/2026",
         "priming": [
-          "**Deltan Dallagnol:** Suspensão monocrática da diplomação pelo STF até julgamento de inelegibilidade no TSE.",
-          "**Cide-Digital:** Sanção da lei de 5% sobre faturamento de big techs para ajuste fiscal.",
-          "**Presidência da Câmara:** Formação de superbloco de 15 partidos e 366 deputados em torno de Hugo Motta.",
-          "**Pauta Legislativa:** Esforço concentrado para votação de LDO, LOA e projetos prioritários antes do recesso."
+          "**Compliance Bancário e PEPs:** Câmara aprova PL que proíbe recusa de conta a investigados sob multa de R$ 10 mil por dia",
+          "**Controle Jurisdicional Eleitoral:** TSE pauta julgamento definitivo de Deltan após embate monocrático entre Dino e Fux no STF",
+          "**Regulação Concorrencial Digital:** Senado envia à sanção o PL 4.675/2025 que dá poderes prévios ao Cade sobre big techs",
+          "**Financiamento Partidário:** Câmara barra urgência de projeto que transfere base do Fundo Partidário para o Executivo"
         ],
         "panel_columns": [
           "Fato / Medida",
@@ -412,81 +446,93 @@
         ],
         "panel_rows": [
           [
-            "Diplomação Deltan",
-            "Suspensa por decisão de Flávio Dino (STF)",
-            "Vaga no Senado paranaense sub judice; risco de eleição suplementar"
+            "Proibição de veto bancário a Pessoas Politicamente Expostas (PEPs)",
+            "Instituições aplicam filtros autônomos de compliance e podem recusar clientes de risco",
+            "Bancos são obrigados a justificar recusa em 5 dias sob pena de multa diária de R$ 10 mil"
           ],
           [
-            "Cide-Digital",
-            "Lei 15.588/2026 sancionada",
-            "Alíquota de 5% sobre receita bruta de serviços digitais"
+            "Definição da diplomação de Deltan Dallagnol ao Senado",
+            "Guerra de liminares entre Flávio Dino e Luiz Fux gerou ordens conflitantes no mesmo dia",
+            "Plenário do TSE assume a deliberação com foco em pacificar a competência da Justiça Eleitoral"
           ],
           [
-            "Presidência Câmara",
-            "Superbloco de 15 partidos (366 votos)",
-            "Isolamento total do PL e perda de comissões estratégicas"
+            "Marco concorrencial das grandes plataformas digitais",
+            "Cade atua de forma repressiva após a comprovação de infrações à ordem econômica",
+            "Cade passa a exigir obrigações preventivas de grupos sistêmicos com vacância de 60 dias"
+          ],
+          [
+            "Transferência da dotação orçamentária do Fundo Partidário",
+            "Recursos do fundo estão vinculados ao teto orçamentário restrito da Justiça Eleitoral",
+            "Rejeição da urgência preserva tramitação ordinária e barra expansão imediata no Orçamento 2027"
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "STF suspende diplomação de Deltan Dallagnol",
-            "fact": "O ministro Flávio Dino (STF) determinou nesta quarta-feira (16) a suspensão da diplomação de Deltan Dallagnol ao Senado pelo Paraná, mantendo a medida até que o plenário do TSE julgue recursos sobre sua inelegibilidade por fraude à Lei da Ficha Limpa (condenação de 2023).",
-            "mechanism": "A decisão impede a posse em fevereiro. Se o TSE mantiver a inelegibilidade, a chapa é cassada e o estado deve realizar eleições suplementares (nova votação para cargo vago). Se for considerado elegível, a diplomação ocorre tardiamente. Não há hipótese jurídica para o terceiro colocado assumir, pois os votos foram computados.",
+            "title": "Câmara aprova projeto que veta recusa de serviços bancários a políticos e investigados",
+            "fact": "Segundo reportou o portal G1, a Câmara dos Deputados aprovou em 16/12/2026 o projeto de lei que proíbe instituições financeiras de negarem abertura de conta corrente ou concessão de crédito a Pessoas Politicamente Expostas (agentes públicos com prerrogativas de decisão), inclusive investigados. O relator, deputado Elmar Nascimento (União-BA), restabeleceu o trecho que veda a exclusão de cidadãos sob inquéritos policiais, procedimentos civis ou termos circunstanciados, revertendo supressão feita previamente pelo Senado Federal. O texto final segue agora para a sanção do presidente da República.",
+            "mechanism": "Antes da matéria, as regras de compliance (conformidade preventiva contra delitos financeiros) conferiam aos bancos liberdade negocial para rejeitar clientes classificados como alto risco de lavagem de dinheiro. Com o texto aprovado, a recusa passa a ser excepcional e precisa ser fundamentada formalmente em até cinco dias úteis com embasamento técnico e objetivo, sem expor relatórios enviados ao Conselho de Controle de Atividades Financeiras (órgão federal de inteligência financeira). O cliente tem direito a recurso no prazo de 30 dias úteis, com réplica obrigatória da instituição em 15 dias úteis, sujeitando a instituição a uma multa de R$ 10 mil por dia de descumprimento de prazos. A cobertura estende-se expressamente a cônjuges, companheiros, pais, filhos, netos, enteados, estreitos colaboradores e pessoas jurídicas controladas por essas figuras.",
             "analysis": "",
-            "impact": "O Paraná corre o risco de iniciar 2027 com um senador a menos. O ponto de atenção é a instabilidade jurídica: a decisão monocrática de Dino tensiona a relação com o TSE, que já havia processado os votos sob liminar de Nunes Marques.",
+            "impact": "A medida protege parlamentares e familiares contra cancelamentos e vetos operacionais unilaterais das redes bancárias, transferindo para o sistema financeiro o ônus do risco regulatório e a obrigação de manutenção de contas essenciais. Por outro lado, entidades do setor financeiro e organizações anticorrupção alertam que o dispositivo constrange a autonomia preventiva dos departamentos de compliance e amplia o risco de o Brasil ser rebaixado para a lista cinza do Grupo de Ação Financeira Internacional (organismo global de combate à lavagem). No horizonte de médio prazo, o setor bancário pode recorrer à via judicial de controle de constitucionalidade ou encarecer as operações de crédito via tarifas de conformidade para compensar a contingência de multas diárias.",
             "source_name": "G1",
-            "source_url": "https://g1.globo.com/pr/parana/noticia/2026/12/16/dino-suspende-diplomacao-de-deltan-dallagnol.ghtml"
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml"
           },
           {
-            "tag": "FISCAL",
-            "title": "Sanção da Cide-Digital (Lei 15.588/2026)",
-            "fact": "O vice-presidente Geraldo Alckmin sancionou a lei que institui a Cide-Digital, cobrando 5% sobre a receita bruta mensal de grandes empresas de tecnologia com faturamento global superior a 750 milhões de euros e R$ 100 milhões no Brasil.",
-            "mechanism": "A contribuição incide sobre publicidade online, intermediação de vendas e exploração de dados. Exclui serviços financeiros (regulados pelo BC/CVM) e telecomunicações. A alíquota pode cair para 1,25% conforme critérios de contratação local a serem definidos pelo Executivo.",
+            "tag": "ALTO IMPACTO",
+            "title": "TSE pauta julgamento de Deltan após intervenção de Fachin diante de impasse no STF",
+            "fact": "De acordo com informações apuradas pela TV Globo e divulgadas pelo portal G1, o presidente do Tribunal Superior Eleitoral, ministro Kassio Nunes Marques, marcou para 17/12/2026, às 10h, o julgamento em plenário sobre a validade do registro de candidatura do senador eleito pelo Paraná, Deltan Dallagnol (Novo). O agendamento decorreu de manifestação oficial do presidente do Supremo Tribunal Federal, ministro Edson Fachin, após decisões individuais antagônicas no STF: Flávio Dino havia determinado a suspensão da diplomação até deliberação do TSE, enquanto Luiz Fux revogou a ordem monocrática anterior e ordenou a continuidade dos procedimentos de diplomação no Tribunal Regional Eleitoral do Paraná.",
+            "mechanism": "O conflito teve origem na divergência sobre o rito jurisdicional eleitoral após o ministro Floriano de Azevedo Marques reformar monocraticamente a vitória de Deltan no TRE-PR (onde o registro fora aprovado por 4 a 3). Nunes Marques concedeu liminar eleitoral validando os 2,9 milhões de votos do candidato (25,1% dos votos válidos) até julgamento final. No STF, medidas cautelares sucessivas criaram ordens contraditórias sobre a competência para sustar a diplomação. A iniciativa de Fachin buscou frear a escalada de liminares individuais afirmando que a análise de elegibilidade ou inelegibilidade é atribuição primária e privativa da Justiça Eleitoral.",
             "analysis": "",
-            "impact": "O custo tributário tende a ser repassado aos consumidores via aumento de comissões em marketplaces e preços de anúncios. O efeito de 2ª ordem é a inflação de serviços digitais no primeiro semestre de 2027.",
+            "impact": "A inclusão célere em pauta visa assegurar estabilidade institucional antes do encerramento do ano judiciário, definindo se a segunda cadeira do Paraná no Senado será formalmente ocupada pelo ex-procurador ou se haverá retotalização de votos com posse do suplente imediato. O Ministério Público Eleitoral já emitiu parecer favorável à validação do registro. Contudo, caso o plenário do TSE vote pela invalidação da candidatura sob o fundamento de violação à Lei da Ficha Limpa (norma que veda candidatura de demissionários sob investigação), o tema fatalmente retornará ao Plenário do STF via recurso extraordinário, mantendo aceso o teste de autoridade entre colegiados judiciais nos primeiros meses de 2027.",
             "source_name": "G1",
-            "source_url": "https://g1.globo.com/tecnologia/noticia/2026/12/16/governo-sanciona-taxacao-sobre-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml"
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/nunes-marques-atende-pedido-de-fachin-e-vai-incluir-o-caso-do-deltan-na-pauta-de-quinta-do-tse.ghtml"
           },
           {
-            "tag": "POLÍTICA",
-            "title": "Superbloco isola PL na Câmara",
-            "fact": "Quinze partidos, somando 366 deputados, formalizaram apoio à reeleição de Hugo Motta (Republicanos-PB) para a presidência da Câmara, excluindo o PL de qualquer espaço na Mesa Diretora e na presidência de comissões estratégicas (como CCJ e Segurança).",
-            "mechanism": "O bloco garante maioria absoluta (necessária: 257 votos) para a eleição de fevereiro de 2027. A distribuição de cargos já está definida: PSD (1ª vice), União (2ª vice), PT (1ª secretaria), PP (2ª secretaria), Podemos (3ª secretaria) e MDB (4ª secretaria).",
+            "tag": "REGULAÇÃO",
+            "title": "Senado aprova regulação concorrencial de mercados digitais e remete PL à sanção",
+            "fact": "Conforme noticiou a Agência Senado, o Plenário aprovou em 16/12/2026, por 39 votos favoráveis a 34 contrários, o Projeto de Lei 4.675/2025, de autoria do Poder Executivo, que disciplina a concorrência nos mercados digitais e concede poderes de atuação preventiva ao Conselho Administrativo de Defesa Econômica (Cade). O relator da matéria, senador Veneziano Vital do Rêgo (MDB-PB), manteve o texto consolidado pela Câmara dos Deputados e rejeitou todas as emendas de plenário. A proposta segue para a sanção presidencial com prazo de 60 dias após a publicação oficial para entrada em vigor.",
+            "mechanism": "A legislação modifica a Lei de Defesa da Concorrência ao instituir dentro da estrutura atual do Cade a Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Consumidor em Mercados Digitais. A unidade será chefiada por servidor indicado pelo presidente da República e sabatinado pelo Senado para mandato de dois anos, permitida uma recondução. O Tribunal do Cade ganha poder de enquadrar de cinco a dez plataformas digitais com relevância sistêmica, podendo impor previamente obrigações como portabilidade direta de dados, proibição de venda casada e veto ao autofavorecimento de serviços próprios. O texto veda expressamente qualquer intervenção na moderação de conteúdos de usuários e exige representação jurídica permanente no país sob multa de até R$ 5 milhões.",
             "analysis": "",
-            "impact": "O PL perde o poder de pauta e obstrução. A governabilidade de Lula é fortalecida para 2027, com o Centrão consolidando o controle das comissões temáticas em troca da manutenção da estrutura de poder.",
+            "impact": "Pequenos desenvolvedores, empresas dependentes de ecossistemas digitais e setores representados por CNI e Febraban ganham barreiras de proteção antitruste contra práticas abusivas de ecossistemas fechados de tecnologia. As empresas de grande porte classificadas no regime arcarão com custos operacionais de adaptação de sistemas, auditorias de algoritmos concorrenciais e risco sancionatório perante o Cade. Em contrapartida, parlamentares da oposição alertaram para a delegação de poderes discricionários excessivos a um colegiado administrativo composto por indicados políticos, antecipando uma onda de judicializações assim que os primeiros atos normativos da nova superintendência forem publicados em 2027.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/regulamentacao-dos-mercados-digitais-vai-a-sancao"
+          },
+          {
+            "tag": "PODER LEGISLATIVO",
+            "title": "Câmara rejeita urgência de proposta que alteraria teto do Fundo Partidário",
+            "fact": "Segundo reportado pelo portal G1, o Plenário da Câmara dos Deputados rejeitou em votação simbólica em 16/12/2026 o requerimento de urgência para o projeto de lei de autoria do deputado Augusto Coutinho (Republicanos-PE), que pretendia alterar a fonte orçamentária do Fundo Especial de Assistência Financeira aos Partidos Políticos. A votação contou com orientação contrária de todas as bancadas partidárias, conduzida pelo presidente da Casa, Hugo Motta (Republicanos-PB). Com a rejeição do rito abreviado, o texto permanece aguardando tramitação regular pelas comissões temáticas permanentes.",
+            "mechanism": "O dispositivo legal em debate transfere a vinculação dos recursos do Fundo Partidário das verbas próprias da Justiça Eleitoral para a base orçamentária geral do Poder Executivo. Como a dotação global do Executivo é significativamente maior, a mudança elevaria substancialmente o teto de gastos que os parlamentares poderiam destinar às agremiações partidárias na Lei Orçamentária Anual. A proposta mantinha o Tribunal Superior Eleitoral exclusivamente na função de distribuir os valores entre os diretórios. Em 2026, o fundo distribuiu R$ 1,2 bilhão após vetos do Poder Executivo fundamentados em regras fiscais.",
+            "analysis": "",
+            "impact": "A bancada de líderes barrou o requerimento de urgência para estancar desgastes de imagem pública simultâneos à aprovação recente do retorno de doações empresariais de campanha e às negociações orçamentárias finais na Comissão Mista de Orçamento. Ganha a previsibilidade das contas públicas no curto prazo, impedindo a realocação imediata de verbas de ministérios finalísticos para custeio partidário em 2027. Contudo, como o mérito não foi rejeitado em definitivo, as cúpulas partidárias preservam o projeto como ativo de barganha para ser rearticulado em momento de menor pressão das votações de ajuste fiscal.",
             "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/partidos-se-unem-pela-reeleicao-de-motta-para-presidencia-da-camara-e-isolam-pl.ghtml"
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml"
           }
         ],
         "connections": [
-          "A consolidação do superbloco de apoio a Hugo Motta (Tópico 3) garante ao Executivo a base necessária para aprovar pautas fiscais como a Cide-Digital (Tópico 2) e gerir crises institucionais como a do Senado (Tópico 1)."
+          "A pressão sobre o sistema institucional manifestou-se de forma coordenada entre os Poderes: enquanto o Legislativo protegeu sua própria esfera ao aprovar o PL contra vetos bancários a políticos e manteve em reserva o projeto do Fundo Partidário, o Judiciário enfrentou tensões no controle de elegibilidade de parlamentares com o embate entre Dino e Fux desaguando no plenário do TSE.",
+          "O Congresso reforçou sua atuação regulatória de final de ano avançando matérias setoriais complexas por vias céleres: aplicou regras rígidas sobre as instituições financeiras na tutela de clientes políticos e aprovou o PL 4.675/2025 para regular preventivamente as big techs via Cade, em ambos os casos subordinando práticas corporativas privadas à supervisão estatal direta."
         ],
         "memory_radar": [
           {
-            "title": "Lei da Ficha Limpa",
-            "rule": "Inelegibilidade de 8 anos para servidores que pedem exoneração sob investigação disciplinar.",
-            "status": "Em vigor"
+            "title": "Blindagem de PEPs no Sistema Bancário",
+            "rule": "Instituições financeiras são proibidas de recusar conta a políticos e investigados; resposta obrigatória em 5 dias sob multa de R$ 10 mil diários",
+            "status": "Aprovado pelo Congresso; aguardando sanção presidencial"
           },
           {
-            "title": "Teto Constitucional",
-            "rule": "Limitação de remuneração no funcionalismo público (LC 239/26 exige definição de indenizações).",
-            "status": "Em tramitação"
+            "title": "Marco Concorrencial de Mercados Digitais",
+            "rule": "Criação de superintendência especial no Cade com poder de impor obrigações preventivas a 5 a 10 big techs de relevância sistêmica",
+            "status": "Aprovado no Senado por 39 a 34; encaminhado à sanção"
           },
           {
-            "title": "Quórum de Câmara",
-            "rule": "Maioria absoluta de 257 votos para eleição da Mesa Diretora.",
-            "status": "Em vigor"
+            "title": "Base de Cálculo do Fundo Partidário",
+            "rule": "Tentativa de transferir dotação da Justiça Eleitoral para o Poder Executivo para expandir teto financeiro dos partidos",
+            "status": "Urgência rejeitada na Câmara; tramita em rito ordinário"
           }
         ],
         "agenda": [
           {
             "date": "17/12",
-            "event": "Data original da diplomação de Deltan Dallagnol (suspensa)"
-          },
-          {
-            "date": "17/12",
-            "event": "Sessão do Congresso para votação da LDO e LOA 2027"
+            "event": "Sessão plenária do Tribunal Superior Eleitoral às 10h para julgamento do registro de candidatura e diplomação de Deltan Dallagnol"
           }
         ],
         "inference_lab": {
@@ -495,27 +541,35 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "O que acontece com a vaga de Deltan no Senado se o TSE confirmar a inelegibilidade?",
-              "hint": "Eleição suplementar convocada"
+              "question": "Qual é o prazo estabelecido para que as instituições bancárias justifiquem formalmente a recusa de atendimento a pessoas politicamente expostas e qual a penalidade pecuniária diária em caso de atraso?",
+              "hint": "Cinco dias, dez mil"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Como a Cide-Digital pode impactar o preço final ao consumidor sem ser um imposto direto sobre o produto?",
-              "hint": "Repasse de custos operacionais"
+              "question": "De que forma a transferência da dotação orçamentária do Fundo Partidário da Justiça Eleitoral para o Poder Executivo viabilizaria um montante global maior repassado aos partidos políticos?",
+              "hint": "Teto orçamentário mais amplo"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Por que o isolamento do PL na Câmara, articulado pelo superbloco, reduz a capacidade de oposição de pautar o debate sobre o ajuste fiscal?",
-              "hint": "Perda de comissões estratégicas"
+              "question": "Considerando os critérios aprovados no PL 4.675/2025 para a atuação da nova superintendência do Cade e os temores de inclusão do Brasil na lista cinza do Gafi pelo PL das PEPs, quais vulnerabilidades regulatórias o país atrai perante organismos internacionais e investidores ao alterar simultaneamente o direito concorrencial e os protocolos de compliance financeiro?",
+              "hint": ""
             }
           ]
         },
-        "generated_by": "agentic-3stage (gemini-3.1-flash-lite)",
-        "mode_label": "⚡ Edição Diária"
+        "generated_by": "agentic-3stage (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 8747,
+          "output_tokens": 3960,
+          "total_tokens": 12707,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
       },
-      "created_at": "2026-12-16T15:24:43.182190"
+      "created_at": "2026-12-16T23:24:01.543232"
     },
     {
       "id": 59,
