@@ -95,7 +95,7 @@ jobs:
           rsvg-convert -w 192 -h 192 static/icon.svg -o static/icon-192.png
           rsvg-convert -w 512 -h 512 static/icon.svg -o static/icon-512.png
       - name: Upload PWA (pasta static)
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: 'static'
       - name: Publicar no GitHub Pages
