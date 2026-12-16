@@ -388,6 +388,12 @@
   <div class="modal">
     <h2 style="font-size:1.05rem; margin-bottom:8px;">✨ Gerar / Atualizar na Nuvem</h2>
     <p style="font-size:0.82rem; color:var(--muted); margin-bottom:14px;">Escolha apenas 1 Observatório (~1 min) ou todos os 4 (~6 min). Roda direto na nuvem sem sair do app.</p>
+    <div id="costEstimateBox" style="background:var(--card-soft); border:1px solid var(--border); border-radius:8px; padding:10px; margin-bottom:12px; font-size:0.78rem; color:#cbd5e1;">
+      <strong>💰 Estimativa antes de gerar (Pay-as-you-go):</strong><br>
+      • 1 Observatório: <strong>R$ 0,03 a R$ 0,12</strong> (Neon/Hydrogen) | ~R$ 0,35 (Argon)<br>
+      • Todos os 4: <strong>R$ 0,12 a R$ 0,48</strong> (Neon/Hydrogen) | ~R$ 1,40 (Argon)<br>
+      <span id="modalMonthSpend" style="color:var(--green); display:block; margin-top:4px;"></span>
+    </div>
     <label style="display:flex; align-items:center; gap:8px; font-size:0.82rem; color:#e2e8f0; margin-bottom:12px; cursor:pointer; background:var(--card-soft); padding:9px 10px; border-radius:8px; border:1px solid var(--border);">
       <input type="checkbox" id="chkForceRegen" style="width:16px; height:16px; accent-color:var(--accent);">
       <span>🔄 Forçar recriação do zero (substituir edição de hoje)</span>
@@ -662,8 +668,9 @@ function renderReadView(view) {
   // Priming
   if (d.priming && d.priming.length) {
     const modelTag = d.generated_by ? `<span style="font-size:0.7rem; background:rgba(56,189,248,0.14); color:var(--accent); padding:2px 7px; border-radius:999px; font-weight:600;">🤖 ${d.generated_by.replace('agentic-3stage ', '').replace(/[()]/g, '')}</span>` : "";
+    const costTag = (d.usage && d.usage.cost_brl !== undefined) ? `<span style="font-size:0.7rem; background:rgba(74,222,128,0.14); color:var(--green); padding:2px 7px; border-radius:999px; font-weight:600;">💰 R$ ${Number(d.usage.cost_brl).toFixed(2).replace('.', ',')} (${Math.round((d.usage.total_tokens||0)/1000)}k tok)</span>` : "";
     html += `<div class="card">
-      <div class="card-title">⚡ Priming do Dia <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">${modelTag}<span style="font-size:0.74rem; color:var(--muted);">${d.subtitle || activeEd.date}</span></div></div>
+      <div class="card-title">⚡ Priming do Dia <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">${modelTag}${costTag}<span style="font-size:0.74rem; color:var(--muted);">${d.subtitle || activeEd.date}</span></div></div>
       <ul class="priming-list">${d.priming.map(p => `<li>${fmtBold(p)}</li>`).join("")}</ul>
     </div>`;
   }
@@ -757,9 +764,32 @@ function renderCardsView(view) {
   view.innerHTML = html;
 }
 
+function calcMonthlySpendBrl() {
+  const ym = new Date().toISOString().slice(0, 7);
+  let totalBrl = 0, totalTok = 0, count = 0;
+  STATE.editions.forEach(e => {
+    if ((e.date || "").startsWith(ym) && e.data && e.data.usage) {
+      totalBrl += Number(e.data.usage.cost_brl || 0);
+      totalTok += Number(e.data.usage.total_tokens || 0);
+      count++;
+    }
+  });
+  return { ym, totalBrl, totalTok, count, budget: 15.0 };
+}
+
 function renderProfileView(view) {
   const p = STATE.profile || { current_stage: 2, stage_name: "", blind_spots: [], strengths: [], sessions_completed: 0, recent_sessions: [] };
-  let html = `<div class="card">
+  const spend = calcMonthlySpendBrl();
+  const pct = Math.min(100, Math.round((spend.totalBrl / spend.budget) * 100));
+  let html = `<div class="card" style="border-color:var(--green);">
+    <div class="card-title" style="color:var(--green);">💰 Controle de Custos do Mês (${spend.ym})</div>
+    <p style="font-size:1.05rem; font-weight:700; color:#fff; margin-bottom:4px;">R$ ${spend.totalBrl.toFixed(2).replace('.', ',')} <span style="font-size:0.82rem; color:var(--muted); font-weight:400;">/ limite travado de R$ ${spend.budget.toFixed(2).replace('.', ',')}</span></p>
+    <div style="background:var(--bg); border-radius:999px; height:8px; overflow:hidden; margin:8px 0;">
+      <div style="background:${pct > 80 ? 'var(--red)' : 'var(--green)'}; width:${pct}%; height:100%;"></div>
+    </div>
+    <p style="font-size:0.78rem; color:var(--muted);">${spend.count} gerações medidas neste mês · ${Math.round(spend.totalTok/1000)}k tokens totais · Trava dura ativa no servidor.</p>
+  </div>
+  <div class="card">
     <div class="card-title">📈 Perfil de Maturidade Analítica</div>
     <p style="font-size:1.1rem; font-weight:700; color:#fff; margin-bottom:6px;">Estágio ${p.current_stage} / 5 — ${p.stage_name}</p>
     <p style="font-size:0.84rem; color:var(--muted);">Sessões avaliadas: ${p.sessions_completed}</p>
@@ -1037,6 +1067,9 @@ async function oneClickCloudGenerate(slot = "all", force = false) {
 
 function openGenerateModal() {
   document.getElementById("genStatus").textContent = "";
+  const sp = calcMonthlySpendBrl();
+  const el = document.getElementById("modalMonthSpend");
+  if (el) el.textContent = `📊 Gasto real no mês (${sp.ym}): R$ ${sp.totalBrl.toFixed(2).replace('.', ',')} / R$ ${sp.budget.toFixed(2).replace('.', ',')} (trava ativa)`;
   document.getElementById("generateModal").classList.add("open");
 }
 
