@@ -83,6 +83,7 @@ def main():
     if args.slot != "export-only":
         categories = SLOTS[args.slot]
         today_str = datetime.now().strftime("%Y-%m-%d")
+        success_count = 0
         for idx, cat in enumerate(categories):
             if idx > 0:
                 print("[CloudRunner] Aguardando 25s para respeitar limite RPM gratuito do Gemini...")
@@ -94,8 +95,15 @@ def main():
             try:
                 res = engine.generate_observatorio(cat)
                 print(f"[CloudRunner] OK: {cat} ({res['date']}) via {res['model']}")
+                success_count += 1
             except Exception as e:
                 print(f"[CloudRunner] ERRO em {cat}: {e}")
+
+        export_static_json()
+        if success_count == 0:
+            print("[CloudRunner] FALHA CRÍTICA: nenhum Observatório foi gerado neste run.")
+            sys.exit(1)
+        return
 
     export_static_json()
 

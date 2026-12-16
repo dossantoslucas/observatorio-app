@@ -204,7 +204,7 @@ MODEL_RANK = {
     "gemini-3.5-flash-lite": 1,
     "gemini-3.1-flash-lite": 0,
 }
-MODEL_LADDER = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"]
+MODEL_LADDER = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
 
 
 def get_existing_today_model_rank(category, date_str):
