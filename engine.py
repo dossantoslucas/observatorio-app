@@ -198,13 +198,59 @@ def detect_calendar_mode(dt=None):
 
 
 MODEL_RANK = {
+    "gemini-4-argon": 6,
+    "gemini-4-neon": 5,
     "gemini-4-hydrogen": 4,
     "gemini-3.8-flash": 3,
     "gemini-3.5-flash": 2,
     "gemini-3.5-flash-lite": 1,
     "gemini-3.1-flash-lite": 0,
 }
-MODEL_LADDER = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+MODEL_LADDER = [
+    "gemini-4-argon",
+    "gemini-4-neon",
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+]
+
+# Conservative USD per 1M tokens pricing table (Input / Output) + BRL safety rate
+MODEL_PRICING_USD_PER_1M = {
+    "gemini-4-argon": (2.50, 10.00),
+    "gemini-4-neon": (0.50, 2.00),
+    "gemini-4-hydrogen": (0.15, 0.60),
+    "gemini-3.8-flash": (0.15, 0.60),
+    "gemini-3.5-flash": (0.15, 0.60),
+    "gemini-3.5-flash-lite": (0.075, 0.30),
+    "gemini-3.1-flash-lite": (0.075, 0.30),
+}
+USD_TO_BRL = 6.00
+DEFAULT_MONTHLY_BUDGET_BRL = 15.00
+
+
+def calc_cost_brl(model, in_tokens, out_tokens):
+    in_price, out_price = MODEL_PRICING_USD_PER_1M.get(model, (0.30, 1.20))
+    cost_usd = (in_tokens / 1_000_000.0) * in_price + (out_tokens / 1_000_000.0) * out_price
+    return round(cost_usd, 6), round(cost_usd * USD_TO_BRL, 4)
+
+
+def get_monthly_spend_brl(ym_prefix=None):
+    ym = ym_prefix or datetime.now().strftime("%Y-%m")
+    total = 0.0
+    for ed in db.list_editions(category="ALL", limit=200):
+        if (ed.get("date") or "").startswith(ym):
+            usage = ed.get("data", {}).get("usage") or {}
+            total += float(usage.get("cost_brl") or 0.0)
+    return round(total, 4)
+
+
+def check_monthly_budget_hard_stop():
+    budget = float(db.get_setting("monthly_budget_brl", str(DEFAULT_MONTHLY_BUDGET_BRL)) or DEFAULT_MONTHLY_BUDGET_BRL)
+    spent = get_monthly_spend_brl()
+    if spent >= budget:
+        raise RuntimeError(f"TRAVA DE ORÇAMENTO ATINGIDA: gasto mensal R$ {spent:.2f} >= limite R$ {budget:.2f}. Geração bloqueada para proteger seu orçamento.")
 
 
 def get_existing_today_model_rank(category, date_str):
@@ -219,7 +265,8 @@ def get_existing_today_model_rank(category, date_str):
     return -1
 
 
-def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0):
+def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_usage=False):
+    check_monthly_budget_hard_stop()
     api_key = db.get_setting("gemini_api_key", "").strip()
     if not api_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
@@ -227,7 +274,7 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0):
     # Only try models strictly better than or equal to min_rank (never downgrade an existing edition!)
     models_to_try = [m for m in MODEL_LADDER if MODEL_RANK.get(m, 0) >= min_rank]
     if not models_to_try:
-        models_to_try = ["gemini-4-hydrogen"]
+        models_to_try = ["gemini-4-argon", "gemini-4-neon", "gemini-4-hydrogen"]
 
     last_err = None
     for model in models_to_try:
@@ -260,6 +307,19 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0):
             text = "".join(p.get("text", "") for p in parts).strip()
             if not text:
                 raise RuntimeError(f"Texto vazio retornado por {model}.")
+            um = body.get("usageMetadata") or {}
+            in_tok = int(um.get("promptTokenCount") or 0)
+            out_tok = int(um.get("candidatesTokenCount") or 0)
+            cost_usd, cost_brl = calc_cost_brl(model, in_tok, out_tok)
+            usage = {
+                "input_tokens": in_tok,
+                "output_tokens": out_tok,
+                "total_tokens": in_tok + out_tok,
+                "cost_usd": cost_usd,
+                "cost_brl": cost_brl
+            }
+            if return_usage:
+                return text, model, usage
             return text, model
         except urllib.error.HTTPError as e:
             err_body = e.read().decode("utf-8", errors="ignore")
@@ -440,13 +500,14 @@ RETORNE EXCLUSIVAMENTE UM JSON VÁLIDO:
 }}"""
 
     existing_rank = get_existing_today_model_rank(category, date_str)
-    # If today already exists, only allow strictly superior models (or hydrogen if already hydrogen)
-    min_rank = min(4, existing_rank + 1) if existing_rank >= 0 else 0
+    # If today already exists, only allow strictly superior models (or argon if already argon)
+    min_rank = min(6, existing_rank + 1) if existing_rank >= 0 else 0
 
-    raw_text, used_model = call_gemini(prompt, use_search=False, expect_json=True, min_rank=min_rank)
+    raw_text, used_model, usage = call_gemini(prompt, use_search=False, expect_json=True, min_rank=min_rank, return_usage=True)
     data = extract_json_block(raw_text)
     data["generated_by"] = f"agentic-3stage ({used_model})"
     data["mode_label"] = mode_label
+    data["usage"] = usage
 
     title = f"Observatório {meta['label']} — {date_br}"
     db.save_edition(category, date_str, mode_code, title, data)
