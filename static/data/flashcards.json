@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:41:11.459764",
+  "updated_at": "2026-12-16T23:50:43.386092",
   "flashcards": [
     {
       "id": 151,
@@ -1534,6 +1534,42 @@
       "hint": "Em rota de alteração constitucional pela PEC 26/26",
       "interval_days": 1,
       "next_review": "2026-12-15",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 210,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Punição por Discriminação Bancária?",
+      "back": "Proibição de recusa de conta/crédito a PEPs e multa de R$ 10 mil/dia em descumprimento de prazos — Status: Texto aprovado no Congresso e aguardando sanção ou veto presidencial",
+      "hint": "Texto aprovado no Congresso e aguardando sanção ou veto presidencial",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 209,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Fundo Partidário em 2026?",
+      "back": "Orçamento limitado a R$ 1,2 bilhão sob controle e distribuição restrita do TSE — Status: Urgência de PL para elevar teto pelo Executivo rejeitada pela Câmara",
+      "hint": "Urgência de PL para elevar teto pelo Executivo rejeitada pela Câmara",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 208,
+      "category": "Brasil",
+      "ref_date": "2026-12-16",
+      "front": "O que você precisa lembrar sobre: Quórum da Presidência da Câmara?",
+      "back": "Exigência de maioria absoluta (257 votos entre 513 deputados) para eleição em 1º turno — Status: Bloco de Hugo Motta atingiu 366 apoios formais em 16/12/2026",
+      "hint": "Bloco de Hugo Motta atingiu 366 apoios formais em 16/12/2026",
+      "interval_days": 1,
+      "next_review": "2026-12-16",
       "review_count": 0,
       "last_result": "new"
     },
