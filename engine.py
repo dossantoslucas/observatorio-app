@@ -268,22 +268,25 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_u
     if not free_key and not paid_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
-    # Phase A: Try FREE key first (cost R$ 0,00) — ONLY gemini-4-hydrogen and gemini-3.8-flash
-    free_ladder = [m for m in ["gemini-4-hydrogen", "gemini-3.8-flash"] if MODEL_RANK.get(m, 0) >= min_rank]
-    if not free_ladder:
-        free_ladder = ["gemini-4-hydrogen"]
+    # Phase A: Try FREE key first (cost R$ 0,00) — EXCLUSIVELY gemini-4-hydrogen (zero flash, zero lite)
+    free_ladder = ["gemini-4-hydrogen"]
 
     # Phase B: Only if FREE key fails completely AND paid_key is configured, use PAID key (with hard monthly budget stop)
     paid_ladder = [m for m in MODEL_LADDER if MODEL_RANK.get(m, 0) >= min_rank] or ["gemini-4-argon", "gemini-4-neon", "gemini-4-hydrogen"]
 
     attempts = []
     if free_key:
-        attempts.extend([(free_key, m, False) for m in free_ladder])
+        # 4 resilient attempts on gemini-4-hydrogen with progressive backoff (15s -> 30s -> 45s)
+        for retry_idx in range(4):
+            attempts.append((free_key, "gemini-4-hydrogen", False, retry_idx))
     if paid_key:
-        attempts.extend([(paid_key, m, True) for m in paid_ladder])
+        attempts.extend([(paid_key, m, True, 0) for m in paid_ladder])
 
+    import time
     last_err = None
-    for api_key, model, is_paid in attempts:
+    for api_key, model, is_paid, retry_idx in attempts:
+        if retry_idx > 0:
+            time.sleep(15 * retry_idx)
         if is_paid:
             check_monthly_budget_hard_stop()
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
@@ -306,7 +309,7 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_u
             method="POST"
         )
         try:
-            with urllib.request.urlopen(req, timeout=75) as resp:
+            with urllib.request.urlopen(req, timeout=150) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             candidates = body.get("candidates", [])
             if not candidates:
