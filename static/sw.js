@@ -1,4 +1,4 @@
-const CACHE_NAME = 'observatorio-v2';
+const CACHE_NAME = 'observatorio-v3';
 const SHELL_ASSETS = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
 
 function cleanCacheKey(reqUrl) {

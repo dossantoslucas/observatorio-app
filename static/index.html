@@ -351,10 +351,12 @@
       <small id="ghTokenStatus" style="color:var(--muted); font-size:0.75rem;"></small>
     </div>
     <div class="field">
-      <label>Motor de Inteligência (Travado 100% Hydrogen)</label>
-      <select id="setPrimaryModel" disabled>
-        <option value="gemini-4-hydrogen" selected>🤖 gemini-4-hydrogen (Exclusivo — Raciocínio Profundo, Zero Fallback Inferior)</option>
+      <label>Modelo p/ Botões Interativos no Celular (Chat, Avaliar, Investigar)</label>
+      <select id="setPrimaryModel">
+        <option value="gemini-3.8-flash">⚡ gemini-3.8-flash (Recomendado — Rápido & Poupa Cota do Hydrogen)</option>
+        <option value="gemini-4-hydrogen">🧠 gemini-4-hydrogen (Usa da cota de 20/dia de Brasil & Geopolítica)</option>
       </select>
+      <small style="color:var(--muted); font-size:0.74rem; display:block; margin-top:4px;">Na nuvem: 🇧🇷 Brasil e 🌍 Geopolítica usam sempre <strong>gemini-4-hydrogen</strong>; 📈 Mercado e ⚙️ Indústria usam sempre <strong>gemini-3.8-flash</strong>.</small>
     </div>
     <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:16px;">
       <button class="icon-btn" onclick="closeModal('settingsModal')">Cancelar</button>
@@ -366,22 +368,24 @@
 <!-- Generate Modal -->
 <div class="modal-bg" id="generateModal">
   <div class="modal">
-    <h2 style="font-size:1.05rem; margin-bottom:8px;">✨ Gerar / Atualizar na Nuvem (Hydrogen)</h2>
-    <p style="font-size:0.82rem; color:var(--muted); margin-bottom:14px;">Usa exclusivamente <strong>gemini-4-hydrogen</strong> gratuito. Escolha 1 Observatório (~1–2 min) ou os 4 pendentes (~6 min).</p>
+    <h2 style="font-size:1.05rem; margin-bottom:8px;">✨ Gerar / Atualizar na Nuvem</h2>
+    <p style="font-size:0.82rem; color:var(--muted); margin-bottom:12px;">🇧🇷 Brasil & 🌍 Geopolítica rodam no <strong>gemini-4-hydrogen</strong> · 📈 Mercado & ⚙️ Indústria rodam no <strong>gemini-3.8-flash</strong> (cotas gratuitas separadas).</p>
     <div id="costEstimateBox" style="background:var(--card-soft); border:1px solid var(--border); border-radius:8px; padding:10px; margin-bottom:12px; font-size:0.78rem; color:#cbd5e1;">
-      <strong>💰 Modo Cota Gratuita Ativo (R$ 0,00):</strong><br>
-      • 8 janelas automáticas fora de pico + preenchimento incremental inteligente.<br>
+      <strong>💰 Modo Cota Dupla Gratuita (R$ 0,00):</strong><br>
+      • 10 janelas automáticas fora de pico (+2 bônus pré-reset) p/ cada modelo.<br>
       <span id="modalMonthSpend" style="color:var(--green); display:block; margin-top:4px;"></span>
     </div>
     <label style="display:flex; align-items:center; gap:8px; font-size:0.82rem; color:#e2e8f0; margin-bottom:12px; cursor:pointer; background:var(--card-soft); padding:9px 10px; border-radius:8px; border:1px solid var(--border);">
       <input type="checkbox" id="chkForceRegen" style="width:16px; height:16px; accent-color:var(--accent);">
-      <span>🔄 Forçar recriação do zero (substituir edição Hydrogen de hoje)</span>
+      <span>🔄 Forçar recriação do zero (substituir edição de hoje)</span>
     </label>
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
-      <button class="icon-btn" onclick="chooseGenerateSlot('Brasil')">🇧🇷 Só Brasil</button>
-      <button class="icon-btn" onclick="chooseGenerateSlot('Geopolitica')">🌍 Só Geopolítica</button>
-      <button class="icon-btn" onclick="chooseGenerateSlot('Mercado_Financeiro')">📈 Só Mercado</button>
-      <button class="icon-btn" onclick="chooseGenerateSlot('Industria_e_Tecnologia')">⚙️ Só Indústria</button>
+      <button class="icon-btn" onclick="chooseGenerateSlot('Brasil')">🇧🇷 Brasil (Hydrogen)</button>
+      <button class="icon-btn" onclick="chooseGenerateSlot('Geopolitica')">🌍 Geopolítica (Hydrogen)</button>
+      <button class="icon-btn" onclick="chooseGenerateSlot('Mercado_Financeiro')">📈 Mercado (3.8 Flash)</button>
+      <button class="icon-btn" onclick="chooseGenerateSlot('Industria_e_Tecnologia')">⚙️ Indústria (3.8 Flash)</button>
+      <button class="icon-btn" style="border-color:var(--accent);" onclick="chooseGenerateSlot('hydrogen')">🧠 Os 2 Hydrogen</button>
+      <button class="icon-btn" style="border-color:var(--green);" onclick="chooseGenerateSlot('flash')">⚡ Os 2 Flash 3.8</button>
     </div>
     <button class="icon-btn primary" style="width:100%; margin-top:10px; padding:10px;" onclick="chooseGenerateSlot('all')">🚀 Gerar / Completar Todos os 4</button>
     <p id="genStatus" style="font-size:0.82rem; color:var(--amber); margin-top:12px;"></p>
@@ -491,7 +495,8 @@ function syncHeaderStageBadge() {
 async function callGeminiDirect(prompt, expectJson = false, imageBase64 = null, imageMime = "image/jpeg", onRetryStatus = null) {
   const key = (localStorage.getItem("obs_gemini_key") || "").trim();
   if (!key) throw new Error("Configure sua chave da Gemini API em ⚙️ Configurações no topo do app.");
-  const model = "gemini-4-hydrogen";
+  const chosen = localStorage.getItem("obs_interactive_model") || "gemini-3.8-flash";
+  const model = (chosen === "gemini-4-hydrogen" || chosen === "gemini-3.8-flash") ? chosen : "gemini-3.8-flash";
   const parts = [{ text: prompt }];
   if (imageBase64) {
     parts.push({ inline_data: { mime_type: imageMime, data: imageBase64 } });
@@ -518,15 +523,15 @@ async function callGeminiDirect(prompt, expectJson = false, imageBase64 = null, 
       if (!resp.ok) {
         const errBody = await resp.text().catch(() => "");
         if (resp.status === 429 && /requests per day|PerDay/i.test(errBody)) {
-          throw new Error("Cota diária gratuita de 20 requisições/dia do gemini-4-hydrogen atingida nesta chave (renova às 05h00 BRT).");
+          throw new Error(`Cota diária gratuita de 20 requisições/dia do ${model} atingida nesta chave (renova às 05h00 BRT).`);
         }
         if ((resp.status === 503 || resp.status === 429) && attempt < maxAttempts) {
           const waitSec = resp.status === 429 ? 20 : (attempt * 5);
-          if (onRetryStatus) onRetryStatus(`⏳ Servidor ocupado (HTTP ${resp.status}). Nova tentativa ${attempt + 1}/${maxAttempts} no gemini-4-hydrogen em ${waitSec}s...`);
+          if (onRetryStatus) onRetryStatus(`⏳ Servidor ocupado (HTTP ${resp.status}). Nova tentativa ${attempt + 1}/${maxAttempts} no ${model} em ${waitSec}s...`);
           await new Promise(res => setTimeout(res, waitSec * 1000));
           continue;
         }
-        throw new Error(`HTTP ${resp.status}${errBody.includes("high demand") ? " (alta demanda momentânea no gemini-4-hydrogen)" : ""}`);
+        throw new Error(`HTTP ${resp.status}${errBody.includes("high demand") ? ` (alta demanda momentânea no ${model})` : ""}`);
       }
       const data = await resp.json();
       const respParts = data.candidates?.[0]?.content?.parts || [];
@@ -1052,6 +1057,8 @@ async function openSettingsModal() {
   const gh = localStorage.getItem("obs_gh_token") || "";
   document.getElementById("setGhToken").value = "";
   document.getElementById("ghTokenStatus").textContent = gh ? `Token salvo neste dispositivo (${gh.slice(0,8)}...)` : "Sem token salvo (necessário para 1-clique em ✨ Gerar Hoje).";
+  const im = localStorage.getItem("obs_interactive_model") || "gemini-3.8-flash";
+  document.getElementById("setPrimaryModel").value = (im === "gemini-4-hydrogen" || im === "gemini-3.8-flash") ? im : "gemini-3.8-flash";
   if (STATE.isCloudStatic) {
     const k = localStorage.getItem("obs_gemini_key") || "";
     document.getElementById("setApiKey").value = "";
@@ -1067,19 +1074,19 @@ async function openSettingsModal() {
 async function saveSettings() {
   const key = document.getElementById("setApiKey").value.trim();
   const gh = document.getElementById("setGhToken").value.trim();
+  const im = document.getElementById("setPrimaryModel").value || "gemini-3.8-flash";
   if (key) localStorage.setItem("obs_gemini_key", key);
   if (gh) localStorage.setItem("obs_gh_token", gh);
-  localStorage.setItem("obs_primary_model", "gemini-4-hydrogen");
-  localStorage.setItem("obs_fallback_model", "gemini-4-hydrogen");
+  localStorage.setItem("obs_interactive_model", im);
   if (!STATE.isCloudStatic) {
     await fetch("/api/settings", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ gemini_api_key: key, primary_model: "gemini-4-hydrogen", fallback_model: "gemini-4-hydrogen" })
+      body: JSON.stringify({ gemini_api_key: key })
     });
   }
   closeModal("settingsModal");
-  toast("Configurações salvas (100% Hydrogen)!");
+  toast("Configurações salvas!");
 }
 
 let CLOUD_POLL_TIMER = null;
@@ -1178,12 +1185,21 @@ async function oneClickCloudGenerate(slot = "all", force = false) {
     openSettingsModal();
     return;
   }
-  const slotLabel = slot === "all" ? "os 4 Observatórios" : slot.replace(/_/g, " ");
+  const slotMap = {
+    all: "os 4 Observatórios",
+    hydrogen: "Brasil + Geopolítica (Hydrogen)",
+    flash: "Mercado + Indústria (3.8 Flash)",
+    Brasil: "Brasil (Hydrogen)",
+    Geopolitica: "Geopolítica (Hydrogen)",
+    Mercado_Financeiro: "Mercado (3.8 Flash)",
+    Industria_e_Tecnologia: "Indústria (3.8 Flash)"
+  };
+  const slotLabel = slotMap[slot] || slot.replace(/_/g, " ");
   localStorage.setItem("obs_last_slot_label", slotLabel);
   const btn = document.getElementById("btnGenToday");
   btn.disabled = true;
   btn.textContent = "⏳ Gerando...";
-  setCloudBanner(`🚀 Disparando ${slotLabel} no GitHub Actions (gemini-4-hydrogen)...`, "var(--accent)", false);
+  setCloudBanner(`🚀 Disparando ${slotLabel} no GitHub Actions...`, "var(--accent)", false);
 
   try {
     const resp = await fetch("https://api.github.com/repos/dossantoslucas/observatorio-app/actions/workflows/observatorios.yml/dispatches", {
