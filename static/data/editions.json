@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T00:25:40.470845",
+  "updated_at": "2026-12-17T00:30:59.034436",
   "editions": [
     {
-      "id": 77,
+      "id": 78,
       "category": "Brasil",
       "date": "2026-12-17",
       "mode": "diaria",
@@ -10,9 +10,8 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 17/12/2026",
         "priming": [
-          "**PL 4.675/2025:** Senado aprova por 39 a 34 votos a regulação concorrencial das big techs pelo CADE, estabelecendo obrigações para até 10 plataformas sistêmicas.",
-          "**PL 2.231/2022:** Aprovada alteração no Código de Processo Penal que torna obrigatória a intimação e a sustentação oral em julgamentos de habeas corpus.",
-          "**STF / Braga Netto:** Defesa do general aciona a recém-validada Lei da Dosimetria para pedir redução da pena de 26 anos para 14 anos e 1 mês."
+          "**Regulação Big Techs:** Criação de superintendência no Cade para controle econômico.",
+          "**Sustentação Oral em HC:** Garantia processual de defesa em habeas corpus no Judiciário."
         ],
         "panel_columns": [
           "Fato / Medida",
@@ -21,82 +20,62 @@
         ],
         "panel_rows": [
           [
-            "PL 4.675/2025 (Mercados Digitais)",
-            "Aprovado no Senado (39x34); vai à sanção",
-            "CADE aplicará sanções de até R$ 5 mi e obrigações a 5-10 big techs em 60 dias"
+            "Regulação Econômica Big Techs",
+            "Fiscalização difusa e reativa",
+            "Superintendência específica com poder sancionatório"
           ],
           [
-            "PL 2.231/2022 (Sustentação em HC)",
-            "Aprovado no Senado; vai à sanção",
-            "Intimação prévia compulsória e defesa oral garantida contra restrições de regimentos internos"
-          ],
-          [
-            "Dosimetria Braga Netto (STF)",
-            "Petição protocolada na 1ª Turma do STF",
-            "Pleito de redução da pena de 26 anos para 14 anos e 1 mês via tese de crime em multidão"
+            "Sustentação Oral em HC",
+            "Inexistente por celeridade processual",
+            "Obrigatória para garantir ampla defesa"
           ]
         ],
         "topics": [
           {
-            "tag": "LEGISLAÇÃO E MERCADO DIGITAL",
-            "title": "Senado aprova regulação do CADE sobre big techs e envia PL 4.675/2025 à sanção",
-            "fact": "Por 39 votos a 34, o Plenário do Senado aprovou em 16/12/2026 o PL 4.675/2025 (proposição do Executivo), que altera a Lei de Defesa da Concorrência (Lei 12.529/2011) para conceder poderes preventivos de fiscalização concorrencial ao CADE sobre grandes plataformas digitais, enviando o texto para sanção presidencial com entrada em vigor prevista em 60 dias após a publicação.",
-            "mechanism": "O projeto cria a Superintendência Especial de Relevância Sistêmica dentro da estrutura do CADE (sem aumento imediato de despesas), cujo chefe terá mandato de 2 anos aprovado pelo Senado. Caberá ao Tribunal do CADE designar formalmente entre 5 e 10 grupos econômicos como 'agentes de relevância sistêmica' por prazo de até 6 anos. As plataformas enquadradas estarão sujeitas a obrigações de transparência, portabilidade de dados, vedação ao auto-favorecimento e exigência de sede e representação legal no Brasil, sob pena de multas de até R$ 5 milhões ou cobranças diárias. O texto proíbe explicitamente o CADE de atuar na moderação de conteúdo ou violar a liberdade de expressão.",
+            "tag": "ALTO IMPACTO",
+            "title": "Senado aprova regulação econômica das Big Techs",
+            "fact": "O Senado aprovou (39 a 34 votos) o PL que cria uma superintendência no Cade para regular mercados digitais, focando em concorrência sem moderação de conteúdo, seguindo agora para sanção presidencial.",
+            "mechanism": "O Cade passa a monitorar empresas com faturamento global > R$ 50 bi ou nacional > R$ 5 bi. O superintendente, indicado pelo Executivo e aprovado pelo Senado, definirá obrigações de transparência e punirá práticas como venda casada e taxas abusivas.",
             "analysis": "",
-            "impact": "Ganham a Confederação Nacional da Indústria (CNI), a Federação Brasileira de Bancos (Febraban) e ecossistemas locais de inovação pela barreira a práticas anticoncorrenciais; pagam a conta de conformidade as 5 a 10 big techs afetadas. O efeito de 2ª ordem em 3 a 6 meses será uma onda de ações na Justiça Federal por parte das plataformas designadas, questionando a discricionariedade do CADE na imposição prévia de obrigações sem infração consumada.",
-            "source_name": "Agência Senado",
-            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/regulamentacao-dos-mercados-digitais-vai-a-sancao"
+            "impact": "Consumidores podem ganhar até R$ 50,6 bi anuais em eficiência de mercado. O ponto de atenção é a definição de 'agente de relevância sistêmica', que pode gerar insegurança jurídica para empresas de médio porte se o critério for interpretado extensivamente.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
           },
           {
-            "tag": "DIREITO PROCESSUAL PENAL",
-            "title": "Congresso aprova sustentação oral obrigatória em julgamentos de habeas corpus",
-            "fact": "O Plenário do Senado aprovou em 16/12/2026 o PL 2.231/2022 (autoria da senadora Professora Dorinha Seabra e relatoria de Marcos Rogério), que altera o Código de Processo Penal (Decreto-Lei 3.689/1941) para assegurar o direito de sustentação oral e intimação prévia aos advogados nos julgamentos de habeas corpus e recursos contra sua extinção, seguindo para sanção presidencial.",
-            "mechanism": "A norma altera o trâmite processual penal ao exigir formalmente a intimação do impetrante (autor do pedido) para a sessão de julgamento do habeas corpus. A medida neutraliza a prática de pautamento surpresa em gabinetes de tribunais superiores, garantindo a prerrogativa constitucional do contraditório e da ampla defesa por meio de sustentação oral presencial ou telepresencial.",
+            "tag": "JUDICIÁRIO",
+            "title": "Sustentação oral obrigatória em Habeas Corpus",
+            "fact": "O Senado aprovou o PL 2.231/2022, que altera o Código de Processo Penal (CPP) para garantir sustentação oral em julgamentos de habeas corpus e recursos correlatos, aguardando sanção.",
+            "mechanism": "O solicitante será intimado para o julgamento, superando a prática atual de julgamentos sem aviso prévio (devido à natureza urgente do HC). O relator, Marcos Rogério, rejeitou emendas para manter o texto focado na ampla defesa.",
             "analysis": "",
-            "impact": "Ganha a advocacia criminal e a Ordem dos Advogados do Brasil (OAB) com o fortalecimento das prerrogativas da defesa frente às restrições regimentais dos tribunais; perde a celeridade procedimental extrema das cortes. O efeito de 2ª ordem em 3 a 6 meses será a necessidade de reforma nos regimentos internos do STF e do STJ para adaptar as pautas das Turmas e do Plenário ao novo rito legislativo compulsório.",
-            "source_name": "Agência Senado",
+            "impact": "Aumenta o tempo médio de tramitação de HCs nos tribunais, forçando uma reestruturação nas pautas dos magistrados. Advogados ganham instrumento de defesa, mas o Judiciário enfrenta desafio logístico para evitar o represamento de processos urgentes.",
+            "source_name": "Senado Federal",
             "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sustentacao-oral-em-julgamento-de-habeas-corpus-segue-para-sancao"
-          },
-          {
-            "tag": "STF E SEGURANÇA INSTITUCIONAL",
-            "title": "Defesa de Braga Netto aciona STF e usa Lei da Dosimetria para pedir redução de pena a 14 anos",
-            "fact": "Em 16/12/2026, a defesa do general da reserva Walter Braga Netto (preso preventivamente desde 14/12/2024 e condenado em setembro de 2025 pela 1ª Turma do STF a 26 anos de prisão) protocolou pedido no STF requerendo a redução de sua pena para 14 anos e 1 mês com base na aplicação retroativa da Lei da Dosimetria.",
-            "mechanism": "A tese defensiva solicita o cúmulo material atenuado entre os crimes de golpe de Estado e abolição violenta do Estado Democrático de Direito (aplicando a pena mais grave acrescida do mínimo legal de um sexto, por ocorrerem no mesmo contexto fático) somado à redução máxima de dois terços por cometimento do delito em contexto de multidão. A petição sustenta ainda 40 anos de carreira militar ilibada e bom comportamento prisional.",
-            "analysis": "",
-            "impact": "Ganha a estratégia jurídica da cúpula militar ao testar a aplicação direta da Lei da Dosimetria sobre as penas do inquérito do golpe; a Procuradoria-Geral da República (PGR) é pressionada a balizar os critérios de redução penal. O efeito de 2ª ordem nos próximos 3 a 6 meses será o efeito cascata de petições idênticas por parte de outros réus civis e militares condenados na mesma ação penal.",
-            "source_name": "G1 / TV Globo",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml"
           }
         ],
         "connections": [
-          "Tanto o PL das Big Techs quanto o PL da Sustentação Oral refletem a reação do Poder Legislativo para conter a discricionariedade normativa e regulatória do Executivo e dos regimentos internos do Judiciário.",
-          "A aplicação da Lei da Dosimetria pela defesa de Braga Netto evidencia a interferência direta das alterações legislativas produzidas pelo Congresso sobre a execução das penas impostas pelo Supremo Tribunal Federal."
+          "Ambas as medidas refletem a expansão da supervisão estatal: uma sobre o poder econômico das plataformas digitais e outra sobre o rito processual penal."
         ],
         "memory_radar": [
           {
-            "title": "Regulação de Big Techs (PL 4.675/2025)",
-            "rule": "Superintendência no CADE com poder de fixar obrigações prévias a 5-10 plataformas e aplicar multas de R$ 5 mi",
-            "status": "Aprovado no Senado (39x34); aguarda sanção"
+            "title": "Cade",
+            "rule": "Autarquia federal vinculada ao Ministério da Justiça",
+            "status": "Em expansão regulatória"
           },
           {
-            "title": "Sustentação Oral em Habeas Corpus (PL 2.231/2022)",
-            "rule": "Intimação compulsória e sustentação oral asseguradas por alteração direta no CPP",
-            "status": "Aprovado no Senado; aguarda sanção"
+            "title": "Habeas Corpus",
+            "rule": "Garantia constitucional de liberdade de locomoção",
+            "status": "Em fase de alteração processual"
           },
           {
-            "title": "Lei da Dosimetria Penal",
-            "rule": "Regras de unificação e atenuação de penas por contexto fático aplicáveis a condenações do STF",
-            "status": "Em tese de aplicação perante a 1ª Turma do STF"
+            "title": "Sanção Presidencial",
+            "rule": "Etapa final de aprovação de leis ordinárias",
+            "status": "Aguardando despacho do Executivo"
           }
         ],
         "agenda": [
           {
-            "date": "17/12/2026",
-            "event": "Julgamento no TSE da diplomação do ex-deputado Deltan Dallagnol após liminar do ministro Luiz Fux"
-          },
-          {
-            "date": "15/02/2027",
-            "event": "Prazo estimado de entrada em vigor da Regulação dos Mercados Digitais caso sancionada (vacatio legis de 60 dias)"
+            "date": "17/12",
+            "event": "Julgamento de Deltan Dallagnol no TSE"
           }
         ],
         "inference_lab": {
@@ -105,35 +84,35 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual é o valor máximo de multa estipulado no PL 4.675/2025 para plataformas que descumprirem obrigações ou atualização de dados?",
-              "hint": "Até 5 milhões reais"
+              "question": "Qual critério financeiro define uma Big Tech como agente de relevância sistêmica?",
+              "hint": "Faturamento global e nacional"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Como a exigência de intimação prévia em habeas corpus afeta a celeridade e o gerenciamento de pauta das Turmas do STF e STJ?",
-              "hint": "Fim do julgamento extra-pauta"
+              "question": "Por que a sustentação oral pode impactar a celeridade dos Habeas Corpus?",
+              "hint": "Mudança no rito processual"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "De que maneira a tese de redução de pena para 14 anos requerida por Braga Netto reconfigura o custo-benefício jurídico de delações e recursos para a cúpula militar investigada?",
-              "hint": "Efeito cascata de atenuantes"
+              "question": "Como a exigência de aprovação do Senado para o superintendente do Cade limita o poder do Executivo?",
+              "hint": "Controle político sobre regulação"
             }
           ]
         },
-        "generated_by": "agentic-3stage (gemini-3.5-flash)",
+        "generated_by": "agentic-3stage (gemini-3.1-flash-lite)",
         "mode_label": "⚡ Edição Diária",
         "usage": {
-          "input_tokens": 6292,
-          "output_tokens": 2765,
-          "total_tokens": 9057,
+          "input_tokens": 4254,
+          "output_tokens": 1356,
+          "total_tokens": 5610,
           "cost_usd": 0.0,
           "cost_brl": 0.0,
           "tier": "free"
         }
       },
-      "created_at": "2026-12-17T00:25:40.466198"
+      "created_at": "2026-12-17T00:30:59.029034"
     },
     {
       "id": 74,
