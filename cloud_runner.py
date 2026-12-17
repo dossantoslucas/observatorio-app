@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Cloud Runner for GitHub Actions (Phase 2 — Incremental Multi-Window Hydrogen Engine).
-- Uses unified Brasília timezone (BRT, UTC-3).
-- Incremental Smart-Fill: skips categories that already have today's gemini-4-hydrogen edition (unless --force is passed),
-  saving 100% of quota/retries for missing categories across multiple daily off-peak windows!
-- Safe atomic overwrite: NEVER deletes an existing edition before a new one succeeds.
+Cloud Runner for GitHub Actions (Phase 3 — Dual-Quota 10-Window Precision Engine).
+- Brasil & Geopolitica -> EXCLUSIVELY gemini-4-hydrogen (dedicated 20 req/day quota, 10 post-reset single-shot windows + 2 pre-reset bonus windows).
+- Mercado_Financeiro & Industria_e_Tecnologia -> EXCLUSIVELY gemini-3.8-flash (separate 20 req/day quota, native thinking=True).
+- Runs 3.8 Flash pending categories first (~40s) and exports immediately after EACH successful category so partial wins are never lost.
+- Only waits 65s RPM reset between two calls of the SAME model (zero wasted sleep when switching from 3.8 Flash to Hydrogen).
 """
 
 import os
@@ -15,7 +15,7 @@ import time
 import argparse
 from datetime import datetime
 
-sys.stdout.reconfigure(encoding="utf-8")
+sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
 
 import db
 import engine
@@ -24,9 +24,11 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATIC_DATA_DIR = os.path.join(BASE_DIR, "static", "data")
 
 SLOTS = {
+    "hydrogen": ["Brasil", "Geopolitica"],
+    "flash": ["Mercado_Financeiro", "Industria_e_Tecnologia"],
     "morning": ["Brasil", "Geopolitica"],
     "evening": ["Mercado_Financeiro", "Industria_e_Tecnologia"],
-    "all": ["Brasil", "Geopolitica", "Mercado_Financeiro", "Industria_e_Tecnologia"],
+    "all": ["Mercado_Financeiro", "Industria_e_Tecnologia", "Brasil", "Geopolitica"],
     "Brasil": ["Brasil"],
     "Geopolitica": ["Geopolitica"],
     "Mercado_Financeiro": ["Mercado_Financeiro"],
@@ -62,7 +64,8 @@ def export_static_json():
 def main():
     parser = argparse.ArgumentParser(description="Observatório Inteligente Cloud Runner")
     parser.add_argument("--slot", choices=list(SLOTS.keys()) + ["export-only"], default="export-only")
-    parser.add_argument("--force", action="store_true", help="Force regeneration even if today's Hydrogen edition already exists")
+    parser.add_argument("--force", action="store_true", help="Force regeneration even if today's target edition already exists")
+    parser.add_argument("--single-shot", action="store_true", help="1 attempt per pending category (used by the 10 scheduled off-peak windows)")
     args = parser.parse_args()
 
     db.init_db()
@@ -91,43 +94,56 @@ def main():
 
     categories = SLOTS[args.slot]
     today_str = datetime.now(engine.BRT).strftime("%Y-%m-%d")
+    max_attempts = 1 if args.single_shot else 2
 
-    # Filter out categories that ALREADY have today's gemini-4-hydrogen edition (unless --force)
+    # Filter out categories that ALREADY have today's assigned target model edition (unless --force)
     pending = []
     skipped_done = 0
     for cat in categories:
-        if not args.force and engine.has_today_hydrogen_edition(cat, today_str):
-            print(f"[CloudRunner] SKIP: {cat} ({today_str}) já está completo com gemini-4-hydrogen!")
+        target_m = engine.CATEGORY_TARGET_MODEL.get(cat, "gemini-4-hydrogen")
+        if not args.force and engine.has_today_target_edition(cat, today_str):
+            print(f"[CloudRunner] SKIP: {cat} ({today_str}) já está completo com {target_m}!")
             skipped_done += 1
         else:
             pending.append(cat)
 
     if not pending:
-        print(f"[CloudRunner] Todos os {skipped_done} Observatório(s) solicitados de hoje ({today_str}) já estão prontos com gemini-4-hydrogen. Nada a fazer!")
+        print(f"[CloudRunner] Todos os {skipped_done} Observatório(s) solicitados de hoje ({today_str}) já estão prontos nos seus modelos alvo. Nada a fazer!")
         return
 
     success_count = 0
-    for idx, cat in enumerate(pending):
-        if idx > 0:
-            print("[CloudRunner] Aguardando 65s para reset completo da janela RPM/TPM gratuita do Gemini...")
+    exhausted_models = set()
+    last_attempted_model = None
+
+    for cat in pending:
+        target_m = engine.CATEGORY_TARGET_MODEL.get(cat, "gemini-4-hydrogen")
+        if target_m in exhausted_models:
+            print(f"[CloudRunner] PULANDO {cat}: cota diária de 20 req/dia do {target_m} já esgotada até 05h00 BRT.")
+            continue
+
+        if last_attempted_model == target_m:
+            print(f"[CloudRunner] Aguardando 65s para reset da janela RPM/TPM por minuto do {target_m}...")
             time.sleep(65)
-        print(f"[CloudRunner] Gerando {cat} ({today_str}) [force={args.force}]...")
+
+        print(f"[CloudRunner] Gerando {cat} ({today_str}) -> {target_m} [tentativas={max_attempts}, force={args.force}]...")
+        last_attempted_model = target_m
         try:
-            res = engine.generate_observatorio(cat, force=args.force)
+            res = engine.generate_observatorio(cat, force=args.force, max_attempts=max_attempts)
             print(f"[CloudRunner] OK: {cat} ({res['date']}) via {res['model']}")
             success_count += 1
+            # Export immediately after each success so partial progress is always persisted on disk
+            export_static_json()
         except engine.DailyQuotaExhaustedError as e:
-            print(f"[CloudRunner] PARADA IMEDIATA — {e}")
-            break
+            print(f"[CloudRunner] COTA DIÁRIA ESGOTADA ({target_m}) — {e}")
+            exhausted_models.add(target_m)
         except Exception as e:
-            print(f"[CloudRunner] ERRO em {cat}: {e}")
+            print(f"[CloudRunner] ERRO em {cat} ({target_m}): {e}")
 
     if success_count > 0:
-        export_static_json()
         print(f"[CloudRunner] Concluído: {success_count}/{len(pending)} gerados nesta janela ({skipped_done} já estavam prontos).")
         return
 
-    print(f"[CloudRunner] FALHA CRÍTICA: 0/{len(pending)} Observatórios pendentes puderam ser gerados nesta janela.")
+    print(f"[CloudRunner] Nenhum dos {len(pending)} Observatórios pendentes completou nesta janela (aguardando próxima janela fora de pico).")
     sys.exit(1)
 
 
