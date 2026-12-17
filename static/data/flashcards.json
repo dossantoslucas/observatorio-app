@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:18:31.629994",
+  "updated_at": "2026-12-17T00:21:42.143770",
   "flashcards": [
     {
       "id": 151,
@@ -2014,6 +2014,30 @@
       "hint": "Aprovado no Senado (42x30); retorna à Câmara",
       "interval_days": 1,
       "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 215,
+      "category": "Brasil",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Regime de Cotas de Aprendizagem?",
+      "back": "Obrigação legal da CLT exigindo que estabelecimentos de médio e grande porte empreguem percentual de aprendizes. — Status: Regulamentada de forma unificada pelo Estatuto do Aprendiz com multas escalonadas.",
+      "hint": "Regulamentada de forma unificada pelo Estatuto do Aprendiz com multas escalonadas.",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 214,
+      "category": "Brasil",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Autonomia e Atuação do Cade?",
+      "back": "Autarquia vinculada ao Ministério da Justiça responsável pela defesa da concorrência e controle de atos de concentração econômica. — Status: Expandida para mercados digitais com superintendência sistêmica específica.",
+      "hint": "Expandida para mercados digitais com superintendência sistêmica específica.",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
       "review_count": 0,
       "last_result": "new"
     },

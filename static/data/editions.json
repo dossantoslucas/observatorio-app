@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T00:18:31.622780",
+  "updated_at": "2026-12-17T00:21:42.136451",
   "editions": [
     {
-      "id": 75,
+      "id": 76,
       "category": "Brasil",
       "date": "2026-12-17",
       "mode": "diaria",
@@ -10,8 +10,10 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 17/12/2026",
         "priming": [
-          "**Regulação Econômica das Big Techs:** Senado aprova PL dos Mercados Digitais por 39 a 34, criando superintendência no Cade para gigantes com receita global acima de R$ 50 bi ou nacional de R$ 5 bi, excluindo moderação de conteúdo.",
-          "**Sustentação Oral em Habeas Corpus:** Senado aprova em definitivo o PL 2.231/2022, obrigando intimação prévia da defesa e garantindo sustentação oral em julgamentos de HC e recursos contra extinção da ação."
+          "**Regulamentação Econômica das Big Techs:** Criação de superintendência no Cade aprovada pelo Senado (39 a 34), indo à sanção presidencial sem incluir regras de moderação de conteúdo.",
+          "**Sustentação Oral em Habeas Corpus:** Projeto aprovado pelo Plenário do Senado assegura o direito de manifestação oral da defesa e segue para sanção presidencial.",
+          "**Dosimetria Penal de Braga Netto:** Defesa aciona o STF buscando reduzir para 14 anos e 1 mês de pena a condenação de 26 anos imposta pela Primeira Turma no processo da trama golpista.",
+          "**Estatuto do Aprendiz:** Câmara aprova o marco trabalhista com cota mínima de 5% e multa de R$ 1,5 mil por descumprimento, seguindo para a sanção do Executivo."
         ],
         "panel_columns": [
           "Fato / Medida",
@@ -20,62 +22,87 @@
         ],
         "panel_rows": [
           [
-            "Regulação Econômica das Big Techs",
-            "Cade atua apenas a posteriori via investigações concorrenciais pontuais",
-            "Criação de superintendência com poder ex-ante para impor regras e multas a grupos como Alphabet, Meta e Apple"
+            "Superintendência do Cade para Big Techs",
+            "Plataformas digitais operam sem marco antitruste específico voltado à concorrência sistêmica.",
+            "Empresas com faturamento global > R$ 50 bi ou nacional > R$ 5 bi responderão a regras prévias de mercado."
           ],
           [
-            "Sustentação Oral em Habeas Corpus (PL 2.231/2022)",
-            "Julgamento sem inclusão prévia em pauta e sem garantia formal de fala da defesa",
-            "Obrigatoriedade de intimação prévia do impetrante e direito garantido de sustentação oral na sessão"
+            "Sustentação Oral em Habeas Corpus",
+            "Julgamentos urgentes em habeas corpus em tribunais superiores dispensam pauta prévia, vedando sustentação oral.",
+            "Defesa ganha direito de intimação prévia e sustentação antes do voto do relator no CPP (Código de Processo Penal)."
+          ],
+          [
+            "Redução de Pena de Braga Netto",
+            "General cumpre pena de 26 anos fixada pela Primeira Turma do STF por organização criminosa e golpe de Estado.",
+            "Defesa pleiteia aplicação da Lei da Dosimetria para somatória atenuada e desconto máximo por contexto de multidão."
+          ],
+          [
+            "Estatuto do Aprendiz na CLT",
+            "Contratação de aprendizes segue regras difusas na CLT sem padronização rígida de multas por cota.",
+            "Empresas incorrem em multa de R$ 1,5 mil multiplicada por meses de descumprimento e número de vagas ociosas."
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "Senado aprova regulação concorrencial de big techs no Cade e envia texto à sanção",
-            "fact": "O Plenário do Senado Federal aprovou nesta quarta-feira (16/12/2026), por 39 votos favoráveis a 34 contrários, o projeto de lei de autoria do Poder Executivo que regulamenta economicamente os mercados digitais no Brasil. O relator no Senado, Veneziano Vital do Rêgo (MDB-PB), manteve integralmente o parecer aprovado no início do mês pela Câmara dos Deputados, enviando a matéria diretamente à sanção do presidente Luiz Inácio Lula da Silva. A proposição cria uma estrutura regulatória especializada no Cade para monitorar e sancionar abusos concorrenciais de grandes empresas de tecnologia, mantendo explícita exclusão de regras sobre moderação ou impulsionamento de conteúdo.",
-            "mechanism": "O texto institui uma nova superintendência dentro do Cade voltada exclusivamente aos mercados digitais, cujo titular será indicado pelo presidente da República e sabatinado pelo Senado. O enquadramento exige duplo filtro cumulativo: primeiro, faturamento bruto anual global superior a R$ 50 bilhões ou faturamento no Brasil acima de R$ 5 bilhões; segundo, a qualificação pelo Cade como agente econômico de relevância sistêmica (controlador de acesso ou *gatekeeper* de múltiplos serviços digitais), considerando a atuação multissetorial e a ausência de concorrentes efetivos. Essa dupla checagem blinda empresas de médio porte que atinjam o teto financeiro mas não detenham poder de gargalo. O órgão poderá impor regras prévias (*ex-ante*) de transparência algorítmica em buscas, coibir vendas casadas, vetar taxas abusivas em lojas de aplicativos e impedir direcionamento forçado de meios de pagamento, com sanções administrativas sujeitas à chancela do Tribunal do Cade.",
+            "title": "Senado aprova regulamentação econômica de big techs pelo Cade sem moderação de conteúdo",
+            "fact": "Em votação apertada de 39 a 34 votos realizada em 16/12/2026, o Senado Federal aprovou o projeto de lei do Executivo (apresentado em setembro de 2025) que institui uma superintendência especializada dentro do Conselho Administrativo de Defesa Econômica (Cade, autarquia federal de defesa da concorrência) para regular mercados digitais, enviando o texto para sanção presidencial sem nenhuma disposição sobre moderação de conteúdo.",
+            "mechanism": "O texto submete a regras antitruste preventivas plataformas que registrem faturamento bruto anual global superior a R$ 50 bilhões ou no Brasil superior a R$ 5 bilhões, classificadas como agentes econômicos de relevância sistêmica após análise de atuação multisetorial e ausência de concorrência efetiva. O chefe da nova superintendência será indicado pelo Presidente da República e exigirá aprovação prévia do Senado. Práticas como venda casada, taxas abusivas em lojas de aplicativos e falta de transparência em buscadores serão combatidas. As fontes não detalham o rito exato de recurso contra as medidas cautelares aplicadas antes do aval do Tribunal Administrativo do Cade.",
             "analysis": "",
-            "impact": "Empresas desenvolvedoras de aplicativos, comerciantes digitais e consumidores ganham proteção contra barreiras de entrada e cobranças predatórias de taxas, com a Fazenda projetando ganhos anuais de R$ 15,3 bilhões a R$ 50,6 bilhões (0,1% a 0,4% do PIB). Em contrapartida, as *big techs* consolidadas (Alphabet, Meta, Amazon, Apple e Microsoft) arcam com custos regulatórios elevados e redução nas margens de intermediação financeira e de lojas virtuais. Como incentivo oculto, o governo federal assegurou a regulação econômica no Cade como via alternativa viável para domar as gigantes digitais após o travamento político das propostas de moderação de conteúdo no Congresso. Em 3 a 6 meses, prevê-se judicialização intensa das primeiras notificações e disputas operacionais na delimitação formal de quais plataformas detêm relevância sistêmica.",
-            "source_name": "G1 / Agência Senado",
+            "impact": "Empresas como Alphabet, Meta, ByteDance, Amazon, Apple e Microsoft passam a responder obrigatoriamente a obrigações de transparência e estrutura de preços, enquanto o Ministério da Fazenda estima ganhos de R$ 15,3 bilhões a R$ 50,6 bilhões anuais (0,1% a 0,4% do PIB) para a economia brasileira. O ponto de atenção reside no risco de litigiosidade judicial em torno dos critérios subjetivos de enquadramento sistêmico, gerando pressão de 2ª ordem para que concorrentes menores busquem intervenções protetivas no Cade nos próximos 6 meses.",
+            "source_name": "G1",
             "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
           },
           {
-            "tag": "PODER JUDICIÁRIO",
-            "title": "Congresso aprova garantia de sustentação oral e intimação prévia em julgamentos de habeas corpus",
-            "fact": "O Plenário do Senado concluiu nesta quarta-feira (16/12/2026) a votação do PL 2.231/2022, de autoria original da senadora Professora Dorinha Seabra (União-TO) e relatado pelo senador Marcos Rogério (PL-RO), que assegura por lei a realização de sustentação oral no julgamento de habeas corpus. O parecer de Marcos Rogério acolheu apenas uma emenda de redação e rejeitou três emendas de mérito apresentadas em plenário, mantendo o cerne aprovado pela Câmara e remetendo o projeto à sanção da Presidência da República para integração definitiva ao Código de Processo Penal.",
-            "mechanism": "O PL 2.231/2022 altera o Código de Processo Penal para obrigar os tribunais a intimarem previamente o impetrante (advogado que protocolou a ação) sobre a data da sessão de julgamento do habeas corpus, assegurando-lhe o direito de sustentar oralmente perante o colegiado. A nova regra abrange não apenas o julgamento do mérito do HC, mas também os recursos interpostos contra decisões monocráticas de juízes que extinguirem o processo sem resolução de mérito. O mecanismo extingue a praxe judiciária de levar HCs a julgamento em mesa sem inclusão prévia em pauta publicada, expediente que forçava advogados a monitorarem informalmente gabinetes de desembargadores e ministros para tentar despachar ou intervir antes do voto.",
+            "tag": "INSTITUCIONAL",
+            "title": "Plenário do Senado aprova projeto que assegura sustentação oral em julgamentos de habeas corpus",
+            "fact": "O Plenário do Senado aprovou em 16/12/2026 o PL 2.231/2022 — originado de proposta da então deputada Professora Dorinha Seabra em 2012 e relatado pelo senador Marcos Rogério (PL-RO) —, alterando o Código de Processo Penal (CPP, conjunto de normas que regem o processo penal brasileiro) para garantir sustentação oral em ações de habeas corpus e recursos correlatos, seguindo para sanção presidencial.",
+            "mechanism": "A regra altera a dinâmica de julgamentos de habeas corpus (ação judicial destinada a proteger a liberdade de ir e vir contra prisões ilegais ou abusivas) ao determinar a intimação prévia do solicitante para a sessão de julgamento e o direito assegurado de sustentação oral (manifestação verbal dos advogados perante os ministros). A mudança supera a prática anterior de julgamentos sem inclusão prévia em pauta voltados exclusivamente à celeridade processual. O texto não especifica o impacto detalhado sobre o tempo médio de tramitação de liminares urgentes nos tribunais superiores.",
             "analysis": "",
-            "impact": "A advocacia e réus sob custódia cautelar ganham paridade de armas e reforço prático à ampla defesa, eliminando decisões colegiadas surpresa tomadas sem manifestação oral do patrono. Por outro lado, a cúpula dos tribunais estaduais e superiores (especialmente STJ e STF) enfrentará sobrecarga nas sessões presenciais e telepresenciais, com risco de extensão de pautas e aumento do tempo médio de tramitação de medidas urgentes. O texto responde a tensões recorrentes entre a Ordem dos Advogados do Brasil (OAB) e ministros de Cortes Superiores que vinham limitando falas orais em agravos e HCs por regimento interno. Em 3 a 6 meses, os tribunais serão forçados a adaptar seus sistemas de intimação eletrônica e sessões virtuais, sob pena de nulidade processual de julgamentos realizados sem a devida notificação defensiva.",
+            "impact": "Advogados criminais e defensores públicos recuperam ampla defesa e contraditório efetivo nos tribunais superiores, eliminando a dependência de articulação direta e informal com gabinetes de magistrados. O efeito de 2ª ordem envolve o aumento da sobrecarga de pautas presenciais e virtuais nas cortes superiores em razão da judicialização estendida dos debates orais.",
             "source_name": "Agência Senado",
             "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sustentacao-oral-em-julgamento-de-habeas-corpus-segue-para-sancao"
+          },
+          {
+            "tag": "JUDICIÁRIO",
+            "title": "Defesa de Braga Netto aciona STF e pede redução de pena para 14 anos com base na Lei da Dosimetria",
+            "fact": "A defesa do general da reserva Walter Souza Braga Netto protocolou petição em 16/12/2026 junto ao Supremo Tribunal Federal (STF) pleiteando a redução de sua pena de 26 anos de prisão — imposta pela Primeira Turma em setembro de 2025 por crimes da trama golpista de 2022 — para 14 anos e 1 mês, invocando a aplicação da Lei da Dosimetria (regras de cálculo e proporcionalidade de penas privativas de liberdade).",
+            "mechanism": "O recurso postula a cumulação benéfica das penas por golpe de Estado e abolição violenta do Estado Democrático de Direito com acréscimo mínimo de um sexto (por integrarem o mesmo contexto factual), somada à aplicação do redutor máximo de dois terços sob o argumento de que os atos ilícitos ocorreram no contexto de multidão. A defesa também invoca condições pessoais (70 anos de idade, mais de 40 anos de serviços militares, chefia de missões da ONU e bom comportamento prisional desde a preventiva em 14/12/2024). A acusação original da PGR baseou-se na Operação 142 e na delação premiada de Mauro Cid.",
+            "analysis": "",
+            "impact": "O pleito abre precedente direto para a revisão de dosimetrias de corréus de alta patente condenados pelos atos de 2022 e de janeiro de 2023. O ponto de atenção é a resposta do STF quanto à validade do uso de redutores de multidão para cúpulas de planejamento golpista, calibrando o patamar punitivo de agentes de alto escalão militar.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml"
+          },
+          {
+            "tag": "TRABALHISTA",
+            "title": "Câmara aprova Estatuto do Aprendiz com multa de R$ 1,5 mil por descumprimento de cota",
+            "fact": "A Câmara dos Deputados aprovou em 16/12/2026 o projeto de lei do Estatuto do Aprendiz, que altera a CLT (Consolidação das Leis do Trabalho, conjunto de leis que regulamentam as relações trabalhistas no país) fixando em R$ 1,5 mil a multa mínima por descumprimento da cota de 5% de aprendizes, seguindo agora para sanção presidencial após modificações do Senado.",
+            "mechanism": "O texto estabelece que a multa base de R$ 1,5 mil será multiplicada pelo número de aprendizes não contratados e pelo período de meses de infração (limitado a cinco meses), com correção anual pela inflação. São isentas microempresas, empresas de pequeno porte do Simples Nacional, entidades sem fins lucrativos, órgãos públicos e estabelecimentos com menos de 7 empregados. O contrato abrange jovens de 14 a 24 anos incompletos (com preferência para 14 a 18 anos) e pessoas com deficiência sem limite de idade, com jornada de 4 a 6 horas diárias (ou até 8 horas para quem concluiu a educação básica) e oferta de 20% ou 400 horas de atividades teóricas por Serviços Nacionais de Aprendizagem ou escolas técnicas. O Ministério do Trabalho e Emprego (MTE) publicará um Censo de Aprendizagem Profissional a cada cinco anos. O projeto exclui funções insalubres ou perigosas do cálculo da cota.",
+            "analysis": "",
+            "impact": "Empresas de médio e grande porte ajustam imediatamente seus programas de conformidade trabalhista para evitar passivos financeiros automáticos fiscalizados pelo MTE. O incentivo oculto protege setores específicos ao retirar atividades de periculosidade da base de cálculo, gerando um efeito de 2ª ordem na reorientação de fluxos de contratação juvenil em indústrias e prestadores de serviços nos próximos meses.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-estatuto-do-aprendiz-com-multa-de-r-15-mil-para-empresas-que-nao-cumprirem-cota.ghtml"
           }
         ],
         "connections": [
-          "Ambas as medidas enviadas à sanção presidencial em 16/12 redefinem o equilíbrio de forças em arenas decisórias historicamente marcadas por assimetria: no campo econômico, o Cade ganha tutela prévia sobre o poder de mercado das multinacionais de tecnologia; no campo processual, os tribunais colegiados perdem a discricionariedade regimental de deliberar habeas corpus sem prévia oitiva da advocacia de defesa."
+          "A sanção presidencial do Estatuto do Aprendiz e da regulamentação econômica das big techs centraliza no Poder Executivo a implementação de marcos regulatórios com forte impacto de conformidade corporativa e fiscalização autárquica (MTE e Cade)."
         ],
         "memory_radar": [
           {
-            "title": "Gatilhos Financeiros da Regulação Digital",
-            "rule": "Faturamento bruto anual global superior a R$ 50 bi ou nacional superior a R$ 5 bi cumulado com teste de relevância sistêmica",
-            "status": "Aprovado no Congresso, aguardando sanção presidencial"
+            "title": "Autonomia e Atuação do Cade",
+            "rule": "Autarquia vinculada ao Ministério da Justiça responsável pela defesa da concorrência e controle de atos de concentração econômica.",
+            "status": "Expandida para mercados digitais com superintendência sistêmica específica."
           },
           {
-            "title": "Direito de Voz em Habeas Corpus",
-            "rule": "Obrigatoriedade de intimação prévia e direito a sustentação oral no CPP para mérito e recursos contra extinção de HC",
-            "status": "Aprovado no Senado, aguardando sanção presidencial"
-          },
-          {
-            "title": "Superintendência Especial de Mercados Digitais",
-            "rule": "Titularidade no Cade indicada pelo Executivo e sabatinada obrigatoriamente pelo Senado Federal",
-            "status": "Texto aprovado, pendente de sanção e estruturação administrativa"
+            "title": "Regime de Cotas de Aprendizagem",
+            "rule": "Obrigação legal da CLT exigindo que estabelecimentos de médio e grande porte empreguem percentual de aprendizes.",
+            "status": "Regulamentada de forma unificada pelo Estatuto do Aprendiz com multas escalonadas."
           }
         ],
         "agenda": [
           {
-            "date": "17/12",
-            "event": "TSE realiza julgamento sobre a diplomação do senador eleito Deltan Dallagnol"
+            "date": "18/12",
+            "event": "Julgamento correlato no TSE sobre diplomação e elegibilidade após decisões liminares em cortes superiores."
           }
         ],
         "inference_lab": {
@@ -84,35 +111,35 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Quais são os dois filtros cumulativos que o novo projeto de lei impõe ao Cade para enquadrar uma corporação como agente de relevância sistêmica nos mercados digitais?",
-              "hint": "Faturamento e controle de acesso"
+              "question": "Qual é o faturamento global mínimo exigido para que uma gigante tecnológica seja enquadrada como agente sistêmico pelo novo órgão do Cade?",
+              "hint": "Mais de 50 bilhões"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Qual efeito colateral operacional a garantia de intimação prévia e sustentação oral em habeas corpus deve provocar sobre a rotina das turmas julgadoras nos tribunais superiores em curto prazo?",
-              "hint": "Dilação de pautas colegiadas"
+              "question": "Como a exclusão de funções insalubres ou perigosas do cálculo da cota de aprendizes impacta diretamente a conformidade trabalhista de empresas industriais?",
+              "hint": "Reduz a base obrigatória"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "De que forma a separação explícita entre a regulação estritamente econômica e a moderação de conteúdo permitiu ao Executivo destravar o projeto dos mercados digitais no Congresso Nacional frente à oposição?",
+              "question": "De que maneira a concessão de sustentação oral em habeas corpus nos tribunais superiores interage com o esforço de celeridade processual exigido pelo contencioso penal contemporâneo?",
               "hint": ""
             }
           ]
         },
-        "generated_by": "agentic-3stage (gemini-3.8-flash)",
+        "generated_by": "agentic-3stage (gemini-3.5-flash-lite)",
         "mode_label": "⚡ Edição Diária",
         "usage": {
-          "input_tokens": 4226,
-          "output_tokens": 2508,
-          "total_tokens": 6734,
+          "input_tokens": 8519,
+          "output_tokens": 3311,
+          "total_tokens": 11830,
           "cost_usd": 0.0,
           "cost_brl": 0.0,
           "tier": "free"
         }
       },
-      "created_at": "2026-12-17T00:18:31.617395"
+      "created_at": "2026-12-17T00:21:42.130736"
     },
     {
       "id": 74,
