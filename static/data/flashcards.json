@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:30:59.041538",
+  "updated_at": "2026-12-17T08:05:16.129852",
   "flashcards": [
     {
       "id": 151,
@@ -2014,6 +2014,54 @@
       "hint": "Aprovado no Senado (42x30); retorna à Câmara",
       "interval_days": 1,
       "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 225,
+      "category": "Brasil",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Aplicação da Lei da Dosimetria no STF?",
+      "back": "Concurso de crimes de golpe e abolição com aplicação da pena mais grave elevada de 1/6 a 1/2 — Status: Constitucionalidade ratificada por 9 votos no STF; petições de redução de pena em análise",
+      "hint": "Constitucionalidade ratificada por 9 votos no STF; petições de redução de pena em análise",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 224,
+      "category": "Brasil",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Reajuste de Funções de Confiança do TCU?",
+      "back": "Aumento salarial de 35% a 40% para 913 postos com impacto anual estimado de R$ 27,7 milhões — Status: Aprovado no Senado; aguarda sanção da Presidência para vigorar em 2027",
+      "hint": "Aprovado no Senado; aguarda sanção da Presidência para vigorar em 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 223,
+      "category": "Brasil",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Bancada Cristã no Colégio de Líderes?",
+      "back": "Direito regimental de voz, voto e 5 minutos semanais para coordenador-geral sem dotação orçamentária extra — Status: Promulgada pela Mesa da Câmara dos Deputados",
+      "hint": "Promulgada pela Mesa da Câmara dos Deputados",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 222,
+      "category": "Brasil",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Diferimento de IBS/CBS no Agro e Reciclagem?",
+      "back": "Postergação da cobrança de tributos para a etapa compradora e R$ 1,54 bi em isenções anexas — Status: Agro segue para Câmara; Reciclagem vai à sanção presidencial",
+      "hint": "Agro segue para Câmara; Reciclagem vai à sanção presidencial",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
       "review_count": 0,
       "last_result": "new"
     },

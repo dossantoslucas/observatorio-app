@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T00:30:59.034436",
+  "updated_at": "2026-12-17T08:05:16.124361",
   "editions": [
     {
-      "id": 78,
+      "id": 79,
       "category": "Brasil",
       "date": "2026-12-17",
       "mode": "diaria",
@@ -10,8 +10,10 @@
       "data": {
         "subtitle": "⚡ Edição Diária · 17/12/2026",
         "priming": [
-          "**Regulação Big Techs:** Criação de superintendência no Cade para controle econômico.",
-          "**Sustentação Oral em HC:** Garantia processual de defesa em habeas corpus no Judiciário."
+          "**Diferimento de IBS/CBS:** Senado aprova adiamento de tributos no agro, isenção na coleta de recicláveis e inclui R$ 1,54 bilhão em benefícios setoriais.",
+          "**Bancada Cristã no Colégio de Líderes:** Resolução outorga voz e voto a parlamentares religiosos nas decisões de pauta do plenário da Câmara.",
+          "**Reajuste no TCU (PL 5.808/2026):** Senado autoriza reajuste de 35% a 40% em 913 funções de confiança, com impacto de R$ 27,7 milhões ao ano a partir de 2027.",
+          "**Execução Penal no STF:** Defesa de Jair Bolsonaro requer redução da pena de 27 para 22 anos após validação da Lei da Dosimetria pela Corte."
         ],
         "panel_columns": [
           "Fato / Medida",
@@ -20,62 +22,98 @@
         ],
         "panel_rows": [
           [
-            "Regulação Econômica Big Techs",
-            "Fiscalização difusa e reativa",
-            "Superintendência específica com poder sancionatório"
+            "IBS/CBS no Agro e Reciclagem",
+            "Tributação na 1ª venda com posterior devolução de créditos em até 180 a 360 dias",
+            "Diferimento elimina fluxo de crédito; jabutis somam R$ 1,54 bi de renúncia fiscal"
           ],
           [
-            "Sustentação Oral em HC",
-            "Inexistente por celeridade processual",
-            "Obrigatória para garantir ampla defesa"
+            "Bancada Cristã na Câmara",
+            "Apenas lideranças partidárias, bancada feminina e negra com voz e voto de líderes",
+            "Novo bloco ganha voto formal no Colégio de Líderes e 5 minutos semanais em plenário"
+          ],
+          [
+            "Funções Comissionadas do TCU",
+            "Valores congelados variando entre R$ 1.554,42 e R$ 8.987,39 para 913 servidores",
+            "Remunerações sobem para R$ 2.176,19 a R$ 12.132,98 (+40%), custando R$ 27,7 mi/ano"
+          ],
+          [
+            "Dosimetria Penal de Bolsonaro",
+            "Condenação em 27 anos e 3 meses de prisão expedida pela Primeira Turma do STF",
+            "Pedido recalcula concurso formal impróprio para 22 anos, 1 mês e 10 dias de reclusão"
           ]
         ],
         "topics": [
           {
             "tag": "ALTO IMPACTO",
-            "title": "Senado aprova regulação econômica das Big Techs",
-            "fact": "O Senado aprovou (39 a 34 votos) o PL que cria uma superintendência no Cade para regular mercados digitais, focando em concorrência sem moderação de conteúdo, seguindo agora para sanção presidencial.",
-            "mechanism": "O Cade passa a monitorar empresas com faturamento global > R$ 50 bi ou nacional > R$ 5 bi. O superintendente, indicado pelo Executivo e aprovado pelo Senado, definirá obrigações de transparência e punirá práticas como venda casada e taxas abusivas.",
+            "title": "Senado aprova adiamento de IBS/CBS para agro e reciclagem com penduricalhos de R$ 1,54 bi",
+            "fact": "O Senado Federal aprovou nesta quarta-feira (16/12/2026) dois projetos de lei que alteram a incidência do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS). O primeiro texto, de autoria do senador Jayme Campos (União-MT) e relatado por Wellington Fagundes (PL-MT), segue para a Câmara dos Deputados permitindo o diferimento tributário (adiamento do recolhimento para etapas posteriores) na comercialização de produtos agropecuários in natura. O segundo projeto, enviado para sanção presidencial, desonera cooperativas e catadores de recicláveis da tributação na primeira etapa e incorporou emendas que concedem redução de 40% nas alíquotas de aviação regional e benefícios a setores culturais e de saúde, totalizando impacto fiscal de R$ 1,54 bilhão segundo o líder do governo, Randolfe Rodrigues (PT-AP).",
+            "mechanism": "Na regra do agro in natura (grãos, peixe, madeira e gado), o produtor rural poderá indicar na nota fiscal que não recolherá IBS e CBS na venda. Caso a mercadoria circule internamente, o recolhimento recai sobre o comprador intermediário (como cooperativas e tradings) na etapa seguinte; nas exportações, elimina-se a retenção de valores que antes demorava até 180 dias para restituição em dinheiro (ou até 360 dias se retido em fiscalização). No projeto de reciclagem, a coleta e a triagem inicial deixam de gerar tributo, deslocando a exigência para o adquirente industrial ou sucateiro. Dentre as alterações agregadas (emendas não correlatas ao tema inicial), a aviação ganha fixação da alíquota vigente no momento da emissão da passagem, sem cobrança retroativa posterior, e 40% de desconto para rotas com maioria dos voos na Amazônia Legal, Nordeste ou centros sub-regionais definidos pelo IBGE. As fontes não detalham medidas compensatórias de arrecadação para suportar o custo de R$ 1,54 bilhão.",
             "analysis": "",
-            "impact": "Consumidores podem ganhar até R$ 50,6 bi anuais em eficiência de mercado. O ponto de atenção é a definição de 'agente de relevância sistêmica', que pode gerar insegurança jurídica para empresas de médio porte se o critério for interpretado extensivamente.",
-            "source_name": "G1",
-            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
+            "impact": "Produtores rurais exportadores e frentes de cooperativas de reciclagem eliminam custos com capital de giro represado pelo atraso do Fisco no ressarcimento de créditos. As empresas aéreas regionais ganham alívio tarifário estrutural. A contrapartida recai sobre as metas de equilíbrio fiscal da União e dos entes subnacionais, visto que o líder do governo admitiu perda imediata de R$ 1,54 bilhão em receitas orçamentárias decorrente dos dispositivos incluídos sem lastro de corte compensatório, gerando pressão de alta sobre a alíquota padrão dos novos tributos para compensar as exceções concedidas.",
+            "source_name": "G1 Política",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml"
           },
           {
-            "tag": "JUDICIÁRIO",
-            "title": "Sustentação oral obrigatória em Habeas Corpus",
-            "fact": "O Senado aprovou o PL 2.231/2022, que altera o Código de Processo Penal (CPP) para garantir sustentação oral em julgamentos de habeas corpus e recursos correlatos, aguardando sanção.",
-            "mechanism": "O solicitante será intimado para o julgamento, superando a prática atual de julgamentos sem aviso prévio (devido à natureza urgente do HC). O relator, Marcos Rogério, rejeitou emendas para manter o texto focado na ampla defesa.",
+            "tag": "PODER & ARTICULAÇÃO",
+            "title": "Câmara institucionaliza bancada cristã com direito a voto no Colégio de Líderes",
+            "fact": "A Câmara dos Deputados aprovou e promulgou, por ato do presidente Hugo Motta (Republicanos-PB), o substitutivo ao Projeto de Resolução 71/25 apresentado pelo deputado Diego Garcia (União-PR), originado de texto de Gilberto Nascimento (Pode-SP) e Luiz Gastão (PSD-CE). A nova norma regimental cria oficialmente a bancada cristã no âmbito institucional da Casa, concedendo aos seus representantes cadeira, voz e direito a voto nas reuniões do Colégio de Líderes, instância que define quais matérias entram na pauta do Plenário.",
+            "mechanism": "O colegiado religioso passa a operar com estrutura equivalente à conferida às bancadas negra e feminina dentro do Regimento Interno, com uma coordenação-geral e três vice-coordenadorias (definidas no texto como posições sem geração adicional de despesa orçamentária). O coordenador terá tempo de liderança de 5 minutos semanais em tribuna para orientar posições legislativas de interesse dogmático ou civilizatório do bloco. Frentes parlamentares comuns mantêm-se apenas como fóruns temáticos externos, enquanto a bancada oficial passa a interferir nos acordos formais de procedimentos deliberativos da Mesa.",
             "analysis": "",
-            "impact": "Aumenta o tempo médio de tramitação de HCs nos tribunais, forçando uma reestruturação nas pautas dos magistrados. Advogados ganham instrumento de defesa, mas o Judiciário enfrenta desafio logístico para evitar o represamento de processos urgentes.",
-            "source_name": "Senado Federal",
-            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sustentacao-oral-em-julgamento-de-habeas-corpus-segue-para-sancao"
+            "impact": "A bancada de parlamentares católicos e evangélicos formaliza sua blindagem sobre pautas de costumes, aborto e segurança jurídica de imunidades eclesiásticas diretamente na mesa de corte das votações semanais. Em contrapartida, parlamentares de legendas de esquerda como PT, PCdoB e PSOL apontaram violação ao princípio republicano do Estado laico e contestaram a equiparação com bancadas de gênero e raça, argumentando desvio de finalidade representativa, uma vez que maiorias religiosas não representam parcelas numericamente sub-representadas no Parlamento.",
+            "source_name": "Portal da Câmara dos Deputados",
+            "source_url": "https://www.camara.leg.br/noticias/1330787-camara-aprova-criacao-da-bancada-crista-com-direito-a-voto-nas-reunioes-de-lideres"
+          },
+          {
+            "tag": "ORÇAMENTO & CONTROLE",
+            "title": "Senado aprova reajuste de até 40% para 913 funções de confiança do TCU a partir de 2027",
+            "fact": "O Plenário do Senado Federal aprovou, na madrugada de 17/12/2026, o Projeto de Lei 5.808/2026, proposto pelo Tribunal de Contas da União (TCU) e relatado pelo senador Jorge Seif (PL-SC). A proposta eleva em até 40% os valores das gratificações por encargos de confiança exercidos por servidores da corte externa de fiscalização, remetendo a matéria para a sanção do Palácio do Planalto.",
+            "mechanism": "O plano reajusta oito faixas de funções comissionadas, alcançando 913 postos ocupados por auditores e servidores do órgão. Sete dos níveis remuneratórios terão correção de 40%, enquanto a categoria mais elevada receberá incremento de 35%. A base de entrada da função sobe de R$ 1.554,42 para R$ 2.176,19 mensais, e a remuneração de cúpula passa de R$ 8.987,39 para R$ 12.132,98 mensais. A lei estabelece vigência financeira diferida, com desembolsos programados a partir de 1º de janeiro de 2027.",
+            "analysis": "",
+            "impact": "Servidores comissionados do tribunal de contas recuperam paridade remuneratória em relação a cargos equivalentes do Senado e da Câmara dos Deputados, reduzindo o risco de evasão técnica em diretorias de auditoria estratégica e cibersegurança. Em sentido contrário, o Tesouro Nacional absorve uma pressão contínua e vinculada de despesas com pessoal da ordem de R$ 27,7 milhões anuais, em momento de aperto orçamentário e discussões fiscais sobre o crescimento dos gastos públicos primários da União.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-funcoes-de-confianca-do-tcu"
+          },
+          {
+            "tag": "JUDICIÁRIO & POLÍTICA",
+            "title": "Defesa recorre ao STF para recalcular e reduzir pena de Bolsonaro para 22 anos de reclusão",
+            "fact": "A defesa do ex-presidente Jair Bolsonaro protocolou pedido junto ao Supremo Tribunal Federal solicitando o redimensionamento da pena de 27 anos e 3 meses de reclusão imposta pela Primeira Turma no processo sobre a tentativa de golpe de Estado para 22 anos, 1 mês e 10 dias. A medida jurídica fundamenta-se na conclusão do julgamento pelo Plenário Virtual da Corte, finalizado em 15/12/2026 por 9 votos favoráveis, que atestou a constitucionalidade da Lei da Dosimetria.",
+            "mechanism": "A tese formulada pelos advogados baseia-se na aplicação da regra de concurso formal (aplicação da pena do delito mais grave aumentada de fração) entre os tipos penais de abolição violenta do Estado Democrático de Direito e golpe de Estado quando ocorridos num contexto fático integrado, em vez da regra de concurso material com soma cumulativa de penas. O dispositivo que prevê cortes de um a dois terços para multidões não abrange Bolsonaro devido à expressa vedação a lideranças e financiadores. O pedido exige a reemissão do atestado de pena com o novo saldo para fins de cálculo de progressão do regime prisional, hoje cumprido em prisão domiciliar humanitária.",
+            "analysis": "",
+            "impact": "No campo penal, o abatimento de mais de 5 anos de pena acelera a conquista dos marcos temporais objetivos de progressão para o regime semiaberto ou aberto, aliviando restrições da execução penal do ex-presidente e estendendo precedente análogo a militares como o general Braga Netto (cuja defesa pleiteia redução de 26 para 14 anos). Politicamente, a consolidação da Lei da Dosimetria pelo STF despressuriza o debate imediato por uma anistia total ampla e irrestrita no Congresso, ao passo que a oposição foca os esforços em medidas graduais de diminuição do tempo total de encarceramento.",
+            "source_name": "G1 Política",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml"
           }
         ],
         "connections": [
-          "Ambas as medidas refletem a expansão da supervisão estatal: uma sobre o poder econômico das plataformas digitais e outra sobre o rito processual penal."
+          "A institucionalização da bancada cristã no Colégio de Líderes da Câmara e a votação da Lei da Dosimetria no Congresso demonstram a correlação direta de forças entre bancadas suprapartidárias e a blindagem legal de aliados, refletindo-se imediatamente nas petições de redução de pena de Jair Bolsonaro no STF.",
+          "A concessão de penduricalhos de R$ 1,54 bilhão pelo Senado em projetos de desoneração de IBS/CBS combinada ao aumento de despesas de pessoal no TCU (R$ 27,7 mi/ano) evidenciam a dificuldade do Legislativo de impor contenção de despesas antes do encerramento do ano legislativo."
         ],
         "memory_radar": [
           {
-            "title": "Cade",
-            "rule": "Autarquia federal vinculada ao Ministério da Justiça",
-            "status": "Em expansão regulatória"
+            "title": "Diferimento de IBS/CBS no Agro e Reciclagem",
+            "rule": "Postergação da cobrança de tributos para a etapa compradora e R$ 1,54 bi em isenções anexas",
+            "status": "Agro segue para Câmara; Reciclagem vai à sanção presidencial"
           },
           {
-            "title": "Habeas Corpus",
-            "rule": "Garantia constitucional de liberdade de locomoção",
-            "status": "Em fase de alteração processual"
+            "title": "Bancada Cristã no Colégio de Líderes",
+            "rule": "Direito regimental de voz, voto e 5 minutos semanais para coordenador-geral sem dotação orçamentária extra",
+            "status": "Promulgada pela Mesa da Câmara dos Deputados"
           },
           {
-            "title": "Sanção Presidencial",
-            "rule": "Etapa final de aprovação de leis ordinárias",
-            "status": "Aguardando despacho do Executivo"
+            "title": "Reajuste de Funções de Confiança do TCU",
+            "rule": "Aumento salarial de 35% a 40% para 913 postos com impacto anual estimado de R$ 27,7 milhões",
+            "status": "Aprovado no Senado; aguarda sanção da Presidência para vigorar em 2027"
+          },
+          {
+            "title": "Aplicação da Lei da Dosimetria no STF",
+            "rule": "Concurso de crimes de golpe e abolição com aplicação da pena mais grave elevada de 1/6 a 1/2",
+            "status": "Constitucionalidade ratificada por 9 votos no STF; petições de redução de pena em análise"
           }
         ],
         "agenda": [
           {
-            "date": "17/12",
-            "event": "Julgamento de Deltan Dallagnol no TSE"
+            "date": "01/01/2027",
+            "event": "Início da vigência orçamentária do reajuste de funções de confiança do Tribunal de Contas da União (PL 5.808/2026)"
           }
         ],
         "inference_lab": {
@@ -84,35 +122,35 @@
             {
               "level": "facil",
               "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
-              "question": "Qual critério financeiro define uma Big Tech como agente de relevância sistêmica?",
-              "hint": "Faturamento global e nacional"
+              "question": "Por qual razão legal a defesa de Jair Bolsonaro não pôde pleitear a redução de pena de um a dois terços autorizada pela Lei da Dosimetria para tumultos de multidão?",
+              "hint": "Vedação a organizadores e líderes"
             },
             {
               "level": "medio",
               "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
-              "question": "Por que a sustentação oral pode impactar a celeridade dos Habeas Corpus?",
-              "hint": "Mudança no rito processual"
+              "question": "Como a dispensa de recolhimento de IBS/CBS na venda de grãos in natura afeta o fluxo financeiro de cooperativas e tradings nas operações voltadas à exportação?",
+              "hint": "Corta espera por ressarcimentos"
             },
             {
               "level": "dificil",
               "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
-              "question": "Como a exigência de aprovação do Senado para o superintendente do Cade limita o poder do Executivo?",
-              "hint": "Controle político sobre regulação"
+              "question": "Qual é a consequência colateral sobre a taxa geral do IBS/CBS resultante da inserção de R$ 1,54 bilhão em incentivos fiscais para aviação e projetos culturais sem corte de gastos equivalente?",
+              "hint": ""
             }
           ]
         },
-        "generated_by": "agentic-3stage (gemini-3.1-flash-lite)",
+        "generated_by": "agentic-3stage (gemini-3.8-flash)",
         "mode_label": "⚡ Edição Diária",
         "usage": {
-          "input_tokens": 4254,
-          "output_tokens": 1356,
-          "total_tokens": 5610,
+          "input_tokens": 7309,
+          "output_tokens": 3972,
+          "total_tokens": 11281,
           "cost_usd": 0.0,
           "cost_brl": 0.0,
           "tier": "free"
         }
       },
-      "created_at": "2026-12-17T00:30:59.029034"
+      "created_at": "2026-12-17T08:05:16.119346"
     },
     {
       "id": 74,
