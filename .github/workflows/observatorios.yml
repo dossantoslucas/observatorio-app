@@ -1,4 +1,4 @@
-name: Observatórios Diários (Automático Multi-Janela Hydrogen)
+name: Observatórios Diários (10 Janelas Hydrogen + 3.8 Flash)
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
@@ -10,16 +10,20 @@ on:
       - 'static/**'
       - '.github/workflows/observatorios.yml'
   schedule:
-    # 8 janelas fora de pico distribuídas (Brasília UTC-3) com preenchimento incremental:
-    # Assim que os 4 Observatórios do dia ficam prontos no gemini-4-hydrogen, as janelas seguintes encerram em 1s (0 chamadas)!
-    - cron: '19 3 * * *'   # 00h19 BRT (virada do dia Brasil / fim de noite EUA)
-    - cron: '37 4 * * *'   # 01h37 BRT (madrugada profunda)
-    - cron: '53 5 * * *'   # 02h53 BRT (vale mínimo global)
-    - cron: '11 7 * * *'   # 04h11 BRT (vale madrugada)
-    - cron: '29 8 * * *'   # 05h29 BRT (pré-manhã Brasil)
-    - cron: '47 9 * * *'   # 06h47 BRT (repescagem manhã)
-    - cron: '23 16 * * *'  # 13h23 BRT (repescagem tarde)
-    - cron: '41 21 * * *'  # 18h41 BRT (repescagem noite)
+    # Bônus Pré-Reset (usam a sobra da cota do dia anterior antes da virada das 05h00 BRT / 00h00 Califórnia):
+    - cron: '15 6 * * *'   # B1: 03h15 BRT (Califórnia 22h15)
+    - cron: '15 7 * * *'   # B2: 04h15 BRT (Califórnia 23h15)
+    # 10 Janelas Pós-Reset Fora de Pico (1 tentativa por Observatório pendente -> 10 x 2 = 20 fichas exatas em cada modelo):
+    - cron: '8 8 * * *'    # #1:  05h08 BRT (Califórnia 00h08 — 8 min após renovar 20/20!)
+    - cron: '42 8 * * *'   # #2:  05h42 BRT (Califórnia 00h42 dormindo)
+    - cron: '16 9 * * *'   # #3:  06h16 BRT (Califórnia 01h16 dormindo)
+    - cron: '50 9 * * *'   # #4:  06h50 BRT (Califórnia 01h50 dormindo)
+    - cron: '24 10 * * *'  # #5:  07h24 BRT (Califórnia 02h24 dormindo)
+    - cron: '58 10 * * *'  # #6:  07h58 BRT (Califórnia 02h58 dormindo)
+    - cron: '32 11 * * *'  # #7:  08h32 BRT (Califórnia 03h32 dormindo)
+    - cron: '8 12 * * *'   # #8:  09h08 BRT (Califórnia 04h08 madrugada)
+    - cron: '45 0 * * *'   # #9:  21h45 BRT (Repescagem noite fora de pico / Europa dormindo)
+    - cron: '50 1 * * *'   # #10: 22h50 BRT (Repescagem final noite)
   workflow_dispatch:
     inputs:
       slot:
@@ -29,6 +33,8 @@ on:
         type: choice
         options:
           - all
+          - hydrogen
+          - flash
           - Brasil
           - Geopolitica
           - Mercado_Financeiro
@@ -54,7 +60,7 @@ jobs:
   generate-and-publish:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 30
     outputs:
       pushed: ${{ steps.commit_push.outputs.pushed }}
     steps:
@@ -68,22 +74,24 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Gerar Observatórios com Gemini 4 Hydrogen
+      - name: Gerar Observatórios (Brasil/Geopolítica=Hydrogen | Mercado/Indústria=3.8 Flash)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_PAID_API_KEY: ${{ secrets.GEMINI_PAID_API_KEY }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             SLOT="${{ github.event.inputs.slot }}"
+            SHOT_FLAG=""
           else
             SLOT="all"
+            SHOT_FLAG="--single-shot"
           fi
           FORCE_FLAG=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then
             FORCE_FLAG="--force"
           fi
-          echo "Executando slot: $SLOT $FORCE_FLAG"
-          python cloud_runner.py --slot "$SLOT" $FORCE_FLAG
+          echo "Executando slot: $SLOT $SHOT_FLAG $FORCE_FLAG"
+          python cloud_runner.py --slot "$SLOT" $SHOT_FLAG $FORCE_FLAG
 
       - name: Salvar novas edições no repositório (com proteção anti-conflito)
         id: commit_push
