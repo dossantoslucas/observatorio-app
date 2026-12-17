@@ -1,5 +1,8 @@
 name: Observatórios Diários (Automático Multi-Janela Hydrogen)
 
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
 on:
   push:
     branches: ['main']
@@ -51,6 +54,7 @@ jobs:
   generate-and-publish:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    timeout-minutes: 35
     outputs:
       pushed: ${{ steps.commit_push.outputs.pushed }}
     steps:
@@ -81,11 +85,19 @@ jobs:
           echo "Executando slot: $SLOT $FORCE_FLAG"
           python cloud_runner.py --slot "$SLOT" $FORCE_FLAG
 
-      - name: Salvar novas edições no repositório
+      - name: Salvar novas edições no repositório (com proteção anti-conflito)
         id: commit_push
         run: |
           git config user.name "Observatorio Bot"
           git config user.email "bot@observatorio.local"
+          cp static/data/editions.json /tmp/editions_new.json
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo "Sincronizando commits novos da main antes do push..."
+            git reset --hard origin/main
+            cp /tmp/editions_new.json static/data/editions.json
+            python cloud_runner.py --slot export-only
+          fi
           git add data/observatorio.db static/data/editions.json static/data/flashcards.json
           if git diff --staged --quiet; then
             echo "Nenhuma alteração nova para publicar."
@@ -100,6 +112,7 @@ jobs:
     needs: generate-and-publish
     if: ${{ !cancelled() && ((needs.generate-and-publish.result == 'success' && needs.generate-and-publish.outputs.pushed == 'true') || needs.generate-and-publish.result == 'skipped') }}
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
