@@ -1,4 +1,4 @@
-name: Observatórios Diários (Automático 05h30)
+name: Observatórios Diários (Automático Multi-Janela Hydrogen)
 
 on:
   push:
@@ -7,10 +7,16 @@ on:
       - 'static/**'
       - '.github/workflows/observatorios.yml'
   schedule:
-    # 3 janelas fora de pico global (Brasília UTC-3): 03h13, 04h43 e 06h07
-    - cron: '13 6 * * *'
-    - cron: '43 7 * * *'
-    - cron: '7 9 * * *'
+    # 8 janelas fora de pico distribuídas (Brasília UTC-3) com preenchimento incremental:
+    # Assim que os 4 Observatórios do dia ficam prontos no gemini-4-hydrogen, as janelas seguintes encerram em 1s (0 chamadas)!
+    - cron: '19 3 * * *'   # 00h19 BRT (virada do dia Brasil / fim de noite EUA)
+    - cron: '37 4 * * *'   # 01h37 BRT (madrugada profunda)
+    - cron: '53 5 * * *'   # 02h53 BRT (vale mínimo global)
+    - cron: '11 7 * * *'   # 04h11 BRT (vale madrugada)
+    - cron: '29 8 * * *'   # 05h29 BRT (pré-manhã Brasil)
+    - cron: '47 9 * * *'   # 06h47 BRT (repescagem manhã)
+    - cron: '23 16 * * *'  # 13h23 BRT (repescagem tarde)
+    - cron: '41 21 * * *'  # 18h41 BRT (repescagem noite)
   workflow_dispatch:
     inputs:
       slot:
@@ -45,16 +51,20 @@ jobs:
   generate-and-publish:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.commit_push.outputs.pushed }}
     steps:
-      - name: Checkout repositório
+      - name: Checkout repositório (HEAD atual da main)
         uses: actions/checkout@v4
+        with:
+          ref: 'main'
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Gerar Observatórios com Gemini + Busca Google
+      - name: Gerar Observatórios com Gemini 4 Hydrogen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_PAID_API_KEY: ${{ secrets.GEMINI_PAID_API_KEY }}
@@ -72,23 +82,32 @@ jobs:
           python cloud_runner.py --slot "$SLOT" $FORCE_FLAG
 
       - name: Salvar novas edições no repositório
+        id: commit_push
         run: |
           git config user.name "Observatorio Bot"
           git config user.email "bot@observatorio.local"
           git add data/observatorio.db static/data/editions.json static/data/flashcards.json
-          git diff --staged --quiet || git commit -m "Atualização automática dos Observatórios ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-          git push
+          if git diff --staged --quiet; then
+            echo "Nenhuma alteração nova para publicar."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Atualização automática dos Observatórios ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push origin HEAD:main
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          fi
 
   deploy-pages:
     needs: generate-and-publish
-    if: ${{ !cancelled() && (needs.generate-and-publish.result == 'success' || needs.generate-and-publish.result == 'skipped') }}
+    if: ${{ !cancelled() && ((needs.generate-and-publish.result == 'success' && needs.generate-and-publish.outputs.pushed == 'true') || needs.generate-and-publish.result == 'skipped') }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout atualizado
+      - name: Checkout atualizado (HEAD mais recente da main!)
         uses: actions/checkout@v4
+        with:
+          ref: 'main'
       - name: Gerar ícones PNG do PWA
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin
