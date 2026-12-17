@@ -75,12 +75,12 @@ class ObservatorioHandler(SimpleHTTPRequestHandler):
             return self.send_json({"profile": db.get_cognitive_profile()})
 
         if path == "/api/settings":
-            api_key = db.get_setting("gemini_api_key", "")
+            api_key = os.environ.get("GEMINI_API_KEY", "").strip() or db.get_setting("gemini_api_key", "")
             return self.send_json({
                 "has_api_key": bool(api_key),
                 "api_key_preview": (api_key[:6] + "..." + api_key[-4:]) if len(api_key) > 12 else "",
-                "primary_model": db.get_setting("primary_model", "gemini-2.5-pro"),
-                "fallback_model": db.get_setting("fallback_model", "gemini-2.5-flash")
+                "primary_model": "gemini-4-hydrogen",
+                "fallback_model": "gemini-4-hydrogen"
             })
 
         return super().do_GET()
@@ -94,15 +94,14 @@ class ObservatorioHandler(SimpleHTTPRequestHandler):
             if path == "/api/settings":
                 if "gemini_api_key" in body and body["gemini_api_key"].strip():
                     db.set_setting("gemini_api_key", body["gemini_api_key"].strip())
-                if "primary_model" in body:
-                    db.set_setting("primary_model", body["primary_model"].strip())
-                if "fallback_model" in body:
-                    db.set_setting("fallback_model", body["fallback_model"].strip())
+                db.set_setting("primary_model", "gemini-4-hydrogen")
+                db.set_setting("fallback_model", "gemini-4-hydrogen")
                 return self.send_json({"ok": True})
 
             if path == "/api/generate":
                 cat = body.get("category", "Brasil")
-                res = engine.generate_observatorio(cat)
+                force = bool(body.get("force", False))
+                res = engine.generate_observatorio(cat, force=force)
                 return self.send_json({"ok": True, "result": res})
 
             if path == "/api/evaluate":

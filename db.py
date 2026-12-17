@@ -5,14 +5,15 @@ Database layer (SQLite) for Observatório Inteligente:
 - editions: structured JSON reports for Brasil, Geopolitica, Mercado_Financeiro, Industria_e_Tecnologia
 - flashcards: spaced-repetition memory cards (interval_days, ease, next_review, status)
 - cognitive_profile: persistent adaptive profile (current_stage, blind_spots, session_history)
-- settings: API key, primary/fallback Gemini models
+- settings: non-secret model preferences (API keys stay in env / local memory, scrubbed on cloud export)
 """
 
 import os
 import json
 import sqlite3
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
+BRT = timezone(timedelta(hours=-3))
 DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "observatorio.db")
 
 
@@ -97,18 +98,26 @@ def init_db():
         cur.execute("""
         INSERT INTO cognitive_profile (id, current_stage, stage_name, blind_spots_json, strengths_json, sessions_completed, updated_at)
         VALUES (1, 2, 'Cadeia de 2ª Ordem e Efeitos Colaterais', '[]', '[]', 0, ?)
-        """, (datetime.now().isoformat(),))
+        """, (datetime.now(BRT).isoformat(),))
 
-    # Seed default settings
+    # Seed default settings — NEVER persist environment API keys into SQLite!
     defaults = {
         "primary_model": "gemini-4-hydrogen",
-        "fallback_model": "gemini-3.5-flash-lite",
-        "gemini_api_key": os.environ.get("GEMINI_API_KEY", "")
+        "fallback_model": "gemini-4-hydrogen",
     }
     for k, v in defaults.items():
-        cur.execute("INSERT OR IGNORE INTO settings (key, value) VALUES (?, ?)", (k, v))
+        cur.execute("INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)", (k, v))
 
     conn.commit()
+    conn.close()
+
+
+def scrub_secrets():
+    """Removes any persisted API keys from settings and runs VACUUM so zero secret bytes remain in SQLite pages."""
+    conn = get_conn()
+    conn.execute("DELETE FROM settings WHERE key IN ('gemini_api_key', 'gemini_paid_api_key')")
+    conn.commit()
+    conn.execute("VACUUM")
     conn.close()
 
 
@@ -135,7 +144,7 @@ def delete_edition(category, date_str):
 
 def save_edition(category, date_str, mode, title, data_dict):
     conn = get_conn()
-    now = datetime.now().isoformat()
+    now = datetime.now(BRT).isoformat()
     conn.execute("""
     INSERT INTO editions (category, date, mode, title, data_json, created_at)
     VALUES (?, ?, ?, ?, ?, ?)
@@ -147,7 +156,7 @@ def save_edition(category, date_str, mode, title, data_dict):
     """, (category, date_str, mode, title, json.dumps(data_dict, ensure_ascii=False), now))
 
     # Also auto-extract memory_radar items into flashcards
-    today = datetime.now().strftime("%Y-%m-%d")
+    today = datetime.now(BRT).strftime("%Y-%m-%d")
     for card in data_dict.get("memory_radar", []):
         front = card.get("title", "").strip()
         back = f"{card.get('rule', '')} — Status: {card.get('status', '')}".strip(" —")
@@ -161,7 +170,7 @@ def save_edition(category, date_str, mode, title, data_dict):
     conn.close()
 
 
-def list_editions(category=None, limit=40):
+def list_editions(category=None, limit=300):
     conn = get_conn()
     if category and category != "ALL":
         rows = conn.execute(
@@ -228,7 +237,7 @@ def update_cognitive_profile(new_stage, stage_name, blind_spots, strengths):
         stage_name,
         json.dumps(blind_spots[-8:], ensure_ascii=False),
         json.dumps(strengths[-8:], ensure_ascii=False),
-        datetime.now().isoformat()
+        datetime.now(BRT).isoformat()
     ))
     conn.commit()
     conn.close()
@@ -239,7 +248,7 @@ def save_inference_session(edition_id, category, date_str, difficulty, question,
     conn.execute("""
     INSERT INTO inference_sessions (edition_id, category, date, difficulty, question, user_answer, ai_feedback, score, detected_blind_spot, created_at)
     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-    """, (edition_id, category, date_str, difficulty, question, user_answer, ai_feedback, score, blind_spot, datetime.now().isoformat()))
+    """, (edition_id, category, date_str, difficulty, question, user_answer, ai_feedback, score, blind_spot, datetime.now(BRT).isoformat()))
     conn.commit()
     conn.close()
 
@@ -268,7 +277,7 @@ def review_flashcard(card_id, result):
     else:  # forgot
         new_interval = 1
 
-    next_rev = (datetime.now() + timedelta(days=new_interval)).strftime("%Y-%m-%d")
+    next_rev = (datetime.now(BRT) + timedelta(days=new_interval)).strftime("%Y-%m-%d")
     conn.execute("""
     UPDATE flashcards
     SET interval_days = ?, next_review = ?, review_count = review_count + 1, last_result = ?

@@ -188,7 +188,7 @@ STAGES = {
 
 
 def detect_calendar_mode(dt=None):
-    dt = dt or datetime.now()
+    dt = dt or datetime.now(BRT)
     last_day = calendar.monthrange(dt.year, dt.month)[1]
     if dt.day == last_day:
         return "balanco_mensal", "📊 Balanço Mensal Macro"
@@ -234,9 +234,9 @@ def calc_cost_brl(model, in_tokens, out_tokens):
 
 
 def get_monthly_spend_brl(ym_prefix=None):
-    ym = ym_prefix or datetime.now().strftime("%Y-%m")
+    ym = ym_prefix or datetime.now(BRT).strftime("%Y-%m")
     total = 0.0
-    for ed in db.list_editions(category="ALL", limit=200):
+    for ed in db.list_editions(category="ALL", limit=500):
         if (ed.get("date") or "").startswith(ym):
             usage = ed.get("data", {}).get("usage") or {}
             total += float(usage.get("cost_brl") or 0.0)
@@ -267,32 +267,44 @@ def has_today_hydrogen_edition(category, date_str):
     return get_existing_today_model_rank(category, date_str) >= MODEL_RANK["gemini-4-hydrogen"]
 
 
+class DailyQuotaExhaustedError(RuntimeError):
+    """Raised when Google AI Studio Free Tier daily request quota (20 RPD on gemini-4-hydrogen) is exhausted."""
+    pass
+
+
 def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_usage=False):
-    free_key = db.get_setting("gemini_api_key", "").strip()
+    free_key = os.environ.get("GEMINI_API_KEY", "").strip() or db.get_setting("gemini_api_key", "").strip()
     paid_key = os.environ.get("GEMINI_PAID_API_KEY", "").strip() or db.get_setting("gemini_paid_api_key", "").strip()
     if not free_key and not paid_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
-    # Phase A: FREE key — EXCLUSIVELY gemini-4-hydrogen (zero flash, zero lite)
-    # 6 resilient attempts with smart 429 (65s RPM/TPM reset) and 503 progressive backoff
-    attempts = []
-    if free_key:
-        for retry_idx in range(6):
-            attempts.append((free_key, "gemini-4-hydrogen", False, retry_idx))
+    if min_rank > MODEL_RANK["gemini-4-hydrogen"] and not paid_key:
+        raise RuntimeError("A edição de hoje já está pronta com gemini-4-hydrogen. Marque 'Forçar recriação do zero' caso queira substituí-la.")
 
-    # Phase B: Optional PAID key fallback (only if configured)
-    paid_ladder = [m for m in MODEL_LADDER if MODEL_RANK.get(m, 0) >= min_rank] or ["gemini-4-argon", "gemini-4-neon", "gemini-4-hydrogen"]
+    # Strictly EXCLUSIVELY gemini-4-hydrogen (zero flash, zero lite, zero downgrade)
+    # Support comma-separated free keys if user configures more than one project key
+    free_keys = [k.strip() for k in free_key.split(",") if k.strip()] if free_key else []
+    attempts = []
+    for fk in free_keys:
+        for retry_idx in range(4):
+            attempts.append((fk, "gemini-4-hydrogen", False, retry_idx))
     if paid_key:
-        attempts.extend([(paid_key, m, True, 0) for m in paid_ladder])
+        for retry_idx in range(3):
+            attempts.append((paid_key, "gemini-4-hydrogen", True, retry_idx))
 
     import time
     import random
     last_err = None
     wait_next = 0
+    exhausted_free_keys = set()
+    daily_quota_msg = None
     for api_key, model, is_paid, retry_idx in attempts:
+        if not is_paid and api_key in exhausted_free_keys:
+            continue
         if retry_idx > 0 and wait_next > 0:
-            print(f"[Gemini] Aguardando {wait_next}s antes da tentativa {retry_idx + 1}/6 em {model}...")
+            print(f"[Gemini] Aguardando {wait_next}s antes da tentativa {retry_idx + 1}/4 em {model}...")
             time.sleep(wait_next)
+            wait_next = 0
         if is_paid:
             check_monthly_budget_hard_stop()
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
@@ -302,7 +314,7 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_u
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {
                 "temperature": temp,
-                "maxOutputTokens": 8192
+                "maxOutputTokens": 24576
             }
         }
         if expect_json and not use_search:
@@ -317,7 +329,8 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_u
             method="POST"
         )
         try:
-            with urllib.request.urlopen(req, timeout=160) as resp:
+            # 360s (6 min) timeout: never kill an accepted gemini-4-hydrogen deep-thinking request mid-generation!
+            with urllib.request.urlopen(req, timeout=360) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             candidates = body.get("candidates", [])
             if not candidates:
@@ -330,7 +343,7 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_u
                 raise RuntimeError(f"Texto vazio retornado por {model}.")
             um = body.get("usageMetadata") or {}
             in_tok = int(um.get("promptTokenCount") or 0)
-            out_tok = int(um.get("candidatesTokenCount") or 0)
+            out_tok = int(um.get("candidatesTokenCount") or 0) + int(um.get("thoughtsTokenCount") or 0)
             cost_usd, cost_brl = calc_cost_brl(model, in_tok, out_tok) if is_paid else (0.0, 0.0)
             usage = {
                 "input_tokens": in_tok,
@@ -348,18 +361,33 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_u
             last_err = f"HTTP {e.code} ({model}/{'paid' if is_paid else 'free'}): {err_body[:600]}"
             print(f"[Gemini] Tentativa {retry_idx + 1} falhou com HTTP {e.code}")
             if e.code == 429:
-                # Full 65s reset for RPM/TPM per-minute quota window
+                low_err = err_body.lower()
+                if "requests per day" in low_err or "perday" in low_err:
+                    m_retry = re.search(r"Please retry in ([^\.\"\n]+)", err_body)
+                    retry_hint = m_retry.group(1) if m_retry else "após 05h00 BRT"
+                    daily_quota_msg = f"Cota diária gratuita de 20 requisições/dia do gemini-4-hydrogen esgotada nesta chave (renova em {retry_hint} / 05h00 BRT)."
+                    print(f"[Gemini] AVISO: {daily_quota_msg}")
+                    exhausted_free_keys.add(api_key)
+                    wait_next = 0
+                    continue
+                # Per-minute RPM/TPM quota window: wait full 65s reset
                 wait_next = 65 + random.randint(2, 8)
             else:
-                # Progressive backoff for 503 high-demand spikes: 20s, 35s, 50s, 65s, 80s
-                wait_next = 20 + (15 * retry_idx) + random.randint(1, 6)
+                # Progressive backoff for 503 high-demand spikes: 25s, 45s, 65s
+                wait_next = 25 + (20 * retry_idx) + random.randint(1, 6)
             continue
         except Exception as e:
             last_err = f"({model}/{'paid' if is_paid else 'free'}): {str(e)}"
             print(f"[Gemini] Tentativa {retry_idx + 1} falhou: {e}")
-            wait_next = 20 + (15 * retry_idx)
+            if "timed out" in str(e).lower() and retry_idx >= 1:
+                # Do not burn extra daily RPD quota if two 360s requests timed out
+                exhausted_free_keys.add(api_key)
+                continue
+            wait_next = 25 + (15 * retry_idx)
             continue
 
+    if daily_quota_msg and not paid_key:
+        raise DailyQuotaExhaustedError(daily_quota_msg)
     raise RuntimeError(f"Nenhum modelo disponível >= rank {min_rank} respondeu ({last_err})")
 
 

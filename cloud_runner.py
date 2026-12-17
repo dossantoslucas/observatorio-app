@@ -35,8 +35,9 @@ SLOTS = {
 
 
 def export_static_json():
+    db.scrub_secrets()
     os.makedirs(STATIC_DATA_DIR, exist_ok=True)
-    editions = db.list_editions(category="ALL", limit=120)
+    editions = db.list_editions(category="ALL", limit=300)
     flashcards = db.list_flashcards()
 
     ed_path = os.path.join(STATIC_DATA_DIR, "editions.json")
@@ -65,22 +66,24 @@ def main():
     args = parser.parse_args()
 
     db.init_db()
+    db.scrub_secrets()
 
-    # Sync any editions present in static/data/editions.json if SQLite DB starts empty
+    # Sync any editions present in static/data/editions.json that might be missing in SQLite
     ed_path = os.path.join(STATIC_DATA_DIR, "editions.json")
-    if not db.list_editions(limit=1) and os.path.exists(ed_path):
+    if os.path.exists(ed_path):
         try:
+            existing_keys = {(e["category"], e["date"]) for e in db.list_editions(category="ALL", limit=500)}
             with open(ed_path, "r", encoding="utf-8") as f:
-                existing = json.load(f).get("editions", [])
-            for ed in existing:
-                db.save_edition(ed["category"], ed["date"], ed.get("mode", "diaria"), ed.get("title", ""), ed["data"])
-            print(f"[CloudRunner] Restauradas {len(existing)} edições de static/data/editions.json.")
+                json_eds = json.load(f).get("editions", [])
+            restored = 0
+            for ed in json_eds:
+                if (ed["category"], ed["date"]) not in existing_keys:
+                    db.save_edition(ed["category"], ed["date"], ed.get("mode", "diaria"), ed.get("title", ""), ed["data"])
+                    restored += 1
+            if restored:
+                print(f"[CloudRunner] Sincronizadas {restored} edições de static/data/editions.json para o SQLite.")
         except Exception as e:
-            print(f"[CloudRunner] Aviso ao restaurar edições: {e}")
-
-    env_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if env_key:
-        db.set_setting("gemini_api_key", env_key)
+            print(f"[CloudRunner] Aviso ao sincronizar edições: {e}")
 
     if args.slot == "export-only":
         export_static_json()
@@ -113,6 +116,9 @@ def main():
             res = engine.generate_observatorio(cat, force=args.force)
             print(f"[CloudRunner] OK: {cat} ({res['date']}) via {res['model']}")
             success_count += 1
+        except engine.DailyQuotaExhaustedError as e:
+            print(f"[CloudRunner] PARADA IMEDIATA — {e}")
+            break
         except Exception as e:
             print(f"[CloudRunner] ERRO em {cat}: {e}")
 
