@@ -6,9 +6,8 @@
 <meta name="theme-color" content="#0f172a">
 <link rel="manifest" href="./manifest.json">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  
 <link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
-  <link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
 
 <title>Observatório Inteligente</title>
 <style>
@@ -62,6 +61,7 @@
   }
   .icon-btn.primary { background: var(--accent); color: #0b1120; border-color: var(--accent); }
   .icon-btn:hover { opacity: 0.9; }
+  .icon-btn:disabled { opacity: 0.6; cursor: not-allowed; }
 
   .container { max-width: 820px; margin: 0 auto; padding: 14px 14px 30px; }
 
@@ -129,6 +129,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 8px;
+    flex-wrap: wrap;
   }
   .priming-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
   .priming-list li {
@@ -177,23 +178,6 @@
     flex-wrap: wrap;
   }
   .src-link { color: var(--accent); font-size: 0.78rem; text-decoration: none; }
-
-  /* Inference Lab */
-  .diff-tabs { display: flex; gap: 8px; margin-bottom: 12px; }
-  .diff-btn {
-    flex: 1;
-    padding: 8px 6px;
-    border-radius: 8px;
-    border: 1px solid var(--border);
-    background: var(--bg);
-    color: var(--muted);
-    font-size: 0.8rem;
-    font-weight: 700;
-    cursor: pointer;
-  }
-  .diff-btn.active[data-lvl="facil"] { background: rgba(74, 222, 128, 0.2); border-color: var(--green); color: var(--green); }
-  .diff-btn.active[data-lvl="medio"] { background: rgba(251, 191, 36, 0.2); border-color: var(--amber); color: var(--amber); }
-  .diff-btn.active[data-lvl="dificil"] { background: rgba(248, 113, 113, 0.2); border-color: var(--red); color: var(--red); }
 
   textarea {
     width: 100%;
@@ -328,7 +312,10 @@
   </div>
 </header>
 
-<div id="cloudBanner" style="display:none; background:#1e293b; border-bottom:1px solid var(--accent); padding:10px 16px; font-size:0.84rem; color:var(--accent); text-align:center;"></div>
+<div id="cloudBanner" style="display:none; background:#1e293b; border-bottom:1px solid var(--accent); padding:10px 16px; font-size:0.84rem; color:var(--accent); text-align:center; position:relative;">
+  <span id="cloudBannerText"></span>
+  <button id="cloudBannerClose" onclick="dismissCloudBanner()" style="display:none; background:none; border:none; color:var(--muted); font-size:1rem; font-weight:700; cursor:pointer; margin-left:10px; vertical-align:middle;" title="Fechar aviso">✕</button>
+</div>
 
 <div class="toast" id="toast"></div>
 
@@ -364,20 +351,9 @@
       <small id="ghTokenStatus" style="color:var(--muted); font-size:0.75rem;"></small>
     </div>
     <div class="field">
-      <label>Modelo Principal</label>
-      <select id="setPrimaryModel">
-        <option value="gemini-3.8-flash">gemini-3.8-flash (Recomendado — Mais Inteligente & Grátis)</option>
-        <option value="gemini-3.5-flash">gemini-3.5-flash (Rápido & Estável)</option>
-        <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Alta Cota Gratuita)</option>
-        <option value="gemini-4-hydrogen">gemini-4-hydrogen (Experimental)</option>
-      </select>
-    </div>
-    <div class="field">
-      <label>Modelo Fallback (Plano B Automático)</label>
-      <select id="setFallbackModel">
-        <option value="gemini-3.5-flash">gemini-3.5-flash (Recomendado)</option>
-        <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite</option>
-        <option value="gemini-3.1-flash-lite">gemini-3.1-flash-lite</option>
+      <label>Motor de Inteligência (Travado 100% Hydrogen)</label>
+      <select id="setPrimaryModel" disabled>
+        <option value="gemini-4-hydrogen" selected>🤖 gemini-4-hydrogen (Exclusivo — Raciocínio Profundo, Zero Fallback Inferior)</option>
       </select>
     </div>
     <div style="display:flex; gap:8px; justify-content:flex-end; margin-top:16px;">
@@ -390,17 +366,16 @@
 <!-- Generate Modal -->
 <div class="modal-bg" id="generateModal">
   <div class="modal">
-    <h2 style="font-size:1.05rem; margin-bottom:8px;">✨ Gerar / Atualizar na Nuvem</h2>
-    <p style="font-size:0.82rem; color:var(--muted); margin-bottom:14px;">Escolha apenas 1 Observatório (~1 min) ou todos os 4 (~6 min). Roda direto na nuvem sem sair do app.</p>
+    <h2 style="font-size:1.05rem; margin-bottom:8px;">✨ Gerar / Atualizar na Nuvem (Hydrogen)</h2>
+    <p style="font-size:0.82rem; color:var(--muted); margin-bottom:14px;">Usa exclusivamente <strong>gemini-4-hydrogen</strong> gratuito. Escolha 1 Observatório (~1–2 min) ou os 4 pendentes (~6 min).</p>
     <div id="costEstimateBox" style="background:var(--card-soft); border:1px solid var(--border); border-radius:8px; padding:10px; margin-bottom:12px; font-size:0.78rem; color:#cbd5e1;">
-      <strong>💰 Estimativa antes de gerar (Pay-as-you-go):</strong><br>
-      • 1 Observatório: <strong>R$ 0,03 a R$ 0,12</strong> (Neon/Hydrogen) | ~R$ 0,35 (Argon)<br>
-      • Todos os 4: <strong>R$ 0,12 a R$ 0,48</strong> (Neon/Hydrogen) | ~R$ 1,40 (Argon)<br>
+      <strong>💰 Modo Cota Gratuita Ativo (R$ 0,00):</strong><br>
+      • 8 janelas automáticas fora de pico + preenchimento incremental inteligente.<br>
       <span id="modalMonthSpend" style="color:var(--green); display:block; margin-top:4px;"></span>
     </div>
     <label style="display:flex; align-items:center; gap:8px; font-size:0.82rem; color:#e2e8f0; margin-bottom:12px; cursor:pointer; background:var(--card-soft); padding:9px 10px; border-radius:8px; border:1px solid var(--border);">
       <input type="checkbox" id="chkForceRegen" style="width:16px; height:16px; accent-color:var(--accent);">
-      <span>🔄 Forçar recriação do zero (substituir edição de hoje)</span>
+      <span>🔄 Forçar recriação do zero (substituir edição Hydrogen de hoje)</span>
     </label>
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
       <button class="icon-btn" onclick="chooseGenerateSlot('Brasil')">🇧🇷 Só Brasil</button>
@@ -408,7 +383,7 @@
       <button class="icon-btn" onclick="chooseGenerateSlot('Mercado_Financeiro')">📈 Só Mercado</button>
       <button class="icon-btn" onclick="chooseGenerateSlot('Industria_e_Tecnologia')">⚙️ Só Indústria</button>
     </div>
-    <button class="icon-btn primary" style="width:100%; margin-top:10px; padding:10px;" onclick="chooseGenerateSlot('all')">🚀 Gerar / Atualizar Todos os 4</button>
+    <button class="icon-btn primary" style="width:100%; margin-top:10px; padding:10px;" onclick="chooseGenerateSlot('all')">🚀 Gerar / Completar Todos os 4</button>
     <p id="genStatus" style="font-size:0.82rem; color:var(--amber); margin-top:12px;"></p>
     <div style="display:flex; justify-content:flex-end; margin-top:14px;">
       <button class="icon-btn" onclick="closeModal('generateModal')">Fechar</button>
@@ -431,55 +406,144 @@
 </div>
 
 <script>
+const STAGES_MAP = {
+  1: "Mecanismo e Causa Direta",
+  2: "Cadeia de 2ª Ordem e Efeitos Colaterais",
+  3: "Assimetrias, Incentivos e Falácias",
+  4: "Cruzamento Sistêmico",
+  5: "Pensamento Probabilístico e Invalidação"
+};
+
 let STATE = {
   isCloudStatic: false,
   tab: "read",
   category: "Brasil",
   editions: [],
   currentEditionId: null,
-  selectedDiff: "medio",
   flashcards: [],
+  fcFilterMode: "due",   // "due" | "all"
+  fcFilterCat: "ALL",
   profile: null,
-  askContext: { title: "", context: "" }
+  askContext: { title: "", context: "" },
+  lastObservedRunId: null
 };
+
+function getBrtDateStr(offsetDays = 0) {
+  const target = new Date(Date.now() + offsetDays * 86400000);
+  try {
+    return new Intl.DateTimeFormat("sv-SE", { timeZone: "America/Sao_Paulo" }).format(target);
+  } catch {
+    return new Date(target.getTime() - 3 * 3600000).toISOString().slice(0, 10);
+  }
+}
+
+function escHtml(str) {
+  return String(str ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function fmtBold(s) {
+  return escHtml(s)
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/\n/g, "<br>");
+}
+
+function extractJsonBlock(raw) {
+  const txt = String(raw || "").trim();
+  try { return JSON.parse(txt); } catch {}
+  const m = txt.match(/```(?:json)?\s*([\s\S]*?)\s*```/i);
+  if (m) {
+    try { return JSON.parse(m[1]); } catch {}
+  }
+  const s = txt.indexOf("{");
+  const e = txt.lastIndexOf("}");
+  if (s !== -1 && e > s) {
+    return JSON.parse(txt.slice(s, e + 1));
+  }
+  throw new Error("Não foi possível ler o JSON retornado pelo Gemini 4 Hydrogen.");
+}
 
 function getLocalProfile() {
   try {
     return JSON.parse(localStorage.getItem("obs_profile") || "null") || {
       current_stage: 2,
-      stage_name: "Cadeia de 2ª Ordem e Efeitos Colaterais",
+      stage_name: STAGES_MAP[2],
       blind_spots: [],
       strengths: [],
       sessions_completed: 0
     };
-  } catch { return { current_stage: 2, stage_name: "Cadeia de 2ª Ordem", blind_spots: [], strengths: [], sessions_completed: 0 }; }
+  } catch {
+    return { current_stage: 2, stage_name: STAGES_MAP[2], blind_spots: [], strengths: [], sessions_completed: 0 };
+  }
 }
 
-async function callGeminiDirect(prompt, expectJson = false, imageBase64 = null, imageMime = "image/jpeg") {
-  const key = localStorage.getItem("obs_gemini_key") || "";
+function syncHeaderStageBadge() {
+  if (STATE.profile) {
+    document.getElementById("stageBadge").textContent =
+      `Estágio ${STATE.profile.current_stage} · ${STATE.profile.stage_name}`;
+  }
+}
+
+async function callGeminiDirect(prompt, expectJson = false, imageBase64 = null, imageMime = "image/jpeg", onRetryStatus = null) {
+  const key = (localStorage.getItem("obs_gemini_key") || "").trim();
   if (!key) throw new Error("Configure sua chave da Gemini API em ⚙️ Configurações no topo do app.");
-  const primary = localStorage.getItem("obs_primary_model") || "gemini-3.1-flash-lite";
-  const fallback = localStorage.getItem("obs_fallback_model") || "gemini-3.5-flash-lite";
-  const models = [...new Set(["gemini-3.1-flash-lite", primary, fallback, "gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.8-flash"])];
-  let lastErr = "";
+  const model = "gemini-4-hydrogen";
   const parts = [{ text: prompt }];
   if (imageBase64) {
     parts.push({ inline_data: { mime_type: imageMime, data: imageBase64 } });
   }
-  for (const model of models) {
+
+  let lastErr = "";
+  const maxAttempts = 3;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`;
-      const payload = { contents: [{ role: "user", parts }], generationConfig: { temperature: 0.35 } };
+      const payload = {
+        contents: [{ role: "user", parts }],
+        generationConfig: {
+          temperature: 1.0,
+          maxOutputTokens: 16384
+        }
+      };
       if (expectJson) payload.generationConfig.responseMimeType = "application/json";
-      const resp = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
-      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const resp = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      if (!resp.ok) {
+        const errBody = await resp.text().catch(() => "");
+        if (resp.status === 429 && /requests per day|PerDay/i.test(errBody)) {
+          throw new Error("Cota diária gratuita de 20 requisições/dia do gemini-4-hydrogen atingida nesta chave (renova às 05h00 BRT).");
+        }
+        if ((resp.status === 503 || resp.status === 429) && attempt < maxAttempts) {
+          const waitSec = resp.status === 429 ? 20 : (attempt * 5);
+          if (onRetryStatus) onRetryStatus(`⏳ Servidor ocupado (HTTP ${resp.status}). Nova tentativa ${attempt + 1}/${maxAttempts} no gemini-4-hydrogen em ${waitSec}s...`);
+          await new Promise(res => setTimeout(res, waitSec * 1000));
+          continue;
+        }
+        throw new Error(`HTTP ${resp.status}${errBody.includes("high demand") ? " (alta demanda momentânea no gemini-4-hydrogen)" : ""}`);
+      }
       const data = await resp.json();
-      const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("").trim();
-      if (!text) throw new Error("Resposta vazia");
+      const respParts = data.candidates?.[0]?.content?.parts || [];
+      let text = respParts.filter(p => !p.thought).map(p => p.text || "").join("").trim();
+      if (!text) text = respParts.map(p => p.text || "").join("").trim();
+      if (!text) throw new Error("Resposta vazia do modelo");
       return { text, model };
-    } catch (e) { lastErr = `${model}: ${e.message}`; }
+    } catch (e) {
+      lastErr = `${model}: ${e.message}`;
+      if (attempt < maxAttempts && /Failed to fetch|NetworkError/i.test(e.message)) {
+        await new Promise(res => setTimeout(res, 3000));
+        continue;
+      }
+      break;
+    }
   }
-  throw new Error("Falha Gemini: " + lastErr);
+  throw new Error("Falha Gemini (" + lastErr + "). Tente novamente em instantes.");
 }
 
 function toast(msg) {
@@ -489,24 +553,18 @@ function toast(msg) {
   setTimeout(() => el.style.display = "none", 3200);
 }
 
-function fmtBold(s) {
-  return (s || "").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
-}
-
 async function loadAll() {
   try {
-    const r = await fetch("/api/editions?category=ALL");
+    const r = await fetch("/api/editions?category=ALL", { cache: "no-store" });
     if (!r.ok) throw new Error("no-local-api");
     const [edRes, fcRes, prRes] = await Promise.all([
       r.json(),
-      fetch("/api/flashcards").then(x => x.json()),
-      fetch("/api/profile").then(x => x.json())
+      fetch("/api/flashcards", { cache: "no-store" }).then(x => x.json()),
+      fetch("/api/profile", { cache: "no-store" }).then(x => x.json())
     ]);
     STATE.isCloudStatic = false;
-    const cloudEds = edRes.editions || [];
-    // Clear any stale local drafts so only verified cloud editions with real RSS/quotes are shown
     localStorage.removeItem("obs_local_editions");
-    STATE.editions = cloudEds;
+    STATE.editions = edRes.editions || [];
     STATE.flashcards = fcRes.flashcards || [];
     STATE.profile = prRes.profile;
   } catch {
@@ -516,18 +574,13 @@ async function loadAll() {
       fetch(`./data/editions.json?t=${bust}`, { cache: "no-store" }).then(x => x.json()).catch(() => ({ editions: [] })),
       fetch(`./data/flashcards.json?t=${bust}`, { cache: "no-store" }).then(x => x.json()).catch(() => ({ flashcards: [] }))
     ]);
-    const cloudEds = edRes.editions || [];
-    // Clear any stale local drafts so only verified cloud editions with real RSS/quotes are shown
     localStorage.removeItem("obs_local_editions");
-    STATE.editions = cloudEds;
+    STATE.editions = edRes.editions || [];
     const savedFcState = JSON.parse(localStorage.getItem("obs_fc_state") || "{}");
     STATE.flashcards = (fcRes.flashcards || []).map(fc => ({ ...fc, ...(savedFcState[fc.id] || {}) }));
     STATE.profile = getLocalProfile();
   }
-  if (STATE.profile) {
-    document.getElementById("stageBadge").textContent =
-      `Estágio ${STATE.profile.current_stage} · ${STATE.profile.stage_name}`;
-  }
+  syncHeaderStageBadge();
   render();
 }
 
@@ -549,7 +602,7 @@ function renderInvestigateView(view) {
   view.innerHTML = `
     <div class="card" style="border-color:var(--accent);">
       <div class="card-title">🔎 Raio-X de Tema Específico</div>
-      <p style="font-size:0.84rem; color:var(--muted); margin-bottom:10px;">Digite ou fale qualquer tema (ex.: <strong>Escala 6x1</strong>, <strong>PLP 299</strong>, <strong>Imposto Seletivo</strong>). O app busca no seu histórico e gera um parecer atualizado.</p>
+      <p style="font-size:0.84rem; color:var(--muted); margin-bottom:10px;">Digite ou fale qualquer tema (ex.: <strong>Escala 6x1</strong>, <strong>PLP 299</strong>, <strong>Imposto Seletivo</strong>). O app cruza seu histórico e analisa via <strong>gemini-4-hydrogen</strong>.</p>
       <div style="display:flex; gap:8px;">
         <input id="invQuery" type="text" placeholder="Ex.: Alteração da escala 6x1..." style="flex:1; padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); font-size:0.9rem;">
         <button class="icon-btn" onclick="startVoice('invQuery')">🎙️</button>
@@ -560,7 +613,7 @@ function renderInvestigateView(view) {
 
     <div class="card" style="border-color:var(--indigo);">
       <div class="card-title" style="color:var(--indigo);">📸 Verificar Print de Notícia (Checador por Imagem)</div>
-      <p style="font-size:0.84rem; color:var(--muted); margin-bottom:10px;">Envie um print de manchete, post ou notícia que você viu fora do app. A IA lê a imagem, detecta exageros/clickbait e explica a situação real.</p>
+      <p style="font-size:0.84rem; color:var(--muted); margin-bottom:10px;">Envie um print de manchete, post ou notícia que você viu fora do app. O <strong>gemini-4-hydrogen</strong> lê a imagem, detecta exageros/clickbait e explica a situação real.</p>
       <input type="file" id="invImageInput" accept="image/*" style="display:none;" onchange="handlePrintUpload(event)">
       <button class="icon-btn" style="width:100%; padding:11px; border-color:var(--indigo); color:#fff;" onclick="document.getElementById('invImageInput').click()">📸 Escolher Print da Galeria</button>
       <div id="invImagePreview" style="margin-top:10px;"></div>
@@ -573,9 +626,8 @@ async function runTopicInvestigation() {
   const q = (document.getElementById("invQuery").value || "").trim();
   if (!q) return toast("Digite ou fale um tema primeiro.");
   const out = document.getElementById("invTopicResult");
-  out.innerHTML = `<div class="feedback-box">⏳ Varrendo histórico e montando Raio-X de "${q}"...</div>`;
+  out.innerHTML = `<div class="feedback-box">⏳ Varrendo histórico e montando Raio-X de "${escHtml(q)}" com gemini-4-hydrogen...</div>`;
 
-  // 1. Search local/cloud history
   const qLow = q.toLowerCase();
   const matches = [];
   STATE.editions.forEach(ed => {
@@ -588,25 +640,27 @@ async function runTopicInvestigation() {
 
   const histSummary = matches.slice(0, 6).map(m => `[${m.date} - ${m.category}] ${m.summary}`).join("\n");
   const histHtml = matches.length
-    ? `<div style="margin-bottom:12px; padding:10px; background:var(--card-soft); border-radius:8px; font-size:0.82rem;"><strong>📚 Encontrado em ${matches.length} edição(ões) do seu histórico:</strong><br>${matches.slice(0, 5).map(m => `• <strong>${m.date}</strong> (${m.category.replace('_',' ')}): ${fmtBold(m.summary)}`).join("<br>")}</div>`
-    : `<div style="margin-bottom:12px; font-size:0.8rem; color:var(--muted);">ℹ️ Este tema ainda não apareceu nas edições salvas — gerando análise completa pela IA.</div>`;
+    ? `<div style="margin-bottom:12px; padding:10px; background:var(--card-soft); border-radius:8px; font-size:0.82rem;"><strong>📚 Encontrado em ${matches.length} edição(ões) do seu histórico:</strong><br>${matches.slice(0, 5).map(m => `• <strong>${escHtml(m.date)}</strong> (${escHtml(m.category.replace(/_/g,' '))}): ${fmtBold(m.summary)}`).join("<br>")}</div>`
+    : `<div style="margin-bottom:12px; font-size:0.8rem; color:var(--muted);">ℹ️ Este tema ainda não apareceu nas edições salvas — gerando análise completa via gemini-4-hydrogen.</div>`;
 
   try {
-    const prompt = `Você é o analista do Observatório Inteligente (hoje é ${new Date().toISOString().slice(0,10)}).
-O leitor quer um RAIO-X direto e objetivo sobre o tema: "${q}".
+    const prompt = `Você é o analista sênior do Observatório Inteligente (hoje é ${getBrtDateStr()}).
+O leitor quer um RAIO-X direto, denso e objetivo sobre o tema: "${q}".
 Histórico já registrado no Observatório do leitor:
 ${histSummary || "Nenhum registro anterior."}
 
-Responda em português brasileiro claro, sem enrolação, estruturando EXATAMENTE nestes 4 blocos curtos:
-1. **⚙️ Do que se trata e como funciona na prática:** (regra central, antes vs. depois)
+Responda em português brasileiro claro, sem enrolação, estruturando EXATAMENTE nestes 4 blocos:
+1. **⚙️ Do que se trata e como funciona na prática:** (regra central, antes vs. depois, números)
 2. **📍 Situação Atual:** (em que pé está: proposta, votação, STF, em vigor, etc.)
 3. **💰 Impacto Prático:** (como afeta o bolso, trabalho, empresas ou mercado)
 4. **⚠️ Fato confirmado vs. O que ainda é incerto:**`;
-    const r = await callGeminiDirect(prompt, false);
+    const r = await callGeminiDirect(prompt, false, null, "image/jpeg", (msg) => {
+      out.innerHTML = histHtml + `<div class="feedback-box">${escHtml(msg)}</div>`;
+    });
     const gNews = `https://news.google.com/search?q=${encodeURIComponent(q)}&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
-    out.innerHTML = histHtml + `<div class="feedback-box" style="white-space:pre-wrap;">${fmtBold(r.text)}<div style="margin-top:12px; padding-top:8px; border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:center;"><span style="font-size:0.74rem; color:var(--muted);">Via ${r.model}</span><a class="src-link" href="${gNews}" target="_blank">🌐 Ver últimas notícias no Google</a></div></div>`;
+    out.innerHTML = histHtml + `<div class="feedback-box">${fmtBold(r.text)}<div style="margin-top:12px; padding-top:8px; border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:center;"><span style="font-size:0.74rem; color:var(--muted);">🤖 ${escHtml(r.model)}</span><a class="src-link" href="${gNews}" target="_blank" rel="noopener">🌐 Ver últimas notícias no Google</a></div></div>`;
   } catch (e) {
-    out.innerHTML = histHtml + `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro: ${e.message}</div>`;
+    out.innerHTML = histHtml + `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro: ${escHtml(e.message)}</div>`;
   }
 }
 
@@ -621,18 +675,20 @@ async function handlePrintUpload(ev) {
     const base64 = dataUrl.split(",")[1];
     const mime = file.type || "image/jpeg";
     prev.innerHTML = `<img src="${dataUrl}" style="max-width:100%; max-height:220px; border-radius:8px; border:1px solid var(--border);">`;
-    out.innerHTML = `<div class="feedback-box">⏳ Lendo o print e verificando os fatos...</div>`;
+    out.innerHTML = `<div class="feedback-box">⏳ Lendo o print e verificando os fatos com gemini-4-hydrogen...</div>`;
     try {
-      const prompt = `Você é o checador de fatos e analista do Observatório Inteligente (hoje é ${new Date().toISOString().slice(0,10)}).
+      const prompt = `Você é o checador de fatos e analista sênior do Observatório Inteligente (hoje é ${getBrtDateStr()}).
 Analise esta imagem (print de notícia/post enviado pelo leitor) com máximo rigor:
 1. **📰 O que o print afirma:** (resumo fiel do texto/manchete da imagem)
 2. **🎯 Veredito & Qualidade da Informação:** (indique se parece Fato Confirmado, Exagero/Clickbait, Proposta confundida com Lei Aprovada, ou Fora de Contexto — explique o porquê)
 3. **📍 Situação Real e Mecanismo:** (o que realmente acontece na prática e qual o impacto real)
 4. **🔍 O que conferir para ter 100% de certeza:** (qual fonte oficial ou dado observar)`;
-      const r = await callGeminiDirect(prompt, false, base64, mime);
-      out.innerHTML = `<div class="feedback-box" style="white-space:pre-wrap;">${fmtBold(r.text)}<div style="margin-top:10px; font-size:0.74rem; color:var(--muted);">Análise multimodal via ${r.model}</div></div>`;
+      const r = await callGeminiDirect(prompt, false, base64, mime, (msg) => {
+        out.innerHTML = `<div class="feedback-box">${escHtml(msg)}</div>`;
+      });
+      out.innerHTML = `<div class="feedback-box">${fmtBold(r.text)}<div style="margin-top:10px; font-size:0.74rem; color:var(--muted);">🤖 Análise multimodal via ${escHtml(r.model)}</div></div>`;
     } catch (e) {
-      out.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro: ${e.message}</div>`;
+      out.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro: ${escHtml(e.message)}</div>`;
     }
   };
   reader.readAsDataURL(file);
@@ -663,7 +719,7 @@ function renderReadView(view) {
 
   html += `<div class="edition-bar">
     <select onchange="STATE.currentEditionId=Number(this.value); render();">
-      ${catEditions.map(e => `<option value="${e.id}" ${e.id === activeEd.id ? 'selected' : ''}>${e.date} — ${e.data.mode_label || e.mode}</option>`).join("")}
+      ${catEditions.map(e => `<option value="${e.id}" ${e.id === activeEd.id ? 'selected' : ''}>${escHtml(e.date)} — ${escHtml(e.data.mode_label || e.mode)}</option>`).join("")}
     </select>
   </div>`;
 
@@ -671,10 +727,11 @@ function renderReadView(view) {
 
   // Priming
   if (d.priming && d.priming.length) {
-    const modelTag = d.generated_by ? `<span style="font-size:0.7rem; background:rgba(56,189,248,0.14); color:var(--accent); padding:2px 7px; border-radius:999px; font-weight:600;">🤖 ${d.generated_by.replace('agentic-3stage ', '').replace(/[()]/g, '')}</span>` : "";
+    const cleanModel = d.generated_by ? d.generated_by.replace(/^agentic[\w-]*\s*/, "").replace(/[()]/g, "").trim() : "";
+    const modelTag = cleanModel ? `<span style="font-size:0.7rem; background:rgba(56,189,248,0.14); color:var(--accent); padding:2px 7px; border-radius:999px; font-weight:600;">🤖 ${escHtml(cleanModel)}</span>` : "";
     const costTag = (d.usage && d.usage.cost_brl !== undefined) ? `<span style="font-size:0.7rem; background:rgba(74,222,128,0.14); color:var(--green); padding:2px 7px; border-radius:999px; font-weight:600;">💰 R$ ${Number(d.usage.cost_brl).toFixed(2).replace('.', ',')} (${Math.round((d.usage.total_tokens||0)/1000)}k tok)</span>` : "";
     html += `<div class="card">
-      <div class="card-title">⚡ Priming do Dia <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">${modelTag}${costTag}<span style="font-size:0.74rem; color:var(--muted);">${d.subtitle || activeEd.date}</span></div></div>
+      <div class="card-title"><span>⚡ Priming do Dia</span><div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">${modelTag}${costTag}<span style="font-size:0.74rem; color:var(--muted);">${escHtml(d.subtitle || activeEd.date)}</span></div></div>
       <ul class="priming-list">${d.priming.map(p => `<li>${fmtBold(p)}</li>`).join("")}</ul>
     </div>`;
   }
@@ -685,26 +742,25 @@ function renderReadView(view) {
     html += `<div class="card">
       <div class="card-title">📊 Painel de Leitura Rápida</div>
       <table>
-        <thead><tr>${cols.map(c => `<th>${c}</th>`).join("")}</tr></thead>
-        <tbody>${d.panel_rows.map(row => `<tr>${row.map(c => `<td>${fmtBold(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+        <thead><tr>${cols.map(c => `<th>${escHtml(c)}</th>`).join("")}</tr></thead>
+        <tbody>${d.panel_rows.map(row => `<tr>${(row || []).map(c => `<td>${fmtBold(c)}</td>`).join("")}</tr>`).join("")}</tbody>
       </table>
     </div>`;
   }
 
-  // Topics
+  // Topics (safe index-based onclick — never breaks on apostrophes/quotes!)
   (d.topics || []).forEach((t, idx) => {
-    const ctxSafe = encodeURIComponent(`${t.fact}\n${t.mechanism}\n${t.analysis}\n${t.impact}`);
-    const titleSafe = encodeURIComponent(t.title);
+    const safeUrl = (t.source_url && /^https?:\/\//i.test(t.source_url)) ? escHtml(t.source_url) : "";
     html += `<div class="card">
-      <span class="topic-tag">${t.tag || 'DESTAQUE'}</span>
-      <div class="topic-h">${idx + 1}. ${t.title}</div>
+      <span class="topic-tag">${escHtml(t.tag || 'DESTAQUE')}</span>
+      <div class="topic-h">${idx + 1}. ${escHtml(t.title)}</div>
       ${t.fact ? `<div class="sec-box"><strong>📄 Síntese da Notícia:</strong> ${fmtBold(t.fact)}</div>` : ""}
       ${t.mechanism ? `<div class="mech-box"><strong>⚙️ Como funciona na prática:</strong><br>${fmtBold(t.mechanism)}</div>` : ""}
       ${t.analysis ? `<div class="sec-box"><strong>Análise Crítica:</strong> ${fmtBold(t.analysis)}</div>` : ""}
       ${t.impact ? `<div class="sec-box"><strong>🎯 Impacto Prático e Ponto de Atenção:</strong> ${fmtBold(t.impact)}</div>` : ""}
       <div class="topic-footer">
-        ${t.source_url ? `<a class="src-link" href="${t.source_url}" target="_blank">🔗 ${t.source_name || 'Fonte primária'}</a>` : `<span></span>`}
-        <button class="icon-btn" onclick="openAskModal('${titleSafe}', '${ctxSafe}')">💬 Aprofundar</button>
+        ${safeUrl ? `<a class="src-link" href="${safeUrl}" target="_blank" rel="noopener">🔗 ${escHtml(t.source_name || 'Fonte primária')}</a>` : `<span></span>`}
+        <button class="icon-btn" onclick="openAskModalByIdx(${activeEd.id}, ${idx})">💬 Aprofundar</button>
       </div>
     </div>`;
   });
@@ -717,20 +773,29 @@ function renderReadView(view) {
     </div>`;
   }
 
-  // Inference Lab: show ALL questions clearly, no hints, individual answer boxes & explicit verdict
+  // Confirmed Agenda (previously generated by Hydrogen but never rendered!)
+  const agendaItems = (d.agenda || []).filter(a => a && (a.event || a.date));
+  if (agendaItems.length) {
+    html += `<div class="card">
+      <div class="card-title">📅 Agenda & Marcos Confirmados</div>
+      <ul class="priming-list">${agendaItems.map(a => `<li><strong>${escHtml(a.date || 'Marco')}:</strong> ${fmtBold(a.event || '')}</li>`).join("")}</ul>
+    </div>`;
+  }
+
+  // Inference Lab (safe index-based onclick!)
   const qs = (d.inference_lab && d.inference_lab.questions) || [];
   if (qs.length) {
     html += `<div class="card" style="border-color:var(--accent);">
-      <div class="card-title">🧠 Laboratório de Inferências <span style="font-size:0.74rem; color:var(--muted);">${qs.length} questões</span></div>`;
+      <div class="card-title"><span>🧠 Laboratório de Inferências</span><span style="font-size:0.74rem; color:var(--muted);">${qs.length} questões</span></div>`;
     qs.forEach((q, qIdx) => {
       const lvlColor = q.level === 'facil' ? 'var(--green)' : (q.level === 'medio' ? 'var(--amber)' : 'var(--red)');
       html += `<div style="background:var(--card-soft); border:1px solid var(--border); border-left:3px solid ${lvlColor}; border-radius:10px; padding:12px; margin-bottom:12px;">
-        <p style="font-size:0.78rem; color:${lvlColor}; font-weight:700; margin-bottom:6px;">${qIdx + 1}/${qs.length} · ${q.label}</p>
-        <p style="font-size:0.94rem; color:#fff; margin-bottom:8px;">${q.question}</p>
+        <p style="font-size:0.78rem; color:${lvlColor}; font-weight:700; margin-bottom:6px;">${qIdx + 1}/${qs.length} · ${escHtml(q.label)}</p>
+        <p style="font-size:0.94rem; color:#fff; margin-bottom:8px;">${fmtBold(q.question)}</p>
         <textarea id="labAnswerInput_${qIdx}" placeholder="Digite seu raciocínio aqui ou toque em 🎙️ Voz..."></textarea>
         <div class="lab-actions">
           <button class="icon-btn" onclick="startVoice('labAnswerInput_${qIdx}')">🎙️ Voz</button>
-          <button class="icon-btn primary" style="flex:1;" onclick="submitInference(${activeEd.id}, '${activeEd.category}', '${activeEd.date}', '${q.level}', '${encodeURIComponent(q.question)}', ${qIdx})">Avaliar Resposta</button>
+          <button class="icon-btn primary" style="flex:1;" onclick="submitInference(${activeEd.id}, ${qIdx})">Avaliar Resposta</button>
         </div>
         <div id="labFeedbackArea_${qIdx}"></div>
       </div>`;
@@ -742,26 +807,51 @@ function renderReadView(view) {
 }
 
 function renderCardsView(view) {
+  const todayBrt = getBrtDateStr();
+  const catFiltered = STATE.fcFilterCat === "ALL"
+    ? STATE.flashcards
+    : STATE.flashcards.filter(fc => fc.category === STATE.fcFilterCat);
+  const dueCards = catFiltered.filter(fc => !fc.next_review || fc.next_review <= todayBrt);
+  const visibleCards = STATE.fcFilterMode === "due" ? dueCards : catFiltered;
+
+  const cats = [
+    ["ALL", "Todas"],
+    ["Brasil", "🇧🇷 Brasil"],
+    ["Geopolitica", "🌍 Geopolítica"],
+    ["Mercado_Financeiro", "📈 Mercado"],
+    ["Industria_e_Tecnologia", "⚙️ Indústria"]
+  ];
+
   let html = `<div class="card">
-    <div class="card-title">🧠 Radar de Memória — Repetição Espaçada</div>
-    <p style="font-size:0.85rem; color:var(--muted);">Tente lembrar a regra central antes de revelar. Marque sua facilidade para o algoritmo agendar a próxima revisão.</p>
+    <div class="card-title"><span>🧠 Radar de Memória — Repetição Espaçada</span><span style="font-size:0.75rem; color:var(--muted);">Hoje: ${todayBrt}</span></div>
+    <p style="font-size:0.85rem; color:var(--muted); margin-bottom:12px;">Tente lembrar a regra central antes de revelar. Marque sua facilidade para agendar a próxima revisão.</p>
+    <div style="display:flex; gap:8px; margin-bottom:10px;">
+      <button class="cat-pill ${STATE.fcFilterMode === 'due' ? 'active' : ''}" onclick="STATE.fcFilterMode='due'; render();">🔥 Para Hoje (${dueCards.length})</button>
+      <button class="cat-pill ${STATE.fcFilterMode === 'all' ? 'active' : ''}" onclick="STATE.fcFilterMode='all'; render();">📚 Todos (${catFiltered.length})</button>
+    </div>
+    <div class="cat-bar" style="margin-bottom:0;">
+      ${cats.map(([k, lbl]) => `<button class="cat-pill ${STATE.fcFilterCat === k ? 'active' : ''}" onclick="STATE.fcFilterCat='${k}'; render();">${lbl}</button>`).join("")}
+    </div>
   </div>`;
-  if (!STATE.flashcards.length) {
-    html += `<div class="card"><p>Nenhum cartão cadastrado ainda.</p></div>`;
+
+  if (!visibleCards.length) {
+    html += `<div class="card"><p style="font-size:0.9rem; color:var(--green);">✅ Tudo em dia! Nenhum cartão pendente para hoje neste filtro. Toque em <strong>📚 Todos (${catFiltered.length})</strong> se quiser revisar antecipadamente.</p></div>`;
   }
-  STATE.flashcards.forEach(fc => {
-    html += `<div class="fc-card" id="fc-${fc.id}">
+
+  visibleCards.forEach(fc => {
+    const isDue = !fc.next_review || fc.next_review <= todayBrt;
+    html += `<div class="fc-card" id="fc-${fc.id}" style="${isDue ? 'border-color:rgba(56,189,248,0.45);' : ''}">
       <div style="display:flex; justify-content:space-between; font-size:0.75rem; color:var(--muted); margin-bottom:8px;">
-        <span>${fc.category.replace('_', ' ')}</span>
-        <span>Próx. revisão: ${fc.next_review}</span>
+        <span>${escHtml((fc.category || "").replace(/_/g, " "))}</span>
+        <span style="color:${isDue ? 'var(--amber)' : 'var(--muted)'};">Próx. revisão: ${escHtml(fc.next_review)}</span>
       </div>
-      <div style="font-weight:700; font-size:0.96rem; color:#fff;">${fc.front}</div>
-      <div class="fc-ans" id="fc-ans-${fc.id}">${fc.back}</div>
+      <div style="font-weight:700; font-size:0.96rem; color:#fff;">${fmtBold(fc.front)}</div>
+      <div class="fc-ans" id="fc-ans-${fc.id}">${fmtBold(fc.back)}</div>
       <div class="fc-btns">
         <button class="icon-btn" onclick="document.getElementById('fc-ans-${fc.id}').style.display='block'">👁️ Revelar</button>
         <button class="icon-btn" style="color:var(--red);" onclick="rateCard(${fc.id}, 'forgot')">Esqueci (1d)</button>
-        <button class="icon-btn" style="color:var(--amber);" onclick="rateCard(${fc.id}, 'hard')">Difícil</button>
-        <button class="icon-btn" style="color:var(--green);" onclick="rateCard(${fc.id}, 'easy')">Lembrei Fácil</button>
+        <button class="icon-btn" style="color:var(--amber);" onclick="rateCard(${fc.id}, 'hard')">Difícil (2d)</button>
+        <button class="icon-btn" style="color:var(--green);" onclick="rateCard(${fc.id}, 'easy')">Lembrei Fácil (7d)</button>
       </div>
     </div>`;
   });
@@ -769,7 +859,7 @@ function renderCardsView(view) {
 }
 
 function calcMonthlySpendBrl() {
-  const ym = new Date().toISOString().slice(0, 7);
+  const ym = getBrtDateStr().slice(0, 7);
   let totalBrl = 0, totalTok = 0, count = 0;
   STATE.editions.forEach(e => {
     if ((e.date || "").startsWith(ym) && e.data && e.data.usage) {
@@ -782,29 +872,29 @@ function calcMonthlySpendBrl() {
 }
 
 function renderProfileView(view) {
-  const p = STATE.profile || { current_stage: 2, stage_name: "", blind_spots: [], strengths: [], sessions_completed: 0, recent_sessions: [] };
+  const p = STATE.profile || { current_stage: 2, stage_name: STAGES_MAP[2], blind_spots: [], strengths: [], sessions_completed: 0 };
   const spend = calcMonthlySpendBrl();
   const pct = Math.min(100, Math.round((spend.totalBrl / spend.budget) * 100));
   let html = `<div class="card" style="border-color:var(--green);">
-    <div class="card-title" style="color:var(--green);">💰 Controle de Custos do Mês (${spend.ym})</div>
+    <div class="card-title" style="color:var(--green);">💰 Controle de Custos do Mês (${escHtml(spend.ym)})</div>
     <p style="font-size:1.05rem; font-weight:700; color:#fff; margin-bottom:4px;">R$ ${spend.totalBrl.toFixed(2).replace('.', ',')} <span style="font-size:0.82rem; color:var(--muted); font-weight:400;">/ limite travado de R$ ${spend.budget.toFixed(2).replace('.', ',')}</span></p>
     <div style="background:var(--bg); border-radius:999px; height:8px; overflow:hidden; margin:8px 0;">
       <div style="background:${pct > 80 ? 'var(--red)' : 'var(--green)'}; width:${pct}%; height:100%;"></div>
     </div>
-    <p style="font-size:0.78rem; color:var(--muted);">${spend.count} gerações medidas neste mês · ${Math.round(spend.totalTok/1000)}k tokens totais · Trava dura ativa no servidor.</p>
+    <p style="font-size:0.78rem; color:var(--muted);">${spend.count} gerações medidas neste mês · ${Math.round(spend.totalTok/1000)}k tokens totais · Modo Gratuito Hydrogen (R$ 0,00).</p>
   </div>
   <div class="card">
     <div class="card-title">📈 Perfil de Maturidade Analítica</div>
-    <p style="font-size:1.1rem; font-weight:700; color:#fff; margin-bottom:6px;">Estágio ${p.current_stage} / 5 — ${p.stage_name}</p>
-    <p style="font-size:0.84rem; color:var(--muted);">Sessões avaliadas: ${p.sessions_completed}</p>
+    <p style="font-size:1.1rem; font-weight:700; color:#fff; margin-bottom:6px;">Estágio ${escHtml(p.current_stage)} / 5 — ${escHtml(p.stage_name)}</p>
+    <p style="font-size:0.84rem; color:var(--muted);">Sessões avaliadas: ${escHtml(p.sessions_completed)}</p>
   </div>
   <div class="card">
     <div class="card-title" style="color:var(--amber);">🎯 Pontos Cegos Monitorados (Atacados nas Próximas Perguntas)</div>
-    ${p.blind_spots.length ? `<ul class="priming-list">${p.blind_spots.map(b => `<li>${b}</li>`).join("")}</ul>` : `<p style="font-size:0.85rem; color:var(--muted);">Responda ao Laboratório de Inferências para o mentor mapear seus padrões de raciocínio.</p>`}
+    ${p.blind_spots.length ? `<ul class="priming-list">${p.blind_spots.map(b => `<li>${escHtml(b)}</li>`).join("")}</ul>` : `<p style="font-size:0.85rem; color:var(--muted);">Responda ao Laboratório de Inferências para o mentor mapear seus padrões de raciocínio.</p>`}
   </div>
   <div class="card">
     <div class="card-title" style="color:var(--green);">✅ Pontos Fortes Consolidados</div>
-    ${p.strengths.length ? `<ul class="priming-list">${p.strengths.map(s => `<li>${s}</li>`).join("")}</ul>` : `<p style="font-size:0.85rem; color:var(--muted);">Ainda sem registros.</p>`}
+    ${p.strengths.length ? `<ul class="priming-list">${p.strengths.map(s => `<li>${escHtml(s)}</li>`).join("")}</ul>` : `<p style="font-size:0.85rem; color:var(--muted);">Ainda sem registros.</p>`}
   </div>`;
   view.innerHTML = html;
 }
@@ -813,7 +903,7 @@ async function rateCard(id, result) {
   if (STATE.isCloudStatic) {
     const saved = JSON.parse(localStorage.getItem("obs_fc_state") || "{}");
     const days = result === "easy" ? 7 : (result === "hard" ? 2 : 1);
-    const d = new Date(Date.now() + days * 86400000).toISOString().slice(0, 10);
+    const d = getBrtDateStr(days);
     saved[id] = { next_review: d, last_result: result };
     localStorage.setItem("obs_fc_state", JSON.stringify(saved));
   } else {
@@ -825,43 +915,65 @@ async function rateCard(id, result) {
   }
   toast("Revisão agendada!");
   loadAll();
-const savedGhInit = localStorage.getItem("obs_gh_token");
-if (savedGhInit) pollCloudRunStatus(savedGhInit);
 }
 
-async function submitInference(editionId, cat, dateStr, diff, encQ, qIdx = 0) {
+async function submitInference(editionId, qIdx = 0) {
   const answer = (document.getElementById(`labAnswerInput_${qIdx}`)?.value || "").trim();
   if (!answer) return toast("Escreva ou fale sua resposta primeiro.");
   const area = document.getElementById(`labFeedbackArea_${qIdx}`);
-  area.innerHTML = `<div class="feedback-box">⏳ Avaliando seu raciocínio com rigor lógico...</div>`;
+  area.innerHTML = `<div class="feedback-box">⏳ Avaliando seu raciocínio com gemini-4-hydrogen...</div>`;
 
   const activeEd = STATE.editions.find(e => e.id === editionId);
-  const ctxSummary = activeEd ? JSON.stringify(activeEd.data.topics || []) : "";
+  if (!activeEd) {
+    area.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Edição não encontrada.</div>`;
+    return;
+  }
+  const qObj = (activeEd.data.inference_lab?.questions || [])[qIdx] || {};
+  const questionText = qObj.question || "";
+  const diff = qObj.level || "medio";
+  const ctxSummary = JSON.stringify(activeEd.data.topics || []);
 
   try {
     let ev;
     if (STATE.isCloudStatic) {
       const p = getLocalProfile();
-      const prompt = `Você é um mentor analítico rigoroso e direto. Avalie a resposta do leitor.\nCONTEXTO: ${ctxSummary.slice(0, 3500)}\nPERGUNTA (${diff}): ${decodeURIComponent(encQ)}\nRESPOSTA DO LEITOR: ${answer}\nRetorne APENAS JSON válido: {"verdict":"CORRETO|INCOMPLETO|INCORRETO","score":8.0,"what_was_strong":"O que o leitor acertou claramente","missing_piece":"O que estava incompleto ou errado (seja explícito)","model_explanation":"Resposta completa esperada explicando o mecanismo real","detected_blind_spot":"Ponto cego em 3-6 palavras ou vazio","detected_strength":"Ponto forte em 3-6 palavras"}`;
-      const r = await callGeminiDirect(prompt, true);
-      ev = JSON.parse(r.text);
+      const prompt = `Você é um mentor analítico rigoroso e direto. Avalie a resposta do leitor.\nCONTEXTO REAL DA EDIÇÃO: ${ctxSummary.slice(0, 6000)}\nESTÁGIO ATUAL DO LEITOR: ${p.current_stage} (${p.stage_name})\nPERGUNTA (${diff}): ${questionText}\nRESPOSTA DO LEITOR: ${answer}\nRetorne APENAS JSON válido: {"verdict":"CORRETO|INCOMPLETO|INCORRETO","score":8.0,"what_was_strong":"O que o leitor acertou claramente","missing_piece":"O que estava incompleto ou errado (seja explícito)","model_explanation":"Resposta completa esperada explicando o mecanismo real","detected_blind_spot":"Ponto cego em 3-6 palavras ou vazio","detected_strength":"Ponto forte em 3-6 palavras","recommend_stage":${p.current_stage}}`;
+      const r = await callGeminiDirect(prompt, true, null, "image/jpeg", (msg) => {
+        area.innerHTML = `<div class="feedback-box">${escHtml(msg)}</div>`;
+      });
+      ev = extractJsonBlock(r.text);
       if (Array.isArray(ev)) ev = ev[0] || {};
       ev.used_model = r.model;
-      if (ev.detected_blind_spot && !p.blind_spots.includes(ev.detected_blind_spot)) p.blind_spots.push(ev.detected_blind_spot);
-      if (ev.detected_strength && !p.strengths.includes(ev.detected_strength)) p.strengths.push(ev.detected_strength);
+      if (ev.detected_blind_spot && !p.blind_spots.includes(ev.detected_blind_spot)) {
+        p.blind_spots = [...p.blind_spots, ev.detected_blind_spot].slice(-8);
+      }
+      if (ev.detected_strength && !p.strengths.includes(ev.detected_strength)) {
+        p.strengths = [...p.strengths, ev.detected_strength].slice(-8);
+      }
+      const recStage = Math.max(1, Math.min(5, Number(ev.recommend_stage || p.current_stage)));
+      p.current_stage = recStage;
+      p.stage_name = STAGES_MAP[recStage] || p.stage_name;
       p.sessions_completed = (p.sessions_completed || 0) + 1;
       localStorage.setItem("obs_profile", JSON.stringify(p));
+      STATE.profile = p;
+      syncHeaderStageBadge();
     } else {
       const res = await fetch("/api/evaluate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          edition_id: editionId, category: cat, date: dateStr, difficulty: diff,
-          question: decodeURIComponent(encQ), user_answer: answer, context_summary: ctxSummary
+          edition_id: editionId, category: activeEd.category, date: activeEd.date, difficulty: diff,
+          question: questionText, user_answer: answer, context_summary: ctxSummary
         })
       }).then(r => r.json());
       if (!res.ok) throw new Error(res.error);
       ev = res.evaluation;
+      if (ev.new_stage && STATE.profile) {
+        STATE.profile.current_stage = ev.new_stage;
+        STATE.profile.stage_name = ev.new_stage_name || STATE.profile.stage_name;
+        STATE.profile.sessions_completed = (STATE.profile.sessions_completed || 0) + 1;
+        syncHeaderStageBadge();
+      }
     }
     const score = Number(ev.score ?? 0);
     const verdict = ev.verdict || (score >= 8 ? "CORRETO" : (score >= 5 ? "INCOMPLETO" : "INCORRETO"));
@@ -869,16 +981,16 @@ async function submitInference(editionId, cat, dateStr, diff, encQ, qIdx = 0) {
     const vIcon = verdict === "CORRETO" ? "✅" : (verdict === "INCOMPLETO" ? "🟡" : "❌");
     area.innerHTML = `<div class="feedback-box" style="border-color:${vColor};">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-        <span style="font-weight:800; font-size:0.95rem; color:${vColor};">${vIcon} ${verdict}</span>
-        <span style="font-size:0.8rem; color:var(--muted);">Nota: <strong style="color:#fff;">${score}/10</strong> · ${ev.used_model || ''}</span>
+        <span style="font-weight:800; font-size:0.95rem; color:${vColor};">${vIcon} ${escHtml(verdict)}</span>
+        <span style="font-size:0.8rem; color:var(--muted);">Nota: <strong style="color:#fff;">${score}/10</strong> · 🤖 ${escHtml(ev.used_model || '')}</span>
       </div>
-      <p style="margin-bottom:8px;"><strong>✅ O que você acertou:</strong> ${ev.what_was_strong || '—'}</p>
-      <p style="margin-bottom:8px;"><strong>⚠️ O que estava incompleto ou errado:</strong> ${ev.missing_piece || '—'}</p>
-      <p style="margin-bottom:8px;"><strong>🧠 Resposta completa esperada:</strong> ${ev.model_explanation || '—'}</p>
-      ${ev.detected_blind_spot ? `<p style="color:var(--amber); font-size:0.8rem; margin-top:6px;">🎯 Ponto cego registrado no perfil: <strong>${ev.detected_blind_spot}</strong></p>` : ""}
+      <p style="margin-bottom:8px;"><strong>✅ O que você acertou:</strong> ${fmtBold(ev.what_was_strong || '—')}</p>
+      <p style="margin-bottom:8px;"><strong>⚠️ O que estava incompleto ou errado:</strong> ${fmtBold(ev.missing_piece || '—')}</p>
+      <p style="margin-bottom:8px;"><strong>🧠 Resposta completa esperada:</strong> ${fmtBold(ev.model_explanation || '—')}</p>
+      ${ev.detected_blind_spot ? `<p style="color:var(--amber); font-size:0.8rem; margin-top:6px;">🎯 Ponto cego registrado no perfil: <strong>${escHtml(ev.detected_blind_spot)}</strong></p>` : ""}
     </div>`;
   } catch (e) {
-    area.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro ao avaliar: ${e.message}</div>`;
+    area.innerHTML = `<div class="feedback-box" style="border-color:var(--red); color:var(--red);">Erro ao avaliar: ${escHtml(e.message)}</div>`;
   }
 }
 
@@ -896,11 +1008,17 @@ function startVoice(targetId) {
   rec.start();
 }
 
-function openAskModal(encTitle, encCtx) {
-  STATE.askContext = { title: decodeURIComponent(encTitle), context: decodeURIComponent(encCtx) };
+function openAskModalByIdx(editionId, topicIdx) {
+  const ed = STATE.editions.find(e => e.id === editionId);
+  const t = ed?.data?.topics?.[topicIdx];
+  if (!t) return;
+  STATE.askContext = {
+    title: t.title || "",
+    context: [t.fact, t.mechanism, t.analysis, t.impact].filter(Boolean).join("\n")
+  };
   document.getElementById("askTitle").textContent = "💬 " + STATE.askContext.title;
   document.getElementById("askInput").value = "";
-  document.getElementById("askAnswer").textContent = "";
+  document.getElementById("askAnswer").innerHTML = "";
   document.getElementById("askModal").classList.add("open");
 }
 
@@ -908,18 +1026,24 @@ async function submitDeepDive() {
   const q = document.getElementById("askInput").value.trim();
   if (!q) return;
   const out = document.getElementById("askAnswer");
-  out.textContent = "⏳ Pesquisando e formulando resposta...";
+  out.textContent = "⏳ Analisando com gemini-4-hydrogen...";
   try {
     if (STATE.isCloudStatic) {
-      const r = await callGeminiDirect(`Responda de forma direta e clara em PT-BR.\nTÓPICO: ${STATE.askContext.title}\nCONTEXTO: ${STATE.askContext.context}\nPERGUNTA: ${q}`, false);
-      out.textContent = r.text;
+      const r = await callGeminiDirect(
+        `Responda de forma direta, densa e clara em PT-BR explicando o mecanismo prático.\nTÓPICO: ${STATE.askContext.title}\nCONTEXTO: ${STATE.askContext.context}\nPERGUNTA DO LEITOR: ${q}`,
+        false,
+        null,
+        "image/jpeg",
+        (msg) => { out.textContent = msg; }
+      );
+      out.innerHTML = fmtBold(r.text) + `<div style="margin-top:8px; font-size:0.74rem; color:var(--muted);">🤖 ${escHtml(r.model)}</div>`;
     } else {
       const res = await fetch("/api/ask", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ topic_title: STATE.askContext.title, topic_context: STATE.askContext.context, user_question: q })
       }).then(r => r.json());
-      out.textContent = res.ok ? res.result.answer : ("Erro: " + res.error);
+      out.innerHTML = res.ok ? fmtBold(res.result.answer) : escHtml("Erro: " + res.error);
     }
   } catch (e) { out.textContent = "Erro: " + e.message; }
 }
@@ -932,14 +1056,10 @@ async function openSettingsModal() {
     const k = localStorage.getItem("obs_gemini_key") || "";
     document.getElementById("setApiKey").value = "";
     document.getElementById("apiKeyStatus").textContent = k ? `Chave salva neste dispositivo (${k.slice(0,6)}...${k.slice(-4)})` : "Nenhuma chave configurada ainda.";
-    document.getElementById("setPrimaryModel").value = localStorage.getItem("obs_primary_model") || "gemini-3.5-flash";
-    document.getElementById("setFallbackModel").value = localStorage.getItem("obs_fallback_model") || "gemini-3.1-flash-lite";
   } else {
     const s = await fetch("/api/settings").then(r => r.json());
     document.getElementById("setApiKey").value = "";
-    document.getElementById("apiKeyStatus").textContent = s.has_api_key ? `Chave salva: ${s.api_key_preview}` : "Nenhuma chave configurada ainda.";
-    document.getElementById("setPrimaryModel").value = s.primary_model;
-    document.getElementById("setFallbackModel").value = s.fallback_model;
+    document.getElementById("apiKeyStatus").textContent = s.has_api_key ? `Chave ativa: ${s.api_key_preview}` : "Nenhuma chave configurada ainda.";
   }
   document.getElementById("settingsModal").classList.add("open");
 }
@@ -947,62 +1067,86 @@ async function openSettingsModal() {
 async function saveSettings() {
   const key = document.getElementById("setApiKey").value.trim();
   const gh = document.getElementById("setGhToken").value.trim();
-  const pm = document.getElementById("setPrimaryModel").value;
-  const fm = document.getElementById("setFallbackModel").value;
   if (key) localStorage.setItem("obs_gemini_key", key);
   if (gh) localStorage.setItem("obs_gh_token", gh);
-  localStorage.setItem("obs_primary_model", pm);
-  localStorage.setItem("obs_fallback_model", fm);
+  localStorage.setItem("obs_primary_model", "gemini-4-hydrogen");
+  localStorage.setItem("obs_fallback_model", "gemini-4-hydrogen");
   if (!STATE.isCloudStatic) {
     await fetch("/api/settings", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ gemini_api_key: key, primary_model: pm, fallback_model: fm })
+      body: JSON.stringify({ gemini_api_key: key, primary_model: "gemini-4-hydrogen", fallback_model: "gemini-4-hydrogen" })
     });
   }
   closeModal("settingsModal");
-  toast("Configurações salvas!");
+  toast("Configurações salvas (100% Hydrogen)!");
 }
 
 let CLOUD_POLL_TIMER = null;
 
+function setCloudBanner(msg, color = "var(--accent)", closable = false) {
+  const banner = document.getElementById("cloudBanner");
+  const txt = document.getElementById("cloudBannerText");
+  const closeBtn = document.getElementById("cloudBannerClose");
+  txt.textContent = msg;
+  banner.style.color = color;
+  banner.style.borderColor = color;
+  closeBtn.style.display = closable ? "inline-block" : "none";
+  banner.style.display = "block";
+}
+
+function dismissCloudBanner() {
+  document.getElementById("cloudBanner").style.display = "none";
+  if (STATE.lastObservedRunId) {
+    localStorage.setItem("obs_dismissed_run_id", String(STATE.lastObservedRunId));
+  }
+}
+
 function pollCloudRunStatus(ghToken, minCreatedMs = 0) {
   if (CLOUD_POLL_TIMER) clearInterval(CLOUD_POLL_TIMER);
-  const banner = document.getElementById("cloudBanner");
   const btn = document.getElementById("btnGenToday");
   const checkOnce = async () => {
     try {
       const r = await fetch("https://api.github.com/repos/dossantoslucas/observatorio-app/actions/runs?per_page=1", {
-        headers: { "Authorization": `Bearer ${ghToken}`, "Accept": "application/vnd.github+json" }
+        headers: { "Authorization": `Bearer ${ghToken}`, "Accept": "application/vnd.github+json" },
+        cache: "no-store"
       });
+      if (!r.ok) return;
       const data = await r.json();
       const run = data.workflow_runs?.[0];
       if (!run) return;
       const createdMs = new Date(run.created_at).getTime();
       if (minCreatedMs && createdMs < minCreatedMs) {
-        return; // Ignore older completed runs from before user clicked!
+        return; // Wait until newly dispatched run appears in GitHub API
       }
+      STATE.lastObservedRunId = run.id;
+      const savedSlotLabel = localStorage.getItem("obs_last_slot_label") || "";
+      const targetDesc = (run.event === "workflow_dispatch" && savedSlotLabel)
+        ? savedSlotLabel
+        : (run.event === "schedule" ? "janela automática Hydrogen" : "Observatórios");
+
       if (run.status === "in_progress" || run.status === "queued") {
         btn.disabled = true;
         btn.textContent = "⏳ Gerando...";
-        banner.style.display = "block";
-        banner.style.color = "var(--accent)";
-        const mins = Math.max(0, Math.floor((Date.now() - new Date(run.created_at).getTime()) / 60000));
-        banner.textContent = `⏳ Nuvem gerando os 4 Observatórios (Run #${run.run_number} · ${run.status} há ${mins} min)...`;
+        const mins = Math.max(0, Math.floor((Date.now() - createdMs) / 60000));
+        setCloudBanner(`⏳ Nuvem gerando ${targetDesc} (Run #${run.run_number} · ${run.status} há ${mins} min)...`, "var(--accent)", false);
       } else if (run.status === "completed") {
         if (CLOUD_POLL_TIMER) { clearInterval(CLOUD_POLL_TIMER); CLOUD_POLL_TIMER = null; }
         btn.disabled = false;
         btn.textContent = "✨ Gerar Hoje";
-        if (banner.style.display === "block") {
+        const bannerVisible = document.getElementById("cloudBanner").style.display === "block";
+        const dismissedId = localStorage.getItem("obs_dismissed_run_id");
+        if (bannerVisible && String(run.id) !== dismissedId) {
+          localStorage.removeItem("obs_last_slot_label");
           if (run.conclusion === "success") {
-            banner.style.color = "var(--green)";
-            banner.textContent = `✅ Run #${run.run_number} concluído! Carregando novas edições...`;
-            setTimeout(() => { banner.style.display = "none"; loadAll();
-const savedGhInit = localStorage.getItem("obs_gh_token");
-if (savedGhInit) pollCloudRunStatus(savedGhInit); }, 1500);
+            setCloudBanner(`✅ Run #${run.run_number} concluído com sucesso! Atualizando edições...`, "var(--green)", true);
+            setTimeout(() => { loadAll(); }, 1500);
+            setTimeout(() => {
+              loadAll();
+              document.getElementById("cloudBanner").style.display = "none";
+            }, 6500);
           } else {
-            banner.style.color = "var(--red)";
-            banner.textContent = `❌ Run #${run.run_number} terminou com status: ${run.conclusion}.`;
+            setCloudBanner(`❌ Run #${run.run_number} terminou com status: ${run.conclusion} (provável alta demanda 503 no Hydrogen gratuito).`, "var(--red)", true);
           }
         }
       }
@@ -1013,12 +1157,12 @@ if (savedGhInit) pollCloudRunStatus(savedGhInit); }, 1500);
 }
 
 function chooseGenerateSlot(slot) {
+  const force = Boolean(document.getElementById("chkForceRegen")?.checked);
   if (!STATE.isCloudStatic) {
     if (slot === "all") return toast("No modo local, escolha 1 categoria por vez.");
-    triggerGenerate(slot);
+    triggerGenerate(slot, force);
     return;
   }
-  const force = Boolean(document.getElementById("chkForceRegen")?.checked);
   closeModal("generateModal");
   oneClickCloudGenerate(slot, force);
 }
@@ -1028,20 +1172,18 @@ async function oneClickCloudGenerate(slot = "all", force = false) {
     openGenerateModal();
     return;
   }
-  const ghToken = localStorage.getItem("obs_gh_token") || "";
+  const ghToken = (localStorage.getItem("obs_gh_token") || "").trim();
   if (!ghToken) {
     toast("Cole seu Token do GitHub em ⚙️ Configurações (só 1 vez) para gerar na nuvem!");
     openSettingsModal();
     return;
   }
-  const slotLabel = slot === "all" ? "os 4 Observatórios" : slot.replace("_", " ");
-  const banner = document.getElementById("cloudBanner");
+  const slotLabel = slot === "all" ? "os 4 Observatórios" : slot.replace(/_/g, " ");
+  localStorage.setItem("obs_last_slot_label", slotLabel);
   const btn = document.getElementById("btnGenToday");
   btn.disabled = true;
   btn.textContent = "⏳ Gerando...";
-  banner.style.display = "block";
-  banner.style.color = "var(--accent)";
-  banner.textContent = `🚀 Disparando ${slotLabel} na nuvem (GitHub Actions)...`;
+  setCloudBanner(`🚀 Disparando ${slotLabel} no GitHub Actions (gemini-4-hydrogen)...`, "var(--accent)", false);
 
   try {
     const resp = await fetch("https://api.github.com/repos/dossantoslucas/observatorio-app/actions/workflows/observatorios.yml/dispatches", {
@@ -1058,14 +1200,13 @@ async function oneClickCloudGenerate(slot = "all", force = false) {
       throw new Error(`HTTP ${resp.status}: ${errTxt.slice(0, 120)}`);
     }
     const dispatchedAt = Date.now() - 5000;
-    const est = slot === "all" ? "~6 min" : "~1–2 min";
-    banner.textContent = `⏳ Gerando ${slotLabel} na nuvem (${est}). Acompanhando automaticamente...`;
-    setTimeout(() => pollCloudRunStatus(ghToken, dispatchedAt), 10000);
+    const est = slot === "all" ? "~5–8 min" : "~1–2 min";
+    setCloudBanner(`⏳ Gerando ${slotLabel} na nuvem (${est}). Acompanhando automaticamente...`, "var(--accent)", false);
+    setTimeout(() => pollCloudRunStatus(ghToken, dispatchedAt), 8000);
   } catch (e) {
     btn.disabled = false;
     btn.textContent = "✨ Gerar Hoje";
-    banner.style.color = "var(--red)";
-    banner.textContent = "❌ Erro ao disparar: " + e.message;
+    setCloudBanner("❌ Erro ao disparar: " + e.message, "var(--red)", true);
   }
 }
 
@@ -1077,18 +1218,14 @@ function openGenerateModal() {
   document.getElementById("generateModal").classList.add("open");
 }
 
-async function triggerGenerate(cat) {
+async function triggerGenerate(cat, force = false) {
   const st = document.getElementById("genStatus");
-  st.textContent = `⏳ Buscando fontes oficiais e gerando Observatório ${cat.replace('_', ' ')}... (pode levar ~20s)`;
+  st.textContent = `⏳ Buscando fontes oficiais e gerando Observatório ${cat.replace(/_/g, ' ')} com gemini-4-hydrogen...`;
   try {
-    if (STATE.isCloudStatic) {
-      st.innerHTML = `ℹ️ Para garantir <strong>notícias reais (RSS oficial + texto completo + cotações reais)</strong> sem invenção, a geração roda no motor Python na nuvem.<br><br><a href="https://github.com/dossantoslucas/observatorio-app/actions/workflows/observatorios.yml" target="_blank" style="display:inline-block; background:var(--accent); color:#0b1120; padding:8px 14px; border-radius:8px; font-weight:700; text-decoration:none;">🚀 Disparar Geração Real no GitHub Actions</a>`;
-      return;
-    }
     const res = await fetch("/api/generate", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ category: cat })
+      body: JSON.stringify({ category: cat, force })
     }).then(r => r.json());
     if (!res.ok) {
       st.textContent = "❌ " + res.error;
@@ -1098,8 +1235,6 @@ async function triggerGenerate(cat) {
     STATE.category = cat;
     STATE.currentEditionId = null;
     await loadAll();
-const savedGhInit = localStorage.getItem("obs_gh_token");
-if (savedGhInit) pollCloudRunStatus(savedGhInit);
     setTimeout(() => closeModal("generateModal"), 1000);
   } catch (e) {
     st.textContent = "❌ " + e.message;
@@ -1113,11 +1248,10 @@ function closeModal(id) {
 loadAll();
 const savedGhInit = localStorage.getItem("obs_gh_token");
 if (savedGhInit) pollCloudRunStatus(savedGhInit);
-  
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
 
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" }).catch(() => {});
+}
 </script>
 </body>
 </html>
