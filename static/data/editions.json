@@ -1,6 +1,119 @@
 {
-  "updated_at": "2026-12-16T23:50:43.378923",
+  "updated_at": "2026-12-17T00:18:31.622780",
   "editions": [
+    {
+      "id": 75,
+      "category": "Brasil",
+      "date": "2026-12-17",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 17/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 17/12/2026",
+        "priming": [
+          "**Regulação Econômica das Big Techs:** Senado aprova PL dos Mercados Digitais por 39 a 34, criando superintendência no Cade para gigantes com receita global acima de R$ 50 bi ou nacional de R$ 5 bi, excluindo moderação de conteúdo.",
+          "**Sustentação Oral em Habeas Corpus:** Senado aprova em definitivo o PL 2.231/2022, obrigando intimação prévia da defesa e garantindo sustentação oral em julgamentos de HC e recursos contra extinção da ação."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Regulação Econômica das Big Techs",
+            "Cade atua apenas a posteriori via investigações concorrenciais pontuais",
+            "Criação de superintendência com poder ex-ante para impor regras e multas a grupos como Alphabet, Meta e Apple"
+          ],
+          [
+            "Sustentação Oral em Habeas Corpus (PL 2.231/2022)",
+            "Julgamento sem inclusão prévia em pauta e sem garantia formal de fala da defesa",
+            "Obrigatoriedade de intimação prévia do impetrante e direito garantido de sustentação oral na sessão"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Senado aprova regulação concorrencial de big techs no Cade e envia texto à sanção",
+            "fact": "O Plenário do Senado Federal aprovou nesta quarta-feira (16/12/2026), por 39 votos favoráveis a 34 contrários, o projeto de lei de autoria do Poder Executivo que regulamenta economicamente os mercados digitais no Brasil. O relator no Senado, Veneziano Vital do Rêgo (MDB-PB), manteve integralmente o parecer aprovado no início do mês pela Câmara dos Deputados, enviando a matéria diretamente à sanção do presidente Luiz Inácio Lula da Silva. A proposição cria uma estrutura regulatória especializada no Cade para monitorar e sancionar abusos concorrenciais de grandes empresas de tecnologia, mantendo explícita exclusão de regras sobre moderação ou impulsionamento de conteúdo.",
+            "mechanism": "O texto institui uma nova superintendência dentro do Cade voltada exclusivamente aos mercados digitais, cujo titular será indicado pelo presidente da República e sabatinado pelo Senado. O enquadramento exige duplo filtro cumulativo: primeiro, faturamento bruto anual global superior a R$ 50 bilhões ou faturamento no Brasil acima de R$ 5 bilhões; segundo, a qualificação pelo Cade como agente econômico de relevância sistêmica (controlador de acesso ou *gatekeeper* de múltiplos serviços digitais), considerando a atuação multissetorial e a ausência de concorrentes efetivos. Essa dupla checagem blinda empresas de médio porte que atinjam o teto financeiro mas não detenham poder de gargalo. O órgão poderá impor regras prévias (*ex-ante*) de transparência algorítmica em buscas, coibir vendas casadas, vetar taxas abusivas em lojas de aplicativos e impedir direcionamento forçado de meios de pagamento, com sanções administrativas sujeitas à chancela do Tribunal do Cade.",
+            "analysis": "",
+            "impact": "Empresas desenvolvedoras de aplicativos, comerciantes digitais e consumidores ganham proteção contra barreiras de entrada e cobranças predatórias de taxas, com a Fazenda projetando ganhos anuais de R$ 15,3 bilhões a R$ 50,6 bilhões (0,1% a 0,4% do PIB). Em contrapartida, as *big techs* consolidadas (Alphabet, Meta, Amazon, Apple e Microsoft) arcam com custos regulatórios elevados e redução nas margens de intermediação financeira e de lojas virtuais. Como incentivo oculto, o governo federal assegurou a regulação econômica no Cade como via alternativa viável para domar as gigantes digitais após o travamento político das propostas de moderação de conteúdo no Congresso. Em 3 a 6 meses, prevê-se judicialização intensa das primeiras notificações e disputas operacionais na delimitação formal de quais plataformas detêm relevância sistêmica.",
+            "source_name": "G1 / Agência Senado",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
+          },
+          {
+            "tag": "PODER JUDICIÁRIO",
+            "title": "Congresso aprova garantia de sustentação oral e intimação prévia em julgamentos de habeas corpus",
+            "fact": "O Plenário do Senado concluiu nesta quarta-feira (16/12/2026) a votação do PL 2.231/2022, de autoria original da senadora Professora Dorinha Seabra (União-TO) e relatado pelo senador Marcos Rogério (PL-RO), que assegura por lei a realização de sustentação oral no julgamento de habeas corpus. O parecer de Marcos Rogério acolheu apenas uma emenda de redação e rejeitou três emendas de mérito apresentadas em plenário, mantendo o cerne aprovado pela Câmara e remetendo o projeto à sanção da Presidência da República para integração definitiva ao Código de Processo Penal.",
+            "mechanism": "O PL 2.231/2022 altera o Código de Processo Penal para obrigar os tribunais a intimarem previamente o impetrante (advogado que protocolou a ação) sobre a data da sessão de julgamento do habeas corpus, assegurando-lhe o direito de sustentar oralmente perante o colegiado. A nova regra abrange não apenas o julgamento do mérito do HC, mas também os recursos interpostos contra decisões monocráticas de juízes que extinguirem o processo sem resolução de mérito. O mecanismo extingue a praxe judiciária de levar HCs a julgamento em mesa sem inclusão prévia em pauta publicada, expediente que forçava advogados a monitorarem informalmente gabinetes de desembargadores e ministros para tentar despachar ou intervir antes do voto.",
+            "analysis": "",
+            "impact": "A advocacia e réus sob custódia cautelar ganham paridade de armas e reforço prático à ampla defesa, eliminando decisões colegiadas surpresa tomadas sem manifestação oral do patrono. Por outro lado, a cúpula dos tribunais estaduais e superiores (especialmente STJ e STF) enfrentará sobrecarga nas sessões presenciais e telepresenciais, com risco de extensão de pautas e aumento do tempo médio de tramitação de medidas urgentes. O texto responde a tensões recorrentes entre a Ordem dos Advogados do Brasil (OAB) e ministros de Cortes Superiores que vinham limitando falas orais em agravos e HCs por regimento interno. Em 3 a 6 meses, os tribunais serão forçados a adaptar seus sistemas de intimação eletrônica e sessões virtuais, sob pena de nulidade processual de julgamentos realizados sem a devida notificação defensiva.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sustentacao-oral-em-julgamento-de-habeas-corpus-segue-para-sancao"
+          }
+        ],
+        "connections": [
+          "Ambas as medidas enviadas à sanção presidencial em 16/12 redefinem o equilíbrio de forças em arenas decisórias historicamente marcadas por assimetria: no campo econômico, o Cade ganha tutela prévia sobre o poder de mercado das multinacionais de tecnologia; no campo processual, os tribunais colegiados perdem a discricionariedade regimental de deliberar habeas corpus sem prévia oitiva da advocacia de defesa."
+        ],
+        "memory_radar": [
+          {
+            "title": "Gatilhos Financeiros da Regulação Digital",
+            "rule": "Faturamento bruto anual global superior a R$ 50 bi ou nacional superior a R$ 5 bi cumulado com teste de relevância sistêmica",
+            "status": "Aprovado no Congresso, aguardando sanção presidencial"
+          },
+          {
+            "title": "Direito de Voz em Habeas Corpus",
+            "rule": "Obrigatoriedade de intimação prévia e direito a sustentação oral no CPP para mérito e recursos contra extinção de HC",
+            "status": "Aprovado no Senado, aguardando sanção presidencial"
+          },
+          {
+            "title": "Superintendência Especial de Mercados Digitais",
+            "rule": "Titularidade no Cade indicada pelo Executivo e sabatinada obrigatoriamente pelo Senado Federal",
+            "status": "Texto aprovado, pendente de sanção e estruturação administrativa"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "17/12",
+            "event": "TSE realiza julgamento sobre a diplomação do senador eleito Deltan Dallagnol"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Quais são os dois filtros cumulativos que o novo projeto de lei impõe ao Cade para enquadrar uma corporação como agente de relevância sistêmica nos mercados digitais?",
+              "hint": "Faturamento e controle de acesso"
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Qual efeito colateral operacional a garantia de intimação prévia e sustentação oral em habeas corpus deve provocar sobre a rotina das turmas julgadoras nos tribunais superiores em curto prazo?",
+              "hint": "Dilação de pautas colegiadas"
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "De que forma a separação explícita entre a regulação estritamente econômica e a moderação de conteúdo permitiu ao Executivo destravar o projeto dos mercados digitais no Congresso Nacional frente à oposição?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-3stage (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 4226,
+          "output_tokens": 2508,
+          "total_tokens": 6734,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-17T00:18:31.617395"
+    },
     {
       "id": 74,
       "category": "Brasil",

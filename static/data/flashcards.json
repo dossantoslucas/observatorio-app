@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:50:43.386092",
+  "updated_at": "2026-12-17T00:18:31.629994",
   "flashcards": [
     {
       "id": 151,
@@ -2014,6 +2014,42 @@
       "hint": "Aprovado no Senado (42x30); retorna à Câmara",
       "interval_days": 1,
       "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 213,
+      "category": "Brasil",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Superintendência Especial de Mercados Digitais?",
+      "back": "Titularidade no Cade indicada pelo Executivo e sabatinada obrigatoriamente pelo Senado Federal — Status: Texto aprovado, pendente de sanção e estruturação administrativa",
+      "hint": "Texto aprovado, pendente de sanção e estruturação administrativa",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 212,
+      "category": "Brasil",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Direito de Voz em Habeas Corpus?",
+      "back": "Obrigatoriedade de intimação prévia e direito a sustentação oral no CPP para mérito e recursos contra extinção de HC — Status: Aprovado no Senado, aguardando sanção presidencial",
+      "hint": "Aprovado no Senado, aguardando sanção presidencial",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 211,
+      "category": "Brasil",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Gatilhos Financeiros da Regulação Digital?",
+      "back": "Faturamento bruto anual global superior a R$ 50 bi ou nacional superior a R$ 5 bi cumulado com teste de relevância sistêmica — Status: Aprovado no Congresso, aguardando sanção presidencial",
+      "hint": "Aprovado no Congresso, aguardando sanção presidencial",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
       "review_count": 0,
       "last_result": "new"
     }
