@@ -205,14 +205,12 @@ MODEL_RANK = {
     "gemini-4-neon": 5,
     "gemini-4-hydrogen": 4,
     "gemini-3.8-flash": 3,
-    "gemini-3.5-flash": 2,
 }
 MODEL_LADDER = [
     "gemini-4-argon",
     "gemini-4-neon",
     "gemini-4-hydrogen",
     "gemini-3.8-flash",
-    "gemini-3.5-flash",
 ]
 
 # Conservative USD per 1M tokens pricing table (Input / Output) + BRL safety rate
@@ -270,8 +268,8 @@ def call_gemini(prompt, use_search=False, expect_json=True, min_rank=0, return_u
     if not free_key and not paid_key:
         raise ValueError("Chave da Gemini API não configurada. Abra Configurações (⚙️) no app e cole sua chave gratuita do Google AI Studio.")
 
-    # Phase A: Try FREE key first (cost R$ 0,00) — ONLY full intelligent models (zero lite!)
-    free_ladder = [m for m in ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash"] if MODEL_RANK.get(m, 0) >= min_rank]
+    # Phase A: Try FREE key first (cost R$ 0,00) — ONLY gemini-4-hydrogen and gemini-3.8-flash
+    free_ladder = [m for m in ["gemini-4-hydrogen", "gemini-3.8-flash"] if MODEL_RANK.get(m, 0) >= min_rank]
     if not free_ladder:
         free_ladder = ["gemini-4-hydrogen"]
 
