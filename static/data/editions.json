@@ -1,6 +1,173 @@
 {
-  "updated_at": "2026-12-18T02:58:37.500064-03:00",
+  "updated_at": "2026-12-18T18:09:48.745484-03:00",
   "editions": [
+    {
+      "id": 84,
+      "category": "Brasil",
+      "date": "2026-12-18",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 18/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 18/12/2026",
+        "priming": [
+          "**Derrubada de 18 vetos no Congresso:** Lei do Primeiro Emprego corta INSS patronal de 20% para 10% e safristas saem do cálculo do Bolsa Família.",
+          "**LOA 2027 e Recado Fiscal:** Orçamento é aprovado com recorde de R$ 68,7 bi em emendas enquanto Lula e Trabuco cobram ajuste e sancionam incentivos à reciclagem.",
+          "**Troca no Itamaraty para 2027:** Lula escolhe o diplomata Audo Faleiro, articulador nos embates com os EUA, para substituir Mauro Vieira.",
+          "**Lei da Dosimetria no STF:** Moraes reduz pena de 'Débora do Batom' de 14 para 9,5 anos com piso restritivo e já soma 67 de 455 casos revisados.",
+          "**Inquérito da PF Arquivado:** STF acolhe parecer da PGR e encerra apuração de 2020 sobre suposta interferência de Bolsonaro na Polícia Federal."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Derrubada de vetos a 18 leis (PL 5228/19, PL 715/23 e outros)",
+            "Vetos rejeitados pelo Congresso; textos seguem para promulgação",
+            "INSS cai de 20% para 10% no 1º emprego; renda de safrista não corta Bolsa Família; bancos podem controlar segurança privada"
+          ],
+          [
+            "LOA 2027 e Lei de Incentivo à Reciclagem",
+            "Orçamento aprovado em 17/12; lei tributária sancionada em 18/12",
+            "R$ 68,7 bi em emendas parlamentares (+12,6% vs. 2025) e R$ 274 mi para reciclagem sob alerta fiscal de Lula e Trabuco"
+          ],
+          [
+            "Comando do Itamaraty (mandato 2027)",
+            "Escolha definida por Lula (sem anúncio oficial formal)",
+            "Audo Faleiro assume as Relações Exteriores no lugar de Mauro Vieira; Vanessa Dolce de Faria é cotada para Secretaria-Geral"
+          ],
+          [
+            "Aplicação da Lei da Dosimetria (8/1)",
+            "67 de 455 processos de condenados já revisados por Moraes",
+            "Pena de 'Débora do Batom' cai de 14 para 9 anos e 6 meses, mas STF aplica redução mínima e aumento máximo previstos"
+          ],
+          [
+            "Inquérito de interferência na PF (2020)",
+            "Arquivado pelo ministro Alexandre de Moraes em 18/12",
+            "STF acolhe tese da PGR de que fatos já foram absorvidos nos inquéritos do golpe, milícias digitais e Abin Paralela"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Congresso derruba vetos a 18 projetos e impõe novo desenho trabalhista, social e regulatório",
+            "fact": "Em sessão conjunta encerrada na madrugada desta sexta-feira (18/12), deputados e senadores rejeitaram vetos presidenciais (recusas formais do Executivo a trechos aprovados) a 18 projetos de lei, que agora serão promulgados em norma legal. O pacote inclui a chamada Lei do Primeiro Emprego (PL 5228/19), a exclusão de rendimentos de safristas do cálculo do Bolsa Família (PL 715/23), o Estatuto da Segurança Privada (PL 4238/12), regras de financiamento ao transporte público (PL 3278/21), isenções na Lei Geral do Esporte (PL 1825/22), limites etários para PMs e bombeiros (PL 1469/20) e o cordão de girassóis no SUS (PL 2621/23).",
+            "mechanism": "Na Lei do Primeiro Emprego (jovens de 18 a 29 anos, com estimativa de alcance de 10 milhões de pessoas segundo o autor, senador Irajá), a contribuição patronal à Seguridade Social cai de 20% para 10%, com contratos de 6 a 24 meses (até 3 prorrogações) e prazo de 2 meses para matrícula escolar; a jornada de 44 horas semanais terá de convergir para 40 horas em um ano pela PEC da escala 5x2. O PL 715/23 retira salários de colheita temporária da renda média familiar do Bolsa Família. O Estatuto da Segurança Privada dá 2 anos para bancos e cooperativas controlarem empresas do setor e transporte de valores, enquanto o PL 3278/21 obriga União, estados e municípios a assegurar o transporte coletivo com uso de créditos de carbono (receitas extratarifárias fora da passagem) e bancos de fomento. Já o PL 1469/20 fixa teto de 35 anos (40 anos para saúde/especialistas) em concursos de PM/CBM, e o PL 1825/22 isenta de II e IPI equipamentos esportivos sem similar nacional e exige Cadastro Nacional de Torcedores em estádios acima de 20 mil lugares. Lacuna nas fontes: o texto oficial da Câmara omitiu o novo percentual exato do FGTS no PL 5228/19 (deixando a frase interrompida após 'de 8% para:') e não detalhou os outros 11 projetos do pacote de 18 vetos derrubados.",
+            "analysis": "",
+            "impact": "Empregadores de mão de obra jovem, bancos, produtores rurais e prefeituras ganham alívio de custo ou segurança jurídica imediata, enquanto a União absorve renúncia previdenciária e tributária sem fonte de compensação definida. O risco fiscal em 3 a 6 meses é duplo: a exclusão do trabalho safrista da regra do Bolsa Família mantém famílias no programa mesmo com renda formal sazonal, elevando o gasto social permanente, e a atribuição compartilhada do transporte coletivo à União abre margem para prefeitos e empresas pressionarem o Orçamento federal por subsídios contínuos sem lastro.",
+            "source_name": "Agência Câmara de Notícias",
+            "source_url": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+          },
+          {
+            "tag": "FISCAL E ORÇAMENTO",
+            "title": "LOA 2027 garante R$ 68,7 bi em emendas; Lula e Trabuco pregam rigor fiscal ao sancionar lei da reciclagem",
+            "fact": "Após o Congresso aprovar na quinta-feira (17/12) a Lei Orçamentária Anual (LOA) de 2027 com R$ 68,7 bilhões reservados a emendas parlamentares (verbas indicadas por deputados e senadores), o presidente Luiz Inácio Lula da Silva discursou nesta sexta (18/12) ao lado do futuro ministro da Fazenda, Luiz Carlos Trabuco, defendendo equilíbrio das contas públicas. No mesmo evento em São Paulo (ExpoCatadores 2026), Lula sancionou a lei que amplia incentivos tributários a catadores autônomos, cooperativas e indústrias compradoras de recicláveis, além de anunciar R$ 274 milhões em investimentos para o setor.",
+            "mechanism": "A LOA 2027 inaugura o próximo mandato com um salto de 12,6% nas emendas parlamentares frente aos R$ 61 bilhões pagos em 2025, ao mesmo tempo em que o pacote do ajuste fiscal aprovado na semana passada autoriza o Executivo a conter despesas e limitar parte dessas próprias emendas. Na lei sancionada hoje, a tributação na compra e venda de resíduos sólidos muda para ampliar créditos ou vantagens fiscais às empresas adquirentes e desonerar catadores autônomos. Lacuna nas fontes: as matérias não informam o número exato da lei sancionada (embora o PLP 321/26 figurasse na pauta prioritária do Planalto), nem detalham as alíquotas reduzidas, a renúncia fiscal anual estimada ou os valores globais de receita e meta primária da LOA 2027.",
+            "analysis": "",
+            "impact": "Deputados e senadores ampliam seu poder de alocação local com R$ 68,7 bilhões, mas a presença ostensiva de Luiz Carlos Trabuco ao lado de Lula em evento de base social sinaliza ao mercado e à equipe econômica que o novo mandato buscará conter desvios de execução já no início de 2027. O ponto de atrito em 3 a 6 meses reside no uso efetivo dos gatilhos do ajuste fiscal: se a arrecadação decepcionar diante de novas isenções setoriais e vetos derrubados, o Planalto precisará bloquear justamente parte das emendas parlamentares recém-aprovadas, tensionando o recém-formado bloco de Hugo Motta.",
+            "source_name": "G1 Política",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml"
+          },
+          {
+            "tag": "INSTITUCIONAL",
+            "title": "Lula define Audo Faleiro para o Itamaraty no novo mandato no lugar de Mauro Vieira",
+            "fact": "O presidente Luiz Inácio Lula da Silva escolheu nesta sexta-feira (18/12) o diplomata Audo Faleiro para assumir o Ministério das Relações Exteriores (Itamaraty) no mandato de 2027, substituindo o atual chanceler Mauro Vieira. Atual assessor-chefe-adjunto da Assessoria Especial da Presidência sob o comando de Celso Amorim, Faleiro ganhou protagonismo nas tratativas comerciais com os Estados Unidos de Donald Trump sobre tarifas e na condução da posição brasileira no G20.",
+            "mechanism": "Diplomata desde 1996 e egresso do núcleo estratégico do Planalto (onde também atuou entre 2009 e 2015), Faleiro despacha diretamente com Lula e participou do primeiro encontro entre Lula e Trump na Malásia após o tarifaço norte-americano, além de ter respaldado a decisão presidencial de não assinar o documento final do G20 em Miami. Para o segundo cargo mais alto da pasta — a Secretaria-Geral das Relações Exteriores, hoje ocupada por Maria Laura da Rocha —, auxiliares citam a embaixadora Vanessa Dolce de Faria (Alta Representante para Gênero desde março de 2023) como mais cotada. Lacuna nas fontes: a Presidência ainda não formalizou o anúncio oficial nem publicou nomeação no Diário Oficial, e o futuro destino de Mauro Vieira não foi informado.",
+            "analysis": "",
+            "impact": "A escolha consolida o controle direto do núcleo político do Palácio do Planalto — alinhado a Celso Amorim — sobre a execução diplomática do próximo quadriênio, reduzindo a autonomia burocrática tradicional da estrutura do Itamaraty. No horizonte de 3 a 6 meses, a mudança aponta para postura mais assertiva e centralizada em negociações bilaterais de tarifas com Washington e em blocos multilaterais, tornando a chancelaria mais responsiva às diretrizes políticas imediatas da Presidência.",
+            "source_name": "G1 Política",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/18/audo-faleiro-deve-assumir-comando-do-itamaraty-no-lugar-de-mauro-vieira-no-novo-mandato-de-lula.ghtml"
+          },
+          {
+            "tag": "JUDICIÁRIO / STF",
+            "title": "Moraes aplica Lei da Dosimetria, reduz pena de 'Débora do Batom' para 9,5 anos e fixa teto restritivo para 455 réus",
+            "fact": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta sexta-feira (18/12) de 14 anos para 9 anos e 6 meses de prisão a pena da cabeleireira Débora Rodrigues dos Santos ('Débora do Batom'), condenada pelos atos de 8 de janeiro de 2023 e em prisão domiciliar desde março de 2025. Trata-se da aplicação prática da nova Lei da Dosimetria (regra aprovada pelo Congresso e validada pelo STF que recalcula penas de atos golpistas); até hoje, Moraes já revisou 67 dos 455 processos de condenados sob sua relatoria.",
+            "mechanism": "Embora tenha reconhecido que os crimes de golpe de Estado e abolição violenta do Estado Democrático de Direito ocorreram no mesmo contexto — unificando essa parcela em 5 anos de reclusão — e aplicado duas regras benéficas da lei, Moraes fixou o corte mínimo possível e o acréscimo máximo permitido para as demais condenações: 1 ano e 6 meses para dano qualificado (faixa de 6 meses a 3 anos), 1 ano e 6 meses para deterioração de patrimônio tombado (faixa de 1 a 3 anos) e 1 ano e 6 meses para associação criminosa armada (faixa de 1 a 3 anos). O relator justificou o rigor alegando que a revisão não pode gerar abrandamento excessivo que esvazie a proteção à democracia. Lacuna nas fontes: o relato não especifica a fração percentual exata de redução adotada na lei nem informa o cronograma para os 388 processos pendentes (como o pedido da defesa de Jair Bolsonaro protocolado em 17/12).",
+            "analysis": "",
+            "impact": "Condenados por crimes do 8/1 ganham reduções reais de pena — com reflexos diretos na progressão de regime para quem está preso —, mas a jurisprudência sinalizada por Moraes frustra a expectativa do Congresso de anistia ampla por via indireta. O precedente estabelecido hoje funcionará como régua para os 388 casos restantes: mesmo com a Lei da Dosimetria em vigor, o relator manterá o cálculo próximo aos limites superiores da nova lei, limitando o impacto prático nas penas mais altas.",
+            "source_name": "G1 Política",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-reduz-para-9-anos-e-seis-meses-pena-de-prisao-para-debora-do-batom.ghtml"
+          },
+          {
+            "tag": "JUDICIÁRIO / STF",
+            "title": "Moraes arquiva inquérito de 2020 sobre suposta interferência de Bolsonaro na Polícia Federal",
+            "fact": "Em decisão proferida nesta sexta-feira (18/12), o ministro Alexandre de Moraes determinou o arquivamento (encerramento formal da investigação criminal) do inquérito instaurado em 27 de abril de 2020 para apurar se o ex-presidente Jair Bolsonaro (PL) tentou interferir politicamente na Polícia Federal. A decisão acolheu manifestação do procurador-geral da República, Paulo Gonet, encerrando um procedimento originado nas acusações feitas pelo então ministro da Justiça e hoje senador Sergio Moro (União-PR) ao deixar o governo em abril de 2020.",
+            "mechanism": "A investigação havia sido concluída pela própria Polícia Federal sem apontar indícios de crime, e o ex-PGR Augusto Aras já havia pedido o arquivamento anteriormente. Ao ser consultado por Moraes em maio de 2024 sobre a manutenção do pedido, Paulo Gonet argumentou que os fatos ligados à troca de comando da PF (incluindo a exoneração de Mauricio Valeixo e a tentativa de nomear Alexandre Ramagem, barrada por Moraes) já foram devidamente absorvidos e apurados em frentes mais amplas no STF: os inquéritos das milícias digitais, da tentativa de golpe de Estado e da chamada Abin Paralela. Lacuna nas fontes: a decisão noticiada não detalha se a acusação paralela de denunciação caluniosa atribuída a Sergio Moro no episódio também foi extinta ou se tramita em autos apartados.",
+            "analysis": "",
+            "impact": "O arquivamento evita duplicidade processual e nulidades futuras em ações penais já maduras no STF — onde Bolsonaro já soma condenação a 27 anos e 3 meses de prisão no processo do golpe —, concentrando a carga probatória nos autos principais sem enfraquecer a posição da PGR. Politicamente, o ex-presidente obtém fechamento formal de uma frente investigativa de 2020 sem alteração prática imediata em sua situação jurídica ou eleitoral.",
+            "source_name": "G1 Política",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-manda-arquivar-inquerito-sobre-suspeita-de-interferencia-de-bolsonaro-na-pf.ghtml"
+          }
+        ],
+        "connections": [
+          "Colisão fiscal entre Legislativo e Executivo: na véspera e na madrugada de 18/12, o Congresso aprovou LOA 2027 com recorde de R$ 68,7 bilhões em emendas e derrubou 18 vetos presidenciais criando renúncias previdenciárias (INSS de 20% para 10% no 1º emprego) e isenções (II/IPI e Bolsa Família para safristas), desafiando na prática o discurso de contenção de gastos feito horas depois por Lula ao lado do futuro ministro da Fazenda, Luiz Carlos Trabuco.",
+          "Reequilíbrio entre Poderes no Judiciário: enquanto reduz formalmente penas do 8/1 aplicando a Lei da Dosimetria aprovada pelo Congresso — mas usando o teto máximo permitido para preservar o caráter punitivo em 67 de 455 réus —, Moraes encerra o inquérito residual de 2020 sobre a PF por já estar absorvido nas ações principais do golpe e da Abin Paralela."
+        ],
+        "memory_radar": [
+          {
+            "title": "Lei do Primeiro Emprego (PL 5228/19)",
+            "rule": "Reduz INSS patronal de 20% para 10% em contratos de 6 a 24 meses para jovens de 18 a 29 anos, com adaptação à escala 5x2 (40h após 1 ano).",
+            "status": "Veto derrubado em 18/12/2026; segue para promulgação em lei."
+          },
+          {
+            "title": "LOA 2027 e Emendas Parlamentares",
+            "rule": "Orçamento do primeiro ano do novo mandato reserva R$ 68,7 bilhões para emendas (alta frente a R$ 61 bilhões em 2025), sob regras do novo ajuste fiscal.",
+            "status": "Aprovada pelo Congresso Nacional em 17/12/2026."
+          },
+          {
+            "title": "Revisão da Dosimetria do 8 de Janeiro",
+            "rule": "STF aplica nova Lei da Dosimetria com corte mínimo e acréscimo máximo legal nas penas acessórias; 67 de 455 casos já revisados.",
+            "status": "Em curso sob relatoria de Alexandre de Moraes (parâmetro fixado em 18/12/2026)."
+          },
+          {
+            "title": "Bolsa Família x Trabalho Safrista (PL 715/23)",
+            "rule": "Rendimentos obtidos em colheita temporária de safras ficam excluídos do cálculo de renda familiar para manutenção do benefício social.",
+            "status": "Veto total rejeitado em 18/12/2026; aguarda promulgação."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "01/02/2027",
+            "event": "Eleição da Presidência da Câmara dos Deputados para o primeiro biênio da próxima legislatura (Hugo Motta tem apoio declarado de 15 partidos / 366 deputados)."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Pelas regras restituídas com a derrubada do veto ao PL 5228/19 (Lei do Primeiro Emprego) e ao PL 715/23, quais dois custos diretos mudam para empregadores rurais/urbanos e para a base de cálculo do Bolsa Família?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a aprovação da LOA 2027 com R$ 68,7 bilhões em emendas somada à derrubada dos vetos ao PL 3278/21 (transporte público) e ao PL 5228/19 cria uma armadilha de execução imediata para a dupla Lula e Luiz Carlos Trabuco já no primeiro semestre de 2027?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como a dosimetria aplicada por Alexandre de Moraes no caso de 'Débora do Batom' (corte mínimo e aumento máximo dentro da nova lei) indica os limites práticos da ofensiva legislativa do Congresso sobre o STF, mesmo após a Corte validar a Lei da Dosimetria?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 17094,
+          "output_tokens": 10292,
+          "total_tokens": 27386,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-18T18:09:48.738446-03:00"
+    },
     {
       "id": 83,
       "category": "Industria_e_Tecnologia",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:58:37.500064-03:00",
+  "updated_at": "2026-12-18T18:09:48.745484-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2266,6 +2266,54 @@
       "hint": "Aprovado no Congresso, aguardando sanção presidencial",
       "interval_days": 1,
       "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 241,
+      "category": "Brasil",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: Bolsa Família x Trabalho Safrista (PL 715/23)?",
+      "back": "Rendimentos obtidos em colheita temporária de safras ficam excluídos do cálculo de renda familiar para manutenção do benefício social. — Status: Veto total rejeitado em 18/12/2026; aguarda promulgação.",
+      "hint": "Veto total rejeitado em 18/12/2026; aguarda promulgação.",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 240,
+      "category": "Brasil",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: Revisão da Dosimetria do 8 de Janeiro?",
+      "back": "STF aplica nova Lei da Dosimetria com corte mínimo e acréscimo máximo legal nas penas acessórias; 67 de 455 casos já revisados. — Status: Em curso sob relatoria de Alexandre de Moraes (parâmetro fixado em 18/12/2026).",
+      "hint": "Em curso sob relatoria de Alexandre de Moraes (parâmetro fixado em 18/12/2026).",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 239,
+      "category": "Brasil",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: LOA 2027 e Emendas Parlamentares?",
+      "back": "Orçamento do primeiro ano do novo mandato reserva R$ 68,7 bilhões para emendas (alta frente a R$ 61 bilhões em 2025), sob regras do novo ajuste fiscal. — Status: Aprovada pelo Congresso Nacional em 17/12/2026.",
+      "hint": "Aprovada pelo Congresso Nacional em 17/12/2026.",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 238,
+      "category": "Brasil",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: Lei do Primeiro Emprego (PL 5228/19)?",
+      "back": "Reduz INSS patronal de 20% para 10% em contratos de 6 a 24 meses para jovens de 18 a 29 anos, com adaptação à escala 5x2 (40h após 1 ano). — Status: Veto derrubado em 18/12/2026; segue para promulgação em lei.",
+      "hint": "Veto derrubado em 18/12/2026; segue para promulgação em lei.",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
       "review_count": 0,
       "last_result": "new"
     },
