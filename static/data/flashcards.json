@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:06:40.854672-03:00",
+  "updated_at": "2026-12-18T02:58:37.500064-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2266,6 +2266,78 @@
       "hint": "Aprovado no Congresso, aguardando sanção presidencial",
       "interval_days": 1,
       "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 237,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: Restrição de Telas para Menores na Itália?",
+      "back": "Proibição de acesso a redes sociais para menores de 13 anos com prazo de 9 meses para regulamentação — Status: Decreto aprovado pendente de validação pela Comissão Europeia",
+      "hint": "Decreto aprovado pendente de validação pela Comissão Europeia",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 236,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: Expansão Fabril da Scout Motors?",
+      "back": "US$ 2,8 bilhões investidos na Carolina do Sul para fabricação de elétricos e primeiro Audi nacional — Status: Obras civis avançadas; produção Audi prevista para a virada da década",
+      "hint": "Obras civis avançadas; produção Audi prevista para a virada da década",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 235,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: Desativação Remota de GPUs?",
+      "back": "Exigência proposta pelo Departamento de Comércio dos EUA para desligamento de processadores desviados — Status: Proposta regulatória em tramitação internacional",
+      "hint": "Proposta regulatória em tramitação internacional",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 234,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: Recuperação Extrajudicial Braskem?",
+      "back": "Blindagem patrimonial (stay period) prorrogada por 180 dias com prazo de 30 dias para apresentação do plano. — Status: Em elaboração societária",
+      "hint": "Em elaboração societária",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 233,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: Tributação sobre Petróleo?",
+      "back": "Alíquota de 12% sobre exportação de óleo bruto mantida por 60 dias pela Camex. — Status: Vigência estendida até fev/2027",
+      "hint": "Vigência estendida até fev/2027",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 232,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-18",
+      "front": "O que você precisa lembrar sobre: Rombo Fiscal de 2026?",
+      "back": "Fazenda projeta déficit primário de R$ 50 bi a R$ 60 bi (0,4% do PIB), ancorado em subsídios de R$ 60 bi a combustíveis. — Status: Em monitoramento fiscal",
+      "hint": "Em monitoramento fiscal",
+      "interval_days": 1,
+      "next_review": "2026-12-18",
       "review_count": 0,
       "last_result": "new"
     }
