@@ -1,4 +1,4 @@
-name: Observatórios Diários (10 Janelas Hydrogen + 3.8 Flash)
+name: Observatórios Diários (Madrugada 00h17+ Hydrogen & 3.8 Flash)
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
@@ -10,20 +10,13 @@ on:
       - 'static/**'
       - '.github/workflows/observatorios.yml'
   schedule:
-    # Bônus Pré-Reset (usam a sobra da cota do dia anterior antes da virada das 05h00 BRT / 00h00 Califórnia):
-    - cron: '15 6 * * *'   # B1: 03h15 BRT (Califórnia 22h15)
-    - cron: '15 7 * * *'   # B2: 04h15 BRT (Califórnia 23h15)
-    # 10 Janelas Pós-Reset Fora de Pico (1 tentativa por Observatório pendente -> 10 x 2 = 20 fichas exatas em cada modelo):
-    - cron: '8 8 * * *'    # #1:  05h08 BRT (Califórnia 00h08 — 8 min após renovar 20/20!)
-    - cron: '42 8 * * *'   # #2:  05h42 BRT (Califórnia 00h42 dormindo)
-    - cron: '16 9 * * *'   # #3:  06h16 BRT (Califórnia 01h16 dormindo)
-    - cron: '50 9 * * *'   # #4:  06h50 BRT (Califórnia 01h50 dormindo)
-    - cron: '24 10 * * *'  # #5:  07h24 BRT (Califórnia 02h24 dormindo)
-    - cron: '58 10 * * *'  # #6:  07h58 BRT (Califórnia 02h58 dormindo)
-    - cron: '32 11 * * *'  # #7:  08h32 BRT (Califórnia 03h32 dormindo)
-    - cron: '8 12 * * *'   # #8:  09h08 BRT (Califórnia 04h08 madrugada)
-    - cron: '45 0 * * *'   # #9:  21h45 BRT (Repescagem noite fora de pico / Europa dormindo)
-    - cron: '50 1 * * *'   # #10: 22h50 BRT (Repescagem final noite)
+    # Usamos apenas 3 expressões compactas nos minutos :17 e :52 (longe do congestionamento de :00 e :30 do GitHub Actions!):
+    # 1) Meia-noite até 04h52 BRT (03:17–07:52 UTC): 10 tiros Pré-Reset usando a SOBRA da cota do dia anterior antes de zerar às 05h00 BRT!
+    - cron: '17,52 3-7 * * *'
+    # 2) 05h17 até 08h52 BRT (08:17–11:52 UTC): 8 janelas Pós-Reset com a cota nova 20/20 (Califórnia 00h17–03h52 dormindo)
+    - cron: '17,52 8-11 * * *'
+    # 3) 21h52 e 22h52 BRT (00:52 e 01:52 UTC): +2 janelas Pós-Reset de repescagem noturna (fechando exatas 8 + 2 = 10 janelas pós-reset = máx 20 fichas!)
+    - cron: '52 0-1 * * *'
   workflow_dispatch:
     inputs:
       slot:
