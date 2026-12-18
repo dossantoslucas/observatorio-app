@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:05:16.129852",
+  "updated_at": "2026-12-17T21:06:40.854672-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2014,6 +2014,78 @@
       "hint": "Aprovado no Senado (42x30); retorna à Câmara",
       "interval_days": 1,
       "next_review": "2026-12-16",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 231,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Limitação de Design da DSA sobre Redes?",
+      "back": "Proibição de rolagem contínua e teto sancionatório de até 6% do faturamento global. — Status: Multa de € 1,91 bilhão aplicada; prazo de adequação técnica até maio de 2027.",
+      "hint": "Multa de € 1,91 bilhão aplicada; prazo de adequação técnica até maio de 2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 230,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Reestruturação Fabril Scout-Audi?",
+      "back": "Investimento de US$ 2,8 bilhões em Blythewood para fabricar veículos elétricos e híbridos sob contrato. — Status: Equipamentos em fase final de instalação; entregas a partir de 2028.",
+      "hint": "Equipamentos em fase final de instalação; entregas a partir de 2028.",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 229,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Regra de Inutilização Remota de GPUs?",
+      "back": "Exigência de travas de geolocalização física e desligamento automático de semicondutores sob embargo. — Status: Em formulação pelo Departamento de Comércio dos EUA (prazo: 30 dias).",
+      "hint": "Em formulação pelo Departamento de Comércio dos EUA (prazo: 30 dias).",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 228,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Juros Habitacionais FGTS (Faixa 3 e Classe Média)?",
+      "back": "Taxas regulatórias de 7,5% a.a. (renda até R$ 7,6 mil) e 9,0% a.a. (renda até R$ 11,6 mil), com teto metropolitano de R$ 290 mil — Status: Aprovado pelo Conselho Curador do FGTS em 17/12/2026",
+      "hint": "Aprovado pelo Conselho Curador do FGTS em 17/12/2026",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 227,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Teto de Expansão de Despesas 2027-2030?",
+      "back": "Crescimento real dos gastos da União condicionado ao limite máximo de 1,8% acima da inflação anual — Status: Projetado pela atual equipe e em transição para o novo ministério",
+      "hint": "Projetado pela atual equipe e em transição para o novo ministério",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 226,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-17",
+      "front": "O que você precisa lembrar sobre: Teto do Simples Nacional?",
+      "back": "Limite vigente em R$ 4,8 milhões; projeto legislativo propõe escalonamento a R$ 5,4 mi (2027), R$ 6 mi (2028) e R$ 7 mi (2029) sob custo fiscal estimado de R$ 100 bi/ano — Status: Em tramitação na Câmara sob resistência formal da Fazenda",
+      "hint": "Em tramitação na Câmara sob resistência formal da Fazenda",
+      "interval_days": 1,
+      "next_review": "2026-12-17",
       "review_count": 0,
       "last_result": "new"
     },

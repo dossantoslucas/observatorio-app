@@ -1,6 +1,311 @@
 {
-  "updated_at": "2026-12-17T08:05:16.124361",
+  "updated_at": "2026-12-17T21:06:40.854672-03:00",
   "editions": [
+    {
+      "id": 81,
+      "category": "Industria_e_Tecnologia",
+      "date": "2026-12-17",
+      "mode": "diaria",
+      "title": "Observatório ⚙️ Indústria e Inovação — 17/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 17/12/2026",
+        "priming": [
+          "**Hardware & Geopolítica:** Departamento de Comércio dos EUA propõe exigência de desativação remota compulsória de processadores gráficos desviados para a China.",
+          "**Manufatura Automotiva:** Scout Motors eleva investimento para US$ 2,8 bilhões na Carolina do Sul para produzir o primeiro utilitário Audi em solo norte-americano.",
+          "**Mobilidade Autônoma:** Colisão de Cybercab sem volante em Round Rock suspende operação local e aciona monitoramento preliminar da NHTSA.",
+          "**Regulação Digital:** União Europeia aplica multa recorde de € 1,91 bilhão ao TikTok por arquiteturas de design viciante sob o Digital Services Act.",
+          "**Cadeia de Dados de IA:** Brecha de segurança na Mercor leva big techs a suspenderem rotinas de rotulagem e força saída comercial definitiva do mercado chinês."
+        ],
+        "panel_columns": [
+          "Setor / Ator",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "EUA / Semicondutores",
+            "Proposta de norma em 30 dias",
+            "Obrigatoriedade de 'kill switch' (mecanismo de desligamento remoto irreversível) em GPUs de alto desempenho para impedir contrabando."
+          ],
+          [
+            "Scout Motors / Audi",
+            "Aporte adicional de US$ 800M",
+            "Fábrica de Blythewood chega a US$ 2,8B e 4.800 vagas para blindar montadora alemã contra barreiras tarifárias nos EUA."
+          ],
+          [
+            "Tesla / Robotáxi",
+            "Pausa em Round Rock (TX)",
+            "Colisão contra barreira em área recém-inaugurada desafia expansão sem volante e atrai supervisão federal sem recall formal."
+          ],
+          [
+            "TikTok / União Europeia",
+            "Penalidade de € 1,91 bilhão",
+            "Bruxelas impõe prazo até maio para suprimir rolagem infinita sob pena de retenção diária de até 5% da receita global."
+          ],
+          [
+            "Mercor / Labelling de IA",
+            "Pausa de Google e Anthropic",
+            "Comprometimento de infraestrutura na cadeia de dados acelera cisão técnica e fechamento de operações ligadas à China."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "SEMICONDUTORES",
+            "title": "EUA preparam norma para inutilização remota compulsória de chips desviados à China",
+            "fact": "Em depoimento perante o Comitê Bancário do Senado nesta quinta-feira (17/12/2026), o Secretário de Comércio dos EUA, Howard Lutnick, anunciou a redação de uma norma federal prevista para os próximos 30 dias que obrigará fabricantes de semicondutores a integrarem travas de software e geolocalização física para inutilizar remotamente ('bricking') processadores de inteligência artificial caso entrem em território chinês sob embargo.",
+            "mechanism": "O ecossistema migra de auditorias documentais voluntárias — como o software Fleet Intelligence adotado pela Nvidia para neoclouds — para uma exigência legal aplicável a fabricantes como Nvidia, AMD e Intel. Os novos lotes deverão conter código criptográfico de rastreamento contínuo em nível de firmware (programa embutido na placa de circuito). Caso os servidores detectem ativação em data centers chineses ou quebra do perímetro geográfico autorizado, a GPU é bloqueada eletronicamente. A lacuna técnica aberta no anúncio envolve os critérios para prevenir falsos positivos operacionais e a blindagem contra engenharia reversa que neutralize a trava.",
+            "analysis": "",
+            "impact": "O Departamento de Comércio tenta transferir o custo de fiscalização aduaneira para os fabricantes privados, desonerando o orçamento federal enquanto o Senado investiga redes de triangulação como a Megaspeed. Em contrapartida, fornecedores norte-americanos enfrentam risco de perda de atratividade perante compradores internacionais neutros, receosos com o poder de desligamento unilateral de Washington, acelerando a corrida por arquiteturas de processamento soberanas na Ásia.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+          },
+          {
+            "tag": "INDÚSTRIA AUTOMOTIVA",
+            "title": "Scout Motors investe mais US$ 800 milhões para manufaturar modelo off-road da Audi nos EUA",
+            "fact": "A Scout Motors, subsidiária do Grupo Volkswagen, firmou contrato fabril para produzir o primeiro utilitário esportivo off-road da Audi em sua planta de Blythewood, Carolina do Sul, anunciando nesta quinta-feira (17/12/2026) a injeção adicional de US$ 800 milhões no complexo fabril, elevando o orçamento total do projeto para US$ 2,8 bilhões.",
+            "mechanism": "O acordo converte a Scout em fabricante sob contrato para a marca de luxo do grupo: o veículo utilizará a arquitetura mecânica de chassi sobre longarinas (estrutura pesada de sustentação veicular) da Scout com o design e acabamento proprietários da Audi. A produção do utilitário começará na virada da década, enquanto a linha proprietária da Scout (Traveler SUV e a picape Terra) segue com entregas previstas para 2028. A planta expandirá o contingente de postos de trabalho de 4.000 para 4.800 funcionários, operando com trens de força 100% elétricos e versões híbridas com extensor de autonomia a combustão.",
+            "analysis": "",
+            "impact": "A Audi antecipa sua nacionalização industrial antes da conclusão de sua fábrica dedicada de US$ 4 bilhões na Geórgia (prevista para iniciar obras em 2027), eliminando a exposição tarifária sobre importações do México e da Europa. A Scout ganha escala imediata para diluir custos fixos de maquinário já instalado no sítio de 1.600 acres. Em contraste, a cadeia de autopeças de combustão pura na Europa perde volume de montagem para o polo do sudeste norte-americano.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+          },
+          {
+            "tag": "MOBILIDADE AUTÔNOMA",
+            "title": "Cybercab colide no Texas e tem serviço restrito durante expansão de frotas comerciais",
+            "fact": "Um veículo autônomo Cybercab da Tesla colidiu contra uma barreira rodoviária na RM 620 em Round Rock, ao norte de Austin (Texas), em 15 de dezembro, desencadeando consultas preliminares pela Administração Nacional de Segurança do Tráfego Rodoviário (NHTSA) e a suspensão imediata do serviço comercial na localidade a partir desta quinta-feira (17/12/2026).",
+            "mechanism": "Segundo a apuração inicial da polícia de Round Rock, o carro trafegava sem motorista ou passageiros e executou uma manobra evasiva desregulada para desviar de outro veículo antes do choque. Como o Cybercab não possui volantes ou pedais para intervenção humana, a resposta a incidentes depende estritamente do sistema de visão computacional da empresa. Registros de bordo e monitoramento telemático via Robotaxi Tracker constataram a remoção da disponibilidade de corridas em Round Rock e Cedar Park, mantendo ativas apenas as frotas centrais de Austin, Dallas e Miami.",
+            "analysis": "",
+            "impact": "A suspensão focal expõe a fragilidade da expansão geográfica acelerada do ecossistema Full Self-Driving em malhas viárias periféricas recém-mapeadas. Embora nenhuma intimação formal tenha sido lavrada pela polícia local e a NHTSA não tenha aberto inquérito formal de recall, a retenção de telemetria e vídeos retarda a emissão de licenças similares em estados rigorosos como a Califórnia, pressionando o valuation de serviços robotizados da Tesla frente a concorrentes como Waymo e Zoox.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
+          },
+          {
+            "tag": "REGULAÇÃO DIGITAL",
+            "title": "União Europeia multa TikTok em € 1,91 bilhão e exige bloqueio de rolagem contínua",
+            "fact": "A Comissão Europeia aplicou nesta quinta-feira (17/12/2026) uma multa de € 1,91 bilhão contra a controladora ByteDance por infrações à Lei de Serviços Digitais (DSA), impondo o prazo regulatório até maio de 2027 para a remoção compulsória da rolagem infinita e o bloqueio de uso noturno para menores de idade nos 27 países do bloco comunitário.",
+            "mechanism": "O bloco regulatório considerou ilegais funcionalidades projetadas para capturar retenção comportamental, incluindo reprodução automática sistemática e algoritmos de recomendação ultra-segmentados que induzem o consumo de mais de 500 clipes diários por usuário. A determinação obriga a introdução de telas de interrupção forçada e a desativação de feeds perpétuos. Se a ByteDance não implementar as alterações de engenharia de produto no prazo, estará sujeita a astreintes (multas pecuniárias diárias cumulativas) de até 5% do faturamento médio global diário.",
+            "analysis": "",
+            "impact": "A medida redefine a interface de usuário de redes sociais em um mercado de 189 milhões de contas ativas, estabelecendo precedente para a extensão do escopo sancionatório a Meta e YouTube Shorts. A ByteDance perde poder de retenção de inventário publicitário na Europa e anunciou que recorrerá aos tribunais da UE, mas o cronograma regulatório força a reestruturação dos códigos da aplicação antes do verão europeu.",
+            "source_name": "Reuters / G1",
+            "source_url": "https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml"
+          },
+          {
+            "tag": "INTELIGÊNCIA ARTIFICIAL",
+            "title": "Mercor admite pausa em contratos de laboratórios de fronteira após incidente cibernético",
+            "fact": "O CEO da Mercor, Brendan Foody, confirmou nesta quinta-feira (17/12/2026) que grandes clientes corporativos paralisaram fluxos de projetos de enriquecimento e rotulagem de dados após uma invasão em sua infraestrutura, coincidindo com a formalização da retirada completa das operações da startup na China.",
+            "mechanism": "O ataque cibernético detectado no final de novembro levou contratantes de modelos de fronteira, especificamente Google e Anthropic, a suspenderem o envio de dados proprietários para avaliação externa até a conclusão de auditorias com Mandiant e Palo Alto Networks. Paralelamente à contenção do incidente, a Mercor eliminou suas frentes comerciais com entidades chinesas (que representavam menos de 1% do faturamento), rechaçando publicamente alegações de que teria realizado destilação (transferência estruturada de parâmetros entre modelos) de sistemas ocidentais para concorrentes asiáticos.",
+            "analysis": "",
+            "impact": "A interrupção pontual na Mercor revela a vulnerabilidade crítica nas cadeias terceirizadas de anotação de dados avançados (RLHF), onde falhas em intermediários paralisam os pipelines de treinamento dos modelos centrais de IA. O fechamento do mercado chinês e o alinhamento estreito com padrões do governo Trump indicam que startups de dados terão de se certificar como fornecedoras de segurança de defesa para manter contratos com os grandes laboratórios dos EUA.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+          }
+        ],
+        "connections": [
+          "A pressão legislativa do Senado sobre a vulnerabilidade de exportação de semicondutores e a quebra de segurança em fornecedores de dados de IA (Mercor) convergem para a imposição de perímetros cibernéticos rígidos na cadeia de suprimentos de tecnologia avançada dos EUA.",
+          "A repressão antitruste e algorítmica da União Europeia contra o TikTok sinaliza uma convergência com as medidas industriais norte-americanas para conter o avanço do ecossistema digital chinês em múltiplas frentes de mercado."
+        ],
+        "memory_radar": [
+          {
+            "title": "Regra de Inutilização Remota de GPUs",
+            "rule": "Exigência de travas de geolocalização física e desligamento automático de semicondutores sob embargo.",
+            "status": "Em formulação pelo Departamento de Comércio dos EUA (prazo: 30 dias)."
+          },
+          {
+            "title": "Reestruturação Fabril Scout-Audi",
+            "rule": "Investimento de US$ 2,8 bilhões em Blythewood para fabricar veículos elétricos e híbridos sob contrato.",
+            "status": "Equipamentos em fase final de instalação; entregas a partir de 2028."
+          },
+          {
+            "title": "Limitação de Design da DSA sobre Redes",
+            "rule": "Proibição de rolagem contínua e teto sancionatório de até 6% do faturamento global.",
+            "status": "Multa de € 1,91 bilhão aplicada; prazo de adequação técnica até maio de 2027."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "15/01",
+            "event": "Previsão de publicação da minuta do Departamento de Comércio dos EUA para regras de desligamento remoto de processadores."
+          },
+          {
+            "date": "01/05",
+            "event": "Prazo final para o TikTok submeter plano de desativação da rolagem infinita à Comissão Europeia."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é a penalidade financeira diária estabelecida pela União Europeia caso o TikTok não execute as alterações obrigatórias de interface até maio de 2027?",
+              "hint": "Consulte os termos sancionatórios adicionais estipulados pela Comissão Europeia sob o DSA."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a obrigação de incluir travas de desligamento remoto em GPUs exportadas pode prejudicar a competitividade global da Nvidia fora dos EUA e da China?",
+              "hint": "Analise a percepção de risco regulatório e soberania técnica de data centers situados em jurisdições neutras."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "De que forma o investimento adicional de US$ 800 milhões da Scout Motors para produzir utilitários Audi na Carolina do Sul se articula com o plano de US$ 4 bilhões da Audi na Geórgia diante da política tarifária norte-americana?",
+              "hint": "Cruze os cronogramas de entrega industrial (2028-2030) com a necessidade imediata de contornar barreiras alfandegárias de importação."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 17724,
+          "output_tokens": 5207,
+          "total_tokens": 22931,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-17T21:06:40.844171-03:00"
+    },
+    {
+      "id": 80,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-17",
+      "mode": "diaria",
+      "title": "Observatório 📈 Mercado Financeiro — 17/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 17/12/2026",
+        "priming": [
+          "**Déficit Primário 2026:** Ministério da Fazenda estima rombo de R$ 50 bi a R$ 60 bi (0,4% do PIB), atribuindo o saldo aos R$ 60 bi gastos em subvenções a combustíveis.",
+          "**Teto do Simples Nacional:** Dario Durigan rejeita projeto de lei que eleva limite a R$ 7 milhões, apontando perda tributária de até R$ 100 bilhões anuais para União e estados.",
+          "**Juros Habitacionais do FGTS:** Conselho Curador reduz taxas para Faixa 3 (7,5% a.a.) e Classe Média (9,0% a.a.) e eleva teto de imóveis para até R$ 290 mil em metrópoles."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "165.026 pts (-0.33%)",
+            "Leve realização após rali; setor de construção civil e incorporação amortece perdas após estímulos do FGTS."
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,67 (-1.89%)",
+            "Forte recuo diário com entrada de fluxo comercial e ajuste técnico contra a moeda norte-americana."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 87,20 (+2.85%)",
+            "Avanço pressiona custos energéticos globais e justifica magnitude dos subsídios fiscais domésticos."
+          ],
+          [
+            "S&P 500",
+            "7.197 pts (+2.13%)",
+            "Forte apetite por risco em Wall Street impulsiona índices externos em movimento descolado do fiscal local."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Fazenda estima déficit primário de até R$ 60 bilhões em 2026 sob peso de R$ 60 bi em subsídios aos combustíveis",
+            "fact": "Em pronunciamento a jornalistas nesta quinta-feira (17/12/2026), o ministro da Fazenda, Dario Durigan, afirmou que o governo federal deve fechar o exercício de 2026 com déficit primário (saldo entre receitas e despesas públicas) entre R$ 50 bilhões e R$ 60 bilhões, o equivalente a cerca de 0,4% do Produto Interno Bruto (PIB). O resultado foi pressionado diretamente pelo desembolso de aproximadamente R$ 60 bilhões ao longo do ano em subvenções aos combustíveis, medida adotada para amortecer choques do petróleo decorrentes da guerra no Oriente Médio. Durigan declarou que, sem essas despesas extraordinárias, o saldo fiscal do ano seria nulo ou superavitário, projetando retorno ao superávit a partir de 2027 sob a regra de despesas limitadas a 1,8% acima da inflação.",
+            "mechanism": "O cálculo anunciado reflete o resultado primário efetivo, incorporando dispêndios que correm à margem do cômputo da meta formal da Lei de Diretrizes Orçamentárias (LDO). Antes, o governo desenhava cenário de neutralidade nas contas; com a disparada internacional do barril de petróleo, o Tesouro Nacional arcou com cerca de R$ 60 bilhões em compensações até novembro, sem contabilizar os dados de dezembro, que permanecem em aberto. Para 2027 em diante, o plano fiscal entregue ao futuro ministro da Fazenda, Luiz Carlos Trabuco, prevê amarra de crescimento de gastos em até 1,8% real acima do IPCA, visando ancorar a trajetória da dívida pública e buscar a recuperação do grau de investimento.",
+            "analysis": "",
+            "impact": "Quem ganha de imediato são as distribuidoras de derivados e os consumidores, que tiveram a volatilidade do petróleo contida; quem paga a conta é o Tesouro Nacional, que transfere o custo para o endividamento federal bruto. O ponto de barganha oculta consistiu em utilizar subvenções tarifárias para evitar o repique da inflação ao consumidor em ano pré-eleitoral. O efeito de 2ª ordem para os próximos 3 a 6 meses é a manutenção de prêmio de risco elevado na curva DI (curva de juros de mercado futuro), já que os agentes financeiros adiam a aposta em superávits estruturais até que a nova equipe econômica comprove a eficácia do teto de 1,8% sem créditos extraordinários.",
+            "source_name": "G1 Economia",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Fazenda alerta para sangria de até R$ 100 bilhões com ampliação do teto do Simples Nacional na Câmara",
+            "fact": "Nesta quinta-feira (17/12/2026), o ministro Dario Durigan posicionou-se contrariamente à votação do projeto de lei relatado pelo deputado Jorge Goetten (Republicanos-SC) que amplia o teto de faturamento do Simples Nacional para até R$ 7 milhões até 2029. Pelas projeções apresentadas pela Fazenda, a proposta tem potencial de gerar uma perda de arrecadação de até R$ 100 bilhões anuais, somando impactos orçamentários sobre a União, governos estaduais e prefeituras. O texto em análise na Câmara dos Deputados fixa reajustes progressivos da última faixa de faturamento dos atuais R$ 4,8 milhões para R$ 5,4 milhões em julho de 2027, R$ 6 milhões em 2028 e R$ 7 milhões em 2029.",
+            "mechanism": "Atualmente, as micro e pequenas empresas que faturam acima de R$ 4,8 milhões anuais são obrigadas a migrar para o Lucro Presumido ou Lucro Real, que possuem alíquotas marginais mais elevadas. O substitutivo de Jorge Goetten propôs compensar a renúncia tributária taxando empresas que contratam Microempreendedores Individuais (MEIs) para coibir a 'pejotização' (troca de empregados por pessoas jurídicas). A equipe econômica refutou essa compensação, apontando que as distorções trabalhistas não compensam nem cobrem a sangria de até R$ 100 bilhões. Durigan sugeriu formalmente à transição a criação de uma secretaria extraordinária para redesenhar a tributação corporativa de forma conjunta entre Simples, Presumido e Real, barrando o texto avulso.",
+            "analysis": "",
+            "impact": "Quem ganha com a matéria são as médias empresas em expansão no topo da faixa de R$ 4,8 milhões, que postergariam a incidência de regimes tributários gerais; quem paga a conta é a arrecadação compartilhada entre Tesouro, estados (ICMS) e municípios (ISS). A barganha oculta reside na tentativa do parlamento de entregar uma pauta de alívio fiscal corporativo antes da troca formal de comando ministerial. O efeito de 2ª ordem para os próximos 3 a 6 meses é a abertura de spreads (diferencial de juros entre ativos) de títulos de longo prazo caso o texto avance, neutralizando a expectativa de relaxamento monetário pelo temor de erosão irreversível da base fiscal da União.",
+            "source_name": "G1 Política / Economia",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Conselho Curador do FGTS reduz juros do Minha Casa, Minha Vida e eleva teto de financiamento para R$ 290 mil",
+            "fact": "Em reunião extraordinária realizada nesta quinta-feira (17/12/2026) sob liderança do ministro do Trabalho e Emprego, Luiz Marinho, o Conselho Curador do FGTS aprovou a redução das taxas de juros para financiamentos habitacionais do Minha Casa, Minha Vida (MCMV) e aumentou os tetos de valor dos imóveis nas Faixas 1 e 2. Para a Faixa 3 (renda familiar mensal entre R$ 5 mil e R$ 7,6 mil), a taxa de juros foi reduzida de 8,16% para 7,5% ao ano. Na modalidade Classe Média (renda até R$ 11,6 mil), o corte foi de 10% para 9% ao ano. O colegiado também aplicou reajuste médio de 7% no teto dos imóveis financiáveis, elevando o limite máximo para até R$ 290 mil em metrópoles com população superior a 750 mil habitantes.",
+            "mechanism": "Antes da resolução, adquirentes da Faixa 3 e Classe Média enfrentavam custo financeiro superior em até 100 pontos-base e limites nominais defasados frente ao aumento do custo da construção civil, travando lançamentos em capitais. Pelas novas diretrizes, o teto sobe para R$ 290 mil em grandes centros urbanos e passa a variar entre R$ 275 mil e R$ 280 mil em municípios de médio porte. Ficam de fora famílias com rendimento bruto superior a R$ 11,6 mil. O texto não informou a data exata em que as novas condições serão implementadas nos sistemas operacionais da Caixa Econômica Federal e dos bancos agentes.",
+            "analysis": "",
+            "impact": "Quem ganha imediatamente são as incorporadoras e construtoras com papéis listados na B3 dedicadas aos segmentos de baixa e média renda, favorecidas pela ampliação do VGV (valor geral de vendas projetado) e pelo aumento na velocidade de vendas das unidades em estoque. Quem financia a flexibilização é o caixa do fundo dos trabalhadores, que assume retornos nominais menores em suas operações de crédito. O efeito de 2ª ordem para os próximos 3 a 6 meses é o estímulo seletivo à atividade do setor imobiliário, reduzindo o impacto recessivo das taxas de juros de mercado sobre a construção civil sem onerar o orçamento primário direto da União.",
+            "source_name": "Agência Brasil / MTE",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml"
+          }
+        ],
+        "connections": [
+          "A estimativa de déficit primário de R$ 50 bi a R$ 60 bi em 2026, explicada pela absorção de R$ 60 bi em subsídios a combustíveis, fundamenta a oposição enfática da Fazenda contra o projeto do Simples Nacional de R$ 100 bi de impacto, blindando a receita fiscal futura.",
+          "Enquanto a Fazenda luta para fechar brechas tributárias e conter despesas em 1,8% real para proteger a solvência soberana, o Conselho do FGTS supre a escassez de crédito privado ao cortar juros habitacionais a até 7,5% a.a., reativando o setor imobiliário na B3 sem gerar despesa primária."
+        ],
+        "memory_radar": [
+          {
+            "title": "Teto do Simples Nacional",
+            "rule": "Limite vigente em R$ 4,8 milhões; projeto legislativo propõe escalonamento a R$ 5,4 mi (2027), R$ 6 mi (2028) e R$ 7 mi (2029) sob custo fiscal estimado de R$ 100 bi/ano",
+            "status": "Em tramitação na Câmara sob resistência formal da Fazenda"
+          },
+          {
+            "title": "Teto de Expansão de Despesas 2027-2030",
+            "rule": "Crescimento real dos gastos da União condicionado ao limite máximo de 1,8% acima da inflação anual",
+            "status": "Projetado pela atual equipe e em transição para o novo ministério"
+          },
+          {
+            "title": "Juros Habitacionais FGTS (Faixa 3 e Classe Média)",
+            "rule": "Taxas regulatórias de 7,5% a.a. (renda até R$ 7,6 mil) e 9,0% a.a. (renda até R$ 11,6 mil), com teto metropolitano de R$ 290 mil",
+            "status": "Aprovado pelo Conselho Curador do FGTS em 17/12/2026"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "31/12/2026",
+            "event": "Encerramento do exercício contábil federal e consolidação do resultado primário de 2026 pelo Tesouro Nacional."
+          },
+          {
+            "date": "01/07/2027",
+            "event": "Marco temporal previsto no substitutivo da Câmara para o primeiro reajuste do teto do Simples a R$ 5,4 milhões, caso haja aprovação legislativa."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "De acordo com os dados apresentados pela Fazenda, qual teria sido o resultado primário do governo em 2026 caso os R$ 60 bilhões em subvenções a combustíveis não tivessem sido desembolsados?",
+              "hint": "Subtraia o impacto das subvenções energéticas do intervalo de déficit de R$ 50 bi a R$ 60 bi informado por Dario Durigan."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a Fazenda rechaça a compensação do projeto do Simples Nacional via tributação de MEIs contratados, considerando a dimensão da renúncia fiscal prevista de R$ 100 bilhões?",
+              "hint": "Analise a assimetria entre a arrecadação tripartite (União, estados e municípios) e o alcance fiscal limitado da fiscalização trabalhista de pejotização."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como a decisão do Conselho do FGTS de reduzir juros habitacionais para 7,5% e 9% e elevar o teto a R$ 290 mil altera a dinâmica das construtoras na B3 em um dia em que o Ibovespa recuou 0,33% sob incertezas fiscais?",
+              "hint": "Avalie o desacoplamento setorial gerado por subsídios direcionados de crédito frente à aversão geral a risco com déficits fiscais persistentes."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 10345,
+          "output_tokens": 9231,
+          "total_tokens": 19576,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-17T21:00:28.273790-03:00"
+    },
     {
       "id": 79,
       "category": "Brasil",
