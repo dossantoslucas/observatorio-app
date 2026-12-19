@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:47:34.750275-03:00",
+  "updated_at": "2026-12-19T06:16:31.037100-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2386,6 +2386,54 @@
       "hint": "Em monitoramento fiscal",
       "interval_days": 1,
       "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 248,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Defesa de Infraestrutura Crítica (CISA)?",
+      "back": "Coordenação intergovernamental de resposta a vulnerabilidades cibernéticas — Status: Operando com capacidade reduzida após demissões e sobrecarga por ataques autônomos",
+      "hint": "Operando com capacidade reduzida após demissões e sobrecarga por ataques autônomos",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 247,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Projeto de Lei SB 27 (Califórnia)?",
+      "back": "Limites de capacidade computacional e reserva mandatória de processamento para segurança — Status: Em tramitação legislativa estadual concomitante a ações de procuradores-gerais",
+      "hint": "Em tramitação legislativa estadual concomitante a ações de procuradores-gerais",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 246,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Controles de Exportação de Hardware (EUA)?",
+      "back": "Bloqueio a intermediários e rastreamento obrigatório de GPUs contra desvios à China — Status: Inclusão de 47 firmas na Entity List e elaboração de regras pelo DoC",
+      "hint": "Inclusão de 47 firmas na Entity List e elaboração de regras pelo DoC",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 245,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Regime Redata (Brasil)?",
+      "back": "Isenção fiscal para data centers condicionada a fontes renováveis ou baixa emissão — Status: Paralisado na Casa Civil por divergência sobre inclusão de usinas a gás natural",
+      "hint": "Paralisado na Casa Civil por divergência sobre inclusão de usinas a gás natural",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
       "review_count": 0,
       "last_result": "new"
     },
