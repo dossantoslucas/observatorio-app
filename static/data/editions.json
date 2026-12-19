@@ -1,6 +1,134 @@
 {
-  "updated_at": "2026-12-18T18:09:48.745484-03:00",
+  "updated_at": "2026-12-19T02:47:34.750275-03:00",
   "editions": [
+    {
+      "id": 85,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-19",
+      "mode": "sabado_sintese",
+      "title": "Observatório 📈 Mercado Financeiro — 19/12/2026",
+      "data": {
+        "subtitle": "🧩 Síntese Semanal & Conexões · 19/12/2026",
+        "priming": [
+          "**Plano Anual de Financiamento 2027:** Tesouro Nacional antecipa PAF estrutural e projeta Dívida Pública Federal de até R$ 11,5 trilhões com necessidade líquida de captação de R$ 2,171 trilhões.",
+          "**Comando Fiscal e Governança no Bradesco:** Luiz Carlos Trabuco assume Ministério da Fazenda sob Orçamento 2027 de R$ 68,7 bilhões em emendas, abrindo espaço para Alexandre Glüher na presidência do conselho do banco."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "165.061 pts (-0,07%)",
+            "Estabilidade defensiva com investidores digerindo a troca ministerial na Fazenda e o PAF 2027."
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,68 (-1,14%)",
+            "Fluxo vendedor forte com alívio cambial após discurso de disciplina orçamentária do Planalto."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 87,80 (+3,56%)",
+            "Salto nas cotações globais pressiona projeções de combustíveis e receitas de royalties da União."
+          ],
+          [
+            "S&P 500",
+            "7.301 pts (+3,33%)",
+            "Forte apetite por risco em Wall Street impulsiona índices acionários globais no encerramento da semana."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Tesouro Nacional antecipa PAF 2027 e projeta Dívida Pública Federal de até R$ 11,5 trilhões",
+            "fact": "O Tesouro Nacional divulgou nesta sexta-feira (18/12/2026) o Plano Anual de Financiamento (PAF) projetando que o estoque da Dívida Pública Federal (DPF) encerrará 2027 entre R$ 10,9 trilhões e R$ 11,5 trilhões, representando uma expansão de até 16,2% frente aos R$ 9,895 trilhões registrados em 16 de dezembro de 2026. A necessidade líquida de financiamento do governo federal para o exercício foi fixada em R$ 2,171 trilhões, com R$ 2,047 trilhões concentrados em vencimentos da dívida interna em mercado. O colchão de liquidez (reserva financeira para honrar compromissos imediatos) fechou em R$ 1,216 trilhão em 11 de dezembro, cobrindo 6,6 meses de vencimentos e compromissos com o Banco Central.",
+            "mechanism": "Historicamente, o PAF era publicado apenas no fim de janeiro com o orçamento já em execução; a partir de agora, a divulgação passa a ser permanentemente antecipada para dezembro antes do início do ano fiscal. Em termos de composição, o Tesouro estabeleceu faixas de 22% a 26% para títulos prefixados (papéis com taxa de juro invariável), 22% a 26% para papéis atrelados a índices de preços (IPCA) e reduziu a fatia de indexados à taxa Selic para uma banda de 47% a 51%. O prazo médio pretendido para a carteira oscilará entre 3,7 e 4,1 anos, com 15% a 19% dos títulos vencendo em até 12 meses. O documento não detalhou os prêmios de risco exigidos nos leilões primários caso o volume de emissões enfrente estresse na curva longa.",
+            "analysis": "",
+            "impact": "A antecipação dá maior previsibilidade a tesourarias de bancos e gestoras de fundos multimercados, mas impõe pressão contratual ao governo: refinanciar R$ 2,047 trilhões em 2027 exigirá demanda constante por títulos públicos em um ambiente onde 47% a 51% do estoque continua indexado à Selic, encarecendo a rolagem a cada aperto monetário. Em 3 a 6 meses, se o apetite por títulos prefixados declinar, o Tesouro será forçado a queimar seu colchão de 6,6 meses ou ampliar a emissão de LFTs (Letras Financeiras do Tesouro), transferindo o custo da dívida diretamente para a oscilação da taxa de curto prazo.",
+            "source_name": "G1 Economia / Tesouro Nacional",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Trabuco assume Fazenda sob Orçamento com R$ 68,7 bi em emendas e Glüher lidera conselho do Bradesco",
+            "fact": "O Bradesco e a Bradespar confirmaram nesta sexta-feira (18/12/2026) que Alexandre da Silva Glüher substituirá Luiz Carlos Trabuco Cappi na presidência dos seus Conselhos de Administração (órgão colegiado que dita diretrizes), após a nomeação de Trabuco para comandar o Ministério da Fazenda no governo federal. A vice-presidência do conselho do banco será exercida por Maurício Machado de Minas. Simultaneamente, o Congresso Nacional concluiu a votação do Orçamento da União de 2027 reservando um recorde de R$ 68,7 bilhões para emendas parlamentares (ante R$ 61 bilhões em 2025), enquanto o presidente Luiz Inácio Lula da Silva discursou ao lado de Trabuco assegurando que o governo cumprirá metas fiscais porque 'ninguém pode gastar mais do que ganha'.",
+            "mechanism": "A transição transfere um banqueiro tradicional com 50 anos de trajetória corporativa diretamente para a gestão fiscal da União. Na ponta privada, Glüher (com experiência prévia na Febraban e Fundo Garantidor de Créditos) e Maurício Minas (integrante do Comitê de Risco da B3) assumem a governança executiva assegurando continuidade de crédito e compliance. Na ponta pública, Trabuco herda a execução do pacote de ajuste fiscal aprovado em duas etapas no Congresso, que combina corte de despesas, limitação de emendas parlamentares e revisão de incentivos fiscais para estancar o crescimento da dívida pública.",
+            "analysis": "",
+            "impact": "A ida de um quadro bancário para a Fazenda reduz o prêmio de risco institucional na B3 e contribui para o recuo do dólar a R$ 5,68 (-1,14%). Contudo, a conta política recai sobre a capacidade de Trabuco de conter o recorde de R$ 68,7 bilhões em emendas parlamentares sem romper com a base congressual. O ponto de fricção para os próximos 3 a 6 meses será a execução orçamentária do primeiro trimestre de 2027: caso as receitas de corte de benefícios não compensem o piso de emendas, Trabuco enfrentará o dilema entre contingenciar verbas discricionárias ou tolerar novo alargamento do déficit.",
+            "source_name": "G1 Política / Economia",
+            "source_url": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml"
+          }
+        ],
+        "connections": [
+          "A necessidade de refinanciamento de R$ 2,047 trilhões da dívida pública em mercado mapeada pelo Tesouro no PAF 2027 depende umbilicalmente da credibilidade fiscal de Luiz Carlos Trabuco à frente da Fazenda para ancorar os juros longos na B3.",
+          "O compromisso discursivo do Planalto contra déficits orçamentários busca reduzir a inclinação da curva de juros no momento em que o Tesouro tenta ampliar a parcela de títulos prefixados para 26% da dívida, aliviando o custo das emissões federais."
+        ],
+        "memory_radar": [
+          {
+            "title": "PAF 2027 e Meta da Dívida",
+            "rule": "Banda de R$ 10,9 tri a R$ 11,5 tri com R$ 2,171 tri em necessidade líquida",
+            "status": "Planejamento estrutural antecipado publicado"
+          },
+          {
+            "title": "Orçamento da União 2027",
+            "rule": "R$ 68,7 bilhões reservados para emendas parlamentares impositivas",
+            "status": "Aprovado pelo Congresso Nacional"
+          },
+          {
+            "title": "Comando da Fazenda e Bradesco",
+            "rule": "Luiz Carlos Trabuco na Fazenda; Alexandre Glüher na presidência do conselho",
+            "status": "Comunicações oficiais concluídas"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "01/01",
+            "event": "Posse de Luiz Carlos Trabuco no Ministério da Fazenda e início do novo exercício fiscal"
+          },
+          {
+            "date": "15/01",
+            "event": "Primeiro leilão tradicional de títulos públicos do Tesouro Nacional sob o novo PAF 2027"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que a manutenção de 47% a 51% da dívida pública atrelada à Selic no PAF 2027 deixa o orçamento federal vulnerável a decisões de política monetária?",
+              "hint": "Observe a parcela de títulos pós-fixados e a velocidade com que variações da taxa básica aumentam as despesas com juros."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que forma o montante recorde de R$ 68,7 bilhões em emendas parlamentares aprovado para 2027 pode colidir com a estratégia do Tesouro de rolar R$ 2,047 trilhões em dívida interna?",
+              "hint": "Analise a rigidez orçamentária imposta por despesas carimbadas frente à necessidade de sinalizar solvência fiscal a investidores institucionais."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como a indicação de um banqueiro como Trabuco para a Fazenda afeta o prêmio de risco dos contratos de juros futuros (DI) e a capacidade do Tesouro de alongar o prazo médio da dívida para 4,1 anos?",
+              "hint": "Conecte o ancoramento das expectativas de inflação e déficit à inclinação dos vértices intermediários e longos da curva de juros."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "🧩 Síntese Semanal & Conexões",
+        "usage": {
+          "input_tokens": 12164,
+          "output_tokens": 5056,
+          "total_tokens": 17220,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-19T02:47:34.742842-03:00"
+    },
     {
       "id": 84,
       "category": "Brasil",

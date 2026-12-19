@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:09:48.745484-03:00",
+  "updated_at": "2026-12-19T02:47:34.750275-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2386,6 +2386,42 @@
       "hint": "Em monitoramento fiscal",
       "interval_days": 1,
       "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 244,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Comando da Fazenda e Bradesco?",
+      "back": "Luiz Carlos Trabuco na Fazenda; Alexandre Glüher na presidência do conselho — Status: Comunicações oficiais concluídas",
+      "hint": "Comunicações oficiais concluídas",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 243,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Orçamento da União 2027?",
+      "back": "R$ 68,7 bilhões reservados para emendas parlamentares impositivas — Status: Aprovado pelo Congresso Nacional",
+      "hint": "Aprovado pelo Congresso Nacional",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 242,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: PAF 2027 e Meta da Dívida?",
+      "back": "Banda de R$ 10,9 tri a R$ 11,5 tri com R$ 2,171 tri em necessidade líquida — Status: Planejamento estrutural antecipado publicado",
+      "hint": "Planejamento estrutural antecipado publicado",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
       "review_count": 0,
       "last_result": "new"
     }
