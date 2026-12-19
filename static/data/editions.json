@@ -1,6 +1,177 @@
 {
-  "updated_at": "2026-12-19T06:16:31.037100-03:00",
+  "updated_at": "2026-12-19T08:01:17.340939-03:00",
   "editions": [
+    {
+      "id": 87,
+      "category": "Geopolitica",
+      "date": "2026-12-19",
+      "mode": "sabado_sintese",
+      "title": "Observatório 🌍 Geopolítica — 19/12/2026",
+      "data": {
+        "subtitle": "🧩 Síntese Semanal & Conexões · 19/12/2026",
+        "priming": [
+          "**Mar Negro e Ponte da Crimeia:** drones atingem ligação russa e 3 navios em águas romenas; 18 cargueiros atacados em 10 semanas.",
+          "**Impasse inédito na ONU:** após 11 rodadas travadas por vetos, Conselho negocia mandato interino de 2 meses para Catherine Pollard.",
+          "**Eixo Coreia do Norte–EUA:** Trump projeta cúpula com Kim Jong-un em 2027, cita 57 ogivas e articula tema com Xi Jinping e Lee Jae-myung.",
+          "**Segurança operacional e Venezuela:** militar dos EUA é condenado por lucrar US$ 400 mil em apostas sobre captura de Maduro na Polymarket."
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Mar Negro & Crimeia",
+            "3 navios na Romênia; 18 em 10 sem.",
+            "Escalada ameaça rota de grãos e testa segurança da OTAN pré-tréguas."
+          ],
+          [
+            "ONU & Conselho (P5)",
+            "11 rodadas sem acordo; prazo 31/12",
+            "Vacância inédita força gestão contábil interina de 2 meses."
+          ],
+          [
+            "Península Coreana",
+            "Cúpula 2027; 57 armas nucleares",
+            "EUA tratam Pyongyang como nuclear; Kim se apoia em China e Rússia."
+          ],
+          [
+            "OPSEC Militar (EUA)",
+            "US$ 400 mil (R$ 2,26 mi) na Polymarket",
+            "Apostas pré-incursão na Venezuela expõem planos sigilosos no mercado."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 87,80 (+3.56%)",
+            "Forte alta precifica prêmio de risco marítimo e logístico global."
+          ],
+          [
+            "Bolsas (EUA / BR)",
+            "S&P 500: 7.301 pts (+3.33%) | Ibov: 165.061 pts (-0.07%)",
+            "Rali em Nova York contrasta com leve realização na bolsa brasileira."
+          ],
+          [
+            "Câmbio (USD/BRL)",
+            "R$ 5,68 (-1.14%)",
+            "Real se fortalece acompanhando apetite externo de risco."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Ucrânia ataca Ponte da Crimeia e drones russos atingem navios em águas da Romênia",
+            "fact": "Drones ucranianos atingiram na madrugada de sexta-feira (18/12) a Ponte da Crimeia (19 km), paralisando temporariamente o tráfego ferroviário um mês após o colapso de trecho rodoviário e de um arco nos dias 16 e 17/11/2026. No mesmo dia, ataques russos com drones atingiram 3 navios mercantes em águas territoriais da Romênia no Mar Negro (totalizando 18 cargueiros atingidos em 10 semanas), deixando o capitão de uma embarcação desaparecido, forçando o envio de caças romenos e coincidindo com apagões na Crimeia, Kherson e Zaporizhzhia, onde bombardeios russos mataram 1 pessoa e feriram ao menos 3.",
+            "mechanism": "Moscou controla cerca de 20% do território ucraniano e depende da ponte inaugurada em 2018 e de um corredor terrestre por Donetsk e Zaporizhzhia para mover tropas, combustível e armas, embora o vice-premiê russo Marat Khusnullin tenha negado dano estrutural crítico nesta ofensiva. No mar, após o encerramento do acordo de grãos de julho de 2022 e ataques ao porto de Odesa, a rota costeira por Romênia e Bulgária virou o principal escoadouro agrícola da Ucrânia; Moscou justifica os bombardeios alegando transporte de carga de uso dual (bens civis com aplicação militar), rejeita um cessar-fogo naval pedido por EUA e UE e protocolou na ONU denúncia contra abordagens de navios russos por países europeus e pelo Reino Unido. As fontes não detalham as condições nem os mecanismos de verificação das três breves tréguas previstas para Natal e Ano Novo na próxima semana.",
+            "analysis": "",
+            "impact": "Exportadores ucranianos e seguradoras marítimas absorvem o encarecimento do prêmio de risco marítimo (sobrepreço do seguro contra ataques), enquanto a Romênia — membro da OTAN — enfrenta ameaça direta à navegação em suas águas antes mesmo do início das tréguas festivas. A alta do Petróleo Brent para US$ 87,80 (+3.56%) acompanha o agravamento dos riscos de transporte energético e de cargas na bacia do Mar Negro. Em 3 a 6 meses, a combinação de desgaste contínuo na logística russa da Crimeia e bloqueio naval de fato tende a inviabilizar tréguas duradouras e gerar volatilidade adicional em fretes e commodities agrícolas, afetando diretamente a formação de preços externos para o agronegócio brasileiro.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Impasse entre potências leva Conselho de Segurança da ONU a negociar mandato interino inédito",
+            "fact": "Diante do fracasso de 11 rodadas informais de votação para escolher o sucessor de António Guterres — cujo mandato termina em 31/12/2026 —, o Conselho de Segurança da ONU passou a discutir nesta sexta-feira (18/12) a nomeação inédita de uma secretária-geral interina. O embaixador do Panamá, Eloy Alfaro de Alba, marcou nova reunião para segunda-feira (21/12) após consultas às capitais, tendo como principal nome a guianense Catherine Pollard (66 anos), atual subsecretária-geral para Estratégia de Gestão, Políticas e Conformidade.",
+            "mechanism": "Como a Carta das Nações Unidas não prevê regras para vacância no comando, o Conselho estuda um mandato provisório de 2 meses, prorrogáveis, enquanto tenta superar os bloqueios entre os cinco membros permanentes (EUA, Rússia, China, Reino Unido e França). Candidatas de peso como a diplomata dos Emirados Árabes Unidos Lana Nusseibeh e a ex-vice-presidente da Costa Rica Rebeca Grynspan esbarraram no poder de veto (direito de bloqueio unilateral no Conselho) de ao menos uma potência. Contadora de carreira na ONU desde 1989, Pollard teria perfil voltado exclusivamente a manter a máquina administrativa em meio a uma crise de liquidez (falta de caixa para despesas correntes) agravada por cortes orçamentários dos EUA; as fontes não revelam qual membro permanente vetou as candidatas nem se há acordo prévio sobre o rito de eventual prorrogação.",
+            "analysis": "",
+            "impact": "As cinco potências com assento permanente preservam o poder de barrar nomes desalinhados sem assumir o ônus imediato de paralisar a folha operacional da ONU, ao passo que países emergentes e blocos regionais perdem representatividade na transição de 2027. Um comando puramente contábil e temporário esvazia ainda mais a capacidade de mediação da organização em guerras ativas nos próximos 3 a 6 meses, transferindo decisões sobre sanções e cessar-fogos para canais bilaterais ou cúpulas fechadas entre Washington, Pequim e Moscou — reduzindo o peso institucional de fóruns multilaterais usados pela diplomacia brasileira.",
+            "source_name": "G1 / Reuters",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/18/em-cenario-inedito-onu-deve-nomear-governo-interino-apos-impasse-sobre-secretario-geral.ghtml"
+          },
+          {
+            "tag": "ESTRATÉGICO",
+            "title": "Trump projeta cúpula com Kim Jong-un em 2027 e pressiona eixo entre Seul e Pequim",
+            "fact": "Durante encontro nesta sexta-feira (18/12) com o presidente sul-coreano Lee Jae-myung, o presidente americano Donald Trump declarou planejar uma reunião com o líder norte-coreano Kim Jong-un em 2027 e defendeu diálogo direto entre as duas Coreias, além de mencionar ameaça de retirar tropas americanas da Coreia do Sul segundo cobertura cruzada. Trump voltou a tratar a Coreia do Norte como potência nuclear — citando em agosto um estoque de 57 armas nucleares — e relatou ter tratado do dossiê norte-coreano com Xi Jinping em jantar na terça-feira (15/12).",
+            "mechanism": "Ao contrário das cúpulas de 2018 e 2019, que fracassaram diante da exigência de desnuclearização total, a Casa Branca adota o reconhecimento de fato da capacidade atômica de Pyongyang, postura rejeitada por aliados ocidentais e asiáticos. Do outro lado, Kim reduziu a necessidade de alívio imediato de sanções americanas ao fortalecer o comércio e a cooperação com Rússia e China — coroada no fim de novembro pela primeira visita de Estado (viagem oficial de mais alto nível) de um líder norte-coreano à China desde 1982 e pelo segundo encontro do ano com Xi. A missão norte-coreana na ONU não comentou o anúncio, e as fontes não informam data específica de 2027 nem eventuais concessões discutidas entre Trump e Xi.",
+            "analysis": "",
+            "impact": "Kim Jong-un capitaliza legitimidade diplomática e fôlego econômico via eixo Pequim–Moscou sem desmontar ogivas, enquanto a Coreia do Sul paga o custo de insegurança diante da retórica de retirada militar americana e da normalização do status nuclear do Norte. O incentivo oculto de Trump é utilizar a reaproximação com Pyongyang como peça de barganha nas negociações estratégicas mais amplas com a China sobre o Indo-Pacífico; em 3 a 6 meses, essa flexibilização tende a impulsionar debates sobre dissuasão nuclear (capacidade de impedir ataque por retaliação) própria em Seul e Tóquio.",
+            "source_name": "G1 / Reuters",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/18/trump-diz-que-vai-se-reunir-com-kim-jong-un-da-coreia-do-norte-em-2027.ghtml"
+          },
+          {
+            "tag": "RELEVANTE",
+            "title": "Condenação por apostas na captura de Maduro expõe brecha de sigilo militar nos EUA",
+            "fact": "Um júri federal em Nova York condenou nesta sexta-feira (18/12) Gannon Ken Van Dyke (38 anos), integrante das Forças Especiais do Exército dos EUA desde 2008, por fraude eletrônica (uso ilícito de meios digitais financeiros) após lucrar mais de US$ 400 mil (R$ 2,26 milhões) com 13 apostas na plataforma Polymarket sobre a captura de Nicolás Maduro e Cilia Flores ocorrida em 03/01/2026. Van Dyke participou do planejamento da incursão, da execução e da escolta do casal em navio da Marinha americana, mas foi absolvido de outras quatro acusações — incluindo roubo e uso ilegal de informação sigilosa — e aguarda sentença com pena máxima de até 20 anos.",
+            "mechanism": "O militar criou conta na Polymarket em 26/12/2025 e comprou contratos binários entre 27/12/2025 e 02/01/2026, encerrando a conta após liquidar os ganhos da operação militar. A defesa argumentou que o Exército dos EUA só instituiu política formal proibindo militares de operar em mercados de previsão (plataformas de contratos sobre eventos futuros) em fevereiro de 2026 — após a captura — e sustentou uso de notícias públicas e postagens de Donald Trump, tese suficiente para livrar o réu das acusações de violação de sigilo e fraude de commodities. As fontes não indicam se outros militares participaram das operações financeiras nem se o fluxo de apostas gerou alerta prévio em Caracas.",
+            "analysis": "",
+            "impact": "Plataformas financeiras de previsão ganham notoriedade e liquidez ligadas a choques geopolíticos, enquanto o Pentágono paga o custo de vulnerabilidade em segurança operacional (sigilo tático de planos militares em curso) ao constatar planos de guerra convertidos em sinais públicos negociáveis antes da ação. Nos próximos 3 a 6 meses, o precedente deve acelerar restrições regulatórias em Washington e estimular serviços de inteligência estrangeiros — inclusive na América do Sul, Rússia e China — a monitorar picos anômalos nesses mercados como indicador antecipado de operações americanas.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "connections": [
+          "A paralisia do Conselho de Segurança da ONU (11 rodadas sem acordo e negociação de mandato contábil interino) confirma o enfraquecimento da governança multilateral já exposto nesta semana na Declaração de Doral (G20), deixando crises como Mar Negro e Coreia do Norte dependentes de acertos diretos entre Washington, Pequim e Moscou.",
+          "Os ataques a 18 navios mercantes em 10 semanas no Mar Negro — incluindo 3 em águas da Romênia — e a ofensiva contra a Ponte da Crimeia reintroduzem prêmio de risco energético e logístico antes das tréguas de fim de ano, impulsionando o Petróleo Brent a US$ 87,80 (+3.56%) após a queda registrada no início da semana.",
+          "A aproximação econômica e diplomática de Kim Jong-un com China e Rússia reduz a eficácia das sanções ocidentais e empurra Trump a tratar Pyongyang como potência de 57 ogivas, no mesmo ciclo semanal em que potências europeias como a Alemanha reforçam sua aproximação ao guarda-chuva nuclear francês."
+        ],
+        "memory_radar": [
+          {
+            "title": "Vacância na Secretaria-Geral da ONU",
+            "rule": "A Carta da ONU não prevê substituição temporária; mandato de António Guterres termina em 31/12/2026 após 11 rodadas bloqueadas por vetos no P5.",
+            "status": "Conselho discute mandato interino de 2 meses para Catherine Pollard em reunião marcada para 21/12."
+          },
+          {
+            "title": "Corredor Agrícola do Mar Negro",
+            "rule": "Sem o acordo de grãos de 2022 e com Odesa danificada, exportações ucranianas escoam pela costa de Romênia e Bulgária sob risco de drones (18 navios atingidos em 10 semanas).",
+            "status": "Rússia rejeita cessar-fogo naval proposto por EUA/UE e denuncia abordagens europeias na ONU."
+          },
+          {
+            "title": "Eixo Nuclear na Península Coreana",
+            "rule": "Washington estima 57 armas nucleares em Pyongyang; integração comercial com China e Rússia enfraqueceu alavancagem de sanções americanas.",
+            "status": "Trump projeta cúpula com Kim Jong-un para 2027 após diálogo com Xi Jinping (15/12) e Lee Jae-myung (18/12)."
+          },
+          {
+            "title": "Proibição Militar em Mercados de Previsão",
+            "rule": "Exército dos EUA vetou participação de militares em plataformas de previsão apenas em fevereiro de 2026, após a captura de Maduro em 03/01/2026.",
+            "status": "Condenação por fraude eletrônica (US$ 400 mil na Polymarket) abre precedente penal mesmo sem condenação por quebra de sigilo."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "21/12",
+            "event": "Conselho de Segurança da ONU se reúne para buscar consenso sobre nomeação de secretário-geral interino."
+          },
+          {
+            "date": "31/12",
+            "event": "Término oficial do mandato de António Guterres como secretário-geral da ONU."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que Gannon Van Dyke foi absolvido das quatro acusações ligadas ao uso e roubo de informação sigilosa sobre a captura de Maduro em 03/01/2026, sendo condenado apenas por fraude eletrônica pelos US$ 400 mil ganhos na Polymarket?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Considerando o ataque a 18 navios no Mar Negro em 10 semanas (3 deles em águas da Romênia) e a alta do Petróleo Brent para US$ 87,80 (+3.56%), qual efeito de 2ª ordem essa escalada marítima gera nos custos de escoamento de grãos da Ucrânia e na posição comercial de exportadores como o Brasil?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Ao cruzar o impasse de 11 rodadas na ONU (que caminha para uma chefia administrativa interina de 2 meses) com o anúncio de Trump de buscar cúpula com Kim Jong-un em 2027 tratando Pyongyang como detentora de 57 armas nucleares, como a paralisia multilateral altera a alavancagem estratégica de China e Rússia?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "🧩 Síntese Semanal & Conexões",
+        "usage": {
+          "input_tokens": 23298,
+          "output_tokens": 13436,
+          "total_tokens": 36734,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-19T08:01:17.328640-03:00"
+    },
     {
       "id": 86,
       "category": "Industria_e_Tecnologia",

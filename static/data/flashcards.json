@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:16:31.037100-03:00",
+  "updated_at": "2026-12-19T08:01:17.340939-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2386,6 +2386,54 @@
       "hint": "Em monitoramento fiscal",
       "interval_days": 1,
       "next_review": "2026-12-18",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 252,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Proibição Militar em Mercados de Previsão?",
+      "back": "Exército dos EUA vetou participação de militares em plataformas de previsão apenas em fevereiro de 2026, após a captura de Maduro em 03/01/2026. — Status: Condenação por fraude eletrônica (US$ 400 mil na Polymarket) abre precedente penal mesmo sem condenação por quebra de sigilo.",
+      "hint": "Condenação por fraude eletrônica (US$ 400 mil na Polymarket) abre precedente penal mesmo sem condenação por quebra de sigilo.",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 251,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Eixo Nuclear na Península Coreana?",
+      "back": "Washington estima 57 armas nucleares em Pyongyang; integração comercial com China e Rússia enfraqueceu alavancagem de sanções americanas. — Status: Trump projeta cúpula com Kim Jong-un para 2027 após diálogo com Xi Jinping (15/12) e Lee Jae-myung (18/12).",
+      "hint": "Trump projeta cúpula com Kim Jong-un para 2027 após diálogo com Xi Jinping (15/12) e Lee Jae-myung (18/12).",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 250,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Corredor Agrícola do Mar Negro?",
+      "back": "Sem o acordo de grãos de 2022 e com Odesa danificada, exportações ucranianas escoam pela costa de Romênia e Bulgária sob risco de drones (18 navios atingidos em 10 semanas). — Status: Rússia rejeita cessar-fogo naval proposto por EUA/UE e denuncia abordagens europeias na ONU.",
+      "hint": "Rússia rejeita cessar-fogo naval proposto por EUA/UE e denuncia abordagens europeias na ONU.",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 249,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-19",
+      "front": "O que você precisa lembrar sobre: Vacância na Secretaria-Geral da ONU?",
+      "back": "A Carta da ONU não prevê substituição temporária; mandato de António Guterres termina em 31/12/2026 após 11 rodadas bloqueadas por vetos no P5. — Status: Conselho discute mandato interino de 2 meses para Catherine Pollard em reunião marcada para 21/12.",
+      "hint": "Conselho discute mandato interino de 2 meses para Catherine Pollard em reunião marcada para 21/12.",
+      "interval_days": 1,
+      "next_review": "2026-12-19",
       "review_count": 0,
       "last_result": "new"
     },
