@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:01:17.340939-03:00",
+  "updated_at": "2026-12-20T01:56:39.410592-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2518,6 +2518,42 @@
       "hint": "Planejamento estrutural antecipado publicado",
       "interval_days": 1,
       "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 255,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-20",
+      "front": "O que você precisa lembrar sobre: PIS/Cofins e IPI Transitórios?",
+      "back": "Manutenção da cobrança regular até 28 de fevereiro de 2027 — Status: Termo aditivo proposto pela AGU e Fazenda",
+      "hint": "Termo aditivo proposto pela AGU e Fazenda",
+      "interval_days": 1,
+      "next_review": "2026-12-20",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 254,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-20",
+      "front": "O que você precisa lembrar sobre: Jornada Trabalhista 5x2?",
+      "back": "Exigência de dois descansos semanais com impacto projetado de +6,2% na folha do agro — Status: Vigência iniciada em 16/12/2026",
+      "hint": "Vigência iniciada em 16/12/2026",
+      "interval_days": 1,
+      "next_review": "2026-12-20",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 253,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-20",
+      "front": "O que você precisa lembrar sobre: Transição CBS / IBS?",
+      "back": "Alíquota federal da CBS em 10,5% e IBS estadual em 0,1% propostos para março de 2027 — Status: Acordo sob homologação judicial no STF",
+      "hint": "Acordo sob homologação judicial no STF",
+      "interval_days": 1,
+      "next_review": "2026-12-20",
       "review_count": 0,
       "last_result": "new"
     }

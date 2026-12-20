@@ -1,6 +1,137 @@
 {
-  "updated_at": "2026-12-19T08:01:17.340939-03:00",
+  "updated_at": "2026-12-20T01:56:39.410592-03:00",
   "editions": [
+    {
+      "id": 88,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-20",
+      "mode": "domingo_auditoria",
+      "title": "Observatório 📈 Mercado Financeiro — 20/12/2026",
+      "data": {
+        "subtitle": "🔎 Auditoria Semanal & Preparação · 20/12/2026",
+        "priming": [
+          "**Transição da Reforma Tributária:** Ministério da Fazenda e Comitê Gestor propõem ao STF adiar início pleno da CBS e Imposto Seletivo para 1º de março de 2027, mantendo PIS/Cofins por mais 60 dias no regime transitório.",
+          "**Impacto Trabalhista no Agronegócio:** Implementação da jornada 5x2 eleva custo de folha do setor em 6,2% e exige 313,5 mil contratações, pressionando custos de produção e repasse de preços ao consumidor."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "165.061 pts (-0.07%)",
+            "Estabilidade no suporte histórico de 165 mil pontos com ajuste de posições defensivas no encerramento semanal."
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,68 (-1.14%)",
+            "Arrefecimento cambial reflete alívio com prorrogação de prazos de adaptação fiscal para o setor produtivo."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 87,80 (+3.56%)",
+            "Forte avanço da commodity sustenta receitas de petroleiras e adiciona pressão sobre paridade de importação de combustíveis."
+          ],
+          [
+            "S&P 500",
+            "7.301 pts (+3.33%)",
+            "Rali em Wall Street amplia apetite por risco global, compensando pressões domésticas de custo operacional."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Governo propõe ao STF prorrogar transição da CBS para março de 2027 sob encerramento de prazos no Simples Nacional",
+            "fact": "O Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do Imposto sobre Bens e Serviços (IBS) fecharam acordo com as confederações patronais (CNI, CNC, CNA e CNT) para propor ao Supremo Tribunal Federal (STF) o adiamento da cobrança plena da Contribuição sobre Bens e Serviços (CBS) e do Imposto Seletivo de 1º de janeiro para 1º de março de 2027. A decisão coincide com o encerramento do prazo fatal, em 20 de dezembro de 2026, para micro e pequenas empresas optantes pelo Simples Nacional cancelarem de forma irretratável sua adesão ao regime regular ou ao recolhimento unificado de IBS/CBS.",
+            "mechanism": "Caso o plenário do STF homologue o acordo, janeiro e fevereiro de 2027 funcionarão como período exclusivo de testes e conformidade sem penalidades tributárias. PIS, Cofins, IPI e IOF-Seguros permanecem em vigor e exigíveis até 28 de fevereiro de 2027, postergando o cancelamento dessas contribuições e adiando a alíquota de 10,5% da CBS fixada pelo Senado. No Simples Nacional, negócios que vendem para outras pessoas jurídicas (B2B) tiveram até este domingo para optar pelo regime regular de cálculo separado, assegurando repasse integral de créditos tributários aos clientes compradores, enquanto o comércio direto ao consumidor (B2C) tendeu a permanecer no Documento de Arrecadação do Simples Nacional (DAS) simplificado, sem direito a créditos maiores.",
+            "analysis": "",
+            "impact": "Grandes redes corporativas e médias empresas ganham 60 dias de margem operacional para parametrizar softwares de faturamento eletrônico (ERP), evitando autuações imediatas por inconsistências sistêmicas. Em contrapartida, departamentos contábeis e pequenas firmas assumem maior custo de assessoria fiscal para recalcular projeções de margem líquida sob regimes híbridos. Nos próximos 3 a 6 meses, a postergação da CBS evita repique inflacionário súbito nos índices de preços ao consumidor (IPCA) em janeiro, mas adia o fechamento definitivo das planilhas de precificação e o fluxo de caixa do primeiro trimestre de 2027.",
+            "source_name": "G1 Economia",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Escala 5x2 impõe alta de 6,2% na folha do agronegócio e projeta contratação de 313,5 mil vagas",
+            "fact": "A implementação da escala de trabalho 5x2, iniciada em 16 de dezembro de 2026, demandará a contratação de aproximadamente 313,5 mil trabalhadores em tempo integral no agronegócio brasileiro para manter o volume atual de produção, segundo estudo técnico da Fundação Getulio Vargas (FGV Agro). A nova jornada provocará um acréscimo médio de 6,2% nos custos diretos de folha de pagamento do setor, que conta com 5,1 milhões de trabalhadores com carteira assinada dentro de um universo total de 13,3 milhões de ocupados.",
+            "mechanism": "O agronegócio opera sob ciclos biológicos ininterruptos em pecuária de leite, suinocultura, avicultura e picos sazonais de colheita em grãos (soja, milho, arroz e algodão), onde as jornadas de campo superam a média urbana. Como a redução para dois dias de descanso semanal não permite paralisar o trato animal ou a janela climática de colheita, produtores rurais são compelidos a reorganizar escalas de revezamento, elevar turnos de contratação ou expandir o volume de horas extras e adicionais noturnos (pagamento adicional por trabalho entre 21h e 5h na lavoura). Em propriedades leiteiras e lavouras temporárias, produtores relatam aumentos imediatos de até 60 horas extras mensais por funcionário.",
+            "analysis": "",
+            "impact": "Trabalhadores rurais formais conquistam ampliação no tempo de repouso, enquanto cooperativas e produtores intensivos em mão de obra arcam com compressão direta de margem operacional bruta. Para equilibrar o caixa, o setor agropecuário planeja repassar o aumento de despesas aos preços finais no atacado, gerando pressão de custos sobre alimentos in natura nas leituras do IPCA ao longo do primeiro semestre de 2027. Paralelamente, analistas alertam para o efeito colateral de estímulo à informalidade na contratação de diaristas temporários fora dos limites formais da Consolidação das Leis do Trabalho (CLT).",
+            "source_name": "G1 Agro",
+            "source_url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/escala-5x2-no-agronegocio-pode-criar-300-mil-novos-postos-de-trabalho-e-aumentar-custos-de-producao-diz-estudo.ghtml"
+          }
+        ],
+        "connections": [
+          "A prorrogação da vigência da CBS para 1º de março de 2027 alivia a pressão inflacionária de curto prazo na cadeia de suprimentos e serviços industriais, atuando como amortecedor financeiro temporário para empresas que, concomitantemente, enfrentam encarecimento estrutural de mão de obra provocado pela escala 5x2 no agronegócio e no setor de insumos alimentícios."
+        ],
+        "memory_radar": [
+          {
+            "title": "Transição CBS / IBS",
+            "rule": "Alíquota federal da CBS em 10,5% e IBS estadual em 0,1% propostos para março de 2027",
+            "status": "Acordo sob homologação judicial no STF"
+          },
+          {
+            "title": "Jornada Trabalhista 5x2",
+            "rule": "Exigência de dois descansos semanais com impacto projetado de +6,2% na folha do agro",
+            "status": "Vigência iniciada em 16/12/2026"
+          },
+          {
+            "title": "PIS/Cofins e IPI Transitórios",
+            "rule": "Manutenção da cobrança regular até 28 de fevereiro de 2027",
+            "status": "Termo aditivo proposto pela AGU e Fazenda"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "20/12",
+            "event": "Encerramento do prazo para micro e pequenas empresas cancelarem opção pelo IBS/CBS no Simples Nacional"
+          },
+          {
+            "date": "01/01",
+            "event": "Início do ano fiscal de 2027 e produção de efeitos cadastrais do Simples Nacional"
+          },
+          {
+            "date": "01/03",
+            "event": "Previsão do acordo judicial para entrada em vigor plena da CBS e do Imposto Seletivo"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é a contrapartida fiscal imediata estabelecida pelo acordo entre Ministério da Fazenda e STF para prorrogar os testes da reforma tributária até março de 2027?",
+              "hint": "Observe a situação de cobrança de PIS, Cofins e IPI durante o primeiro bimestre de 2027."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que forma a escolha de uma pequena empresa pelo regime regular de IBS/CBS afeta sua competitividade em relação a clientes corporativos versus consumidores finais?",
+              "hint": "Analise a capacidade de apropriação de créditos fiscais de PIS/Cofins ou CBS na cadeia B2B comparada ao varejo B2C."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como o aumento de 6,2% nos custos trabalhistas do agronegócio combinado à manutenção dos tributos antigos (PIS/Cofins) até março de 2027 influencia as expectativas de inflação de alimentos e a curva de juros no Brasil?",
+              "hint": "Conecte custos inelásticos da colheita/pecuária, atraso na desoneração em cascata e repasse ao IPCA no 1T27."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "🔎 Auditoria Semanal & Preparação",
+        "usage": {
+          "input_tokens": 13645,
+          "output_tokens": 3653,
+          "total_tokens": 17298,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-20T01:56:39.398030-03:00"
+    },
     {
       "id": 87,
       "category": "Geopolitica",
