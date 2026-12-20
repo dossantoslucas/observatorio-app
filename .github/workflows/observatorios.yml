@@ -1,4 +1,4 @@
-name: Observatórios Diários (Madrugada 00h17+ Hydrogen & 3.8 Flash)
+name: Observatórios Diários (18h17–08h17 de 1h em 1h · Hydrogen & 3.8 Flash)
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
@@ -10,13 +10,11 @@ on:
       - 'static/**'
       - '.github/workflows/observatorios.yml'
   schedule:
-    # Usamos apenas 3 expressões compactas nos minutos :17 e :52 (longe do congestionamento de :00 e :30 do GitHub Actions!):
-    # 1) Meia-noite até 04h52 BRT (03:17–07:52 UTC): 10 tiros Pré-Reset usando a SOBRA da cota do dia anterior antes de zerar às 05h00 BRT!
-    - cron: '17,52 3-7 * * *'
-    # 2) 05h17 até 08h52 BRT (08:17–11:52 UTC): 8 janelas Pós-Reset com a cota nova 20/20 (Califórnia 00h17–03h52 dormindo)
-    - cron: '17,52 8-11 * * *'
-    # 3) 21h52 e 22h52 BRT (00:52 e 01:52 UTC): +2 janelas Pós-Reset de repescagem noturna (fechando exatas 8 + 2 = 10 janelas pós-reset = máx 20 fichas!)
-    - cron: '52 0-1 * * *'
+    # 1 única expressão cron de 1h em 1h das 18h17 até 08h17 BRT (sempre no minuto :17, fora do pico comercial 09h–18h BRT):
+    # - 18h17–23h17 BRT (21:17–02:17 UTC): 6 janelas noturnas Pós-Reset
+    # - 00h17–04h17 BRT (03:17–07:17 UTC): 5 janelas bônus Pré-Reset (usam sobra antes de zerar às 05h00 BRT)
+    # - 05h17–08h17 BRT (08:17–11:17 UTC): 4 janelas matinais Pós-Reset (4 manhã + 6 noite = 10 janelas pós-reset = máx 20 fichas!)
+    - cron: '17 0-11,21-23 * * *'
   workflow_dispatch:
     inputs:
       slot:
