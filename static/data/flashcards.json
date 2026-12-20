@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:56:39.410592-03:00",
+  "updated_at": "2026-12-20T13:10:01.643334-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2518,6 +2518,42 @@
       "hint": "Planejamento estrutural antecipado publicado",
       "interval_days": 1,
       "next_review": "2026-12-19",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 258,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-20",
+      "front": "O que você precisa lembrar sobre: Jurisprudência CLT de IA Generativa?",
+      "back": "Legalidade probatória condicionada a hardware corporativo, aviso prévio e escopo estrito — Status: Fixada em 3 de 4 precedentes trabalhistas em SP em dez/2026",
+      "hint": "Fixada em 3 de 4 precedentes trabalhistas em SP em dez/2026",
+      "interval_days": 1,
+      "next_review": "2026-12-20",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 257,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-20",
+      "front": "O que você precisa lembrar sobre: Restrição de Pré-Treinamento no Opus?",
+      "back": "Bloqueio a pesquisas de LLMs externas visando compute multipliers — Status: Implementação técnica anunciada pela Anthropic em 19/12/2026",
+      "hint": "Implementação técnica anunciada pela Anthropic em 19/12/2026",
+      "interval_days": 1,
+      "next_review": "2026-12-20",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 256,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-20",
+      "front": "O que você precisa lembrar sobre: Precificação Algorítmica em NYC?",
+      "back": "Banimento de vigilância tarifária por perfil individualizado em vigor em dezembro de 2027 — Status: Vigente localmente após veto de Hochul ao texto estadual em 19/12/2026",
+      "hint": "Vigente localmente após veto de Hochul ao texto estadual em 19/12/2026",
+      "interval_days": 1,
+      "next_review": "2026-12-20",
       "review_count": 0,
       "last_result": "new"
     },
