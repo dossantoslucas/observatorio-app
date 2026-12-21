@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:10:01.643334-03:00",
+  "updated_at": "2026-12-21T04:18:08.814708-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2590,6 +2590,42 @@
       "hint": "Acordo sob homologação judicial no STF",
       "interval_days": 1,
       "next_review": "2026-12-20",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 261,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-21",
+      "front": "O que você precisa lembrar sobre: Logística Rodoviária Nível 4 (Kodiak/Ikea)?",
+      "back": "Operação regular de frete rodoviário autônomo em rodovias interestaduais sem condutor de segurança humano na cabine. — Status: Em operação comercial ativa no Texas desde dezembro de 2026.",
+      "hint": "Em operação comercial ativa no Texas desde dezembro de 2026.",
+      "interval_days": 1,
+      "next_review": "2026-12-21",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 260,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-21",
+      "front": "O que você precisa lembrar sobre: Lei MATCH?",
+      "back": "Mecanismo de retaliação comercial contra aliados dos EUA que exportarem maquinário de semicondutores e chips avançados a Pequim. — Status: Aprovado no Senado; enfrenta oposição diplomática formal da União Europeia e Países Baixos.",
+      "hint": "Aprovado no Senado; enfrenta oposição diplomática formal da União Europeia e Países Baixos.",
+      "interval_days": 1,
+      "next_review": "2026-12-21",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 259,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-21",
+      "front": "O que você precisa lembrar sobre: CHIP Security Act?",
+      "back": "Obrigação legal de rastreamento de localização e fiscalização ativa contra o desvio de semicondutores de IA de alta performance para a China. — Status: Aprovado no Senado; aguarda análise na Câmara dos Representantes.",
+      "hint": "Aprovado no Senado; aguarda análise na Câmara dos Representantes.",
+      "interval_days": 1,
+      "next_review": "2026-12-21",
       "review_count": 0,
       "last_result": "new"
     }
