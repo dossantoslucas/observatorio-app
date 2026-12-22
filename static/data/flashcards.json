@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T04:18:08.814708-03:00",
+  "updated_at": "2026-12-21T23:43:20.324353-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2590,6 +2590,54 @@
       "hint": "Acordo sob homologação judicial no STF",
       "interval_days": 1,
       "next_review": "2026-12-20",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 265,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-21",
+      "front": "O que você precisa lembrar sobre: Regra de Transição Excepcional na ONU?",
+      "back": "Carta da ONU não prevê vacância; após 11 votações barradas por vetos de EUA, Rússia e Reino Unido, Conselho recomendou mandato-tampão de 60 dias a Catherine Pollard. — Status: Dependente de voto da Assembleia Geral antes de 31/12/2026",
+      "hint": "Dependente de voto da Assembleia Geral antes de 31/12/2026",
+      "interval_days": 1,
+      "next_review": "2026-12-21",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 264,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-21",
+      "front": "O que você precisa lembrar sobre: Gargalo Logístico em Ormuz e Bab el-Mandeb?",
+      "back": "Bloqueio à frota iraniana e ofensiva houthi sobre o Mar Vermelho e Jazan (400 mil bpd) mantêm embarques abaixo de nov/2026 e sustentam prêmio no Brent (+49% no ano). — Status: Fluxo marítimo volátil e custos de frete elevados",
+      "hint": "Fluxo marítimo volátil e custos de frete elevados",
+      "interval_days": 1,
+      "next_review": "2026-12-21",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 263,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-21",
+      "front": "O que você precisa lembrar sobre: Prazo de Desarmamento em Gaza e Guerra ao Irã?",
+      "back": "Israel ocupa >60% de Gaza e exige desarmamento total do Hamas em até 3 meses antes de recuar; guerra conjunta EUA–Israel contra o Irã segue ativa desde fev/2026. — Status: Reunião Eisenkot–Trump marcada para 22/12/2026",
+      "hint": "Reunião Eisenkot–Trump marcada para 22/12/2026",
+      "interval_days": 1,
+      "next_review": "2026-12-21",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 262,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-21",
+      "front": "O que você precisa lembrar sobre: Cerco Legislativo a Semicondutores (EUA)?",
+      "back": "Pacote aprovado por 331–0 (Câmara) e unanimidade (Senado) exige rastreamento de chips e alinha aliados via MATCH Act; trégua EUA–China expira em 10/01/2027. — Status: Aguardando sanção ou veto de Donald Trump",
+      "hint": "Aguardando sanção ou veto de Donald Trump",
+      "interval_days": 1,
+      "next_review": "2026-12-21",
       "review_count": 0,
       "last_result": "new"
     },

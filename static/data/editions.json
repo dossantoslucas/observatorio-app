@@ -1,6 +1,210 @@
 {
-  "updated_at": "2026-12-21T04:18:08.814708-03:00",
+  "updated_at": "2026-12-21T23:43:20.324353-03:00",
   "editions": [
+    {
+      "id": 91,
+      "category": "Geopolitica",
+      "date": "2026-12-21",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 21/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 21/12/2026",
+        "priming": [
+          "**Chips de IA (EUA × China/UE):** Câmara aprova pacote por 331–0 após escândalo da Nvidia e pressiona a europeia ASML antes de trégua expirar em 10/01",
+          "**Gaza e Irã (Eisenkot–Trump):** premiê israelense vê Trump em 22/12 após ultimato de 3 meses sobre Hamas e ataques que deixaram 7 mortos em Gaza",
+          "**Petróleo e Rotas Marítimas:** ataques houthis a Jazan (400 mil bpd) e risco em Ormuz sustentam Brent a US$ 88,51 (+2.70%) contra previsão de excesso de oferta",
+          "**Caribe e América Central:** EUA impõem restrições e revogações de vistos a ex-ministros e empresários de 4 países para conter influência chinesa",
+          "**ONU (Impasse Histórico):** Conselho de Segurança recomenda Catherine Pollard para mandato interino de 60 dias após 11 votações travadas por vetos",
+          "**Ucrânia (Zaporizhzhia):** ofensiva russa soma 49 mortos em dezembro e isola travessias sobre o rio Dnipro antes de trégua de Natal em 23/12"
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "167.388 pts (+2.35%)",
+            "Apetite a risco e petróleo em alta favorecem exportadoras brasileiras"
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,64 (-2.41%)",
+            "Forte recuo cambial acompanha entrada de fluxo externo e rali em NY"
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 88,51 (+2.70%)",
+            "Gargalos em Ormuz, Bab el-Mandeb e ataque a Jazan elevam frete"
+          ],
+          [
+            "S&P 500",
+            "7.349 pts (+5.22%)",
+            "Forte avanço acionário ocorre apesar do cerco legislativo a chips de IA"
+          ],
+          [
+            "Chips de IA (EUA)",
+            "331–0 na Câmara | Trégua vence 10/01",
+            "MATCH Act atinge manutenção da ASML (UE) e reabre risco com Pequim"
+          ],
+          [
+            "Gaza / ONU",
+            "Ultimato de 3 meses | Pollard até 28/02",
+            "Eisenkot encontra Trump em 22/12; ONU adota mandato-tampão inédito"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Congresso dos EUA aprova cerco a chips de IA e pressiona aliados europeus",
+            "fact": "Em 21/12/2026, a Câmara dos Representantes dos EUA aprovou por unanimidade (331 a 0), um dia após o aval unânime do Senado (20/12), pacote legislativo que funde três projetos (AI Overwatch Act, CHIP Security Act e MATCH Act) para restringir o acesso da China a semicondutores e equipamentos de fabricação. A votação ocorreu antes do recesso legislativo — o novo Congresso toma posse em 03/01/2027 — e seguiu o escândalo envolvendo o CEO da Nvidia, Jensen Huang, após depoimentos sobre desvio de bilhões de dólares em chips via Megaspeed (Singapura) e vínculo com a ex-executiva Alice Huang. O texto segue para Donald Trump, mas o placar garante veto-proof majority (maioria que derruba veto presidencial).",
+            "mechanism": "Antes da lei, fabricantes vendiam sistemas com rastreamento limitado pelo Departamento de Comércio e países aliados mantinham autonomia sobre máquinas litográficas antigas e serviços de manutenção. Com a nova norma, exportadores precisarão embutir verificação geográfica nos chips e reportar suspeitas de desvio, o Congresso fiscalizará licenças do Executivo e o MATCH Act impõe extraterritorialidade (aplicação de lei fora do país) ao obrigar aliados a replicarem bloqueios — atingindo a manutenção de máquinas antigas da neerlandesa ASML — sob pena de corte no fornecimento de chips americanos via fallback mechanism (mecanismo automático de retaliação comercial). As fontes apontam duas lacunas abertas: Trump não informou se sancionará o texto e não há cronograma detalhado de transição após a assinatura.",
+            "analysis": "",
+            "impact": "Ganham margem política os falcões bipartidários de Washington e fornecedores fora da rota chinesa; pagam o custo operacional a Nvidia (que anunciou que manterá a propriedade dos sistemas de IA operados no exterior), a ASML e indústrias europeias. A Comissão Europeia (Ursula von der Leyen) e o Parlamento Europeu (Bernd Lange) buscam acordo antes da vigência, mas acenaram com instrumentos de retaliação criados no tratado comercial UE–EUA de 2025. Em 3 a 6 meses, com a trégua comercial EUA–China expirando em 10/01/2027, Pequim prometeu medidas resolutas e pode restringir terras raras (minerais críticos para fabricar chips), encarecendo eletrônicos e infraestrutura de dados importados inclusive pelo Brasil.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Premiê de Israel fixa prazo de 3 meses para desarmar Hamas antes de ver Trump",
+            "fact": "Em 21/12/2026, o novo primeiro-ministro de Israel, Gadi Eisenkot (há 11 dias no cargo), dialogou com o presidente egípcio Abdel-Fattah el-Sissi após se reunir com representantes do Board of Peace (órgão internacional liderado pelos EUA) — Nickolay Mladenov e Tony Blair — às vésperas de seu encontro com Donald Trump em Washington em 22/12. No mesmo dia, ataques israelenses em Gaza mataram ao menos 7 palestinos (3 em prédio fechado da Unrwa no bairro de Tuffah e 4 em Zeitoun e Nuseirat), somando 53 mortos desde a posse de Eisenkot e mais de 74.940 desde outubro de 2023 (1.808 durante o cessar-fogo de 14 meses), enquanto o ministro da Defesa Avigdor Lieberman exigiu o desarmamento do Hamas em até 3 meses.",
+            "mechanism": "Pelo plano de paz de Trump, travado há 14 meses, o Hamas aceita entregar armas mediante retirada gradual israelense dos mais de 60% de Gaza hoje ocupados; o novo gabinete de Eisenkot manteve integralmente os compromissos de Benjamin Netanyahu e exige desmilitarização completa em 90 dias antes de qualquer recuo, sob risco de ação militar total. Na frente humanitária, o chanceler francês Jean-Noël Barrot acompanhou envio de barracas em Kerem Shalom e afirmou que o bloqueio teria sido suspenso após três anos, versão negada por Israel, enquanto a ONU aponta entraves a insumos para 1,4 milhão de deslocados sob frio extremo (5 bebês mortos por hipotermia desde novembro). As fontes não informam que concessões Trump exigirá de Eisenkot em 22/12 nem o método de verificação do desarmamento.",
+            "analysis": "",
+            "impact": "Ganham papel central o Egito e o Board of Peace — que assinaram acordo para treinar nova força policial de Gaza em solo egípcio — caso destravem a transição em 90 dias; pagam o preço imediato os civis palestinos expostos a disparos junto à Yellow Line (linha que delimita ocupação israelense) e à crise de inverno. O incentivo de Eisenkot nos EUA é recompor apoio bipartidário e alinhar a guerra conjunta contra o Irã, iniciada por EUA e Israel em fevereiro de 2026, usando o ultimato de Gaza como moeda de coordenação militar. Em 3 a 6 meses, se o prazo até março de 2027 expirar sem entrega de armas, o conflito tende a retornar a operações terrestres amplas com impacto direto na frente iraniana.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ENERGIA E ROTAS",
+            "title": "Gargalos em Ormuz e Bab el-Mandeb sustentam petróleo apesar de oferta global",
+            "fact": "Em 21/12/2026, o petróleo operou em alta sob prêmio de risco no Oriente Médio: o Brent fechou a US$ 90,61 (+0,66%) no registro de fechamento citado pelo g1 — e marcava US$ 88,51 (+2.70%) na coleta de mercado desta edição, acumulando alta anual próxima de 49% —, enquanto o WTI para janeiro fechou a US$ 81,94 (+0,85%). A escalada decorre de ataques frequentes dos houthis do Iêmen com mísseis e drones contra petroleiros e contra a refinaria saudita de Jazan (capacidade de 400 mil barris/dia), além de um ataque dos EUA contra elementos iranianos no Iraque noticiado pela Axios (sem confirmação independente da Reuters).",
+            "mechanism": "Antes do avanço houthi pela costa do Mar Vermelho em setembro rumo ao Estreito de Bab el-Mandeb, o mercado projetava equilíbrio após excesso de produção em outubro. Segundo o Goldman Sachs, embora não faltem barris no planeta, o bloqueio à frota de petroleiros do Irã, o transbordo ship-to-ship (transferência de carga entre navios) e a ameaça no Estreito de Ormuz reduziram as saídas da região abaixo dos volumes de outubro e novembro, elevando custos de frete e seguro. Permanece como lacuna nas fontes a confirmação oficial dos alvos atingidos pelos EUA no Iraque e de eventual paralisação parcial na refinaria de Jazan.",
+            "analysis": "",
+            "impact": "Beneficiam-se produtores fora da zona de conflito — impulsionando receitas de exportação e arrecadação no Brasil, em pregão no qual o Ibovespa subiu a 167.388 pts (+2.35%) e o dólar caiu a R$ 5,64 (-2.41%) —, enquanto países importadores líquidos e companhias de frete arcam com logística mais cara. O ponto de tensão opõe fundamentos físicos à guerra: Goldman Sachs e Bank of America estimam Brent perto de US$ 80 em 2027 por excesso de oferta, mas esse alívio só ocorre com descompressão militar no Golfo. Em 3 a 6 meses, nova interrupção em Bab el-Mandeb ou Ormuz anula o colchão de oferta global e reacende pressão inflacionária sobre combustíveis e juros.",
+            "source_name": "g1",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml"
+          },
+          {
+            "tag": "SANÇÕES",
+            "title": "EUA revogam vistos de ex-ministros e empresários no Caribe para conter China",
+            "fact": "Em 21/12/2026, o secretário de Estado dos EUA, Marco Rubio, anunciou restrições e revogações de vistos contra políticos e empresários de Belize, Jamaica, Panamá e Trinidad e Tobago acusados de atuar em benefício da China e prejudicar interesses americanos. Entre os nomes divulgados estão Juan Manuel Urriola Tam (ex-ministro de Energia do Panamá), Fitzgerald Ethelbert Hinds (ex-ministro de Segurança Nacional de Trinidad e Tobago) e Ziping Chen (empresário na Jamaica acusado de facilitar vínculos ilegais entre autoridades locais e entidades chinesas).",
+            "mechanism": "Antes, a disputa por influência no Caribe e na América Central concentrava-se em linhas de crédito de infraestrutura e visitas diplomáticas; sob a nova estratégia de segurança nacional de Donald Trump, Washington passa a punir individualmente quadros ligados a energia, segurança e intermediação estatal com Pequim. A medida ataca mobilidade e reputação sem impor tarifas comerciais aos países ou bloqueio formal de ativos bancários informado nas fontes, e carece de transparência probatória: Hinds declarou em Port of Spain que recebeu notificação da revogação sem explicação ou apresentação de provas.",
+            "analysis": "",
+            "impact": "Ganha Washington dissuasão barata sobre elites decisórias de corredores críticos como o Canal do Panamá e o Caribe sem romper relações estatais; pagam o custo político e pessoal autoridades e intermediários envolvidos em contratos energéticos ou de infraestrutura chineses. O incentivo oculto é sinalizar a governos latino-americanos que parcerias estratégicas com Pequim podem gerar sanções individuais diretas contra ex-gestores e empresários. Em 3 a 6 meses, a ferramenta tende a elevar o risco político de licitações de energia e portos na região e pode atingir a América do Sul caso os EUA ampliem o crivo sobre o avanço comercial chinês em países como o Brasil.",
+            "source_name": "g1",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/21/eua-anunciam-sancoes-para-combater-influencia-chinesa-no-caribe-e-na-america-central.ghtml"
+          },
+          {
+            "tag": "DIPLOMACIA",
+            "title": "ONU recomenda mandato interino inédito de 60 dias após 11 rodadas travadas",
+            "fact": "Em 21/12/2026, o Conselho de Segurança da ONU, presidido por Lewis Brown, recomendou formalmente à Assembleia Geral a nomeação da diplomata guianesa Catherine Pollard, 66 anos, como secretária-geral interina entre 01/01/2027 e 28/02/2027. A solução inédita surge a dez dias do término do mandato de António Guterres (31/12) porque 11 votações anteriores falharam diante de vetos de EUA, Rússia e Reino Unido, num cenário agravado pela ausência de regra na Carta da ONU para vacância e por crise de liquidez decorrente de cortes de fundos pelos EUA.",
+            "mechanism": "Pela norma vigente, a sucessão exige consenso sem vetos entre os membros permanentes do Conselho de Segurança antes da votação na Assembleia Geral; diante do bloqueio mútuo, as potências recorreram a um mandato-tampão de dois meses para evitar paralisia jurídica em 1º de janeiro. Contadora de formação e servidora da ONU desde 1989 — atual subsecretária-geral para Estratégia de Gestão, Políticas e Conformidade —, Pollard tem mandato voltado à gestão orçamentária e continuidade administrativa, sem peso político de mediação de conflitos, e sua posse ainda depende de aprovação formal pela Assembleia Geral (cuja data de plenário não foi especificada).",
+            "analysis": "",
+            "impact": "Ganha a burocracia da ONU fôlego de caixa para manter pagamentos e agências em funcionamento após os cortes americanos; perdem protagonismo diplomático países em guerra e o Sul Global diante do esvaziamento político de um cargo interino. A barganha subjacente é comprar 60 dias até 28/02/2027 para tentar destravar um nome definitivo em paralelo às negociações de Ucrânia, Gaza e Irã. Em 3 a 6 meses, se os vetos persistirem em fevereiro, a organização enfrentará vácuo inédito de autoridade com risco operacional para missões humanitárias dependentes de repasses regulares.",
+            "source_name": "g1",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/21/burocrata-experiente-esperanca-para-crise-quem-e-catherine-pollard-nova-secretaria-geral-da-onu.ghtml"
+          },
+          {
+            "tag": "CONFLITO",
+            "title": "Rússia atinge pontes e hidrelétrica em Zaporizhzhia antes de tréguas de festas",
+            "fact": "Em 21/12/2026, a administração militar de Zaporizhzhia informou que ataques russos com drones, mísseis e glide bombs (bombas planadoras guiadas à distância) mataram 6 pessoas e feriram 17 nas últimas 24 horas, elevando o saldo de dezembro para 49 mortos e 373 feridos na cidade de mais de 600 mil habitantes, situada a menos de 32 km da frente sul. No domingo (20/12), a Rússia divulgou vídeo de ataque à rodovia sobre a principal barragem hidrelétrica ao norte, deixando apenas uma ponte funcional intacta sobre o rio Dnipro às vésperas da primeira de três tréguas curtas de 48 horas negociadas para o fim de ano, prevista para a noite de 23/12.",
+            "mechanism": "Antes de dezembro, o tráfego entre o centro e a margem oeste (incluindo a ilha de Khortytsia) dividia-se por múltiplas travessias; com duas pontes inutilizadas e a via da barragem bloqueada, toda a circulação civil e logística afunila em uma única ponte congestionada, somada a apagões em dezenas de milhares de lares. Embora o chefe do Estado-Maior russo, Valery Gerasimov, tenha afirmado em 09/12 que tropas estariam a menos de 2 km da cidade — versão rejeitada por Kiev, analistas ocidentais e blogueiros pró-Rússia —, o comandante local Mykhailo Semikin nega avanço terrestre iminente; as fontes não detalham quais mecanismos de monitoramento garantirão as três tréguas de 48 horas.",
+            "analysis": "",
+            "impact": "Ganha Moscou alavancagem tática ao estrangular a logística fluvial ucraniana antes de pausas festivas discutidas entre Trump e Putin; pagam o custo os 600 mil moradores de Zaporizhzhia, entre isolamento urbano, fechamento de empresas e destruição de patrimônio histórico cossaco. O incentivo russo ao degradar pontes e energia é manter a cidade sob asfixia caso as tréguas colapsem, sem assumir as baixas de uma invasão urbana imediata. Em 3 a 6 meses, a vulnerabilidade da última ponte ativa sobre o Dnipro pode forçar evacuações parciais e enfraquecer a posição territorial de Kiev nas negociações de 2027.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "connections": [
+          "Contenção multifrente à China: enquanto o Congresso dos EUA aprovou por 331–0 restrições extraterritoriais de chips de IA que atingem a Europa (ASML) antes do vencimento da trégua comercial em 10/01/2027, o Departamento de Estado aplicou sanções individuais de visto contra políticos e empresários ligados a Pequim no Panamá e no Caribe.",
+          "Eixo Oriente Médio–Energia: o ultimato israelense de 3 meses em Gaza às vésperas da cúpula Eisenkot–Trump e a guerra em curso de EUA e Israel contra o Irã retroalimentam os ataques houthis à refinaria saudita de Jazan (400 mil bpd) e o ataque americano no Iraque, mantendo o petróleo Brent a US$ 88,51 (+2.70%) apesar da previsão de excesso de oferta.",
+          "Vácuo multilateral em teatros críticos: a redução da ONU a um mandato interino administrativo de 60 dias com Catherine Pollard (01/01 a 28/02/2027) em meio a vetos e falta de liquidez limita a arbitragem independente tanto sobre a ajuda humanitária em Gaza quanto sobre as três tréguas de 48 horas na Ucrânia."
+        ],
+        "memory_radar": [
+          {
+            "title": "Cerco Legislativo a Semicondutores (EUA)",
+            "rule": "Pacote aprovado por 331–0 (Câmara) e unanimidade (Senado) exige rastreamento de chips e alinha aliados via MATCH Act; trégua EUA–China expira em 10/01/2027.",
+            "status": "Aguardando sanção ou veto de Donald Trump"
+          },
+          {
+            "title": "Prazo de Desarmamento em Gaza e Guerra ao Irã",
+            "rule": "Israel ocupa >60% de Gaza e exige desarmamento total do Hamas em até 3 meses antes de recuar; guerra conjunta EUA–Israel contra o Irã segue ativa desde fev/2026.",
+            "status": "Reunião Eisenkot–Trump marcada para 22/12/2026"
+          },
+          {
+            "title": "Gargalo Logístico em Ormuz e Bab el-Mandeb",
+            "rule": "Bloqueio à frota iraniana e ofensiva houthi sobre o Mar Vermelho e Jazan (400 mil bpd) mantêm embarques abaixo de nov/2026 e sustentam prêmio no Brent (+49% no ano).",
+            "status": "Fluxo marítimo volátil e custos de frete elevados"
+          },
+          {
+            "title": "Regra de Transição Excepcional na ONU",
+            "rule": "Carta da ONU não prevê vacância; após 11 votações barradas por vetos de EUA, Rússia e Reino Unido, Conselho recomendou mandato-tampão de 60 dias a Catherine Pollard.",
+            "status": "Dependente de voto da Assembleia Geral antes de 31/12/2026"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "22/12",
+            "event": "Reunião em Washington entre o premiê israelense Gadi Eisenkot e Donald Trump sobre o plano de Gaza e o conflito com o Irã"
+          },
+          {
+            "date": "23/12",
+            "event": "Início previsto da primeira de três tréguas curtas de 48 horas na guerra da Ucrânia"
+          },
+          {
+            "date": "31/12",
+            "event": "Término do mandato de António Guterres como secretário-geral da ONU"
+          },
+          {
+            "date": "01/01",
+            "event": "Início recomendado do mandato interino de Catherine Pollard na ONU (até 28/02/2027)"
+          },
+          {
+            "date": "03/01",
+            "event": "Posse do novo Congresso dos EUA eleito nas eleições de meio de mandato"
+          },
+          {
+            "date": "10/01",
+            "event": "Expiração da atual trégua comercial entre Estados Unidos e China"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Mesmo sem vender suas máquinas litográficas mais avançadas à China, por que o pacote de chips aprovado por 331–0 na Câmara dos EUA atinge diretamente a neerlandesa ASML e provoca reação imediata da União Europeia?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Se bancos como Goldman Sachs e Bank of America projetam o Brent perto de US$ 80 em 2027 por excesso de oferta global, o que mantém a cotação pressionada (US$ 88,51 / +2.70% na coleta de mercado) e como esse choque logístico se refletiu no pregão brasileiro (Ibovespa a 167.388 pts e dólar a R$ 5,64)?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Cruzando o vencimento da trégua comercial EUA–China em 10/01/2027, a possível retaliação chinesa em terras raras e o uso inédito de revogação de vistos contra ex-ministros de energia e segurança no Caribe e no Panamá, que dilema operacional pode atingir projetos de infraestrutura e cadeias tecnológicas na América do Sul nos próximos 3 a 6 meses?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 22674,
+          "output_tokens": 15938,
+          "total_tokens": 38612,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-21T23:43:20.258426-03:00"
+    },
     {
       "id": 90,
       "category": "Industria_e_Tecnologia",
