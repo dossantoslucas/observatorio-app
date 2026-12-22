@@ -1,6 +1,131 @@
 {
-  "updated_at": "2026-12-21T23:43:20.324353-03:00",
+  "updated_at": "2026-12-22T07:07:59.797103-03:00",
   "editions": [
+    {
+      "id": 92,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-22",
+      "mode": "diaria",
+      "title": "Observatório 📈 Mercado Financeiro — 22/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 22/12/2026",
+        "priming": [
+          "**Liquidação Bancária de Fim de Ano (Febraban):** paralisação operacional de TEDs e câmaras de compensação em 25/12, 31/12 e 01/01 transfere demanda transacional para o Pix e exige antecipação fiscal de tesourarias corporativas até 30 de dezembro."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "167.388 pts (+2.35%)",
+            "Forte avanço institucional impulsionado por encerramento de posições e reprecificação de carteiras no fechamento anual."
+          ],
+          [
+            "Dólar Comercial (USD/BRL)",
+            "R$ 5,66 (-2.18%)",
+            "Descompressão expressiva da moeda americana frente ao real com influxo de capital estrangeiro no mercado à vista."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 89,61 (-0.06%)",
+            "Cotação sustentada próxima a US$ 90 por barril, refletindo equilíbrio em estoques estratégicos internacionais."
+          ],
+          [
+            "S&P 500",
+            "7.349 pts (+5.22%)",
+            "Rali expressivo em Wall Street sustentado por apetite global por ativos de risco antes da janela natalina."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Febraban Trava Liquidação Interbancária e TED no Fim de 2026 com Migração de Fluxo para Pix",
+            "fact": "A Federação Brasileira de Bancos (Febraban) estabeleceu a grade operacional compulsória do Sistema Financeiro Nacional para as festas de fim de ano, decretando atendimento físico reduzido a 2 horas em 24 de dezembro (das 9h às 11h em Brasília e 8h às 10h em praças com fuso diferenciado) e fechamento integral das agências com paralisação total de TEDs e câmaras de compensação bancária em 25 de dezembro, 31 de dezembro de 2026 e 1º de janeiro de 2027. O último dia útil com liquidação normal e expediente bancário pleno no ano é 30 de dezembro (quarta-feira), com retomada formal das operações no dia 4 de janeiro de 2027. O arranjo do Pix continuará operando 24 horas por dia em regime ininterrupto, enquanto contas de consumo com vencimento nas datas sem compensação poderão ser quitadas no primeiro dia útil subsequente (28 de dezembro ou 4 de janeiro) sem encargos, exigindo antecipação de tributos governamentais para evitar penalidades.",
+            "mechanism": "Antes do recesso bancário, transações interbancárias via TED e liquidação de títulos de cobrança ocorrem continuamente em dias úteis pelo Sistema de Pagamentos Brasileiro (SPB). Com a regra de transição de fim de ano, as compensações de boletos físicos e transferências por TED ficam suspensas em 25/12, 31/12 e 01/01/2027; pagamentos agendados nesses dias só são processados contabilmente no dia útil posterior. Contas de concessionárias (água, energia elétrica e telecomunicações) com vencimento em 25/12 ganham prorrogação automática sem juros até 28/12, e as vencidas em 31/12 e 01/01 migram para 04/01/2027. Ficam de fora dessa extensão automática os tributos estaduais e federais cujos órgãos arrecadadores não possuem legislação prevendo prorrogação em pontos facultativos, impondo antecipação obrigatória para 30/12. Os canais digitais e o Débito Direto Autorizado (DDA, sistema eletrônico de rastreamento de boletos) continuam funcionando para consulta e agendamento, mas a liquidação financeira efetiva entre as instituições permanece represada até a reabertura do SPB.",
+            "analysis": "",
+            "impact": "Quem ganha: O ecossistema de infraestrutura de pagamentos instantâneos (Pix) e bancos digitais, que absorvem integralmente o fluxo transacional do varejo e de serviços nos dias de travamento das câmaras tradicionais de TED e compensação de cheques e boletos. Quem paga a conta: Departamentos financeiros e tesourarias corporativas com descasamento de liquidez que não anteciparem o recolhimento de DARFs e tributos com vencimento em 31/12, incorrendo em multas moratórias automáticas por falta de liquidação bancária. Incentivo oculto: As instituições financeiras utilizam a janela de paralisação da compensação tradicional para zerar posições de custódia e fechar balanços contábeis anuais sem oscilações intradia de compensação interbancária de grande porte. Ponto de atenção e efeito de 2ª ordem: Em 3 a 6 meses, a repetição sistemática de travamentos operacionais em feriados bancários consolida a substituição de liquidações comerciais B2B legadas por soluções baseadas em Pix Automático e infraestrutura de pagamentos 24/7, comprimindo as margens de receita de tarifas bancárias sobre serviços tradicionais de cobrança e TED.",
+            "source_name": "G1 Economia",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/22/bancos-terao-horarios-reduzidos-no-natal-e-no-ano-novo-veja-como-ficam-boletos-e-transferencias.ghtml"
+          }
+        ],
+        "connections": [
+          "A trava operacional de liquidação bancária e o encerramento do expediente de TEDs em 30 de dezembro pela Febraban forçam gestoras de fundos e tesourarias corporativas a antecipar ajustes de carteira e fechamento de posições de fim de ano, acelerando a liquidez que impulsionou a alta de 2,35% no Ibovespa (167.388 pts) e de 5,22% no S&P 500 (7.349 pts)."
+        ],
+        "memory_radar": [
+          {
+            "title": "Transição da CBS e Imposto Seletivo",
+            "rule": "Proposta de adiamento da vigência plena para 1º de março de 2027 com extensão do PIS/Cofins por 60 dias",
+            "status": "Em deliberação no STF"
+          },
+          {
+            "title": "Plano Anual de Financiamento (PAF 2027)",
+            "rule": "Teto da Dívida Pública Federal projetado em R$ 11,5 trilhões com necessidade líquida de R$ 2,171 trilhões",
+            "status": "Em execução pelo Tesouro Nacional"
+          },
+          {
+            "title": "Jornada 5x2 no Agronegócio",
+            "rule": "Impacto de 6,2% no custo de folha do setor agropecuário e demanda de 313,5 mil contratações",
+            "status": "Em fase de adequação trabalhista"
+          },
+          {
+            "title": "Imposto de Exportação de Petróleo",
+            "rule": "Alíquota de 12% sobre exportação de óleo bruto mantida por 60 dias pela Camex",
+            "status": "Vigente até fevereiro de 2027"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "24/12",
+            "event": "Expediente bancário reduzido das 9h às 11h (horário de Brasília) nas agências de todo o país"
+          },
+          {
+            "date": "30/12",
+            "event": "Último dia com expediente presencial pleno e liquidação regular de TEDs e compensações bancárias em 2026"
+          },
+          {
+            "date": "04/01",
+            "event": "Reabertura integral do Sistema de Pagamentos Brasileiro e retomada das compensações interbancárias"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é a data limite definitiva para liquidação de transferências por TED e compensação de títulos no Sistema Financeiro Nacional antes do fechamento contábil de 2026?",
+              "hint": "Identifique o último dia com atendimento bancário presencial regular e funcionamento pleno das compensações divulgado pela Febraban."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a postergação automática de vencimentos concedida a contas de consumo não protege tesourarias corporativas contra penalidades em tributos vencidos nos dias sem expediente bancário?",
+              "hint": "Considere a diferença entre acordos regulatórios de concessionárias de serviços públicos e as normas tributárias federais e estaduais sobre prazos de arrecadação."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "De que maneira a suspensão de compensação interbancária tradicional nos dias 25/12, 31/12 e 01/01 atua como indutor estrutural da migração de operações corporativas B2B para o Pix e o DDA?",
+              "hint": "Examine a assimetria operacional entre sistemas dependentes de janelas físicas do Sistema de Pagamentos Brasileiro e a liquidação instantânea 24/7."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 14141,
+          "output_tokens": 14626,
+          "total_tokens": 28767,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-22T07:07:59.785761-03:00"
+    },
     {
       "id": 91,
       "category": "Geopolitica",

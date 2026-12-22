@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:43:20.324353-03:00",
+  "updated_at": "2026-12-22T07:07:59.797103-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2674,6 +2674,54 @@
       "hint": "Aprovado no Senado; aguarda análise na Câmara dos Representantes.",
       "interval_days": 1,
       "next_review": "2026-12-21",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 269,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-22",
+      "front": "O que você precisa lembrar sobre: Imposto de Exportação de Petróleo?",
+      "back": "Alíquota de 12% sobre exportação de óleo bruto mantida por 60 dias pela Camex — Status: Vigente até fevereiro de 2027",
+      "hint": "Vigente até fevereiro de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-22",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 268,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-22",
+      "front": "O que você precisa lembrar sobre: Jornada 5x2 no Agronegócio?",
+      "back": "Impacto de 6,2% no custo de folha do setor agropecuário e demanda de 313,5 mil contratações — Status: Em fase de adequação trabalhista",
+      "hint": "Em fase de adequação trabalhista",
+      "interval_days": 1,
+      "next_review": "2026-12-22",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 267,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-22",
+      "front": "O que você precisa lembrar sobre: Plano Anual de Financiamento (PAF 2027)?",
+      "back": "Teto da Dívida Pública Federal projetado em R$ 11,5 trilhões com necessidade líquida de R$ 2,171 trilhões — Status: Em execução pelo Tesouro Nacional",
+      "hint": "Em execução pelo Tesouro Nacional",
+      "interval_days": 1,
+      "next_review": "2026-12-22",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 266,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-22",
+      "front": "O que você precisa lembrar sobre: Transição da CBS e Imposto Seletivo?",
+      "back": "Proposta de adiamento da vigência plena para 1º de março de 2027 com extensão do PIS/Cofins por 60 dias — Status: Em deliberação no STF",
+      "hint": "Em deliberação no STF",
+      "interval_days": 1,
+      "next_review": "2026-12-22",
       "review_count": 0,
       "last_result": "new"
     }
