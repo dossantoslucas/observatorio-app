@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:07:59.797103-03:00",
+  "updated_at": "2026-12-22T22:23:10.413286-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2674,6 +2674,54 @@
       "hint": "Aprovado no Senado; aguarda análise na Câmara dos Representantes.",
       "interval_days": 1,
       "next_review": "2026-12-21",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 273,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-22",
+      "front": "O que você precisa lembrar sobre: Normalização Diplomática Brasil–EUA?",
+      "back": "Troca simultânea entre concessão de agrément a Daniel Perez (pendente desde agosto) e restauração do visto de Maria Luiza Viotti (revogado em 04/11). — Status: Acordo firmado entre Rubio e Mauro Vieira em 22/12; pendente posse de Perez para tratativas de vistos e comércio.",
+      "hint": "Acordo firmado entre Rubio e Mauro Vieira em 22/12; pendente posse de Perez para tratativas de vistos e comércio.",
+      "interval_days": 1,
+      "next_review": "2026-12-22",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 272,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-22",
+      "front": "O que você precisa lembrar sobre: Capacidade Balística Doméstica da Ucrânia (FirePoint)?",
+      "back": "Míssil FP-7 alcança 250 km por metade do custo do ATACMS e usa lançadores móveis civis disfarçados, reduzindo dependência de aval ocidental. — Status: Estreia operacional confirmada em 22/12 contra base russa em Kherson.",
+      "hint": "Estreia operacional confirmada em 22/12 contra base russa em Kherson.",
+      "interval_days": 1,
+      "next_review": "2026-12-22",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 271,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-22",
+      "front": "O que você precisa lembrar sobre: Financiamento Militar EUA–Israel e Plano de Gaza?",
+      "back": "Ajuda anual de US$ 3,8 bilhões até 2028 teve encerramento anunciado em novembro; plano de paz de 20 pontos prevê desarmamento do Hamas e retirada israelense. — Status: Em renegociação direta após encontro Trump–Eisenkot em 22/12 em Mar-a-Lago.",
+      "hint": "Em renegociação direta após encontro Trump–Eisenkot em 22/12 em Mar-a-Lago.",
+      "interval_days": 1,
+      "next_review": "2026-12-22",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 270,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-22",
+      "front": "O que você precisa lembrar sobre: Pacote de Chips de IA dos EUA (Match Act)?",
+      "back": "Aprovado por 331–0 na Câmara e unanimidade no Senado; obriga rastreamento de chips e alinha aliados via Match Act, atingindo manutenção de máquinas antigas da ASML. — Status: Aguarda decisão de sanção ou veto de Trump sob pressão de retaliações da UE e da China antes de 10/01.",
+      "hint": "Aguarda decisão de sanção ou veto de Trump sob pressão de retaliações da UE e da China antes de 10/01.",
+      "interval_days": 1,
+      "next_review": "2026-12-22",
       "review_count": 0,
       "last_result": "new"
     },

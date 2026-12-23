@@ -1,6 +1,173 @@
 {
-  "updated_at": "2026-12-22T07:07:59.797103-03:00",
+  "updated_at": "2026-12-22T22:23:10.413286-03:00",
   "editions": [
+    {
+      "id": 93,
+      "category": "Geopolitica",
+      "date": "2026-12-22",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 22/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 22/12/2026",
+        "priming": [
+          "**Eixo Brasília–Washington:** acordo Rubio–Vieira encerra impasse de 4 meses sobre embaixadores e destrava pauta comercial e de segurança.",
+          "**EUA, Israel e Gaza:** Trump recebe Gadi Eisenkot em Mar-a-Lago, descarta ação imediata contra o Irã e renegocia ajuda militar de US$ 3,8 bilhões.",
+          "**Escalada EUA–Irã no Iraque:** Guarda Revolucionária promete retaliação após ataque de drone matar 3 iranianos e comandante do Kataeb Hezbollah.",
+          "**Ucrânia (Pontes e Mísseis):** ataques a pontes antecedem trégua de 48h em 24/12; Kiev estreia míssil FP-7 de 250 km e Kushner condiciona aval dos EUA.",
+          "**Guerra Tecnológica (Chips de IA):** China e UE ameaçam retaliações contra lei americana aprovada por 331–0 que pressiona a holandesa ASML antes de 10/01."
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Brasil–EUA e Câmbio",
+            "Ibovespa: 165.945 pts (+2.14%) | Dólar (USD/BRL): R$ 5,66 (-1.75%)",
+            "Acordo Rubio–Vieira encerra atrito consular de 4 meses e reabre mesa comercial"
+          ],
+          [
+            "Oriente Médio e Energia",
+            "Petróleo Brent: US$ 91,19 (+1.71%)",
+            "Ameaça iraniana após ataque no Iraque sustenta prêmio de risco no barril"
+          ],
+          [
+            "EUA, China e UE (Chips)",
+            "S&P 500: 7.318 pts (+6.16%)",
+            "Pacote 331–0 de chips de IA gera ameaça de retaliação antes da trégua de 10/01"
+          ],
+          [
+            "Guerra na Ucrânia",
+            "FP-7 (250 km) | Trégua 48h (24/12)",
+            "Ofensiva contra pontes precede cessar-fogo e Kushner vincula garantia a acordo UE–Rússia"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "DIPLOMACIA BILATERAL",
+            "title": "EUA e Brasil encerram impasse de 4 meses sobre embaixadores e reabrem agenda comercial",
+            "fact": "Nesta terça-feira (22/12), o secretário de Estado dos EUA, Marco Rubio, e o chanceler brasileiro, Mauro Vieira, fecharam acordo por telefone para normalizar a cúpula diplomática entre Brasília e Washington. O Brasil aceitou conceder o agrément (aval formal prévio para aceitar embaixador) a Daniel Perez, indicado por Donald Trump e travado desde agosto, enquanto os EUA restauraram o visto de Maria Luiza Ribeiro Viotti, embaixadora brasileira em Washington cujo documento fora revogado em 4 de novembro.",
+            "mechanism": "Antes do acordo, a demora brasileira na aprovação de Perez motivou a retaliação consular contra Viotti, congelando canais formais por quase quatro meses. Com a troca simultânea de concessões, o Itamaraty passa a negociar a regularização de vistos de outras autoridades brasileiras e retoma tratativas em comércio e combate ao crime organizado transnacional assim que Perez assumir em Brasília. Lacuna não informada pelas fontes: os comunicados não detalham a lista de autoridades brasileiras com vistos pendentes nem a data de posse de Perez.",
+            "analysis": "",
+            "impact": "Ganha o setor exportador e a diplomacia de ambos os países, que recuperam interlocução institucional sem que nenhum dos governos recue publicamente de sua retórica sobre soberania. A barganha oculta vincula a entrega de credenciais ao destravamento de vistos de outras autoridades e à cooperação policial exigida por Washington. Em 3 a 6 meses, o canal reaberto tende a reduzir o prêmio de risco político sobre ativos brasileiros, mas atritos comerciais tarifários continuam sem solução pactuada.",
+            "source_name": "G1 / BBC",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/22/rubio-e-mauro-vieira-chegam-a-acordo-para-restaurar-visto-de-embaixadora-do-brasil-em-washington.ghtml"
+          },
+          {
+            "tag": "ORIENTE MÉDIO",
+            "title": "Trump recebe novo premiê israelense Eisenkot, afasta ação imediata contra Irã e revê ajuda de US$ 3,8 bi",
+            "fact": "Donald Trump recebeu nesta terça-feira (22/12) em Mar-a-Lago, na Flórida, o novo primeiro-ministro de Israel, Gadi Eisenkot, que assumiu o cargo neste mês após derrotar Benjamin Netanyahu nas eleições de outubro. Trump declarou que não há 'plano imediato em relação ao Irã', prometeu apoio caso Israel aja contra o Hamas e discutiu reivindicações territoriais da Síria e a entrada da Arábia Saudita nos Acordos de Abraão (pactos de normalização entre Israel e países árabes).",
+            "mechanism": "Com a troca de governo em Jerusalém, a Casa Branca passa a lidar com um premiê comprometido com o plano de paz de 20 pontos de Trump para Gaza — que exige desarmamento do Hamas, retirada militar israelense e reconstrução — e que já rejeitou, em ligação de 30 de novembro, ações israelenses isoladas ou mudança de regime em Teerã. Em contrapartida, Eisenkot pressiona Trump para reverter o corte da ajuda militar anual de US$ 3,8 bilhões até 2028, cujo encerramento havia sido acertado com Netanyahu em novembro. Lacuna não informada: o encontro não produziu decisão final sobre a manutenção do repasse de US$ 3,8 bilhões nem detalhou concessões territoriais relativas à Síria.",
+            "analysis": "",
+            "impact": "Ganha Trump ao alinhar Israel ao seu roteiro para Gaza e isolar politicamente Netanyahu — a quem acusou à Axios de tentar sabotar o novo governo —, enquanto Eisenkot busca previsibilidade orçamentária e respaldo de segurança antes de eventual choque com o Irã. Quem paga a conta política interna em Israel é a ala pró-anexação e ação militar unilateral. Em 3 a 6 meses, a liberação ou retenção dos US$ 3,8 bilhões servirá como principal alavanca de Washington para forçar a retirada israelense prevista no plano de Gaza.",
+            "source_name": "G1 / Brasil de Fato / SBT News",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml"
+          },
+          {
+            "tag": "CONFLITO ESTRATÉGICO",
+            "title": "Irã acusa EUA por ataque de drone no Iraque que matou 4 pessoas e promete retaliação",
+            "fact": "O governo do Irã e a Guarda Revolucionária acusaram formalmente os Estados Unidos nesta terça-feira (22/12) por um ataque com drone ocorrido na segunda-feira (21/12) contra um veículo na rodovia Basra–Bagdá, no distrito de Batha (província de Dhi Qar, sul do Iraque). A ofensiva matou três cidadãos iranianos e um comandante do grupo paramilitar xiita Kataeb Hezbollah, deixando o motorista ferido, o que levou Teerã a prometer 'resposta decisiva e dura' e exigir a expulsão de tropas americanas do sudoeste da Ásia.",
+            "mechanism": "Embora o Pentágono não tenha assumido publicamente a operação, os jornais The Washington Post e Axios relataram que autoridades americanas confirmaram sob anonimato a autoria dos EUA, enquanto o premiê iraquiano Ali al-Zaidi determinou investigação imediata. O ataque ocorre dentro da campanha de Washington para pressionar Bagdá a conter milícias xiitas apoiadas por Teerã, usando golpes seletivos em rotas terrestres iraquianas sem abrir combate direto em solo iraniano. Lacuna não informada: as fontes não revelam a patente nem os nomes das vítimas, tampouco confirmam oficialmente o comando americano responsável pela operação.",
+            "analysis": "",
+            "impact": "O episódio cria um paradoxo tático: no mesmo dia em que Trump sinaliza a Eisenkot não buscar escalada imediata contra Teerã, a morte de iranianos no Iraque obriga a Guarda Revolucionária e o chefe de segurança Mohsen Rezaei a responderem para preservar dissuasão junto a seus proxies (grupos armados aliados regionais). Quem paga a conta imediata é o mercado global de energia, com o petróleo Brent subindo 1,71% a US$ 91,19, além do governo iraquiano espremido entre Washington e Teerã. Em 3 a 6 meses, retaliações assimétricas contra bases americanas ou rotas marítimas tendem a manter o prêmio de risco energético elevado.",
+            "source_name": "G1 / AFP / SBT News",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/22/ira-acusa-eua-de-estar-por-tras-da-morte-de-iranianos-no-iraque-e-promete-vinganca.ghtml"
+          },
+          {
+            "tag": "GUERRA NA UCRÂNIA",
+            "title": "Ataques a pontes antecedem trégua de Natal, Kiev estreia míssil balístico FP-7 e Kushner condiciona garantias",
+            "fact": "Às vésperas do primeiro de três cessar-fogos de 48 horas — que entra em vigor às 23h locais (21h GMT) de 24/12, seguido por pausas no Ano-Novo e no Natal Ortodoxo —, Rússia e Ucrânia intensificaram bombardeios contra pontes estratégicas nesta terça-feira (22/12). Dez drones ucranianos fecharam uma ponte entre o continente ocupado e a Crimeia após danos prévios na ponte de Kerch, enquanto ataques russos mataram 6 pessoas em Zaporizhzhia, deixaram quase 60 mil residências sem luz e paralisaram uma ponte em Kremenchuk sobre o rio Dnipro; em paralelo, Volodymyr Zelensky anunciou o primeiro uso bem-sucedido do míssil balístico nacional FP-7 contra uma base russa em Kherson.",
+            "mechanism": "Desenvolvido pela empresa ucraniana FirePoint — mesma fabricante dos mísseis de cruzeiro FP-5 Flamingo usados contra a ponte da Crimeia no fim de semana —, o FP-7 atinge até 250 km pela metade do custo dos sistemas americanos ATACMS e opera em lançadores móveis disfarçados de veículos civis, reduzindo a dependência de autorização ocidental para ataques profundos. No plano diplomático, o enviado americano Jared Kushner declarou ao Politico que Europa e Rússia precisam firmar antes um acordo continental de arquitetura de segurança para que Washington avalie se garantias pós-guerra à Ucrânia atendem aos interesses nacionais dos EUA. Lacuna não informada: não há dados sobre o estoque ucraniano de mísseis FP-7 nem sobre mecanismos de monitoramento das tréguas de 48 horas.",
+            "analysis": "",
+            "impact": "Ganha autonomia militar a Ucrânia ao provar capacidade balística própria antes de eventual congelamento do front, enquanto Moscou tenta partir Zaporizhzhia (a menos de 32 km da linha de frente) em duas zonas logísticas desconectadas antes da pausa de Natal. Quem paga o custo da condição imposta por Kushner são Kiev e as capitais europeias, pressionadas a negociar com o Kremlin no pior momento das relações bilaterais para não perderem o guarda-chuva americano. Em 3 a 6 meses, a produção doméstica de mísseis baratos tende a ampliar o poder de barganha ucraniano mesmo sob eventual retração da assistência dos EUA.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno"
+          },
+          {
+            "tag": "SANÇÕES E TECNOLOGIA",
+            "title": "China e UE ameaçam retaliações contra pacote dos EUA que restringe chips de IA e pressiona a ASML",
+            "fact": "China e União Europeia condenaram nesta terça-feira (22/12) o pacote legislativo aprovado pelo Congresso dos EUA — 331–0 na Câmara na segunda-feira (21/12) após aprovação unânime no Senado — que amplia restrições à exportação de chips de inteligência artificial e equipamentos de fabricação, impulsionado pelo escândalo envolvendo o CEO da Nvidia, Jensen Huang, e o contrabando via a empresa cingapuriana Megaspeed. Pequim classificou as normas como 'atrozes' e prometeu contramedidas, enquanto o presidente do comitê de comércio do Parlamento Europeu, Bernd Lange, sinalizou o uso de ferramentas retaliatórias do bloco.",
+            "mechanism": "O texto funde três projetos (AI Overwatch Act, Chip Security Act e Match Act), exigindo rastreamento físico de chips para conter desvios a China, Cuba, Irã, Rússia e Coreia do Norte e obrigando países aliados a alinharem seus controles de maquinário aos padrões de Washington sob pena de mecanismos automáticos de punição. O Match Act atinge diretamente a europeia ASML ao restringir máquinas mais antigas e serviços de manutenção vendidos à China, levando a presidente da Comissão Europeia, Ursula von der Leyen, a buscar uma janela de negociação ou carveout (exceção regulatória específica para aliados) antes da entrada em vigor. Lacuna não informada: o presidente Donald Trump, que saiu em defesa de Huang, ainda não confirmou se sancionará ou vetará o texto — embora a maioria no Congresso seja suficiente para derrubar veto —, e Pequim não especificou quais contramedidas adotará.",
+            "analysis": "",
+            "impact": "A barganha central opõe a segurança nacional americana à sobrevivência comercial de fornecedores europeus como a ASML e à trégua comercial EUA–China que expira em 10 de janeiro. Quem paga a conta imediata são cadeias globais de semicondutores, expostas a escassez e dupla regulação, além de gigantes chinesas como Alibaba e ByteDance; em contrapartida, a China detém alavancagem em terras raras (minerais críticos para fabricar chips) e a UE possui gatilhos retaliatórios construídos no acordo comercial do ano passado. Em 3 a 6 meses, caso Washington não conceda exceções à Europa nem prorrogue a trégua de 10/01, a escalada tarifária e tecnológica tende a fragmentar cadeias de suprimento ocidentais.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+          }
+        ],
+        "connections": [
+          "O contraste entre o discurso conciliador de Trump com Eisenkot sobre o Irã e a promessa de vingança da Guarda Revolucionária após o ataque americano no Iraque explica o prêmio de risco que sustenta o Brent a US$ 91,19 (+1.71%).",
+          "A exigência de Jared Kushner de um pacto de segurança UE–Rússia antes de garantias americanas à Ucrânia soma-se à ofensiva regulatória do Match Act sobre a europeia ASML, ampliando a fratura estratégica entre Washington e Bruxelas.",
+          "A normalização diplomática Brasil–EUA via Rubio e Mauro Vieira reduz atritos bilaterais justamente às vésperas do vencimento da trégua comercial EUA–China em 10/01, quando Brasília precisará equilibrar o diálogo retomado com Washington e sua pauta comercial com Pequim."
+        ],
+        "memory_radar": [
+          {
+            "title": "Pacote de Chips de IA dos EUA (Match Act)",
+            "rule": "Aprovado por 331–0 na Câmara e unanimidade no Senado; obriga rastreamento de chips e alinha aliados via Match Act, atingindo manutenção de máquinas antigas da ASML.",
+            "status": "Aguarda decisão de sanção ou veto de Trump sob pressão de retaliações da UE e da China antes de 10/01."
+          },
+          {
+            "title": "Financiamento Militar EUA–Israel e Plano de Gaza",
+            "rule": "Ajuda anual de US$ 3,8 bilhões até 2028 teve encerramento anunciado em novembro; plano de paz de 20 pontos prevê desarmamento do Hamas e retirada israelense.",
+            "status": "Em renegociação direta após encontro Trump–Eisenkot em 22/12 em Mar-a-Lago."
+          },
+          {
+            "title": "Capacidade Balística Doméstica da Ucrânia (FirePoint)",
+            "rule": "Míssil FP-7 alcança 250 km por metade do custo do ATACMS e usa lançadores móveis civis disfarçados, reduzindo dependência de aval ocidental.",
+            "status": "Estreia operacional confirmada em 22/12 contra base russa em Kherson."
+          },
+          {
+            "title": "Normalização Diplomática Brasil–EUA",
+            "rule": "Troca simultânea entre concessão de agrément a Daniel Perez (pendente desde agosto) e restauração do visto de Maria Luiza Viotti (revogado em 04/11).",
+            "status": "Acordo firmado entre Rubio e Mauro Vieira em 22/12; pendente posse de Perez para tratativas de vistos e comércio."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "24/12",
+            "event": "Início do primeiro cessar-fogo de 48 horas na guerra da Ucrânia às 23h locais (21h GMT), seguido por pausas no Ano-Novo e no Natal Ortodoxo."
+          },
+          {
+            "date": "10/01",
+            "event": "Expiração da atual trégua comercial entre Estados Unidos e China em meio ao impasse sobre restrições a chips de IA."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual foi a contrapartida exata trocada entre Marco Rubio e Mauro Vieira em 22/12 para encerrar o impasse diplomático de quatro meses, e quais duas pautas bilaterais passam a ser destravadas após a chegada de Daniel Perez ao Brasil?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que o pacote de chips de IA aprovado por 331–0 nos EUA provoca reação simultânea da União Europeia e da China mesmo antes de entrar em vigor, e de que maneira o prazo de 10/01 eleva o risco sobre a europeia ASML e o mercado de minerais críticos?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Cruzando a condição de Jared Kushner para garantias à Ucrânia, a estreia do míssil FP-7 (250 km) e a revisão da ajuda de US$ 3,8 bilhões a Israel no encontro Trump–Eisenkot, qual padrão de barganha externa a Casa Branca está impondo a aliados dependentes de proteção militar americana?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 20644,
+          "output_tokens": 8138,
+          "total_tokens": 28782,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-22T22:23:10.404232-03:00"
+    },
     {
       "id": 92,
       "category": "Mercado_Financeiro",
