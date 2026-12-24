@@ -1,6 +1,147 @@
 {
-  "updated_at": "2026-12-23T22:34:21.717277-03:00",
+  "updated_at": "2026-12-24T05:51:55.290668-03:00",
   "editions": [
+    {
+      "id": 97,
+      "category": "Geopolitica",
+      "date": "2026-12-24",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 24/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 24/12/2026",
+        "priming": [
+          "**Trégua Ucrânia–Rússia:** cessar-fogo de 48h entra em vigor após >80 mísseis, 200 drones e 16 mortos, sob acusações russas de ataques em Rostov e Bryansk e pressão europeia por pausa contínua.",
+          "**Fronteira Paquistão–Afeganistão:** atentado suicida em funeral mata ao menos 13 pessoas em Khyber um dia após bombardeios aéreos paquistaneses (19 mortos) e choque de versões com Cabul."
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ucrânia–Rússia (Trégua)",
+            "48h até 26/12; 16 mortos prévios",
+            "Pausa alivia cidades, mas 330 mil lares ficam sem luz em Kiev"
+          ],
+          [
+            "Paquistão–Afeganistão",
+            "≥13 mortos em Khyber (24/12)",
+            "Escalada pós-bombardeios pressiona fronteira e expõe disputa aérea"
+          ],
+          [
+            "Energia (Petróleo Brent)",
+            "US$ 87,89 (-2,37%)",
+            "Alívio pontual com trégua no Leste Europeu reduz prêmio imediato"
+          ],
+          [
+            "Mercados e Brasil",
+            "S&P 500 7.378 (+5,80%); Ibov 166.987 (+2,06%); USD R$ 5,65 (-0,31%)",
+            "Apetite global a risco impulsiona bolsa local e fortalece o real"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Trégua de Natal de 48h na Ucrânia começa após ataque de 80 mísseis e abre racha sobre pausa contínua",
+            "fact": "O primeiro dos três cessar-fogos de 48 horas negociados entre Ucrânia e Rússia com mediação dos EUA entrou em vigor às 23h locais de quarta-feira (23) — 21h GMT e 18h em Brasília (a imprensa brasileira registrou 0h de quinta no horário local) — e segue até sábado (26), com novas janelas previstas para o Ano-Novo (31/12–02/01) e o Natal ortodoxo (06/01–08/01). Antes da pausa, um bombardeio russo com mais de 80 mísseis e 200 drones matou ao menos 16 pessoas (9 em Zaporizhzhia, 6 em Kiev e 1 em Dnipro), incendiou escritórios do Comitê Internacional da Cruz Vermelha (CICV) em Kiev e deixou 330.000 residências sem energia elétrica na capital, segundo a operadora DTEK; Moscou afirmou ter derrubado 852 drones ucranianos em quase 20 regiões. Nesta quinta-feira (24), enquanto Sumy e Zaporizhzhia registravam silêncio, os governadores das regiões russas de Rostov e Bryansk acusaram drones ucranianos de matar 2 pessoas e ferir 6 logo após o início da trégua, ao mesmo tempo em que Volodymyr Zelensky — apoiado por Reino Unido, França, Alemanha, Itália, Polônia e Comissão Europeia — exigiu uma trégua contínua por terra, ar e mar entre os dois Natais.",
+            "mechanism": "Na prática, a ausência de um cessar-fogo contínuo criou uma corrida de ataques preventivos (ofensivas para ampliar ganhos antes da pausa) nas horas finais pré-trégua contra infraestrutura crítica (redes essenciais de energia e portos) em Kiev, Zaporizhzhia, Odessa e Kherson. Os Ministérios da Defesa de ambos os países comprometeram-se formalmente a respeitar a pausa, mas mantiveram a regra de retaliação imediata a violações — desenho que já produziu centenas de quebras em tréguas de Páscoa desde 2022, com apenas uma exceção bem-sucedida em Kherson em outubro de 2026 (mediada por Melania Trump para evacuação de Oleshky). As fontes não informam se há mecanismos independentes de verificação em solo para confirmar o horário exato dos ataques alegados em Rostov e Bryansk nem detalham o protocolo técnico que separa drones defensivos de ofensivos durante a janela de 48h.",
+            "analysis": "",
+            "impact": "No curto prazo, a Casa Branca capitaliza a imagem de distensão diplomática (Donald Trump afirmou à Axios ter pedido a Moscou que evitasse os ataques prévios, admitindo limite de influência) e impulsiona o apetite a risco global, ajudando o S&P 500 a saltar +5,80% (7.378 pts) e o Brent a cair -2,37% (US$ 87,89). Já a conta imediata recai sobre a rede elétrica ucraniana no inverno (330 mil lares sem luz em Kiev) e sobre os civis, com 2026 caminhando para ser o ano mais letal desde a invasão em 2022. A barganha oculta favorece o cálculo tático de Moscou, que aceita pausas fragmentadas de 48h para ganhar fôlego operacional sem ceder à trégua contínua de duas semanas pedida por Kiev e pela UE; em 3 a 6 meses, a repetição desse padrão antes de 31/12 e 06/01 tende a expor o desalinhamento entre a mediação bilateral de Washington e as exigências de segurança das potências europeias.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ESCALADA REGIONAL",
+            "title": "Atentado suicida mata ao menos 13 no Paquistão um dia após ataques aéreos no Afeganistão",
+            "fact": "Um suposto atentado suicida durante o funeral de dois moradores na área de Bara, distrito de Khyber (província de Khyber Pakhtunkhwa, noroeste do Paquistão), deixou ao menos 13 mortos nesta quinta-feira (24/12/2026), segundo a ministra provincial da Informação, Samar Bilour, e o policial local Shabir Ahmad, sem divulgação do número de feridos nem reivindicação de autoria. O ataque ocorreu um dia depois de o Paquistão executar bombardeios aéreos em território afegão — ação que Cabul e a ONU apontaram ter matado civis, incluindo mulheres e crianças, enquanto Islamabad alegou visar militantes ligados à morte de 19 pessoas. Também nesta quinta-feira (24), Cabul afirmou ter lançado ataques aéreos contra o Paquistão com múltiplas mortes, alegação descartada por autoridades paquistanesas como propaganda sob o argumento de que o Afeganistão não dispõe de poder aéreo.",
+            "mechanism": "O distrito fronteiriço de Khyber integra o cinturão onde operam grupos militantes islâmicos que Islamabad acusa Cabul de abrigar e apoiar, transformando a fronteira em palco de conflito assimétrico (guerra desigual entre Estado e milícias). Quando o Paquistão responde a ataques internos com dissuasão punitiva (bombardeios aéreos para desencorajar santuários rivais) além da fronteira, o governo afegão recorre à guerra de informação (disputa de versões para pressionar rivais) ou ao uso de drones rudimentares para sinalizar capacidade de resposta sem enfrentar a força aérea paquistanesa diretamente. As fontes não informam qual grupo executou o atentado em Bara, quantos feridos há nos hospitais locais nem se há verificação independente sobre baixas ou alvos da suposta retaliação anunciada por Cabul nesta quinta.",
+            "analysis": "",
+            "impact": "Grupos militantes fronteiriços ganham espaço político e de recrutamento com a deterioração direta entre Islamabad e Cabul, enquanto civis dos dois lados da fronteira pagam o custo letal em bombardeios aéreos e ataques contra aglomerações como funerais. Ao desqualificar o suposto ataque aéreo afegão como propaganda e apontar ausência de poder aéreo em Cabul, o governo paquistanês tenta conter a pressão doméstica por uma escalada militar convencional imediata, preservando margem para ações cirúrgicas pontuais. Em 3 a 6 meses, a combinação de ataques aéreos com mortes civis registradas pela ONU e atentados internos recorrentes tende a endurecer o regime afegão, travar corredores comerciais terrestres entre o Sul e a Ásia Central e elevar a pressão diplomática de parceiros regionais — como a China, que possui investimentos de infraestrutura em território paquistanês — para conter a desestabilização fronteiriça.",
+            "source_name": "G1 / Reuters",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/24/atentado-a-bomba-no-paquistao.ghtml"
+          }
+        ],
+        "connections": [
+          "Enquanto a trégua de 48h na Ucrânia reduz temporariamente o prêmio de risco nos mercados globais (Brent recuando -2,37% a US$ 87,89 e S&P 500 subindo +5,80% a 7.378 pts), a fronteira Paquistão–Afeganistão segue a trajetória oposta de escalada assimétrica sem mediação externa ativa, ligando bombardeios aéreos estatais a atentados contra civis (≥13 mortos em Khyber).",
+          "Tanto no front russo-ucraniano (acusações de drones em Rostov e Bryansk sem horário esclarecido) quanto no choque Islamabad–Cabul (alegações contestadas de ataques aéreos afegãos), a ausência de monitoramento independente em campo transforma incidentes táticos e versões opostas em instrumentos centrais de barganha política."
+        ],
+        "memory_radar": [
+          {
+            "title": "Arquitetura de Tréguas na Ucrânia",
+            "rule": "Três janelas de cessar-fogo de 48h mediadas pelos EUA (24–26/12, 31/12–02/01 e 06–08/01), com único precedente recente sem violações em Kherson (out/2026)",
+            "status": "1ª janela em vigor sob disputa por trégua contínua entre Kiev/UE e Moscou"
+          },
+          {
+            "title": "Corredor Militante de Khyber",
+            "rule": "Distrito fronteiriço Paquistão–Afeganistão concentra militantes acusados por Islamabad de ataques internos com apoio de Cabul",
+            "status": "Escalada ativa após bombardeios paquistaneses e atentado de 24/12"
+          },
+          {
+            "title": "Trégua Comercial EUA–China",
+            "rule": "Acordo tarifário de out/2025 prorrogado por 6 meses até 10/07/2027, envolvendo compras agrícolas americanas e suspensão de restrições chinesas a terras raras",
+            "status": "Prorrogada até julho sob impasse no Congresso dos EUA sobre chips de IA"
+          },
+          {
+            "title": "Controle de Sinal da Starlink",
+            "rule": "SpaceX mantém restrição de velocidade em áreas ucranianas ocupadas pela Rússia para barrar drones ofensivos, sob contrato com a Força Aérea dos EUA",
+            "status": "Alvo de escrutínio bipartidário no Congresso americano"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "26/12",
+            "event": "Encerramento da primeira janela de cessar-fogo de 48h entre Ucrânia e Rússia."
+          },
+          {
+            "date": "31/12",
+            "event": "Início da segunda trégua de 48h entre Ucrânia e Rússia pelo Ano-Novo (até 02/01)."
+          },
+          {
+            "date": "06/01",
+            "event": "Início da terceira trégua de 48h entre Ucrânia e Rússia pelo Natal ortodoxo (até 08/01)."
+          },
+          {
+            "date": "10/07",
+            "event": "Vencimento da prorrogação de seis meses da trégua comercial EUA–China (10/07/2027)."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que o formato de três janelas isoladas de 48 horas na Ucrânia produziu mais de 80 mísseis russos (deixando 330 mil residências sem luz em Kiev) antes do início da pausa e acusações imediatas em Rostov e Bryansk logo após a entrada em vigor?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Ao classificar como propaganda a alegação de Cabul sobre ataques aéreos em território paquistanês no mesmo dia em que um atentado em Khyber matou ao menos 13 pessoas, qual incentivo político orienta Islamabad e qual risco de 2ª ordem emerge para a fronteira nos próximos 3 a 6 meses?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Os mercados reagiram hoje com queda do Brent (-2,37%, a US$ 87,89) e alta do S&P 500 (+5,80%) e do Ibovespa (+2,06%, com dólar a R$ 5,65). Considerando a exigência de Kiev, Reino Unido, França, Alemanha, Itália, Polônia e Comissão Europeia por um cessar-fogo contínuo antes das janelas de 31/12 e 06/01, por que esse alívio nos preços pode mascarar uma ruptura diplomática entre Washington e a Europa?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 23223,
+          "output_tokens": 11798,
+          "total_tokens": 35021,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-24T05:51:55.280761-03:00"
+    },
     {
       "id": 96,
       "category": "Geopolitica",

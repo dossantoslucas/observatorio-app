@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:34:21.717277-03:00",
+  "updated_at": "2026-12-24T05:51:55.290668-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2878,6 +2878,54 @@
       "hint": "Vigente até 10 de julho de 2027",
       "interval_days": 1,
       "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 287,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Controle de Sinal da Starlink?",
+      "back": "SpaceX mantém restrição de velocidade em áreas ucranianas ocupadas pela Rússia para barrar drones ofensivos, sob contrato com a Força Aérea dos EUA — Status: Alvo de escrutínio bipartidário no Congresso americano",
+      "hint": "Alvo de escrutínio bipartidário no Congresso americano",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 286,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Trégua Comercial EUA–China?",
+      "back": "Acordo tarifário de out/2025 prorrogado por 6 meses até 10/07/2027, envolvendo compras agrícolas americanas e suspensão de restrições chinesas a terras raras — Status: Prorrogada até julho sob impasse no Congresso dos EUA sobre chips de IA",
+      "hint": "Prorrogada até julho sob impasse no Congresso dos EUA sobre chips de IA",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 285,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Corredor Militante de Khyber?",
+      "back": "Distrito fronteiriço Paquistão–Afeganistão concentra militantes acusados por Islamabad de ataques internos com apoio de Cabul — Status: Escalada ativa após bombardeios paquistaneses e atentado de 24/12",
+      "hint": "Escalada ativa após bombardeios paquistaneses e atentado de 24/12",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 284,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Arquitetura de Tréguas na Ucrânia?",
+      "back": "Três janelas de cessar-fogo de 48h mediadas pelos EUA (24–26/12, 31/12–02/01 e 06–08/01), com único precedente recente sem violações em Kherson (out/2026) — Status: 1ª janela em vigor sob disputa por trégua contínua entre Kiev/UE e Moscou",
+      "hint": "1ª janela em vigor sob disputa por trégua contínua entre Kiev/UE e Moscou",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
       "review_count": 0,
       "last_result": "new"
     }
