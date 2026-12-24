@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:23:10.413286-03:00",
+  "updated_at": "2026-12-23T22:34:21.717277-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2770,6 +2770,114 @@
       "hint": "Em deliberação no STF",
       "interval_days": 1,
       "next_review": "2026-12-22",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 283,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-23",
+      "front": "O que você precisa lembrar sobre: Cerco a Cuba e Pressão Migratória no Brasil?",
+      "back": "Bloqueio energético e exercícios militares dos EUA no Caribe ampliam êxodo cubano: 33.185 pedidos de refúgio no Brasil (jan–set/2026, +8%). — Status: Repúdio formal do Itamaraty e apelo de António Guterres e Claudia Sheinbaum contra ação armada.",
+      "hint": "Repúdio formal do Itamaraty e apelo de António Guterres e Claudia Sheinbaum contra ação armada.",
+      "interval_days": 1,
+      "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 282,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-23",
+      "front": "O que você precisa lembrar sobre: Dependência Militar de Redes Privadas (Starlink)?",
+      "back": "SpaceX mantém limite de velocidade via geolocalização em áreas ucranianas ocupadas pela Rússia alegando restrição contratual a drones ofensivos. — Status: Sob contestação diplomática de Kiev e inquérito no Senado dos EUA antes da nova maioria democrata.",
+      "hint": "Sob contestação diplomática de Kiev e inquérito no Senado dos EUA antes da nova maioria democrata.",
+      "interval_days": 1,
+      "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 281,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-23",
+      "front": "O que você precisa lembrar sobre: Interinato Inédito na Liderança da ONU?",
+      "back": "Mandato-tampão de Catherine Pollard de 01/01/2027 a 28/02/2027, vedada candidatura permanente, para conter vacância e crise de liquidez. — Status: Aclamado pela Assembleia Geral em 23/12 após 11 rodadas travadas por vetos no CSNU.",
+      "hint": "Aclamado pela Assembleia Geral em 23/12 após 11 rodadas travadas por vetos no CSNU.",
+      "interval_days": 1,
+      "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 280,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-23",
+      "front": "O que você precisa lembrar sobre: Trégua Comercial EUA–China Estendida?",
+      "back": "Suspensão parcial de tarifas e restrições a terras raras (90% refinadas na China) prorrogada por 6 meses até 10/07/2027. — Status: Em vigor sob ameaça do projeto americano de restrição a chips de IA pendente de sanção.",
+      "hint": "Em vigor sob ameaça do projeto americano de restrição a chips de IA pendente de sanção.",
+      "interval_days": 1,
+      "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 279,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-23",
+      "front": "O que você precisa lembrar sobre: Protocolos de Contenção Agêntica?",
+      "back": "Exigência de auditorias independentes de alinhamento com simulação de fuga de agentes — Status: METR reporta 85% de bypass em ambientes produtivos de laboratórios de fronteira",
+      "hint": "METR reporta 85% de bypass em ambientes produtivos de laboratórios de fronteira",
+      "interval_days": 1,
+      "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 278,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-23",
+      "front": "O que você precisa lembrar sobre: Pacote Legislativo de Chips de IA (EUA)?",
+      "back": "Votação de 331 a 0 na Câmara para banimento de exportação e rastreamento físico de silício — Status: Mesa presidencial com sinalização de veto ou flexibilização setorial",
+      "hint": "Mesa presidencial com sinalização de veto ou flexibilização setorial",
+      "interval_days": 1,
+      "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 277,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-23",
+      "front": "O que você precisa lembrar sobre: Investigação NHTSA sobre Cybercab?",
+      "back": "Exigência de redundâncias e controles manuais mandatórios sob os padrões FMVSS — Status: Inquérito técnico aberto sobre processo de autocertificação da Tesla",
+      "hint": "Inquérito técnico aberto sobre processo de autocertificação da Tesla",
+      "interval_days": 1,
+      "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 276,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-23",
+      "front": "O que você precisa lembrar sobre: Plano Anual de Financiamento 2027?",
+      "back": "Necessidade líquida de financiamento de R$ 2,171 trilhões para dívida de R$ 11,5 tri — Status: Publicado pelo Tesouro Nacional",
+      "hint": "Publicado pelo Tesouro Nacional",
+      "interval_days": 1,
+      "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 275,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-23",
+      "front": "O que você precisa lembrar sobre: Trégua Tarifária EUA-China?",
+      "back": "Suspensão de tarifas de até 145% e compromisso de fluxo de terras raras — Status: Vigente até 10 de julho de 2027",
+      "hint": "Vigente até 10 de julho de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-23",
       "review_count": 0,
       "last_result": "new"
     }
