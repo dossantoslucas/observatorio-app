@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:51:55.290668-03:00",
+  "updated_at": "2026-12-24T13:30:11.421878-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -2878,6 +2878,90 @@
       "hint": "Vigente até 10 de julho de 2027",
       "interval_days": 1,
       "next_review": "2026-12-23",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 295,
+      "category": "Brasil",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Ajuste Fiscal e LOA 2027?",
+      "back": "Emenda Constitucional 143/2026 vigente com gatilhos de contenção e Orçamento de 2027 aprovado com R$ 68,7 bilhões em emendas — Status: EC promulgada; LOA 2027 aprovada pelo Congresso",
+      "hint": "EC promulgada; LOA 2027 aprovada pelo Congresso",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 294,
+      "category": "Brasil",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Lei do Primeiro Emprego e Safristas (Vetos Derrubados)?",
+      "back": "INSS patronal cai de 20% para 10% (jovens de 18 a 29 anos, contratos de 6 a 24 meses) e renda de colheita não entra no cálculo do Bolsa Família — Status: Vetos rejeitados pelo Congresso em 17-18/12; aguardam promulgação",
+      "hint": "Vetos rejeitados pelo Congresso em 17-18/12; aguardam promulgação",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 293,
+      "category": "Brasil",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Redação Final na Câmara (PRC 63/26)?",
+      "back": "Mesa Diretora assume a redação final e a redação do vencido de proposições, retirando a competência da CCJ e de comissões especiais — Status: Resolução aprovada pelo Plenário da Câmara",
+      "hint": "Resolução aprovada pelo Plenário da Câmara",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 292,
+      "category": "Brasil",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Reforma do Simples e Pauta de 2027?",
+      "back": "PLP 108/21, PEC 32/15 (maioridade penal) e PL 896/23 (misoginia) transferidos para 2027; atualização do Simples condicionada à neutralidade fiscal — Status: Adiados por acordo de líderes até a posse da 58ª Legislatura",
+      "hint": "Adiados por acordo de líderes até a posse da 58ª Legislatura",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 290,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Transição Tributária (CBS e IS)?",
+      "back": "Proposta ao STF para prorrogar início pleno da CBS e Imposto Seletivo para 1º de março de 2027 — Status: Aguardando homologação de aditamento judicial da transição de PIS/Cofins",
+      "hint": "Aguardando homologação de aditamento judicial da transição de PIS/Cofins",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 289,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Comando Fiscal Trabuco?",
+      "back": "Equipe econômica mira ancoragem de despesas públicas ao teto de 1,5% real acima do IPCA — Status: Estrutura ministerial montada para a execução orçamentária de 2027",
+      "hint": "Estrutura ministerial montada para a execução orçamentária de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 288,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-24",
+      "front": "O que você precisa lembrar sobre: Segregação de Ativos Master-BRB?",
+      "back": "Criação de estatal distrital para absorver passivos e preservar R$ 22 bilhões em depósitos judiciais fora do alcance do FGC — Status: Decreto distrital previsto para a última semana de 2026; balanço projetado para janeiro de 2027",
+      "hint": "Decreto distrital previsto para a última semana de 2026; balanço projetado para janeiro de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-24",
       "review_count": 0,
       "last_result": "new"
     },

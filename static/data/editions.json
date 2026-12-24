@@ -1,6 +1,270 @@
 {
-  "updated_at": "2026-12-24T05:51:55.290668-03:00",
+  "updated_at": "2026-12-24T13:30:11.421878-03:00",
   "editions": [
+    {
+      "id": 99,
+      "category": "Brasil",
+      "date": "2026-12-24",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 24/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 24/12/2026",
+        "priming": [
+          "**Pauta de 2027 (Câmara):** Simples Nacional (PLP 108/21), maioridade penal (PEC 32/15) e misoginia (PL 896/23) ficam para a próxima legislatura sob trava fiscal.",
+          "**Regimento Interno (PRC 63/26):** Câmara transfere da CCJ e de comissões especiais para a Mesa Diretora a redação final e a redação do vencido de projetos.",
+          "**Pacote Orçamentário (DOU 23/12):** Leis 15.590 a 15.594/2026 liberam R$ 12,6 milhões para ANA, Judiciário, CNMP e ministérios via cortes no FNDE, Codevasf e auxílio-moradia."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Adiamento do Simples (PLP 108/21), PEC 32/15 e PL 896/23",
+            "Adiados por acordo de líderes para a 58ª Legislatura (pós-recesso)",
+            "Reajuste do Simples dependerá de compensação fiscal sem aumento de déficit"
+          ],
+          [
+            "Centralização da redação final na Mesa Diretora (PRC 63/26)",
+            "Aprovado pelo Plenário da Câmara em alteração regimental",
+            "Acelera envio de textos ao Senado e à sanção ao retirar etapa da CCJ"
+          ],
+          [
+            "Créditos de fim de ano no DOU (Leis 15.590 a 15.594/2026)",
+            "Publicados em 23/12 após aprovação de cinco PLNs no Congresso",
+            "Remaneja R$ 12,6 milhões sem elevar teto primário; corte de R$ 30,47 milhões na Codevasf"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Câmara adia Simples Nacional, maioridade penal e misoginia para 2027 sob trava fiscal",
+            "fact": "Em 21/12, o presidente da Câmara, Hugo Motta (Republicanos-PB), anunciou acordo de líderes para transferir à 58ª Legislatura (2027) a votação do PLP 108/21 (atualização do Simples Nacional), da PEC 32/15 (redução da maioridade penal) e do PL 896/23 (criminalização da misoginia), encerrando a pauta deliberativa antes do recesso.",
+            "mechanism": "Antes, havia pressão de bancadas setoriais e temáticas para votar os três textos ainda em dezembro; com o acordo, os pareceres já produzidos — de Jorge Goetten (Republicanos-SC) no PLP 108/21, de Mendonça Filho (PL-PE) na comissão especial da PEC 32/15 e de Tabata Amaral (PSB-SP) no PL 896/23 — servirão de base em 2027. Motta negou vinculação entre maioridade penal e misoginia, mas impôs condição objetiva para o Simples Nacional: só irá a Plenário com garantia de neutralidade fiscal após as recentes medidas de ajuste. Lacuna: a fala não crava um mês específico de votação em 2027 nem define o novo teto definitivo do regime.",
+            "impact": "O Tesouro Nacional e o Banco Central ganham previsibilidade de curto prazo ao evitar renúncia tributária não compensada às vésperas da transição legislativa, enquanto micro e pequenas empresas pagam o custo da postergação do reajuste das faixas. A barganha oculta reside no uso da trava fiscal por Motta — recém-consolidado com bloco de 15 partidos (366 deputados) para a eleição da Mesa em 01/02/2027 — como filtro prévio sobre o que entrará em pauta nos primeiros 100 dias da nova legislatura, elevando a exigência de compensações de receita em 2027.",
+            "analysis": "",
+            "source_name": "Agência Câmara de Notícias",
+            "source_url": "https://www.camara.leg.br/noticias/1331940-projetos-sobre-simples-misoginia-e-reducao-da-maioridade-penal-ficam-para-2027-diz-motta"
+          },
+          {
+            "tag": "INSTITUCIONAL",
+            "title": "Mesa Diretora assume redação final e redação do vencido de projetos na Câmara (PRC 63/26)",
+            "fact": "O Plenário da Câmara aprovou o Projeto de Resolução da Câmara (PRC) 63/26, alterando o Regimento Interno para transferir à Mesa Diretora a elaboração dos textos definitivos das proposições aprovadas na Casa.",
+            "mechanism": "Antes, cabia à Comissão de Constituição e Justiça e Cidadania (CCJ) e às comissões especiais elaborar a redação final (ajuste formal do texto aprovado) e a redação do vencido (texto consolidado após o primeiro turno). Pelo PRC 63/26, essas etapas passam diretamente para a Mesa Diretora, mantendo-se o direito do Plenário de emendar e votar o texto final antes da remessa ao Senado ou à sanção. Lacuna: a fonte oficial não informa o placar da votação, a autoria da proposta nem a data operacional de adaptação dos fluxos internos.",
+            "impact": "A presidência da Câmara e as lideranças da maioria ganham controle direto sobre o ritmo de despacho legislativo, enquanto presidências da CCJ e de comissões especiais perdem um instrumento clássico de retenção processual (gargalo de última instância). Em 3 a 6 meses, projetos aprovados em Plenário — especialmente pautas polarizadas ou fiscais em tramitação acelerada — enfrentarão menor latência entre a votação de mérito e o envio ao Senado, reduzindo o espaço de manobra regimental da oposição na etapa pós-votação.",
+            "analysis": "",
+            "source_name": "Agência Câmara de Notícias",
+            "source_url": "https://www.camara.leg.br/noticias/1331900-mesa-diretora-da-camara-passara-a-fazer-a-redacao-final-dos-projetos"
+          },
+          {
+            "tag": "ORÇAMENTO",
+            "title": "DOU publica R$ 12,6 milhões em créditos para ANA, Judiciário, CNMP e ministérios com cortes no FNDE e Codevasf",
+            "fact": "O Diário Oficial da União de 23/12/2026 (incluindo edição extra) publicou as Leis 15.590 a 15.594/2026 — oriundas de cinco Projetos de Lei do Congresso Nacional (PLNs 5, 9, 21, 31 e 32/2026) — liberando cerca de R$ 12,6 milhões em créditos orçamentários de fim de ano.",
+            "mechanism": "Pela Lei 15.590 (PLN 5/2026), a Agência Nacional de Águas e Saneamento Básico (ANA) recebe R$ 3,15 milhões em crédito suplementar (reforço de verba já prevista antes) — sendo R$ 1,27 milhão para a bacia do São Francisco — mediante cancelamento de recursos do Fundo Nacional de Desenvolvimento da Educação (FNDE) destinados à poupança do ensino médio; o governo retirou R$ 30,47 milhões dos R$ 33,63 milhões originais que iriam para projetos de irrigação da Codevasf. Na Justiça, a Lei 15.592 destina R$ 2,28 milhões (R$ 2,22 milhões, ou 97%, ao TJDFT para pagar juízes em aposentadoria compulsória, ou afastamento forçado com proventos, e R$ 60 mil a TSE/TREs), e a Lei 15.591 libera R$ 4,18 milhões (R$ 3,9 milhões ao TRT-9/PR para comprar terreno de 737 m² do IBGE em Curitiba e R$ 284 mil ao TRE-AL para imóvel em Maceió). A Lei 15.594 libera R$ 223 mil a servidores ativos do CNMP via corte de auxílio-moradia (cai de R$ 1,57 milhão para R$ 1,35 milhão, 34,8% abaixo dos R$ 2,07 milhões da LOA 2026), mantendo intactas as despesas primárias (gastos públicos excluindo juros da dívida), segundo o ministro Bruno Moretti. A Lei 15.593 destina R$ 2,76 milhões a quatro ministérios (Agricultura, Gestão, Cidades e Trabalho). Lacuna: o texto publicado sobre a Lei 15.593 não discrimina a fatia exata de cada pasta.",
+            "impact": "Órgãos do Judiciário (TJDFT, TRT-9, TRE-AL), CNMP e agências de gestão hídrica garantem liquidez patrimonial e de folha no encerramento do exercício, enquanto a poupança do ensino médio (FNDE), a Codevasf (menos R$ 30,47 milhões) e a dotação de auxílio-moradia do CNMP financiam a compensação exigida para não violar o resultado primário (saldo fiscal sem contar os juros) de 2026. O ponto de atenção para o primeiro trimestre de 2027 é a recorrência do uso de verbas sociais do FNDE como fonte de cancelamento para ajustes administrativos e setoriais, além da pressão persistente de passivos judiciais ligados a aposentadorias compulsórias no TJDFT.",
+            "analysis": "",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/conselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores"
+          }
+        ],
+        "connections": [
+          "A centralização da redação final na Mesa Diretora (PRC 63/26) cria um atalho processual que dará maior controle de ritmo à presidência da Câmara justamente sobre a pauta congestionada adiada para 2027 (PLP 108/21, PEC 32/15 e PL 896/23).",
+          "A trava de neutralidade fiscal imposta por Hugo Motta ao Simples Nacional em 2027 reflete a mesma rigidez aplicada pelo Planejamento no encerramento de 2026 (Leis 15.590 e 15.594), em que novas despesas só avançaram mediante cancelamento equivalente no FNDE, corte de R$ 30,47 milhões da Codevasf ou redução de 34,8% no auxílio-moradia do CNMP."
+        ],
+        "memory_radar": [
+          {
+            "title": "Reforma do Simples e Pauta de 2027",
+            "rule": "PLP 108/21, PEC 32/15 (maioridade penal) e PL 896/23 (misoginia) transferidos para 2027; atualização do Simples condicionada à neutralidade fiscal",
+            "status": "Adiados por acordo de líderes até a posse da 58ª Legislatura"
+          },
+          {
+            "title": "Redação Final na Câmara (PRC 63/26)",
+            "rule": "Mesa Diretora assume a redação final e a redação do vencido de proposições, retirando a competência da CCJ e de comissões especiais",
+            "status": "Resolução aprovada pelo Plenário da Câmara"
+          },
+          {
+            "title": "Lei do Primeiro Emprego e Safristas (Vetos Derrubados)",
+            "rule": "INSS patronal cai de 20% para 10% (jovens de 18 a 29 anos, contratos de 6 a 24 meses) e renda de colheita não entra no cálculo do Bolsa Família",
+            "status": "Vetos rejeitados pelo Congresso em 17-18/12; aguardam promulgação"
+          },
+          {
+            "title": "Ajuste Fiscal e LOA 2027",
+            "rule": "Emenda Constitucional 143/2026 vigente com gatilhos de contenção e Orçamento de 2027 aprovado com R$ 68,7 bilhões em emendas",
+            "status": "EC promulgada; LOA 2027 aprovada pelo Congresso"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "01/02",
+            "event": "Posse dos deputados da 58ª Legislatura e eleição da Presidência da Câmara dos Deputados (2027)"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Pela Lei 15.594/2026 e pelo PRC 63/26, de onde saiu a verba de R$ 223 mil para os servidores ativos do CNMP sem elevar a despesa primária, e qual colegiado da Câmara perdeu a atribuição de elaborar a redação final dos projetos aprovados?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Ao transferir a redação final e a redação do vencido da CCJ e das comissões especiais para a Mesa Diretora (PRC 63/26), como muda a capacidade de obstrução da oposição quando pautas polêmicas como a PEC 32/15 ou o PL 896/23 retornarem ao Plenário em 2027?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Cruzando a condição de neutralidade fiscal imposta por Hugo Motta para votar o Simples Nacional (PLP 108/21) com o mecanismo de compensação adotado nas Leis 15.590 e 15.594/2026 (corte de R$ 30,47 milhões na Codevasf, cancelamento no FNDE e redução de 34,8% no auxílio-moradia do CNMP), qual restrição orçamentária estrutural tende a ditar as negociações da 58ª Legislatura após a EC 143/2026?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 10199,
+          "output_tokens": 11359,
+          "total_tokens": 21558,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-24T13:30:11.411617-03:00"
+    },
+    {
+      "id": 98,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-24",
+      "mode": "diaria",
+      "title": "Observatório 📈 Mercado Financeiro — 24/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 24/12/2026",
+        "priming": [
+          "**Saneamento do BRB e Destravamento na B3:** banco projeta balanço de 2025 em janeiro de 2027 e transfere passivos a estatal para blindar R$ 22 bilhões de depósitos judiciais sob aporte de R$ 3 bilhões da Caixa."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "166.987 pts (+2.06%)",
+            "Rali de alívio fiscal e menor percepção de risco sistêmico bancário sustentam máxima."
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,65 (-0.27%)",
+            "Moeda arrefece com fluxo pontual de fim de ano e trégua comercial no exterior."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 88,14 (-2.73%)",
+            "Queda na cotação internacional de energia reduz pressão inflacionária de combustíveis no IPCA."
+          ],
+          [
+            "S&P 500",
+            "7.434 pts (+3.30%)",
+            "Apetite global por risco amplia ganhos em Wall Street no pregão que antecede o Natal."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "SISTEMA BANCÁRIO & B3",
+            "title": "BRB projeta balanço para janeiro de 2027 e segrega ativos em estatal para destravar registro na B3",
+            "fact": "O presidente do Banco de Brasília (BRB), Nelson Souza, e a governadora do DF, Celina Leão, anunciaram em 24 de dezembro de 2026 a meta de publicar até o fim de janeiro de 2027 o balanço contábil pendente desde 2025, viabilizada pela aprovação legislativa que cria uma empresa pública distrital destinada a absorver passivos e ativos duvidosos da instituição. A engenharia emergencial visa neutralizar a suspensão de negociação de ações imposta pela CVM (Comissão de Valores Mobiliários — autarquia que regula o mercado de capitais) e proteger R$ 22 bilhões em depósitos judiciais pertencentes a cinco Tribunais de Justiça, contando com injeção de liquidez de R$ 3 bilhões estruturada pela Caixa Econômica Federal.",
+            "mechanism": "O desenho societário expurga do balanço oficial do BRB as contingências judiciais e créditos ilíquidos vinculados à liquidação do Banco Master, vertendo-os para uma nova empresa pública de estrutura enxuta, com decreto regulamentador agendado para a última semana de 2026. A operação reduz a avaliação patrimonial do BRB de R$ 80 bilhões para R$ 60 bilhões (contração de 25%), ao passo que a Caixa garante colchão de liquidez de R$ 3 bilhões. Embora o prejuízo contábil incontroverso admitido pela PGR seja de R$ 2,5 bilhões — contra estimativas preliminares de mercado de até R$ 30 bilhões —, a transferência patrimonial permite ao DF exercer o veto ao projeto de privatização ou federalização do BRB, condicionando a decisão a exigências operacionais da Caixa. As fontes oficiais não detalham o cronograma de repactuação perante a relatoria do ministro André Mendonça no STF nem a métrica de deságio dos títulos do Master.",
+            "analysis": "",
+            "impact": "São blindados os correntistas e os Tribunais de Justiça conveniados, que evitariam perdas catastróficas diante do limite operacional do FGC (Fundo Garantidor de Créditos — entidade privada que cobre depósitos bancários até R$ 250 mil por CPF), o qual não possui amparo legal para honrar recursos de custódia judicial pública. A contrapartida recai sobre o patrimônio público distrital, cuja nova estatal reterá créditos podres sem injeção imediata de caixa do Tesouro local. Em 3 a 6 meses, a publicação das demonstrações financeiras em janeiro e março de 2027 recalibrará a precificação dos papéis do BRB na B3, expondo a base acionária ao encolhimento de R$ 20 bilhões no valuation e a potenciais litígios tributários regressivos.",
+            "source_name": "G1 DF",
+            "source_url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml"
+          }
+        ],
+        "connections": [
+          "A contenção de risco sistêmico e de calote institucional nos depósitos judiciais do BRB com apoio da Caixa retira pressão imediata sobre o setor financeiro nacional, favorecendo o fechamento do Ibovespa a 166.987 pontos (+2,06%) e o recuo do dólar a R$ 5,65 (-0,27%)."
+        ],
+        "memory_radar": [
+          {
+            "title": "Segregação de Ativos Master-BRB",
+            "rule": "Criação de estatal distrital para absorver passivos e preservar R$ 22 bilhões em depósitos judiciais fora do alcance do FGC",
+            "status": "Decreto distrital previsto para a última semana de 2026; balanço projetado para janeiro de 2027"
+          },
+          {
+            "title": "Comando Fiscal Trabuco",
+            "rule": "Equipe econômica mira ancoragem de despesas públicas ao teto de 1,5% real acima do IPCA",
+            "status": "Estrutura ministerial montada para a execução orçamentária de 2027"
+          },
+          {
+            "title": "Transição Tributária (CBS e IS)",
+            "rule": "Proposta ao STF para prorrogar início pleno da CBS e Imposto Seletivo para 1º de março de 2027",
+            "status": "Aguardando homologação de aditamento judicial da transição de PIS/Cofins"
+          },
+          {
+            "title": "Plano Anual de Financiamento 2027",
+            "rule": "Dívida Pública Federal balizada em até R$ 11,5 trilhões sob necessidade líquida de R$ 2,171 trilhões",
+            "status": "Metas da Secretaria do Tesouro Nacional vigentes para o exercício de 2027"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "30/12",
+            "event": "Prazo-limite para antecipação de liquidações fiscais e transferências de tesourarias corporativas antes da parada da Febraban"
+          },
+          {
+            "date": "30/12",
+            "event": "Encerramento do prazo legal de saque do abono salarial PIS/Pasep referente ao calendário de 2026"
+          },
+          {
+            "date": "31/01/2027",
+            "event": "Prazo-alvo informado pela presidência do BRB para publicação do balanço contábil pendente de 2025"
+          },
+          {
+            "date": "01/03/2027",
+            "event": "Marco proposto pelo Ministério da Fazenda para início operacional da CBS e Imposto Seletivo"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual foi a contração nominal no valuation do BRB ao transferir passivos e ativos duvidosos para a nova empresa pública distrital?",
+              "hint": "Subtraia o novo valor patrimonial anunciado de R$ 60 bilhões do valor prévio de R$ 80 bilhões."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a eventual liquidação extrajudicial do BRB deflagraria um impasse constitucional no STF envolvendo os R$ 22 bilhões sob custódia de tribunais?",
+              "hint": "Avalie a limitação regulatória do Fundo Garantidor de Créditos frente a depósitos públicos judiciais."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "De que maneira a combinação entre o aporte de liquidez da Caixa (R$ 3 bilhões) e a publicação dos balanços em janeiro condiciona a decisão política de Celina Leão sobre privatizar a instituição?",
+              "hint": "Cruze a autorização legislativa já concedida pela CLDF com a necessidade de aprovação final do arranjo contábil pelos órgãos reguladores."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 12910,
+          "output_tokens": 5036,
+          "total_tokens": 17946,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-24T13:27:46.390560-03:00"
+    },
     {
       "id": 97,
       "category": "Geopolitica",
