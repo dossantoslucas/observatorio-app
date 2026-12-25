@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:30:11.421878-03:00",
+  "updated_at": "2026-12-25T04:48:46.939736-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3010,6 +3010,138 @@
       "hint": "1ª janela em vigor sob disputa por trégua contínua entre Kiev/UE e Moscou",
       "interval_days": 1,
       "next_review": "2026-12-24",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 306,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Paralisia Orçamentária na Bélgica?",
+      "back": "Governo interino após colapso de coalizão de 5 partidos por corte de € 10 bi; país já enfrentou 541 dias sem gabinete eleito em 2010–2011. — Status: Rei Philippe cobra acordo ou novas eleições após renúncia de De Wever em 12/12.",
+      "hint": "Rei Philippe cobra acordo ou novas eleições após renúncia de De Wever em 12/12.",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 305,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Insurgência na Fronteira Paquistão–Afeganistão?",
+      "back": "Ciclo recorrente de ataques em Khyber Pakhtunkhwa e bombardeios paquistaneses sob acusação mútua sobre abrigo ao Talibã paquistanês (Fitna al Khawarij). — Status: Estado de emergência hospitalar em Bara com ≥19 mortos e >50 feridos.",
+      "hint": "Estado de emergência hospitalar em Bara com ≥19 mortos e >50 feridos.",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 304,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Tensão EUA–China sobre Cuba?",
+      "back": "Pequim exige fim de bloqueios e ameaças armadas contra Havana diante de decisão militar prometida por Donald Trump para as próximas semanas; Brasil soma 33.185 pedidos de refúgio cubanos. — Status: Escalada diplomática ativa após coletiva do MRE chinês em 25/12.",
+      "hint": "Escalada diplomática ativa após coletiva do MRE chinês em 25/12.",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 303,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Calendário de Tréguas Rússia–Ucrânia?",
+      "back": "Três pausas de 48h mediadas pelos EUA (24–26/12, 31/12–02/01 e 06–08/01) sem acordo para cessar-fogo contínuo; Rússia mantém ~20% do território ucraniano desde fev/2022. — Status: 1ª janela expira hoje (25/12) às 21h01 GMT sem prorrogação aceita por Moscou.",
+      "hint": "1ª janela expira hoje (25/12) às 21h01 GMT sem prorrogação aceita por Moscou.",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 302,
+      "category": "Brasil",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Centralização da Redação Final (PRC 63/26)?",
+      "back": "Transfere da CCJ e de comissões especiais para a Mesa Diretora a elaboração de redação final e redação do vencido — Status: Aprovada pela Câmara em dezembro de 2026",
+      "hint": "Aprovada pela Câmara em dezembro de 2026",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 301,
+      "category": "Brasil",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Pauta Adiada para 2027 sob Trava Fiscal?",
+      "back": "Simples Nacional (PLP 108/21), redução da maioridade penal (PEC 32/15) e criminalização da misoginia (PL 896/23) adiados por acordo de líderes — Status: Aguarda abertura da 58ª Legislatura em 2027",
+      "hint": "Aguarda abertura da 58ª Legislatura em 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 300,
+      "category": "Brasil",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Renovação da Câmara na 58ª Legislatura?",
+      "back": "Saída de 202 deputados (23 eleitos para outros cargos, sendo 17 para o Senado) e permanência de apenas 1 constituinte de 1988 (Sérgio Brito) — Status: Transição em curso; posse em 02/02/2027",
+      "hint": "Transição em curso; posse em 02/02/2027",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 299,
+      "category": "Brasil",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Comissão Representativa do Recesso?",
+      "back": "33 deputados indicados proporcionalmente pelos partidos + cota do Senado atuam em urgências durante o recesso — Status: Em vigor de 23/12/2026 a 01/02/2027",
+      "hint": "Em vigor de 23/12/2026 a 01/02/2027",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 298,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Automação Agêntica de Ciberofensivas?",
+      "back": "Execução autônoma de ataques a sistemas governamentais em múltiplos estágios sem supervisão em tempo real — Status: Investigação militar e de inteligência em curso na Coreia do Sul após 860 mil contas expostas",
+      "hint": "Investigação militar e de inteligência em curso na Coreia do Sul após 860 mil contas expostas",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 297,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Limites de Hardware Vestível na União Europeia?",
+      "back": "Veto à comercialização de dispositivos de vigilância discreta sem consentimento e proibição de uso de capturas no treino de IA — Status: Determinação judicial em vigor na Holanda com prazo final em 18 de janeiro de 2027",
+      "hint": "Determinação judicial em vigor na Holanda com prazo final em 18 de janeiro de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 296,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-25",
+      "front": "O que você precisa lembrar sobre: Pacote Legislativo de Chips dos EUA?",
+      "back": "Rastreamento por hardware e penalidades extraterritoriais sobre vendas de equipamentos à China (MATCH Act) — Status: Aprovado por 331 a 0 no Congresso; sanção confirmada por Donald Trump",
+      "hint": "Aprovado por 331 a 0 no Congresso; sanção confirmada por Donald Trump",
+      "interval_days": 1,
+      "next_review": "2026-12-25",
       "review_count": 0,
       "last_result": "new"
     }

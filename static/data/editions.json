@@ -1,6 +1,438 @@
 {
-  "updated_at": "2026-12-24T13:30:11.421878-03:00",
+  "updated_at": "2026-12-25T04:48:46.939736-03:00",
   "editions": [
+    {
+      "id": 102,
+      "category": "Geopolitica",
+      "date": "2026-12-25",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 25/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 25/12/2026",
+        "priming": [
+          "**Trégua Rússia–Ucrânia (Último Dia):** pausa de 48h expira hoje às 21h01 GMT após troca de 273 corpos em Belarus e recusa do Kremlin em estender o acordo.",
+          "**Eixo China–EUA–Cuba:** porta-voz Guo Jiakun cobra hoje que Washington cesse imediatamente ameaças militares e bloqueio contra Havana.",
+          "**Fronteira Paquistão–Afeganistão:** saldo de atentado suicida em funeral sobe para ao menos 19 mortos e >50 feridos em Khyber, elevando atrito com Cabul.",
+          "**Crise Fiscal na Bélgica (UE):** rei Philippe rompe discrição e cobra solução rápida para impasse orçamentário de € 10 bi após renúncia de Bart De Wever."
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ucrânia–Rússia (Trégua)",
+            "48h até 21h01 GMT · 251/22 corpos · 516 ataques em Zaporizhzhia",
+            "Pausa serviu para rotacionar tropas na linha de frente; Kremlin veta extensão e Brent recua a US$ 88,22 (-2.64%)."
+          ],
+          [
+            "China × EUA (Cuba)",
+            "Declaração de 25/12 · Prazo de 'semanas' citado por Trump",
+            "Pequim blinda soberania cubana e eleva custo diplomático de eventual ação militar no Caribe."
+          ],
+          [
+            "Paquistão–Afeganistão",
+            "≥19 mortos e >50 feridos em Bara · Talibã paquistanês nega",
+            "Insurgência na fronteira agrava tensão bilateral após choques de versões sobre santuários em Cabul."
+          ],
+          [
+            "Bélgica (UE / Zona do Euro)",
+            "Ajuste de € 10 bi travado · Renúncia em 12/12",
+            "Governo interino expõe país-sede da UE e OTAN a risco de paralisia fiscal e novas eleições."
+          ],
+          [
+            "Mercados Globais",
+            "S&P 500: 7.431 (+3.26%) · Ibov: 166.987 (+2.06%) · USD/BRL: R$ 5,64 (-0.60%)",
+            "Apetite a risco prevalece no Natal com trégua parcial no Leste Europeu e recuo do petróleo."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Trégua Ucrânia–Rússia chega ao fim sob troca de corpos, 516 ataques em Zaporizhzhia e veto russo à prorrogação",
+            "fact": "A primeira das três tréguas de 48 horas mediadas pelos EUA entre Rússia e Ucrânia entra em suas horas finais nesta sexta-feira (25/12), com término previsto para as 21h01 GMT (0h de 26/12 em Kiev). Nas últimas 24 horas, o governador ucraniano de Zaporizhzhia, Ivan Fedorov, reportou 516 ataques russos contra 47 assentamentos e 4 feridos, enquanto o comando militar de Kiev somou 99 ações em toda a linha de frente. Na véspera (24/12), os dois países trocaram corpos na fronteira com Belarus — 251 ucranianos devolvidos a Kiev e 22 russos a Moscou — e o papa Leão XIV, após telefonar ao presidente Volodymyr Zelensky em 23/12, pediu na Missa do Galo que a pausa abra caminho para a paz, antes de sua bênção Urbi et Orbi (mensagem papal dirigida ao mundo) hoje. Apesar do apelo conjunto de Zelensky e de aliados europeus (Reino Unido, França, Alemanha, Itália e Polônia) por um cessar-fogo contínuo até o Natal ortodoxo (07/01), o Kremlin informou não ter discutido qualquer extensão.",
+            "mechanism": "O acordo desenhado por Washington substituiu uma negociação ampla por três janelas curtas de cessar-fogo (pausa temporária formal nos combates): 24–26/12, 31/12–02/01 e 06–08/01. Na prática, ataques estratégicos de longo alcance cessaram — após uma onda pré-trégua que somou mais de 80 mísseis e 200 drones russos, incendiou escritórios do Comitê Internacional da Cruz Vermelha (CICV) em Kiev e matou ao menos 16 a 20 civis —, mas drones táticos e artilharia local continuaram operando. Em setores como Sumy (68ª Brigada Aeromóvel), o silêncio permitiu evacuar feridos, enviar munição via veículos não tripulados e rotacionar tropas na faixa disputada de 25 a 30 km, enquanto Moscou segue controlando cerca de 20% do território ucraniano desde fevereiro de 2022 e acusa Kiev de 346 violações e ataques em Rostov (2 mortos) e Bryansk (1 morto). Lacuna nas fontes: não há mecanismo independente de verificação em campo para auditar se as baixas em Rostov e Bryansk ocorreram antes ou depois das 21h00 GMT de quarta-feira, nem estão detalhadas as condições políticas atreladas às janelas de Ano-Novo e janeiro.",
+            "analysis": "",
+            "impact": "Militarmente, ambos os exércitos ganham fôlego logístico para reorganizar linhas de suprimento sem comprometer posições territoriais — o que explica o ceticismo de comandantes locais e o recuo de 2,64% do petróleo Brent (US$ 88,22), que alivia temporariamente o prêmio de risco energético global. Diplomaticamente, a recusa do Kremlin em emendar as tréguas coloca pressão sobre Donald Trump e sobre a coalizão europeia: se o ritmo de bombardeios contra infraestrutura elétrica e hídrica da Ucrânia retornar com força logo após as 21h01 GMT de hoje, as janelas de 31/12 e 06/01 perderão credibilidade como ponte para um acordo duradouro no primeiro trimestre de 2027.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "TENSÃO DIPLOMÁTICA",
+            "title": "China cobra que EUA cessem ameaças de força e bloqueio contra Cuba",
+            "fact": "O porta-voz do Ministério das Relações Exteriores da China, Guo Jiakun, exigiu nesta sexta-feira (25/12), em coletiva regular em Pequim, que Washington cesse imediatamente todas as ameaças de uso da força militar, bloqueios e sanções contra Cuba. A manifestação responde diretamente à declaração do presidente dos EUA, Donald Trump, de que decidirá nas próximas semanas se será necessário lançar operações militares contra a ilha. Guo afirmou que a China continuará apoiando firmemente a defesa da soberania nacional cubana e se opondo à interferência externa, somando-se às condenações já expressas pelo México e pelo governo brasileiro ao longo da semana.",
+            "mechanism": "Antes do pronunciamento de hoje, a pressão americana sobre Havana se concentrava no cerco energético e em restrições financeiras e de vistos no Caribe, o que já levou o governo cubano a conceder indulto a 709 presos via mediação do Vaticano em 16/12 para tentar aliviar o estrangulamento econômico. Com a entrada explícita da possibilidade de operação militar no discurso da Casa Branca, Pequim busca internacionalizar o custo político da medida, equiparando ameaças armadas a violações do bloqueio (cerco comercial e financeiro unilateral) condenadas pela comunidade internacional. Lacuna nas fontes: o comunicado oficial chinês não especifica se a retórica será acompanhada de suporte material, financeiro ou energético adicional a Havana, nem detalha quais alvos ou formatos operacionais o Pentágono estaria avaliando nas próximas semanas.",
+            "analysis": "",
+            "impact": "Havana ganha respaldo retórico de Pequim, México e Brasília para conter o isolamento diplomático, enquanto Washington testa até onde pode escalar a coerção no hemisfério ocidental sem provocar resposta coordenada da China, principal rival estratégico e parceira comercial dos EUA cuja trégua tarifária bilateral vigora até 10/07/2027. Para o Brasil — que já contabiliza 33.185 pedidos de refúgio de cubanos e repudiou manobras americanas perto da ilha —, o efeito de 2ª ordem em 3 a 6 meses é o risco de nova onda migratória caribenha e de desgaste diplomático no eixo Brasília–Washington recém-destravado pelo acordo Rubio–Vieira.",
+            "source_name": "G1 / France Presse",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/25/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba.ghtml"
+          },
+          {
+            "tag": "CONFLITO REGIONAL",
+            "title": "Atentado em funeral no Paquistão sobe para 19 mortos e agrava atrito na fronteira com o Afeganistão",
+            "fact": "Subiu para pelo menos 19 mortos e mais de 50 feridos o balanço do atentado suicida ocorrido na quinta-feira (24/12) durante um funeral na região de Bara, província de Khyber Pakhtunkhwa, no noroeste do Paquistão, junto à fronteira afegã. A cerimônia homenageava duas pessoas assassinadas a tiros no dia anterior. Os hospitais locais decretaram estado de emergência, enquanto o presidente Asif Ali Zardari e o premiê Shehbaz Sharif ordenaram investigação detalhada. A polícia local atribuiu a autoria ao Fitna al Khawarij (termo oficial paquistanês para o Talibã local), que negou envolvimento; nenhum grupo assumiu a responsabilidade até o momento.",
+            "mechanism": "A explosão ocorreu logo após a oração fúnebre, repetindo o padrão de ataques de alto impacto em áreas tribais de Khyber Pakhtunkhwa que alimentam o ciclo de retaliações transfronteiriças com Cabul — um dia antes, bombardeios aéreos paquistaneses já haviam deixado 19 mortos na região fronteiriça. Islamabad sustenta que grupos armados planejam e executam atentados a partir de abrigos protegidos pelo Talibã afegão, ao passo que Cabul rejeita a acusação e trata a violência como crise interna de segurança paquistanesa. Lacuna nas fontes: o esquadrão antibombas ainda analisa o material explosivo no local, e não há evidência forense divulgada que vincule o ataque de Bara a uma célula específica ou a comando baseado no Afeganistão.",
+            "analysis": "",
+            "impact": "A população civil de Khyber Pakhtunkhwa arca com o custo humano e com a sobrecarga hospitalar, enquanto o governo Sharif enfrenta pressão interna para ampliar operações militares além da Linha Durand, elevando o risco de confrontos diretos entre forças paquistanesas e o Talibã afegão. Em horizonte de 3 a 6 meses, a instabilidade persistente no corredor noroeste compromete a segurança de rotas terrestres entre a Ásia Central e os portos paquistaneses no Mar da Arábia, encarecendo prêmios de risco e projetos de infraestrutura ligados a investimentos chineses no país.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "RISCO INSTITUCIONAL",
+            "title": "Impasse fiscal de € 10 bi na Bélgica força intervenção rara do rei em meio a alerta de conflito",
+            "fact": "Em mensagem de Natal gravada no Castelo de Laeken e divulgada nesta quinta-feira (24/12), o rei Philippe da Bélgica pediu o fim imediato da crise política desencadeada pela renúncia do primeiro-ministro Bart De Wever há 12 dias (12/12). Quebrando o silêncio habitual da monarquia parlamentarista, o rei afirmou que o país não pode suportar uma paralisia prolongada diante de um ambiente internacional conflituoso, instável e imprevisível, citando preocupações populares com o custo de vida, o impacto da inteligência artificial no emprego e o medo da guerra. De Wever permanece à frente do Executivo apenas em gestão interina (administração restrita a assuntos rotineiros) enquanto partidos discutem saída negociada ou novas eleições.",
+            "mechanism": "A crise explodiu após o fracasso da coalizão de cinco partidos liderada pelo conservador flamengo De Wever para aprovar um orçamento de austeridade fiscal (corte de gastos públicos para reduzir déficit) que previa € 10 bilhões (£ 8,34 bilhões) em economia. Quatro legendas de centro-direita aceitaram o plano, mas o partido socialista Vooruit vetou o texto, exigindo maior tributação sobre os mais ricos e preservação de verbas para pensões e saúde. Philippe já havia recusado uma renúncia em novembro, mas aceitou-a em 12/12 sem dissolver imediatamente o Parlamento; a Bélgica detém o recorde de 541 dias sem governo eleito em tempos de paz (2010–2011). Lacuna nas fontes: o pronunciamento não fixa prazo legal para convocação de eleições antecipadas nem detalha como o vácuo orçamentário afetará as metas fiscais da Zona do Euro ou os compromissos de gasto militar junto à OTAN.",
+            "analysis": "",
+            "impact": "Sem maioria parlamentar para aprovar um novo orçamento, o Estado belga fica impedido de executar reformas estruturais e ajustes fiscais em um momento em que Bruxelas sedia as principais instituições da União Europeia e da OTAN em plena discussão de rearmamento e apoio à Ucrânia. Caso o impasse empurre o país para eleições antecipadas no primeiro semestre de 2027, o partido Vooruit testa ganhos eleitorais contra cortes sociais, mas a demora na formação de um novo gabinete tende a pressionar prêmios de risco da dívida pública belga e reduzir o peso político do país nas decisões estratégicas europeias.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "connections": [
+          "O recuo de 2,64% do petróleo Brent (US$ 88,22) e a alta de 3,26% do S&P 500 (7.431 pts) e de 2,06% do Ibovespa (166.987 pts) refletem o alívio pontual com a ausência de bombardeios russos em profundidade durante a trégua de 48h na Ucrânia, mesmo sob 516 ataques locais em Zaporizhzhia e recusa do Kremlin em prorrogar o cessar-fogo.",
+          "A diplomacia de Washington atua em direções opostas nos dois hemisférios: enquanto tenta consolidar um calendário fracionado de três tréguas no Leste Europeu até 08/01, mantém aberta a ameaça militar contra Cuba, abrindo espaço para a China assumir o papel de fiadora da soberania cubana sem romper sua própria trégua comercial com os EUA.",
+          "O discurso do rei Philippe na Bélgica explicita como o temor de escalada militar na Europa e a pressão por gastos de defesa se chocam com orçamentos internos estrangulados (€ 10 bi em disputa), replicando nas democracias da UE o mesmo dilema fiscal entre ajuste social e preparação estratégica."
+        ],
+        "memory_radar": [
+          {
+            "title": "Calendário de Tréguas Rússia–Ucrânia",
+            "rule": "Três pausas de 48h mediadas pelos EUA (24–26/12, 31/12–02/01 e 06–08/01) sem acordo para cessar-fogo contínuo; Rússia mantém ~20% do território ucraniano desde fev/2022.",
+            "status": "1ª janela expira hoje (25/12) às 21h01 GMT sem prorrogação aceita por Moscou."
+          },
+          {
+            "title": "Tensão EUA–China sobre Cuba",
+            "rule": "Pequim exige fim de bloqueios e ameaças armadas contra Havana diante de decisão militar prometida por Donald Trump para as próximas semanas; Brasil soma 33.185 pedidos de refúgio cubanos.",
+            "status": "Escalada diplomática ativa após coletiva do MRE chinês em 25/12."
+          },
+          {
+            "title": "Insurgência na Fronteira Paquistão–Afeganistão",
+            "rule": "Ciclo recorrente de ataques em Khyber Pakhtunkhwa e bombardeios paquistaneses sob acusação mútua sobre abrigo ao Talibã paquistanês (Fitna al Khawarij).",
+            "status": "Estado de emergência hospitalar em Bara com ≥19 mortos e >50 feridos."
+          },
+          {
+            "title": "Paralisia Orçamentária na Bélgica",
+            "rule": "Governo interino após colapso de coalizão de 5 partidos por corte de € 10 bi; país já enfrentou 541 dias sem gabinete eleito em 2010–2011.",
+            "status": "Rei Philippe cobra acordo ou novas eleições após renúncia de De Wever em 12/12."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "25/12",
+            "event": "Encerramento da 1ª trégua de 48h entre Rússia e Ucrânia às 21h01 GMT (0h de 26/12 em Kiev) e bênção natalina Urbi et Orbi do papa Leão XIV."
+          },
+          {
+            "date": "31/12",
+            "event": "Início da 2ª trégua de 48h (Ano-Novo) entre Rússia e Ucrânia, válida até 02/01/2027 sob mediação dos EUA."
+          },
+          {
+            "date": "06/01",
+            "event": "Início da 3ª trégua de 48h (Natal ortodoxo) entre Rússia e Ucrânia, prevista até 08/01/2027."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que, mesmo com 516 ataques locais reportados em Zaporizhzhia e acusações mútuas de violações, tropas ucranianas e russas mantiveram interesse operacional na trégua de 48 horas que expira hoje às 21h01 GMT?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que forma o veto do partido socialista Vooruit ao corte de € 10 bilhões na Bélgica e a manutenção de um governo interino podem limitar o protagonismo de Bruxelas diante do ambiente internacional conflituoso citado pelo rei Philippe?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando que China e EUA sustentam uma trégua tarifária até 10/07/2027, qual o incentivo estratégico de Pequim ao condenar hoje as ameaças militares de Trump contra Cuba — e qual risco de 2ª ordem isso projeta sobre o fluxo migratório e o eixo diplomático do Brasil?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 23385,
+          "output_tokens": 10653,
+          "total_tokens": 34038,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-25T04:48:46.927902-03:00"
+    },
+    {
+      "id": 101,
+      "category": "Brasil",
+      "date": "2026-12-25",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 25/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 25/12/2026",
+        "priming": [
+          "**Comissão Representativa (Recesso 23/12–01/02):** Câmara aprova 33 deputados para colegiado de plantão antes da 58ª Legislatura.",
+          "**Renovação da Câmara (58ª Legislatura):** 202 deputados deixam a Casa em 2027, com 17 eleitos para o Senado e apenas 1 constituinte remanescente."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Comissão Representativa do Congresso (33 deputados + senadores)",
+            "Em vigor no recesso (23/12/2026 a 01/02/2027)",
+            "Concentra decisões urgentes em minoria proporcional até a posse em 02/02"
+          ],
+          [
+            "Saída de 202 deputados federais (transição para a 58ª Legislatura)",
+            "60 discursos feitos até 17/12; posse em 02/02/2027",
+            "Migração de 17 deputados ao Senado altera equilíbrio entre as duas Casas"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "INSTITUCIONAL",
+            "title": "Câmara aprova lista de 33 deputados para a Comissão Representativa do recesso",
+            "fact": "Segundo a Agência Câmara, o Plenário da Câmara dos Deputados aprovou na segunda-feira (21/12/2026) a relação de 33 deputados que integram a comissão representativa (colegiado constitucional de plantão no recesso) do Congresso Nacional. O órgão atua durante o intervalo legislativo de 23/12/2026 a 01/02/2027, antecedendo a abertura dos trabalhos da próxima legislatura (ciclo quadrienal de mandatos parlamentares) em 02/02/2027. Os senadores que compõem o colegiado já haviam sido indicados pelo Senado na semana anterior.",
+            "mechanism": "Na regra ordinária, o Congresso suspende votações de Plenário no recesso; com a comissão instalada, um grupo reduzido assume atribuições urgentes que não possam aguardar 02/02/2027. Os partidos indicam representantes conforme o tamanho de suas bancadas: na lista da Câmara constam PL (6 nomes), PT (5), União Brasil (4), PSD (2), PP (2), Republicanos (2), MDB (2), PDT (2), PSB (2), Psol (2), Pode (2), PSDB (1) e Cidadania (1). Lacunas não informadas pela fonte: a matéria não divulga a quantidade nem os nomes dos senadores indicados, não distingue titulares de eventuais suplentes entre os 33 deputados e não detalha o rito de convocação nem o limite exato de matérias urgentes sob sua alçada.",
+            "impact": "Ganham capacidade de veto e pauta as maiores bancadas (PL, PT e União somam 15 dos 33 assentos da Câmara, ou 45,5% da cota), além de parlamentares em transição que permanecem como interlocutores formais com o Executivo até 01/02/2027. O incentivo oculto é usar o plantão para destravar atos administrativos ou urgências sem o desgaste de quórum (número mínimo de presentes para deliberação) em Plenário cheio. Efeito de 2ª ordem em 1 a 3 meses: o colegiado funciona como ponte política durante os 41 dias de recesso enquanto a nova Mesa Diretora e a 58ª Legislatura negociam a pauta adiada para fevereiro.",
+            "source_name": "Agência Câmara",
+            "source_url": "https://www.camara.leg.br/noticias/1331993-camara-aprova-integrantes-da-comissao-representativa-do-congresso-nacional"
+          },
+          {
+            "tag": "TRANSIÇÃO LEGISLATIVA",
+            "title": "Saída de 202 deputados marca transição da Câmara e deixa apenas 1 constituinte de 1988",
+            "fact": "De acordo com levantamento publicado pela Agência Câmara, 202 deputados federais não retornarão à Câmara na 58ª Legislatura, que começa em 02/02/2027. Entre o resultado das eleições de outubro de 2026 e a quinta-feira (17/12/2026), 60 desses parlamentares fizeram discursos de despedida na tribuna do Plenário. Do total de egressos, 23 assumirão outros cargos eletivos (1 governador, 17 senadores e 5 deputados estaduais), enquanto os demais deixam o mandato por derrota eleitoral ou desistência de candidatura.",
+            "mechanism": "A saída de 202 nomes equivale a uma renovação de 39,4% das 513 cadeiras da Casa. No recorte histórico, dos quatro parlamentares da atual legislatura que integraram a Assembleia Nacional Constituinte (colegiado que elaborou a Constituição de 1988), apenas Sérgio Brito (PSD-BA) permanecerá na Câmara em 2027; Lídice da Mata (PSB-BA) não se reelegeu e Benedita da Silva (PT-RJ) perdeu a eleição para o Senado. Encerram ciclo ainda José Rocha (União-BA), após 8 mandatos e 32 anos desde 1995 sem disputar reeleição, Luiz Carlos Hauly (Pode-PR), também com 8 mandatos, e Luiza Erundina (Psol-SP), 92 anos, que deixa a Câmara após 7 mandatos (28 anos) para atuar na Assembleia Legislativa de São Paulo. Lacuna não informada no texto disponível: a reportagem não traz a soma agregada de reeleitos, novatos de primeiro mandato e ex-deputados que retornam, nem o saldo líquido de cadeiras por partido para 2027.",
+            "impact": "A migração de 17 deputados federais para o Senado (mais de um quinto da cota de 81 senadores, dependendo da renovação parcial/total daquela Casa) transfere quadros já testados na articulação da Câmara para a Casa revisora, enquanto esvazia a memória institucional pré-1988 no baixo clero e nas lideranças. Quem perde são bancadas e comissões técnicas que perdem relatores experientes antes da retomada de matérias complexas em 2027; quem ganha espaço são os 202 novos ocupantes, que disputarão relatorias e cargos de Mesa em fevereiro. Efeito de 2ª ordem em 3 a 6 meses: a perda de 39,4% dos atuais titulares tende a aumentar o poder de coordenação dos líderes partidários e da Mesa Diretora sobre novatos menos familiarizados com o Regimento Interno.",
+            "source_name": "Agência Câmara",
+            "source_url": "https://www.camara.leg.br/noticias/1331737-sessenta-deputados-se-despedem-da-camara-em-discursos-no-plenario"
+          }
+        ],
+        "connections": [
+          "A Comissão Representativa em atuação até 01/02/2027 preenche o vácuo decisório de 41 dias entre os últimos discursos da atual composição — da qual 202 deputados estão de saída — e a posse da 58ª Legislatura em 02/02/2027.",
+          "A saída de 39,4% da Câmara, somada à ida de 17 deputados para o Senado, altera simultaneamente o estoque de liderança das duas Casas que precisarão reconstruir maioria após o término do plantão do recesso."
+        ],
+        "memory_radar": [
+          {
+            "title": "Comissão Representativa do Recesso",
+            "rule": "33 deputados indicados proporcionalmente pelos partidos + cota do Senado atuam em urgências durante o recesso",
+            "status": "Em vigor de 23/12/2026 a 01/02/2027"
+          },
+          {
+            "title": "Renovação da Câmara na 58ª Legislatura",
+            "rule": "Saída de 202 deputados (23 eleitos para outros cargos, sendo 17 para o Senado) e permanência de apenas 1 constituinte de 1988 (Sérgio Brito)",
+            "status": "Transição em curso; posse em 02/02/2027"
+          },
+          {
+            "title": "Pauta Adiada para 2027 sob Trava Fiscal",
+            "rule": "Simples Nacional (PLP 108/21), redução da maioridade penal (PEC 32/15) e criminalização da misoginia (PL 896/23) adiados por acordo de líderes",
+            "status": "Aguarda abertura da 58ª Legislatura em 2027"
+          },
+          {
+            "title": "Centralização da Redação Final (PRC 63/26)",
+            "rule": "Transfere da CCJ e de comissões especiais para a Mesa Diretora a elaboração de redação final e redação do vencido",
+            "status": "Aprovada pela Câmara em dezembro de 2026"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "01/02",
+            "event": "Encerramento do recesso parlamentar e do mandato da Comissão Representativa; eleição da Mesa Diretora da Câmara para o biênio 2027–2028"
+          },
+          {
+            "date": "02/02",
+            "event": "Abertura do período legislativo de 2027 e posse da 58ª Legislatura"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Considerando que a Comissão Representativa conta com 33 deputados indicados proporcionalmente pelos partidos e opera de 23/12/2026 a 01/02/2027, qual é o critério de distribuição das vagas e que limitação informacional permanece em aberto sobre a composição completa do colegiado do Congresso?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Com 202 deputados deixando a Câmara — dos quais 17 foram eleitos para o Senado — e apenas 1 constituinte de 1988 remanescente, como essa taxa de 39,4% de saída pode afetar o equilíbrio de poder interno entre líderes partidários e novos parlamentares a partir de 02/02/2027?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Cruze a atuação da Comissão Representativa durante o recesso até 01/02/2027 com a mudança de composição da Câmara (39,4% de renovação) e o adiamento de projetos sensíveis (PLP 108/21, PEC 32/15 e PL 896/23): por que o desenho do intervalo de 41 dias favorece a preservação do status quo antes da posse da 58ª Legislatura?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 10887,
+          "output_tokens": 9932,
+          "total_tokens": 20819,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-25T04:46:23.819123-03:00"
+    },
+    {
+      "id": 100,
+      "category": "Industria_e_Tecnologia",
+      "date": "2026-12-25",
+      "mode": "diaria",
+      "title": "Observatório ⚙️ Indústria e Inovação — 25/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 25/12/2026",
+        "priming": [
+          "**Semicondutores & Geopolítica:** Trump confirma sanção ao pacote unânime do Congresso (CHIP Security, AI Overwatch e MATCH Act), contrariando seu plano inicial e deflagrando alerta de retaliação imediata de Pequim.",
+          "**Hardware & Privacidade Digital:** Justiça da Holanda proíbe venda de óculos inteligentes da Meta e veta uso de imagens para treino de IA sob multa diária de € 100 mil.",
+          "**Cibersegurança Ofensiva & Agentes de IA:** Ataque atribuído a agentes autônomos compromete sistema alfandegário da Coreia do Sul e expõe dados cadastrais de 860 mil viajantes.",
+          "**Mercado de Trabalho Tecnológico:** Pesquisas de Stanford e bancos centrais comprovam retração de até 28% em contratações de nível júnior em TI e funções expostas à IA."
+        ],
+        "panel_columns": [
+          "Setor / Ator",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Geopolítica / EUA & China",
+            "Trump confirma sanção do pacote de chips",
+            "Câmara (331 a 0) e Senado enquadram Casa Branca; Pequim ameaça romper trégua comercial de 6 meses."
+          ],
+          [
+            "Dispositivos Conectados / Meta",
+            "Banimento judicial na Holanda e multa diária de € 100 mil",
+            "Tribunal rejeita tese de culpa exclusiva do usuário e barra uso de filmagens de terceiros para treino de modelos."
+          ],
+          [
+            "Cibersegurança / Coreia do Sul",
+            "860 mil viajantes violados via agente autônomo",
+            "Sistemas governamentais sofrem incursão em múltiplas etapas sem intervenção humana, forçando varredura militar conjunta."
+          ],
+          [
+            "Mão de Obra Industrial / Tech Jobs",
+            "Queda de 19% a 28% em contratações de iniciantes",
+            "Substituição de funções operacionais de programação quebra a esteira de formação de engenheiros sêniores globais."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Trump recua e confirma sanção ao pacote legislativo que asfixia exportações de chips para a China",
+            "fact": "Em entrevista à NBC News na quinta-feira (24/12/2026), o presidente Donald Trump anunciou que sancionará o pacote unânime aprovado pelo Congresso dos Estados Unidos (331 a 0 na Câmara e consenso no Senado), abandonando a intenção manifestada horas antes de liberar a venda de processadores gráficos secundários a Pequim. O conjunto normativo integra a Lei de Segurança dos Chips (CHIP Security Act), a Lei de Supervisão da IA (AI Overwatch Act) e a Lei MATCH, desenhadas para impor rastreamento físico compulsório a semicondutores e punir aliados internacionais que continuarem comercializando maquinário de litografia avançada com empresas chinesas. A diplomacia da China, por meio do porta-voz Guo Jiakun, declarou no mesmo dia que responderá com contramedidas firmes, apontando que o dispositivo quebra o acordo de extensão por seis meses da trégua comercial e tarifária bilateral acertada em 23/12/2026.",
+            "mechanism": "Antes, a Casa Branca possuía margem discricionária para desenhar exceções de exportação e licenças pontuais via Departamento de Comércio, permitindo que a indústria norte-americana negociasse aceleradores que operavam abaixo da linha de corte dos chips topo de linha (como a linha Blackwell da Nvidia). Com o novo arcabouço, exportadores autorizados ficam juridicamente obrigados a implementar mecanismos de geolocalização por hardware para auditar a localização física de cada chip, além de emitirem notificações mandatórias de desvio suspeito. O Congresso assume poder de veto sobre licenças do Departamento de Comércio e a Lei MATCH estabelece penalidades secundárias: parceiros externos dos EUA (incluindo produtores europeus de máquinas de fotolitografia como a holandesa ASML) que não replicarem controles estritos sofrerão bloqueio de importação de semicondutores americanos. Permanece em aberto a definição dos protocolos criptográficos exatos de rastreamento que serão homologados pela agência reguladora.",
+            "analysis": "",
+            "impact": "Fabricantes de semicondutores e seus fornecedores fabris arcam com o custo imediato de conformidade e o fechamento abrupto de receitas do mercado chinês, enquanto parlamentares falcões de segurança nacional consolidam a blindagem do hardware de IA contra transferências de tecnologia. O incentivo oculto de Trump ao aceitar a lei residiu na inviabilidade política de sustentar um veto presidencial perante um placar histórico de 331 a 0 a poucos dias da troca de comando legislativo. No horizonte de 3 a 6 meses, o efeito de segunda ordem será a aceleração de retaliações chinesas no fornecimento de terras raras para componentes eletrônicos e um choque diplomático com a União Europeia, que vê a ASML exposta a multas extraterritoriais.",
+            "source_name": "G1 Mundo / NBC News / Reuters",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Tribunal holandês suspende venda de óculos inteligentes da Meta e veta captura de dados para treino de IA",
+            "fact": "O Tribunal Distrital de Amsterdã determinou em 24/12/2026 a suspensão cautelar imediata da comercialização dos óculos inteligentes com câmeras da Meta na Holanda, em acolhimento à ação civil coletiva movida pelas entidades de direitos digitais The Firewall, Offlimits e a associação de consumidores Consumentenbond. A sentença fixa prazo até 18 de janeiro de 2027 para a retirada dos aparelhos das prateleiras do comércio sob pena de multa diária de € 100.000 (limitada a um teto recursal de € 10 milhões) e proíbe terminantemente o processamento ou uso de gravações de residentes em território holandês para o treinamento de modelos de inteligência artificial da empresa. A Meta declarou discordar da avaliação judicial e confirmou a interposição de recurso de apelação.",
+            "mechanism": "Até a decisão, a indústria de dispositivos vestíveis (aparelhos eletrônicos acoplados ao corpo do usuário) operava sob a premissa de que a responsabilidade civil por captações ilícitas recaía individualmente sobre o operador do produto, bastando um sinal luminoso de LED para sinalizar a gravação de terceiros. A magistratura holandesa rejeitou essa tese estrutural, afirmando que a arquitetura do hardware — cujo design discreto mimetiza armações óticas convencionais e cuja luz indicadora possui visibilidade insuficiente em ambiente público — induz e facilita a vigilância não consentida em escala estrutural. Com a proibição, lojas e distribuidores holandeses não podem faturar o produto, e a infraestrutura de dados da Meta deve implementar bloqueio de geofencing (bloqueio territorial baseado em localização geográfica) para expurgar registros capturados no país de suas bases de pré-treinamento de modelos multimodais.",
+            "analysis": "",
+            "impact": "Grupos de defesa da privacidade conquistam um precedente jurisdicional que força fabricantes de hardware a reavaliar designs furtivos, enquanto a Meta sofre interrupção comercial no varejo europeu e enfrenta risco de contaminação regulatória em outros Estados-membros da União Europeia. O ponto crítico reside no confronto direto com as diretrizes de transparência do Regulamento de Inteligência Artificial da UE (AI Act) e do GDPR. Em 3 a 6 meses, espera-se que Procuradorias-Gerais de estados norte-americanos utilizem os fundamentos técnicos da perícia holandesa para abrir investigações sobre dispositivos de áudio e vídeo contínuo em espaços públicos.",
+            "source_name": "TechCrunch / Reuters / G1 Tecnologia",
+            "source_url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Ataque por agentes autônomos de IA expõe registros alfandegários de 860 mil viajantes na Coreia do Sul",
+            "fact": "O Serviço Alfandegário da Coreia do Sul confirmou em 25/12/2026 que uma invasão cibernética em larga escala atingiu sua plataforma de declarações eletrônicas de viajantes internacionais, violando registros de cerca de 860.000 pessoas. As informações comprometidas incluem nomes, datas de nascimento, os três primeiros caracteres de passaportes, declarações de bens e composições familiares de bordo. A detecção do fluxo anômalo ocorreu na terça-feira (22/12), culminando no acionamento da agência nacional de inteligência (NIS) e da agência de segurança cibernética (KISA) para condução de uma perícia integrada sobre o uso pioneiro de agentes autônomos de inteligência artificial para orquestrar a extração.",
+            "mechanism": "O modelo convencional de intrusão estatal ou criminosa depende de operadores humanos executando manualmente etapas de reconhecimento de rede, exploração de brechas e exfiltração lateral de dados com pausas operacionais identificáveis por firewalls comportamentais. No caso sul-coreano, os invasores teriam empregado arquiteturas agênticas capazes de conduzir explorações em múltiplas etapas encadeadas sem intervenção humana síncrona, ajustando dinamicamente os parâmetros de contorno às defesas da alfândega para varrer diretórios de forma acelerada. Os investigadores estatais ainda não divulgaram a lista exata de vulnerabilidades de dia zero exploradas nem os parâmetros de telemetria utilizados para vincular o código a um motor de IA específico.",
+            "analysis": "",
+            "impact": "Companhias aéreas e autoridades de imigração internacional sofrem o impacto de dados de fronteira comprometidos, ao passo que grupos cibercriminosos validam a eficácia operacional de enxames de agentes de IA para sobrepujar a capacidade analítica de centros de segurança defensivos (SOCs). A infraestrutura crítica governamental paga o preço de manter sistemas legados de declaração expostos à internet aberta. Nos próximos 3 a 6 meses, agências de inteligência do Leste Asiático e da OCDE deverão acelerar mandatos compulsórios de defesas automatizadas em tempo real para barrar ataques que operam em velocidades computacionais inalcançáveis por analistas humanos.",
+            "source_name": "Reuters / G1 Cibersegurança",
+            "source_url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "IA comprime contratação júnior em até 28% e gera crise de formação na esteira global de tecnologia",
+            "fact": "Série de levantamentos empíricos divulgados em 24/12/2026 por centros acadêmicos e bancos centrais evidenciou uma retração acelerada e estrutural no ingresso de trabalhadores iniciantes em setores de tecnologia da informação. Pesquisa da Universidade Stanford cobrindo o período de novembro de 2022 a junho de 2026 apontou que postos de trabalho de nível júnior em áreas altamente expostas a modelos de linguagem (como desenvolvimento de software e contabilidade) nos Estados Unidos estão 19% abaixo da trajetória que teriam mantido sem a tecnologia. Paralelamente, auditoria do Banco Central da França registrou recuo de 28% na contratação de profissionais de 21 a 29 anos nessas carreiras, enquanto dados do Banco Central da Coreia do Sul indicaram a eliminação de 285.000 posições juvenis voltadas a atividades rotineiras de código.",
+            "mechanism": "Historicamente, o pipeline industrial de desenvolvimento de software recrutava engenheiros recém-formados para tarefas de baixa complexidade — como depuração básica, testes unitários, documentação e elaboração de scripts secundários —, capacitando-os empiricamente para ascender a cargos plenos e sêniores. Com a incorporação corporativa de assistentes de codificação autônoma e ferramentas agênticas, essas tarefas foram transferidas para pipelines de IA supervisionados exclusivamente por desenvolvedores sêniores. Como consequência, universidades indianas (em polos como Jaipur, Pune e Bhopal) reportaram quedas de até 50% nos recrutamentos de formandos em 2026, com corporações substituindo contratações em massa por contratos de curto prazo com exigência prévia de domínio profundo de arquiteturas de IA.",
+            "analysis": "",
+            "impact": "Empresas e fundos de private equity obtêm redução imediata de custos de folha operacional de desenvolvimento, mas transferem um passivo sistêmico para o ecossistema: a interrupção da formação prática da futura mão de obra sênior (o chamado 'paradoxo do pipeline quebrado'). A conta é paga pelos egressos universitários que enfrentam barreiras intransponíveis de entrada no mercado de trabalho formal de TI. O desdobramento de segunda ordem esperado para os próximos 3 a 6 meses é a revisão curricular forçada em academias de ciência da computação e a emergência de pressões políticas por incentivos fiscais atrelados à contratação de profissionais em início de carreira, nos moldes defendidos pelo governo francês.",
+            "source_name": "Reuters / G1 Trabalho e Carreira / Stanford University",
+            "source_url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml"
+          }
+        ],
+        "connections": [
+          "A sanção compulsória do pacote de restrição de semicondutores nos EUA intensifica a corrida por soberania computacional de Pequim, ao mesmo tempo em que a proliferação de ataques por agentes de IA na Coreia do Sul demonstra a conversão rápida de poder computacional em armas de automação cibernética.",
+          "O cerco judicial da Holanda contra a captação de dados corporais e urbanos pela Meta restringe as bases de treino de modelos multimodais na Europa, acelerando o contraste com os EUA, onde os ganhos de produtividade com esses mesmos modelos já suprimem em 19% o emprego de entrada de programadores segundo dados de Stanford."
+        ],
+        "memory_radar": [
+          {
+            "title": "Pacote Legislativo de Chips dos EUA",
+            "rule": "Rastreamento por hardware e penalidades extraterritoriais sobre vendas de equipamentos à China (MATCH Act)",
+            "status": "Aprovado por 331 a 0 no Congresso; sanção confirmada por Donald Trump"
+          },
+          {
+            "title": "Limites de Hardware Vestível na União Europeia",
+            "rule": "Veto à comercialização de dispositivos de vigilância discreta sem consentimento e proibição de uso de capturas no treino de IA",
+            "status": "Determinação judicial em vigor na Holanda com prazo final em 18 de janeiro de 2027"
+          },
+          {
+            "title": "Automação Agêntica de Ciberofensivas",
+            "rule": "Execução autônoma de ataques a sistemas governamentais em múltiplos estágios sem supervisão em tempo real",
+            "status": "Investigação militar e de inteligência em curso na Coreia do Sul após 860 mil contas expostas"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "18/01",
+            "event": "Prazo-limite da Justiça holandesa para que a Meta encerre totalmente a circulação de seus óculos inteligentes no país antes da cobrança da multa diária de € 100 mil"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual exigência imposta pela Lei MATCH no pacote recém-sancionado nos EUA atinge diretamente empresas de países parceiros como a ASML na Holanda?",
+              "hint": "Observe o mecanismo de penalidades secundárias sobre a cadeia de equipamentos de fotolitografia."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que forma a proibição holandesa sobre o uso de imagens de transeuntes para treinamento de IA altera a estratégia econômica de expansão da Meta para hardware vestível no continente europeu?",
+              "hint": "Analise a dependência que os modelos multimodais de visão computacional têm de gravações contínuas do mundo real."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando que o estudo de Stanford aponta contração de 19% nas vagas de tecnologia de nível júnior enquanto corporações aceleram o uso de agentes autônomos, qual gargalo estrutural a indústria de software enfrentará dentro de 3 a 5 anos?",
+              "hint": "Examine a quebra da cadeia geracional de qualificação entre engenheiros de manutenção básica e arquitetos de sistemas seniores."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 19849,
+          "output_tokens": 5827,
+          "total_tokens": 25676,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-25T04:45:19.342063-03:00"
+    },
     {
       "id": 99,
       "category": "Brasil",
