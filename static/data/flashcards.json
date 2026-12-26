@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:48:46.939736-03:00",
+  "updated_at": "2026-12-26T04:28:10.363461-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3142,6 +3142,102 @@
       "hint": "Aprovado por 331 a 0 no Congresso; sanção confirmada por Donald Trump",
       "interval_days": 1,
       "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 314,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Fronteira Finlândia–Rússia (Flanco Otan)?",
+      "back": "Divisa terrestre de 1.340 km na aliança atlântica desde 2023, sujeita a protocolo de interceptação aérea e consulta imediata ao comando da Otan em caso de violação. — Status: Investigações abertas após abate de provável míssil Kh-101 em 23/12 e nova suspeita aérea em Porvoo em 25/12.",
+      "hint": "Investigações abertas após abate de provável míssil Kh-101 em 23/12 e nova suspeita aérea em Porvoo em 25/12.",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 313,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Arquitetura das Tréguas Ucrânia–Rússia?",
+      "back": "Acordo mediado pelos EUA prevê apenas três pausas isoladas de 48 horas (Natal, Ano Novo e Natal Ortodoxo), enquanto a Rússia ocupa ~20% do território ucraniano. — Status: 1ª pausa expirou em 25/12 às 21h01 GMT com ataque imediato a Kiev e recusa do Kremlin a estender o prazo.",
+      "hint": "1ª pausa expirou em 25/12 às 21h01 GMT com ataque imediato a Kiev e recusa do Kremlin a estender o prazo.",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 312,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Pacote Militar EUA–Taiwan?",
+      "back": "Congresso aprovou informalmente em jan/2026 pacote recorde superior a US$ 10 bilhões (R$ 56,5 bilhões), focado em defesa aérea, sob obrigação legal americana de apoiar a defesa da ilha. — Status: Aguarda notificação formal da Casa Branca; pressão democrata cresce com posse do novo Congresso em jan/2027.",
+      "hint": "Aguarda notificação formal da Casa Branca; pressão democrata cresce com posse do novo Congresso em jan/2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 311,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Controle de Chips e Terras Raras (EUA × China)?",
+      "back": "Nova lei americana exige rastreamento de localização de chips e restringe equipamentos de fabricação; China concentra ~90% do refino global de terras raras e comércio de bens de IA soma ~US$ 4,2 trilhões/ano. — Status: Aprovada no Congresso dos EUA; Trump disse em 24/12 que vai sancionar e Pequim prometeu retaliação.",
+      "hint": "Aprovada no Congresso dos EUA; Trump disse em 24/12 que vai sancionar e Pequim prometeu retaliação.",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 310,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Plano Anual de Financiamento (PAF) 2027?",
+      "back": "Dívida Pública Federal projetada em até R$ 11,5 trilhões e captação líquida de R$ 2,171 trilhões. — Status: Cronograma de leilões pré-definido pelo Tesouro Nacional.",
+      "hint": "Cronograma de leilões pré-definido pelo Tesouro Nacional.",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 309,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Transição da Reforma Tributária (CBS/IS)?",
+      "back": "Adiamento do início pleno dos tributos para preservar arrecadação de PIS/Cofins por mais 60 dias. — Status: Proposta encaminhada ao STF para vigência em 1º de março de 2027.",
+      "hint": "Proposta encaminhada ao STF para vigência em 1º de março de 2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 308,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Teto de Despesas da Fazenda Trabuco?",
+      "back": "Meta de crescimento real de gastos públicos limitada a no máximo 1,5% acima da inflação anual. — Status: Nomeação de secretários George Santoro, Felipe Salto, Samuel Pessôa e Laura Carvalho.",
+      "hint": "Nomeação de secretários George Santoro, Felipe Salto, Samuel Pessôa e Laura Carvalho.",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 307,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Saneamento do Banco de Brasília (BRB)?",
+      "back": "Blindagem de R$ 22 bilhões em depósitos judiciais com aporte de R$ 3 bilhões da Caixa Econômica Federal. — Status: Publicação do balanço de 2025 projetada para janeiro de 2027.",
+      "hint": "Publicação do balanço de 2025 projetada para janeiro de 2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
       "review_count": 0,
       "last_result": "new"
     }

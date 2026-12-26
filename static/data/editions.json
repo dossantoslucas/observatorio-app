@@ -1,6 +1,324 @@
 {
-  "updated_at": "2026-12-25T04:48:46.939736-03:00",
+  "updated_at": "2026-12-26T04:28:10.363461-03:00",
   "editions": [
+    {
+      "id": 104,
+      "category": "Geopolitica",
+      "date": "2026-12-26",
+      "mode": "sabado_sintese",
+      "title": "Observatório 🌍 Geopolítica — 26/12/2026",
+      "data": {
+        "subtitle": "🧩 Síntese Semanal & Conexões · 26/12/2026",
+        "priming": [
+          "**Semicondutores e Trégua EUA–China:** Trump promete sancionar lei de controle de chips após aprovação no Congresso e Pequim ameaça retaliar, tensionando a extensão de 6 meses da trégua tarifária e de terras raras.",
+          "**Fim da Trégua de Natal na Ucrânia:** Moscou recusa prorrogação contínua proposta por Kiev e dispara mísseis balísticos sobre a capital cerca de 1 hora após expirar a pausa de 48h, deixando a margem leste sem água.",
+          "**Flanco da Otan na Finlândia:** Helsinque investiga nova suspeita de invasão aérea russa em Porvoo horas após confirmar que artefato abatido em 23/12 era provavelmente um míssil de cruzeiro Kh-101 com explosivos.",
+          "**Gaza, Sudão e Diplomacia do Vaticano:** Papa Leão XIV cobra proteção civil ante 74.940 mortos em Gaza e 12 milhões de deslocados no Sudão, enquanto órgão militar israelense reitera compromisso com entrada de ajuda."
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "EUA × China (Chips & Terras Raras)",
+            "Comércio global de IA: US$ 4,2 tri; refino chinês de terras raras: ~90%",
+            "Promessa de sanção à lei de chips por Trump ameaça trégua de 6 meses e expõe Nvidia (15%–20% das vendas) e europeia ASML."
+          ],
+          [
+            "Ucrânia × Rússia (Pós-Trégua)",
+            "Pausa de 48h expirou em 25/12 (21h01 GMT); 11 feridos em Kiev",
+            "Ataque balístico imediato cortou água na margem leste do Dnipro; próxima janela de 48h ocorre só em 31/12."
+          ],
+          [
+            "Finlândia & Otan (Espaço Aéreo)",
+            "1.340 km de fronteira; abate de provável Kh-101 e alerta em Porvoo",
+            "Risco de escalada involuntária cresce no Báltico com munição russa avançando em direção a depósito em Haapajärvi."
+          ],
+          [
+            "Oriente Médio & África (Crise Humanitária)",
+            "Gaza: >74.940 mortos e 1,4 mi em tendas; Sudão: >150 mil mortos",
+            "Pressão diplomática do Vaticano e chuvas invernais ampliam desgaste sobre Israel mesmo com promessa de coordenação de ajuda."
+          ],
+          [
+            "Termômetro de Mercados & Brasil",
+            "Ibovespa: 166.987 pts (+2.06%) · Dólar: R$ 5,65 (-0.48%) · Brent: US$ 88,22 (-2.64%) · S&P 500: 7.431 pts (+3.26%)",
+            "Bolsas precificaram alívio tarifário antes da retaliação chinesa; queda do Brent reduz choque de frete e energia no curto prazo."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Lei americana de chips coloca à prova a frágil trégua de 2027 entre EUA e China",
+            "fact": "Na noite de quinta-feira (24/12), o presidente Donald Trump afirmou que sancionará o projeto aprovado nesta semana pelo Congresso dos EUA (331–0 na Câmara) que endurece o controle sobre exportações de semicondutores e equipamentos de fabricação à China, apesar de ter alertado em 22–23/12 que a medida poderia deflagrar uma 'guerra comercial em grande escala'. Em resposta imediata, o Ministério do Comércio chinês acusou Washington de interferir na soberania de terceiros e prometeu 'contramedidas resolutas', colocando em xeque a extensão de seis meses da trégua tarifária e de terras raras (minerais críticos para eletrônica e defesa) anunciada dias antes após quatro encontros entre Trump e Xi Jinping em 2026.",
+            "mechanism": "Antes, a proibição americana vigente desde 2022 barrava apenas os processadores de inteligência artificial (IA) mais avançados, com brechas exploradas via contrabando — admitido no Congresso em 17/12 pelo secretário de Comércio, Howard Lutnick, em meio ao escândalo envolvendo a Nvidia — e envio de 800 mil chips avançados, segundo denúncia democrata. A nova lei impõe licenciamento mais rígido, rastreamento obrigatório da localização física dos chips exportados e restrições ampliadas a maquinário e manutenção de modelos inferiores, atingindo fornecedores aliados como a holandesa ASML e empresas japonesas. Como exceção parcial, Trump sinalizou que a Casa Branca retém margem regulamentar para tentar proteger apenas chips 'de elite' e liberar o restante, mas as fontes não informam a data exata da assinatura presidencial nem quais insumos específicos a China pretende restringir em retaliação.",
+            "impact": "Quem perde de imediato são fabricantes como a Nvidia — com 15% a 20% da receita em risco num pior cenário — e multinacionais europeias na China, presas entre multas americanas por descumprimento e sanções chinesas por adesão; quem ganha barganha é Pequim, que controla ~90% do refino global de terras raras e pode estrangular cadeias de defesa e tecnologia caso decida reagir. Em 3 a 6 meses, a posse da maioria democrata no Congresso em janeiro de 2027 (liderada por Chuck Schumer no Senado) tende a bloquear concessões de Trump, acelerar o escrutínio sobre o pacote represado de mais de US$ 10 bilhões (R$ 56,5 bilhões) em defesa aérea para Taiwan e forçar Xi Jinping — que busca seu 4º mandato no Congresso do Partido Comunista em outubro de 2027 — a calibrar uma resposta sob a doutrina de 'escalar para desescalar' (ampliar pressão para forçar recuo rival), ameaçando o fluxo global de US$ 4,2 trilhões em bens de IA que sustenta o S&P 500 a 7.431 pts e a demanda asiática por commodities brasileiras.",
+            "source_name": "BBC News / G1",
+            "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "CONFLITO ESTRATÉGICO",
+            "title": "Rússia recusa prorrogação e atinge infraestrutura de água em Kiev logo após fim da trégua de Natal",
+            "fact": "Pouco mais de uma hora após expirar o cessar-fogo de 48 horas às 21h01 GMT (18h01 de Brasília) de sexta-feira (25/12), forças russas lançaram ao menos duas ondas de mísseis balísticos contra Kiev, ferindo ao menos 11 pessoas, danificando um edifício residencial no distrito de Desnyanskyi e atingindo uma instalação de infraestrutura que deixou sem água toda a margem leste do rio Dnipro — onde vivem quase 40% dos cerca de 3 milhões de habitantes da capital — e parte da margem oeste, segundo o prefeito Vitali Klitschko. Mais cedo, o porta-voz do Kremlin, Dmitry Peskov, rejeitou a proposta do presidente Volodymyr Zelensky e de governos europeus para estender a pausa ininterruptamente até 7 de janeiro.",
+            "mechanism": "Antes da pausa iniciada em 23/12, bombardeios russos haviam matado ao menos 16 pessoas e incendiado escritórios do Comitê Internacional da Cruz Vermelha em Kiev; durante as 48 horas, cessaram os ataques de grande porte, mas o Ministério da Defesa russo acusou a Ucrânia de 3.556 violações (contra 7.383 denunciadas por Kiev), com mortes pontuais por drones FPV (aeronaves pilotadas por visão remota) em Sloviansk, Malotaranivka e perto de Orikhiv. O mecanismo acordado com mediação dos EUA limita o alívio a três janelas isoladas e não cumulativas de 48h — Natal ocidental (já encerrada), Ano Novo (31/12 a 02/01) e Natal Ortodoxo (06 a 08/01) — sem mecanismo de verificação independente nem aval territorial, mantendo a Rússia no controle de ~20% do país. Os relatos não informam qual instalação exata foi atingida em Kiev, o número preciso de imóveis sem água nem se as ameaças de drones em cinco regiões russas causaram danos após o fim da pausa.",
+            "impact": "Moscou captura o dividendo diplomático de sinalizar cooperação pontual ao enviado americano Jared Kushner sem ceder iniciativa militar no quinto inverno da guerra, enquanto a população civil ucraniana paga o custo do colapso de serviços básicos sob temperaturas congelantes. O ponto de atenção em 3 a 6 meses é a degradação assimétrica da rede energética e hídrica de Kiev entre as janelas curtas de cessar-fogo: sem acordo territorial ou garantia de defesa aérea contínua, as pausas funcionam como intervalos de rearmamento e reposicionamento balístico, mantendo elevado o prêmio de risco geopolítico sobre rotas agrícolas do Mar Negro e combustíveis — fator que hoje amortece quedas estruturais do petróleo Brent, negociado a US$ 88,22.",
+            "source_name": "BBC News / G1",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "SEGURANÇA DA OTAN",
+            "title": "Finlândia abate provável míssil russo Kh-101 com explosivos e apura nova invasão aérea",
+            "fact": "O Ministério da Defesa da Finlândia abriu investigação imediata nesta sexta-feira (25/12) após suspeita de que um avião militar russo invadiu seu espaço aéreo perto de Porvoo, no Golfo da Finlândia, pouco antes de expirar a trégua na Ucrânia. Horas antes, o presidente Alexander Stubb havia confirmado que o objeto não tripulado derrubado por caças F/A-18 Hornet na quarta-feira (23/12), às 06h55 de Brasília, a 20 km de Pihtipudas — após perseguição de 35 minutos — era 'provavelmente' um míssil de cruzeiro russo Kh-101 (projétil furtivo de longo alcance) carregado com explosivos e em rota rumo a um depósito de munições em Haapajärvi, a 40 km do ponto de abate.",
+            "mechanism": "Desde que ingressou na Otan em 2023, a Finlândia passou a vigiar 1.340 km de fronteira direta com a Rússia, registrando múltiplas incursões de drones em 2026. No episódio de 23/12, o controle aéreo de São Petersburgo emitiu alerta antes de o artefato cruzar a divisa e a Guarda de Fronteira finlandesa acionou sua contraparte russa, enquanto Stubb acionou o secretário-geral da Otan, Mark Rutte; não houve vítimas nem acionamento do Artigo 5 (cláusula de defesa coletiva aliada), pois Helsinque avaliou não haver prova de ataque deliberado contra o país. As autoridades não detalharam ainda a trajetória original do Kh-101, o tipo da aeronave detectada em Porvoo nem a explicação oficial do Kremlin, que recusou comentar antes de investigação.",
+            "impact": "A repetição de incidentes em intervalo de 72 horas fortalece a coesão política da União Europeia e da Otan — com manifestações de Ursula von der Leyen, Kaja Kallas, França, Reino Unido e Alemanha e oferta de apoio antiaéreo ucraniano — enquanto eleva o custo operacional de patrulhamento aéreo nórdico. O ponto de atenção para os próximos 3 a 6 meses é a margem estreita para erro de cálculo: a presença de um míssil com ogiva real a 40 km de um paiol finlandês mostra que a guerra na Ucrânia transborda fisicamente para território da Otan, aumentando o risco de um abate ou impacto em solo aliado desencadear restrições navais no Báltico e sanções secundárias mais duras contra o transporte energético russo.",
+            "source_name": "G1 / France Presse",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml"
+          },
+          {
+            "tag": "ORIENTE MÉDIO & ÁFRICA",
+            "title": "Pressão humanitária sobre Gaza e Sudão ganha peso diplomático com apelo do Vaticano",
+            "fact": "Em sua mensagem de Natal na Basílica de São Pedro em 25/12, o papa Leão XIV — primeiro pontífice americano da história — denunciou a insuficiência de ajuda humanitária e as violações do direito internacional em Gaza, na Ucrânia e no Sudão, defendendo a 'força da lei, não a lei do poder'. No mesmo dia, a unidade do Ministério da Defesa de Israel responsável pelo acesso a Gaza reiterou compromisso em coordenar alimentos, abrigo e suprimentos médicos sob crescente pressão internacional, em meio a uma semana marcada por novos ataques israelenses que mataram ao menos sete palestinos.",
+            "mechanism": "Em Gaza, onde o Ministério da Saúde local contabiliza mais de 74.940 mortos desde os ataques do Hamas em 7 de outubro de 2023 (que deixaram ~1.200 mortos e 251 reféns), cerca de 1,4 milhão de deslocados enfrentam chuvas intensas, frio e inundações em tendas improvisadas porque o fluxo de entrada aprovado pela inspeção militar israelense permanece abaixo da demanda básica. No Sudão, a guerra civil iniciada em 2023 já causou mais de 150 mil mortes e 12 milhões de deslocados, configurando a maior crise humanitária do planeta segundo a ONU, sem trégua operacional vigente. As fontes não trazem cronograma concreto nem volumes diários adicionais de caminhões liberados após a nota israelense desta sexta-feira.",
+            "impact": "Israel busca reduzir o desgaste diplomático com Washington e Europa sinalizando disposição logística sem interromper operações militares pontuais contra alvos atribuídos ao Hamas; já civis em Gaza e no Sudão arcam com desabastecimento agravado pelo inverno e pelo bloqueio de rotas. Nos próximos 3 a 6 meses, a convergência entre a pressão moral do novo papado americano e a crise humanitária no Oriente Médio tende a influenciar negociações no Congresso dos EUA sobre assistência militar a Israel e sustentar o risco intermitente sobre rotas marítimas do Mar Vermelho — hoje um dos fatores que mantêm o petróleo Brent acima de US$ 88 apesar de projeções de excesso de oferta.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "connections": [
+          "Escalada russa em dois flancos antes da virada do ano: a provável incursão de um míssil Kh-101 e a suspeita de violação aérea em Porvoo (Finlândia) ocorreram às vésperas e horas antes do vencimento da trégua de Natal na Ucrânia, seguido em pouco mais de uma hora por ataques balísticos contra a infraestrutura hídrica de Kiev.",
+          "Divergência entre rali financeiro e choque comercial de 2027: S&P 500 (+3,26% a 7.431 pts) e Ibovespa (+2,06% a 166.987 pts) refletiram o alívio da extensão tarifária EUA–China e da queda do Brent (-2,64% a US$ 88,22), mas a promessa de Trump de sancionar a lei de chips e a ameaça de retaliação chinesa via terras raras recolocam em risco o motor de US$ 4,2 trilhões da cadeia global de IA.",
+          "Congresso americano como pivô duplo (Pequim e Moscou): a partir de janeiro de 2027, a maioria democrata promete fechar brechas sobre semicondutores e destravar o pacote de >US$ 10 bilhões para Taiwan, reduzindo a margem de barganha pessoal de Trump com Xi Jinping ao mesmo tempo em que a mediação americana na Ucrânia se limita a pausas fragmentadas de 48h."
+        ],
+        "memory_radar": [
+          {
+            "title": "Controle de Chips e Terras Raras (EUA × China)",
+            "rule": "Nova lei americana exige rastreamento de localização de chips e restringe equipamentos de fabricação; China concentra ~90% do refino global de terras raras e comércio de bens de IA soma ~US$ 4,2 trilhões/ano.",
+            "status": "Aprovada no Congresso dos EUA; Trump disse em 24/12 que vai sancionar e Pequim prometeu retaliação."
+          },
+          {
+            "title": "Pacote Militar EUA–Taiwan",
+            "rule": "Congresso aprovou informalmente em jan/2026 pacote recorde superior a US$ 10 bilhões (R$ 56,5 bilhões), focado em defesa aérea, sob obrigação legal americana de apoiar a defesa da ilha.",
+            "status": "Aguarda notificação formal da Casa Branca; pressão democrata cresce com posse do novo Congresso em jan/2027."
+          },
+          {
+            "title": "Arquitetura das Tréguas Ucrânia–Rússia",
+            "rule": "Acordo mediado pelos EUA prevê apenas três pausas isoladas de 48 horas (Natal, Ano Novo e Natal Ortodoxo), enquanto a Rússia ocupa ~20% do território ucraniano.",
+            "status": "1ª pausa expirou em 25/12 às 21h01 GMT com ataque imediato a Kiev e recusa do Kremlin a estender o prazo."
+          },
+          {
+            "title": "Fronteira Finlândia–Rússia (Flanco Otan)",
+            "rule": "Divisa terrestre de 1.340 km na aliança atlântica desde 2023, sujeita a protocolo de interceptação aérea e consulta imediata ao comando da Otan em caso de violação.",
+            "status": "Investigações abertas após abate de provável míssil Kh-101 em 23/12 e nova suspeita aérea em Porvoo em 25/12."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "29/12",
+            "event": "Jantar de líderes do Escudo das Américas nos EUA (com ausência confirmada da presidente peruana Keiko Fujimori devido à emergência climática nos Andes)."
+          },
+          {
+            "date": "31/12",
+            "event": "Início da segunda janela de cessar-fogo de 48 horas entre Rússia e Ucrânia pelo Ano Novo (prevista até 02/01)."
+          },
+          {
+            "date": "06/01",
+            "event": "Início da terceira e última janela de cessar-fogo de 48 horas acordada entre Rússia e Ucrânia pelo Natal Ortodoxo (até 08/01)."
+          },
+          {
+            "date": "10/07",
+            "event": "Data-limite da prorrogação de seis meses (2027) da trégua tarifária e de terras raras firmada entre Estados Unidos e China."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Quais exigências concretas a nova lei americana de semicondutores impõe às exportações e por que o controle chinês de ~90% do refino de terras raras ameaça diretamente a extensão de 6 meses da trégua comercial?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Se empresas aliadas como a holandesa ASML e a americana Nvidia (com 15%–20% de vendas expostas) ficarem presas entre penalidades dos EUA e retaliações da China, qual o efeito de 2ª ordem sobre o comércio de US$ 4,2 trilhões em IA que ajudou a impulsionar o S&P 500 para 7.431 pts (+3,26%)?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Ao cruzar o abate de um provável míssil Kh-101 russo na Finlândia e a suspeita em Porvoo com o ataque balístico a Kiev logo após o fim da trégua de 48h e a iminente posse de um Congresso democrata nos EUA em janeiro de 2027, como a perda de margem de manobra da Casa Branca altera simultaneamente os riscos de escalada na Otan e no Estreito de Taiwan?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "🧩 Síntese Semanal & Conexões",
+        "usage": {
+          "input_tokens": 24535,
+          "output_tokens": 13212,
+          "total_tokens": 37747,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-26T04:28:10.349315-03:00"
+    },
+    {
+      "id": 103,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-26",
+      "mode": "sabado_sintese",
+      "title": "Observatório 📈 Mercado Financeiro — 26/12/2026",
+      "data": {
+        "subtitle": "🧩 Síntese Semanal & Conexões · 26/12/2026",
+        "priming": [
+          "**Geopolítica de Semicondutores:** Controle democrata do Congresso norte-americano em janeiro de 2027 ameaça trégua de tarifas comerciais e mira exportações de 800 mil chips avançados da Nvidia à China, enquanto pacote militar de US$ 10 bi a Taiwan aguarda notificação da Casa Branca.",
+          "**Impacto Macroeconômico do Calor:** Perda de capacidade laboral por estresse térmico atinge 0,8% do PIB brasileiro (US$ 17,7 bilhões), concentrando 62% dos prejuízos na construção civil e agricultura com pressão em custos operacionais e inflação de oferta.",
+          "**Liquidez do Bolsa Família em 2027:** Ministério do Desenvolvimento Social condensa pagamentos de dez para quatro dias úteis a partir da terceira semana do mês, antecipando depósitos para finais de NIS mais altos e alterando a dinâmica de caixa do varejo alimentar na B3."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "166.987 pts (+2.06%)",
+            "Rali impulsionado pelo apetite externo e fluxo comprador em blue chips."
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,65 (-0.48%)",
+            "Descompressão cambial alivia contratos de importação e taxas de juros futuros."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 88,22 (-2.64%)",
+            "Queda da commodity reduz pressão sobre preços domésticos de combustíveis."
+          ],
+          [
+            "S&P 500",
+            "7.431 pts (+3.26%)",
+            "Disparo das bolsas globais sustentado pela trégua momentânea no setor de tecnologia."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Geopolítica de Chips e Risco de Ruptura Tarifária EUA-China Pressionam Semicondutores no S&P 500",
+            "fact": "Em 22 de dezembro de 2026, Donald Trump defendeu a manutenção da venda de semicondutores não essenciais à China e freou um projeto de lei bipartidário que endureceria os controles de exportação de tecnologia, alertando para o risco iminente de uma guerra comercial ampla. A moderação ocorre após quatro encontros entre Trump e Xi Jinping em 2026 e em meio a acusações do futuro líder da maioria no Senado, Chuck Schumer, sobre a liberação de 800 mil semicondutores avançados da Nvidia sob lobby do CEO Jensen Huang. Paralelamente, um pacote militar aprovado informalmente de mais de US$ 10 bilhões (R$ 56,5 bilhões) em sistemas de defesa aérea para Taiwan segue travado sem notificação formal da Casa Branca, preparando um confronto com a oposição democrata que assume o Congresso dos Estados Unidos em janeiro de 2027.",
+            "mechanism": "O modelo vigente de controle flexível de exportações da Casa Branca isola apenas chips de elite (semicondutores de última geração com alta densidade), autorizando o envio dos demais ao mercado chinês para sustentar receitas corporativas. A legislação proposta pelos democratas busca fechar brechas regulatórias nas remessas indiretas, subordinar aprovações tecnológicas a relatórios de segurança nacional e vincular a política externa à entrega obrigatória dos armamentos retidos para Taiwan. Ficam de fora da flexibilização atual as máquinas de litografia avançada, enquanto os conglomerados asiáticos de hardware — como a sul-coreana SK Hynix, fornecedora direta da Nvidia — operam sob a ameaça de bloqueios cruzados. O texto original não detalha eventuais punições pecuniárias contra empresas que contornarem os controles antes da votação legislativa.",
+            "analysis": "",
+            "impact": "Ganham as fabricantes de chips e empresas de inteligência artificial listadas em Nova York, cujas receitas são mantidas no curto prazo e impulsionam a alta de 3,26% no S&P 500 (7.431 pontos). Pagam a conta os produtores dependentes de previsibilidade contratual de longo prazo, sujeitos a cortes abruptos de fornecimento caso novas tarifas entrem em vigor. A barganha implícita consiste no esforço de Pequim em sustentar um ambiente externo pacífico até o Congresso do Partido Comunista em outubro de 2027, quando Xi busca seu quarto mandato presidencial, enquanto Trump tenta conter choques inflacionários imediatos. Em 3 a 6 meses, a posse da maioria democrata no Congresso deve abrir investigações formais sobre os acordos da Nvidia, impondo reprecificação por risco político nos múltiplos das ações de tecnologia.",
+            "source_name": "G1 / Deutsche Welle",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Estresse Térmico Custa US$ 17,7 Bilhões ao PIB e Pressiona Custos de Construção e Agronegócio",
+            "fact": "Levantamento do Lancet Countdown revelou que a redução da capacidade laboral induzida por calor extremo gerou uma perda potencial de renda de US$ 17,7 bilhões no Brasil em 2024, equivalente a 0,8% do Produto Interno Bruto (PIB). Os setores de construção civil (34%) e agricultura (28%) concentraram 62% das perdas produtivas em território nacional. O cenário se agrava no final de dezembro de 2026 sob os efeitos do fenômeno El Niño, com capitais como Teresina superando 40°C e o Rio de Janeiro registrando sensação térmica de 46°C. Pesquisa da Fundacentro apontou que o estresse térmico (sobrecarga fisiológica que impede o resfriamento corporal) exige pausas de quatro a sete horas consecutivas nas jornadas diurnas em capitais do Norte e Nordeste como Manaus e Palmas.",
+            "mechanism": "Historicamente, as perdas térmicas eram compensadas informalmente por trabalhadores autônomos ou absorvidas sem métricas pelas contratantes. Sob temperaturas persistentes acima da média, o estresse térmico exige pausas obrigatórias que consomem mais de 70% da jornada diurna em regiões críticas para evitar desidratação severa e falência renal. Trabalhadores de aplicativos e autônomos (325 mil entregadores com renda média de R$ 2.528 mensais) absorvem a perda diretamente via encurtamento forçado do expediente, enquanto empresas formais de engenharia e agronegócio recorrem a turnos noturnos, adicionais de insalubridade e aumento de efetivo para cumprir prazos. O estudo não estabelece novos parâmetros vinculantes na legislação trabalhista ou alteração nas Normas Regulamentadoras (NRs) vigentes.",
+            "analysis": "",
+            "impact": "Ganham fornecedores de equipamentos de refrigeração industrial, bebidas e distribuidoras de energia que capturam repiques de consumo elétrico. Pagam a conta as construtoras e produtores agrícolas listados na B3, que sofrem perda de rendimento operacional, atrasos em cronogramas de entrega física e elevação do custo de mão de obra. O incentivo tácito de empregadores informais é repassar integralmente o risco produtivo e financeiro ao prestador autônomo. O desdobramento de segunda ordem em 3 a 6 meses é a pressão sobre os preços ao consumidor de alimentos in natura e serviços de construção, gerando rigidez na inflação medida pelo IPCA e freando fechamentos mais expressivos na curva de juros futuros (DI).",
+            "source_name": "G1 / The Lancet",
+            "source_url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Governo Condensa Bolsa Família em Quatro Dias e Altera Velocidade de Liquidez do Varejo na B3",
+            "fact": "Em 25 de dezembro de 2026, o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) oficializou a reestruturação do calendário de pagamentos do Bolsa Família para 2027, concentrando os depósitos de dez para quatro dias úteis consecutivos a partir da terceira semana de cada mês. O projeto foi desenhado em parceria com a Secretaria Nacional de Renda de Cidadania (Senarc) e a Caixa Econômica Federal após testes operacionais no quarto trimestre de 2026 decorrentes das medidas preventivas do Super El Niño. A implementação terá transição em janeiro e fevereiro de 2027, atingindo funcionamento definitivo em março para beneficiários com renda per capita de até R$ 218.",
+            "mechanism": "O modelo anterior distribuía os pagamentos sequencialmente ao longo de dez dias úteis com base no dígito final do Número de Identificação Social (NIS), forçando o final 0 a esperar até o encerramento do ciclo. A partir de março de 2027, a liberação ocorre em quatro blocos: 1º dia (finais 1 e 2), 2º dia (3, 4 e 5), 3º dia (6, 7 e 8) e 4º dia (9 e 0). Durante a transição de janeiro e fevereiro, os finais 1, 2 e 3 recebem individualmente nos três primeiros dias, enquanto todos os demais (finais 4 ao 0) serão depositados simultaneamente no quarto dia útil. O MDS não quantificou publicamente o impacto das despesas bancárias de processamento cobradas pela Caixa pela compactação operacional.",
+            "analysis": "",
+            "impact": "Ganham as empresas de varejo alimentar de alto giro e atacarejos listadas na B3 (como Assaí e Grupo Mateus), que capturam o poder de compra das famílias em um intervalo mais concentrado, otimizando o giro de estoques e a previsibilidade financeira mensal. Pagam a conta as redes de agências e lotéricas da Caixa Econômica Federal, que terão de absorver picos de saque de liquidez em uma janela 60% menor. A motivação institucional do governo é acelerar a velocidade de circulação da moeda nos municípios vulneráveis antes de desastres climáticos. O efeito colateral em 3 a 6 meses será uma forte concentração intra-mensal nas vendas do comércio e no uso do Pix, exigindo das tesourarias varejistas maior rigor na gestão de caixa diário.",
+            "source_name": "G1 / MDS",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml"
+          }
+        ],
+        "connections": [
+          "A perda de US$ 17,7 bilhões em capacidade produtiva por estresse térmico no agronegócio e construção civil reduz o PIB potencial e sustenta custos de oferta elevados, contrabalançando o alívio que a queda do dólar a R$ 5,65 traria para a inflação de bens.",
+          "A trégua momentânea de tarifas entre EUA e China e a preservação do envio de chips da Nvidia garantem tração ao S&P 500 (+3,26%), o que sustenta o apetite internacional por risco e apoia o avanço do Ibovespa para 166.987 pontos, a despeito de incertezas fiscais domésticas.",
+          "A condensação dos repasses do Bolsa Família em quatro dias úteis a partir de março de 2027 amplia a velocidade de circulação da renda no varejo de alimentos, gerando picos concentrados de faturamento para companhias de consumo massivo na terceira semana de cada mês."
+        ],
+        "memory_radar": [
+          {
+            "title": "Saneamento do Banco de Brasília (BRB)",
+            "rule": "Blindagem de R$ 22 bilhões em depósitos judiciais com aporte de R$ 3 bilhões da Caixa Econômica Federal.",
+            "status": "Publicação do balanço de 2025 projetada para janeiro de 2027."
+          },
+          {
+            "title": "Teto de Despesas da Fazenda Trabuco",
+            "rule": "Meta de crescimento real de gastos públicos limitada a no máximo 1,5% acima da inflação anual.",
+            "status": "Nomeação de secretários George Santoro, Felipe Salto, Samuel Pessôa e Laura Carvalho."
+          },
+          {
+            "title": "Transição da Reforma Tributária (CBS/IS)",
+            "rule": "Adiamento do início pleno dos tributos para preservar arrecadação de PIS/Cofins por mais 60 dias.",
+            "status": "Proposta encaminhada ao STF para vigência em 1º de março de 2027."
+          },
+          {
+            "title": "Plano Anual de Financiamento (PAF) 2027",
+            "rule": "Dívida Pública Federal projetada em até R$ 11,5 trilhões e captação líquida de R$ 2,171 trilhões.",
+            "status": "Cronograma de leilões pré-definido pelo Tesouro Nacional."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "01/01",
+            "event": "Posse do Congresso norte-americano sob controle democrata e aumento de escrutínio sobre vendas de chips para a China."
+          },
+          {
+            "date": "15/01",
+            "event": "Início da transição do novo calendário do Bolsa Família pelo MDS em quatro dias úteis para finais de NIS 4 a 0."
+          },
+          {
+            "date": "01/03",
+            "event": "Previsão de início da vigência definitiva do calendário condensado do Bolsa Família e data sugerida para a CBS/IS."
+          },
+          {
+            "date": "10/07",
+            "event": "Término da prorrogação de seis meses do congelamento tarifário entre Estados Unidos e China sobre componentes eletrônicos."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Como a portaria do MDS altera a janela temporal de pagamentos do Bolsa Família a partir de março de 2027 e em qual dia específico receberá o titular com final de NIS 0?",
+              "hint": "Verifique a redução no número de dias úteis em relação ao modelo antigo e consulte o agrupamento de dígitos do quarto dia útil."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que forma o prejuízo de US$ 17,7 bilhões (0,8% do PIB) por estresse térmico, concentrado na construção civil e agricultura, limita os benefícios da queda do dólar a R$ 5,65 para a curva de juros brasileira?",
+              "hint": "Analise a diferença entre choque cambial positivo e choques estruturais de oferta que afetam a produtividade física e a inflação de serviços e alimentos."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Por que a assunção da maioria democrata no Congresso dos EUA em janeiro de 2027 representa uma ameaça de reprecificação para o S&P 500 (7.431 pts), considerando a venda de 800 mil chips da Nvidia e o pacote de armas de US$ 10 bi retido para Taiwan?",
+              "hint": "Conecte a atuação legislativa de Chuck Schumer sobre controles de exportação à reação geopolítica da China às vésperas do Congresso do Partido Comunista de 2027."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "🧩 Síntese Semanal & Conexões",
+        "usage": {
+          "input_tokens": 14534,
+          "output_tokens": 10084,
+          "total_tokens": 24618,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-26T04:17:01.823678-03:00"
+    },
     {
       "id": 102,
       "category": "Geopolitica",
