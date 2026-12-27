@@ -1,6 +1,303 @@
 {
-  "updated_at": "2026-12-27T04:16:44.120917-03:00",
+  "updated_at": "2026-12-27T11:40:28.668188-03:00",
   "editions": [
+    {
+      "id": 108,
+      "category": "Geopolitica",
+      "date": "2026-12-27",
+      "mode": "domingo_auditoria",
+      "title": "Observatório 🌍 Geopolítica — 27/12/2026",
+      "data": {
+        "subtitle": "🔎 Auditoria Semanal & Preparação · 27/12/2026",
+        "priming": [
+          "**Ucrânia–Rússia & Otan:** 10 mortos pós-trégua natalina, quedas de drones na Moldávia/Polônia e estreia de mísseis balísticos ucranianos em Bryansk",
+          "**Israel–Hezbollah & Líbano:** Assassinato de Bilal Abu Issa ao sul de Beirute, >17 ataques no Bekaa e bloqueio temporário ao aeroporto libanês",
+          "**Arábia Saudita × Houthis:** 2 mortos em Riad por estilhaços de míssil após 197 ataques em Sanaa, com Brent a US$ 87,94 (-2,95%)",
+          "**Cerco dos EUA a Cuba:** Navio USS Hershel Williams a 12 km da ilha, >12 aviões-tanque na Flórida e apreensão de 70 mil galões de diesel",
+          "**Eleição na Sérvia & Sabotagem:** Pleito pós-queda de Vucic sob investigação da Eurojust por explosões em fábrica de TNT (20 mortos)"
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ucrânia–Rússia & Otan",
+            "10 mortos | >1.750 drones/sem | Pausas 31/12 e 06/01",
+            "Estreia de mísseis balísticos próprios em Bryansk reduz dependência de aval ocidental, enquanto desvios atingem vizinhos."
+          ],
+          [
+            "Israel–Hezbollah & Gaza",
+            "Chefe militar morto | >17 ataques no Bekaa | 123 feridos em Tel Aviv",
+            "Governo de minoria Eisenkot–Lieberman adota ataque preventivo, ampliando risco de resposta iraniana e tensão civil em Beirute."
+          ],
+          [
+            "Riad × Houthis & Brent",
+            "Brent US$ 87,94 (-2,95%) | 2 mortos em Riad | 197 ataques em Sanaa",
+            "Embargo marítimo desde julho mantém prêmio de risco energético no Mar Vermelho apesar do recuo pontual da cotação."
+          ],
+          [
+            "EUA × Cuba",
+            "Navio a 12 km | 70 mil galões apreendidos | Decisão em ~2 semanas",
+            "Bloqueio de combustíveis pós-Maduro sufoca a ilha e eleva risco de nova onda migratória sobre América Latina e Brasil."
+          ],
+          [
+            "Sérvia (Eleição & TNT)",
+            "20 mortos em Baric | >1.700 feridos | Posse do premiê em jan.",
+            "Suspeita de sabotagem russa na Prva Iskra atinge estoque europeu de artilharia; favorito pró-UE rejeita sanções a Moscou."
+          ],
+          [
+            "Termômetro de Mercados",
+            "Ibov 166.987 (+2,06%) | Dólar R$ 5,64 (-0,57%) | S&P 500 7.431 (+3,26%)",
+            "Apetite a risco em NY e B3 ignora choques localizados e acompanha alívio pontual do petróleo abaixo de US$ 88."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Ucrânia estreia mísseis balísticos próprios contra a Rússia após ataques deixarem 10 mortos e drones cruzarem fronteiras da Otan",
+            "fact": "Após o término da trégua natalina de 48 horas, bombardeios russos mataram 10 civis neste domingo (27/12) na Ucrânia — 4 em Donetsk, 4 em Kharkiv, 1 em Zaporizhzhia e 1 em Ivano-Frankivsk — e atingiram um armazém da Cruz Vermelha e depósito de alimentos em Odessa. Segundo Volodymyr Zelensky, Moscou lançou mais de 1.750 drones e quase 1.000 bombas aéreas guiadas na última semana, enquanto um drone modelo Geran caiu em Mihaileni (Moldávia, após 3 violações noturnas), outro sobrevoou por 2,5 minutos e caiu em Mietkie-Kolonia (Polônia, em 26/12) e a Finlândia apura nova violação aérea russa desde 25/12. Em retaliação, Kiev feriu 4 pessoas em Bryansk ao atingir a fábrica de componentes eletrônicos Elektrodetal com mísseis balísticos exclusivamente nacionais (FP-5, Neptune, Sapsan e FP-7), antes de duas novas pausas mediadas pelos EUA (31/12–02/01 e 06/01–08/01).",
+            "mechanism": "Antes limitada por vetos de aliados ocidentais sobre o alcance de armas doadas contra o território russo, a Ucrânia passou a combinar vetores próprios de longo alcance para atingir a base industrial de defesa russa sem autorização externa. Do lado russo, a saturação maciça com enxames de drones (ataques coordenados em grande volume para sobrecarregar radares) combinada à guerra eletrônica (interferência nos sinais de navegação) desvia artefatos para o espaço aéreo da Moldávia e do flanco leste da Otan (aliança militar liderada pelos EUA). As fontes não detalham quantos mísseis foram lançados sobre Bryansk, a extensão do dano produtivo na Elektrodetal nem quais mecanismos independentes fiscalizarão os cessar-fogos de Ano Novo e Natal Ortodoxo.",
+            "analysis": "",
+            "impact": "Ganham margem de barganha Kiev, que comprova capacidade autônoma de dissuasão profunda (ameaça de retaliação para conter ataques), e Washington, que mantém o monopólio diplomático das janelas de trégua. Pagam a conta a infraestrutura civil ucraniana, sob reconstrução contínua, e governos da Polônia, Finlândia e Moldávia, forçados a manter sistemas antiaéreos em alerta máximo diante de incursões repetidas. Em 3 a 6 meses, a consolidação industrial dos mísseis nacionais reduz a vulnerabilidade ucraniana a cortes legislativos nos EUA, mas pausas curtas apenas de feriado tendem a concentrar novas ondas massivas de ataque logo após 08/01.",
+            "source_name": "G1 / Associated Press",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/27/ataques-russos-matam-10-na-ucrania-paises-vizinhos-relatam-queda-de-drones.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Israel mata chefe militar do Hezbollah em Beirute, realiza 17 ataques no Bekaa e pressiona aeroporto libanês",
+            "fact": "Oito caças israelenses executaram mais de 17 bombardeios no Vale do Bekaa (Nabi Chit e Colinas de Shaara) neste domingo (27/12), ferindo 2 socorristas da Defesa Civil após aviso prévio de evacuação de 300 metros, um dia depois de matarem Bilal Abu Issa (Mohammed Ali Sharf), chefe do Estado-Maior do Hezbollah e número dois abaixo de Naim Qassem, no sul de Beirute. Foi o ataque mais próximo da capital libanesa desde o cessar-fogo de junho e a maior operação externa do governo minoritário de Gadi Eisenkot (empossado em 10/12) e do ministro da Defesa Avigdor Lieberman, que também eliminaram Shakib al-Awiwi, chefe do Hamas na Cisjordânia, perto da Cidade de Gaza (entre 11 mortos no sábado). Em Beirute, protestos do Hezbollah contra a proibição governamental de suas atividades militares bloquearam estradas e forçaram o cancelamento de mais de 30 voos no aeroporto internacional, sendo suspensos apenas na manhã deste domingo para o funeral de Abu Issa.",
+            "mechanism": "O acordo mediado pelos EUA em junho de 2026 previa o desarmamento do Hezbollah e a retirada gradual das tropas israelenses do sul do Líbano; na prática, Israel manteve ocupação em dezenas de vilas fronteiriças e interpreta o pacto como licença para ataques preventivos (ofensivas antecipadas contra reconstrução de arsenais e comando). Internamente, o presidente libanês Joseph Aoun tenta impor o monopólio estatal da força após enviar a apreensão de meia tonelada de explosivos a um tribunal de segurança nacional, provocando reação armada e bloqueios em Khaldeh e no aeroporto. As fontes não esclarecem como o gabinete de minoria de Eisenkot — desafiado em Tel Aviv por protestos pró-Netanyahu que deixaram 123 feridos (37 policiais) e 29 detidos no sábado, além de ameaças de assassinato — sustentará simultaneamente múltiplas frentes externas e a crise política interna.",
+            "analysis": "",
+            "impact": "Avança a doutrina de antecipação militar de Eisenkot e Lieberman, mas ao custo de elevar o risco de retaliação direta do Irã, que prometeu reagir a ataques contra subúrbios de Beirute ou comandantes sêniores do Hezbollah. Pagam a conta o presidente Joseph Aoun, pressionado entre Washington e o risco de ruptura sectária interna, além da população civil no Líbano (4.390 mortos desde março) e em Gaza (mais de 1.700 mortos desde outubro de 2025). Em 3 a 6 meses, a decapitação do comando militar do Hezbollah (o terceiro chefe eliminado desde outubro de 2023) tende a empurrar o grupo para paralisias urbanas e comerciais em Beirute como moeda de troca para redesenhar o pacto de poder libanês pós-1990.",
+            "source_name": "G1 / Reuters / BBC",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-lanca-onda-de-ataques-no-libano-apos-matar-comandante-do-hezbollah.ghtml"
+          },
+          {
+            "tag": "MONITORAMENTO ENERGÉTICO",
+            "title": "Estilhaços de míssil houthi matam 2 civis em Riad após 197 ataques sauditas em Sanaa e mantêm risco no Mar Vermelho",
+            "fact": "A Defesa Civil da Arábia Saudita confirmou neste sábado (26/12) a morte de 2 mulheres (uma egípcia e uma síria) e ferimentos em 24 pessoas — incluindo 8 sauditas e trabalhadores de 7 nacionalidades — após a interceptação de um míssil balístico houthi sobre Riad, registrando as primeiras fatalidades na capital saudita desde 8 de outubro. O porta-voz houthi Yahya Sarea reivindicou o atingimento de duas usinas elétricas em Riad e um alvo em Khamis Mushait (sem confirmação oficial saudita), justificando a ação como resposta a 197 ataques aéreos sauditas contra Sanaa nas 24 horas anteriores. Apesar da escalada direta entre Riad e o grupo apoiado pelo Irã, o petróleo Brent recuou 2,95% no painel de mercado, fechando cotado a US$ 87,94.",
+            "mechanism": "Desde julho de 2026, quando os houthis romperam o cessar-fogo informal e decretaram um embargo marítimo (bloqueio armado contra embarcações e rotas comerciais) contra a Arábia Saudita em meio à guerra envolvendo o Irã, os confrontos voltaram a combinar ataques navais no Mar Vermelho com disparos balísticos profundos. Os sistemas antimísseis sauditas evitam impactos diretos em grandes ativos — embora estilhaços já tenham atingido a Kingdom Tower neste mês —, mas não eliminam danos colaterais urbanos nem a cadência de lançamentos a partir do noroeste do Iêmen. As fontes não informam o modelo do míssil interceptado sobre Riad nem confirmam se houve interrupção no fornecimento elétrico das duas usinas citadas pelos houthis.",
+            "analysis": "",
+            "impact": "Embora o Brent tenha corrigido 2,95% para US$ 87,94 em ajuste de fim de ano, o duelo aéreo entre Riad e Sanaa preserva um piso elevado de prêmio de risco geopolítico (custo adicional embutido no barril por ameaça bélica), favorecendo produtores fora do Golfo Pérsico e encarecendo seguros marítimos no Mar Vermelho. A Arábia Saudita arca com o desgaste defensivo e de imagem como polo seguro de negócios, sem conseguir neutralizar estoques móveis houthis mesmo com quase 200 surtidas diárias em Sanaa. Nos próximos 3 a 6 meses, Teerã tende a manter o vetor iemenita ativo como alavanca assimétrica para pressionar infraestrutura elétrica e petrolífera saudita a baixo custo.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Navio de guerra dos EUA a 12 km de Cuba e apreensão de diesel no Caribe reforçam cerco de Trump sobre Havana",
+            "fact": "Imagens verificadas posicionaram o navio americano USS Hershel \"Woody\" Williams a 12 km (7,5 milhas) da ponta leste de Cuba, a sudeste de Guantánamo, acompanhado pelo deslocamento de mais de 12 aviões-tanque da Força Aérea dos EUA para a Flórida entre sexta (25/12) e sábado (26/12). O embaixador americano na ONU, Mike Waltz, declarou que o regime cubano está \"instável\" e no maior isolamento diplomático da história, enquanto Donald Trump afirmou que decidirá sobre eventual ação militar \"nas próximas duas semanas\". Em paralelo, a República Dominicana anunciou no sábado a apreensão de 70 mil galões de diesel destinados a Cuba com apoio de inspetores dos EUA, dias após Trinidad e Tobago retirar seus diplomatas de Havana.",
+            "mechanism": "A ofensiva combina dissuasão naval e logística aérea — com aviões-tanque (aeronaves para reabastecimento em voo de caças e bombardeiros) e base expedicionária marítima — ao bloqueio petrolífero ativo desde janeiro de 2026, quando a captura de Nicolás Maduro interrompeu os embarques venezuelanos que sustentavam a matriz energética cubana. A interdição de cargas intermediárias no Caribe agrava apagões rotativos e a escassez de alimentos e remédios, levando o presidente Miguel Díaz-Canel a declarar preparação militar contra agressões externas, enquanto o senador republicano Bill Cassidy e o democrata eleito Abdul El-Sayed cobram aval prévio do Congresso para qualquer ataque. As fontes não revelam as opções militares em análise na Casa Branca nem detalham o papel de outros governos caribenhos em eventuais inspeções.",
+            "analysis": "",
+            "impact": "Ganha poder de barganha a ala de linha-dura em Washington (liderada por Marco Rubio e Mike Waltz) para forçar fissuras internas ou mudança de regime sem precisar confirmar desembarque imediato de tropas. Pagam a conta a população civil cubana, sob colapso elétrico, e países receptores na região — com reflexo direto no Brasil, que soma 33.185 refugiados cubanos e já repudiou pelo Itamaraty a escalada militar próxima à ilha. Em 3 a 6 meses, o estrangulamento de diesel tende a acelerar fluxos migratórios pelo continente e testar até onde a China — que exigiu em 25/12 o fim imediato do bloqueio — aceitará financiar a sobrevida econômica de Havana.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "RISCO HÍBRIDO",
+            "title": "Sérvia elege presidente pós-Vucic sob investigação da Eurojust por explosões letais em fábrica de TNT ligadas a suspeita russa",
+            "fact": "Os sérvios votam neste domingo (27/12) na eleição presidencial após o movimento estudantil derrubar o governo de Aleksandar Vucic depois de 14 anos de domínio, em pleito boicotado pelo Partido Progressista Sérvio após detenções e apurações por abuso de poder. O acadêmico de química Radomir Saicic (65 anos), candidato da Lista dos Estudantes — que já escolheu o ex-presidente do Banco Central Dejan Soskic para assumir como premiê em meados de janeiro —, lidera as projeções contra Ivica Dacic e Bogoljub Karic, defendendo reformas para entrada na União Europeia sem aderir a sanções contra a Rússia. A votação ocorre 15 dias após explosões em 12/12 destruírem a fábrica de TNT Prva Iskra, em Baric, matando 20 pessoas, ferindo mais de 1.700 e levando promotores sérvios a solicitar apoio da Eurojust (agência de cooperação judiciária da UE) diante de suspeitas de agências dos EUA e aliadas sobre sabotagem russa, negada pelo Kremlin.",
+            "mechanism": "A Prva Iskra era uma das poucas produtoras europeias de TNT (trinitrotolueno, explosivo base para munições de artilharia), tornando sua destruição um golpe direto no esforço da UE para recompor estoques enviados à Ucrânia e inserindo o episódio no padrão de guerra híbrida (ações encobertas de sabotagem, incêndios e desinformação) atribuído a Moscou. Politicamente, a ascensão da Lista dos Estudantes desloca o bloco de Vucic do comando institucional, mas preserva o equilibrismo externo entre Bruxelas, Moscou e Pequim durante a transição até janeiro. As fontes não apresentam resultados parciais da apuração deste domingo nem conclusões periciais técnicas que comprovem a autoria das explosões em Baric.",
+            "analysis": "",
+            "impact": "Perde capacidade produtiva imediata a base industrial de defesa da Europa, obrigada a buscar alternativas mais caras de explosivos em 2027, enquanto a oposição estudantil ganha mandato para reconstruir controles democráticos em Belgrado. Paga a conta a segurança infraestrutural dos Bálcãs, exposta como elo crítico da logística militar europeia fora da cobertura automática de defesa da Otan. Em 3 a 6 meses, a recusa antecipada de Saicic em sancionar Moscou indica que a Sérvia continuará usando sua posição estratégica para extrair concessões financeiras da UE sem romper laços energéticos e políticos com o Kremlin.",
+            "source_name": "G1 / Associated Press",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/27/servia-realiza-eleicao-presidencial.ghtml"
+          }
+        ],
+        "connections": [
+          "Gargalo Industrial (Ucrânia ↔ Sérvia): A destruição da fábrica de TNT Prva Iskra em Baric (20 mortos) compromete a reposição europeia de munições exatamente quando a Rússia satura o espaço aéreo com >1.750 drones/semana e Kiev recorre a mísseis balísticos nacionais em Bryansk.",
+          "Risco Energético em Duas Frentes (Líbano + Iêmen ↔ Brent): O assassinato do chefe militar do Hezbollah em Beirute e os ataques mútuos entre Riad e os houthis mantêm viva a ameaça de retaliação iraniana e interrupção marítima, segurando o Brent perto de US$ 88 (US$ 87,94) mesmo após queda pontual de 2,95%.",
+          "Asfixia Logística no Caribe (EUA × Cuba ↔ Brasil): A interdição de 70 mil galões de diesel na República Dominicana soma-se ao corte do petróleo venezuelano pós-Maduro, acelerando o colapso energético cubano e aumentando a pressão migratória sobre a América Latina e o Brasil (33.185 refugiados)."
+        ],
+        "memory_radar": [
+          {
+            "title": "Autonomia Balística da Ucrânia",
+            "rule": "Uso operacional exclusivo de mísseis nacionais (FP-5, Neptune, Sapsan e FP-7) para atingir alvos industriais em solo russo (Elektrodetal, Bryansk).",
+            "status": "Em operação ativa; próximas pausas curtas previstas para 31/12–02/01 e 06/01–08/01."
+          },
+          {
+            "title": "Ruptura Prática da Trégua no Líbano",
+            "rule": "Acordo de junho de 2026 previa desarmamento do Hezbollah e recuo israelense, mas Israel mantém tropas no sul e adota ataques preventivos.",
+            "status": "Sob escalada após morte de Bilal Abu Issa e >17 ataques no Vale do Bekaa."
+          },
+          {
+            "title": "Bloqueio Energético sobre Cuba",
+            "rule": "Corte do petróleo venezuelano desde janeiro (pós-Maduro) reforçado por apreensões caribenhas de combustível e presença naval americana a 12 km.",
+            "status": "Decisão da Casa Branca sobre eventual ação militar prometida para cerca de duas semanas."
+          },
+          {
+            "title": "Vulnerabilidade de Munições na Europa",
+            "rule": "Fábrica Prva Iskra (Baric, Sérvia), uma das poucas produtoras europeias de TNT, sofreu destruição em 12/12 com 20 mortos e >1.700 feridos.",
+            "status": "Investigada por promotores sérvios com apoio da Eurojust sob suspeita de sabotagem russa."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "31/12",
+            "event": "Início da pausa de Ano Novo nos combates entre Rússia e Ucrânia (até 02/01), mediada pelos EUA."
+          },
+          {
+            "date": "06/01",
+            "event": "Início da pausa do Natal Ortodoxo nos combates entre Rússia e Ucrânia (até 08/01)."
+          },
+          {
+            "date": "10/07",
+            "event": "Expiração da prorrogação de 6 meses da trégua tarifária e de terras raras entre EUA e China (10/07/2027)."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que o ataque exclusivo com mísseis balísticos nacionais (FP-5, Neptune, Sapsan e FP-7) contra a fábrica Elektrodetal em Bryansk altera a autonomia operacional de Kiev antes mesmo das pausas de 31/12 e 06/01?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a destruição da fábrica de TNT Prva Iskra na Sérvia e a troca de ataques entre Riad e os houthis (com Brent a US$ 87,94, -2,95%) expõem gargalos físicos distintos na guerra por procuração entre potências?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Cruzando o cerco energético dos EUA contra Cuba (navio a 12 km e apreensão de 70 mil galões de diesel) com a plataforma do favorito sérvio Radomir Saicic (pró-UE, mas contrário a sanções contra Moscou), que limites surgem para estratégias de coerção ocidental em 2027?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "🔎 Auditoria Semanal & Preparação",
+        "usage": {
+          "input_tokens": 25850,
+          "output_tokens": 14233,
+          "total_tokens": 40083,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-27T11:40:28.649574-03:00"
+    },
+    {
+      "id": 107,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-27",
+      "mode": "domingo_auditoria",
+      "title": "Observatório 📈 Mercado Financeiro — 27/12/2026",
+      "data": {
+        "subtitle": "🔎 Auditoria Semanal & Preparação · 27/12/2026",
+        "priming": [
+          "**Governança Judicial do Caso Master:** Fachin estipula prazo de 5 dias a partir de 7 de janeiro para Mendonça responder à PGR sobre suspeição e reassunção de inquéritos de fraudes financeiras na Presidência do STF."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "166.987 pts (+2.06%)",
+            "Rali impulsionado por apetite externo e alívio cambial na reta final do ano"
+          ],
+          [
+            "Dólar Comercial",
+            "R$ 5,64 (-0.57%)",
+            "Fluxo vendedor alivia prêmio de risco antes das liquidações de fim de ano"
+          ],
+          [
+            "S&P 500",
+            "7.431 pts (+3.26%)",
+            "Máximas históricas em NY puxadas por apostas de acomodação monetária"
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 87,94 (-2.95%)",
+            "Correção de commodities arrefece pressões de custos operacionais e combustíveis"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "STF Posterga Decisão sobre Relatoria do Caso Master e Prolonga Risco Jurídico Bancário",
+            "fact": "Em 26 de dezembro de 2026, o presidente do Supremo Tribunal Federal, Edson Fachin, despachou concedendo prazo de cinco dias, a contar de 7 de janeiro de 2027, para o ministro André Mendonça se manifestar sobre a petição da Procuradoria-Geral da República que exige sua destituição definitiva da relatoria dos inquéritos que envolvem o Banco Master e esquemas de fraudes em descontos do INSS. O procurador-geral Paulo Gonet requer que a Presidência reassuma os autos ou realize novo sorteio excluindo Mendonça, Nunes Marques, Alexandre de Moraes e Dias Toffoli após relatórios da Polícia Federal apontarem contatos com Daniel Vorcaro.",
+            "mechanism": "O inquérito, avocado pela Presidência em setembro de 2026 e devolvido a Mendonça em 10 de dezembro, permanece em limbo até o término do recesso judiciário (período de suspensão dos prazos processuais), postergando qualquer decisão vinculante para a segunda quinzena de janeiro de 2027. Gonet fundamenta a impugnação no risco de nulidade processual absoluta de atos decisórios futuros decorrente de alegações de parcialidade. Fachin optou por não emitir tutela cautelar de ofício antes de ouvir o relator impugnado, abrindo prazo regular de defesa e travando o encerramento do litígio que trava a liquidação de passivos cruzados da instituição.",
+            "analysis": "",
+            "impact": "A extensão da indefinição processual prejudica credores e investidores institucionais expostos a instrumentos de dívida e depósitos atrelados ao Banco Master e ao BRB, cujo rombo patrimonial de R$ 30 bilhões e disputa por R$ 316 milhões permanecem sub judice. O setor financeiro na B3 embute desconto de governança em bancos médios sob suspeição regulatória enquanto o risco de anulação de atos probatórios da PF impedir acordos de leniência ou saneamentos definitivos. Em contrapartida, devedores investigados ganham tempo operacional para reorganizar ativos antes de eventuais medidas cautelares de indisponibilidade de bens no início do ano forense.",
+            "source_name": "G1 / Blog da Ana Flor",
+            "source_url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml"
+          }
+        ],
+        "connections": [
+          "A paralisação decisória do STF até a retomada dos prazos processuais em 7 de janeiro de 2027 mantém represada a resolução da blindagem patrimonial de R$ 22 bilhões em depósitos judiciais do BRB, influenciando o prêmio de risco do sistema financeiro nacional enquanto a bolsa bate 166.987 pontos sob descompressão de juros globais."
+        ],
+        "memory_radar": [
+          {
+            "title": "Passivo Master-BRB na B3",
+            "rule": "Disputa de R$ 316 milhões travada no STF sob rombo agregado de R$ 30 bilhões",
+            "status": "Aguardando manifestação de André Mendonça até meados de janeiro de 2027"
+          },
+          {
+            "title": "Saneamento do Banco de Brasília",
+            "rule": "Aporte de R$ 3 bi da Caixa e cisão de R$ 22 bi em depósitos judiciais para estatal",
+            "status": "Publicação de balanços auditados de 2025 postergada para janeiro de 2027"
+          },
+          {
+            "title": "Plano Anual de Financiamento 2027",
+            "rule": "Dívida Pública Federal projetada em até R$ 11,5 trilhões com captação de R$ 2,171 tri",
+            "status": "Em execução pelo Tesouro sob novo comando fiscal da Fazenda"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "30/12",
+            "event": "Último dia de funcionamento das câmaras de compensação bancária e liquidação TED/Pix em 2026"
+          },
+          {
+            "date": "07/01",
+            "event": "Início da contagem do prazo de 5 dias concedido por Fachin para André Mendonça responder à PGR"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual razão levou o procurador-geral Paulo Gonet a solicitar o afastamento de André Mendonça e a exclusão de outros três ministros de um eventual sorteio no Caso Master?",
+              "hint": "Verifique o argumento formal de segurança processual e os relatórios da Polícia Federal anexados aos autos."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que maneira a decisão de Fachin de postergar a análise para depois do recesso judiciário afeta a precificação de risco dos bancos médios e estatais ligados ao caso na B3?",
+              "hint": "Analise o custo de oportunidade da incerteza jurídica sobre balanços pendentes e garantias judiciais."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando o rali do Ibovespa a 166.987 pontos com petróleo em queda e o PAF prevendo R$ 2,17 trilhões em captações, qual é o impacto sistêmico de um impasse de nulidade processual de R$ 30 bilhões no sistema financeiro nacional?",
+              "hint": "Pondere sobre curva de juros bancários, spread de crédito corporativo e liquidez de depósitos judiciais."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "🔎 Auditoria Semanal & Preparação",
+        "usage": {
+          "input_tokens": 12548,
+          "output_tokens": 3049,
+          "total_tokens": 15597,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-27T11:31:04.757295-03:00"
+    },
     {
       "id": 106,
       "category": "Brasil",

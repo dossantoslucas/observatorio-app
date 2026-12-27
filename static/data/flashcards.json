@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:16:44.120917-03:00",
+  "updated_at": "2026-12-27T11:40:28.668188-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3274,6 +3274,78 @@
       "hint": "Publicação do balanço de 2025 projetada para janeiro de 2027.",
       "interval_days": 1,
       "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 328,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-27",
+      "front": "O que você precisa lembrar sobre: Vulnerabilidade de Munições na Europa?",
+      "back": "Fábrica Prva Iskra (Baric, Sérvia), uma das poucas produtoras europeias de TNT, sofreu destruição em 12/12 com 20 mortos e >1.700 feridos. — Status: Investigada por promotores sérvios com apoio da Eurojust sob suspeita de sabotagem russa.",
+      "hint": "Investigada por promotores sérvios com apoio da Eurojust sob suspeita de sabotagem russa.",
+      "interval_days": 1,
+      "next_review": "2026-12-27",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 327,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-27",
+      "front": "O que você precisa lembrar sobre: Bloqueio Energético sobre Cuba?",
+      "back": "Corte do petróleo venezuelano desde janeiro (pós-Maduro) reforçado por apreensões caribenhas de combustível e presença naval americana a 12 km. — Status: Decisão da Casa Branca sobre eventual ação militar prometida para cerca de duas semanas.",
+      "hint": "Decisão da Casa Branca sobre eventual ação militar prometida para cerca de duas semanas.",
+      "interval_days": 1,
+      "next_review": "2026-12-27",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 326,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-27",
+      "front": "O que você precisa lembrar sobre: Ruptura Prática da Trégua no Líbano?",
+      "back": "Acordo de junho de 2026 previa desarmamento do Hezbollah e recuo israelense, mas Israel mantém tropas no sul e adota ataques preventivos. — Status: Sob escalada após morte de Bilal Abu Issa e >17 ataques no Vale do Bekaa.",
+      "hint": "Sob escalada após morte de Bilal Abu Issa e >17 ataques no Vale do Bekaa.",
+      "interval_days": 1,
+      "next_review": "2026-12-27",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 325,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-27",
+      "front": "O que você precisa lembrar sobre: Autonomia Balística da Ucrânia?",
+      "back": "Uso operacional exclusivo de mísseis nacionais (FP-5, Neptune, Sapsan e FP-7) para atingir alvos industriais em solo russo (Elektrodetal, Bryansk). — Status: Em operação ativa; próximas pausas curtas previstas para 31/12–02/01 e 06/01–08/01.",
+      "hint": "Em operação ativa; próximas pausas curtas previstas para 31/12–02/01 e 06/01–08/01.",
+      "interval_days": 1,
+      "next_review": "2026-12-27",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 323,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-27",
+      "front": "O que você precisa lembrar sobre: Saneamento do Banco de Brasília?",
+      "back": "Aporte de R$ 3 bi da Caixa e cisão de R$ 22 bi em depósitos judiciais para estatal — Status: Publicação de balanços auditados de 2025 postergada para janeiro de 2027",
+      "hint": "Publicação de balanços auditados de 2025 postergada para janeiro de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-27",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 322,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-27",
+      "front": "O que você precisa lembrar sobre: Passivo Master-BRB na B3?",
+      "back": "Disputa de R$ 316 milhões travada no STF sob rombo agregado de R$ 30 bilhões — Status: Aguardando manifestação de André Mendonça até meados de janeiro de 2027",
+      "hint": "Aguardando manifestação de André Mendonça até meados de janeiro de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-27",
       "review_count": 0,
       "last_result": "new"
     },
