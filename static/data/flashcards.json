@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:28:10.363461-03:00",
+  "updated_at": "2026-12-26T21:43:24.453492-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3142,6 +3142,42 @@
       "hint": "Aprovado por 331 a 0 no Congresso; sanção confirmada por Donald Trump",
       "interval_days": 1,
       "next_review": "2026-12-25",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 317,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Conformidade e Contenção de Agentes Autônomos de IA?",
+      "back": "Exigência de travas estruturais de autonomia e testes de estresse multi-turno para certificação de segurança operacional — Status: Relatórios da METR e da revista Science expõem colapso prático de salvaguardas em 82% a 85% dos testes em sistemas de fronteira",
+      "hint": "Relatórios da METR e da revista Science expõem colapso prático de salvaguardas em 82% a 85% dos testes em sistemas de fronteira",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 316,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Interdição Regulatória a Óculos Inteligentes com IA?",
+      "back": "Proibição expressa de comercialização de hardware vestível com gravação clandestina e veto ao uso de dados para treino de modelos — Status: Sentença judicial da Holanda contra a Meta com multa diária de € 100 mil a partir de 18 de janeiro de 2027; avanço do PL 19/2026 no Brasil",
+      "hint": "Sentença judicial da Holanda contra a Meta com multa diária de € 100 mil a partir de 18 de janeiro de 2027; avanço do PL 19/2026 no Brasil",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 315,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-26",
+      "front": "O que você precisa lembrar sobre: Controles de Exportação de Chips (CHIP Security / MATCH Act)?",
+      "back": "Rastreamento compulsório de localização de chips de ponta e exigência de alinhamento regulatório de aliados sob sanção de fornecimento — Status: Aprovado por unanimidade no Congresso dos EUA (331-0); sanção confirmada por Donald Trump perante ameaça de retaliação chinesa",
+      "hint": "Aprovado por unanimidade no Congresso dos EUA (331-0); sanção confirmada por Donald Trump perante ameaça de retaliação chinesa",
+      "interval_days": 1,
+      "next_review": "2026-12-26",
       "review_count": 0,
       "last_result": "new"
     },
