@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:43:24.453492-03:00",
+  "updated_at": "2026-12-27T04:16:44.120917-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3274,6 +3274,42 @@
       "hint": "Publicação do balanço de 2025 projetada para janeiro de 2027.",
       "interval_days": 1,
       "next_review": "2026-12-26",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 321,
+      "category": "Brasil",
+      "ref_date": "2026-12-27",
+      "front": "O que você precisa lembrar sobre: Recesso e Renovação da 58ª Legislatura?",
+      "back": "Comissão Representativa (33 deputados + senadores) atua no plantão enquanto 202 deputados deixam a Câmara (17 eleitos ao Senado). — Status: Recesso vigente de 23/12/2026 a 01/02/2027.",
+      "hint": "Recesso vigente de 23/12/2026 a 01/02/2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-27",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 320,
+      "category": "Brasil",
+      "ref_date": "2026-12-27",
+      "front": "O que você precisa lembrar sobre: Trava Fiscal do Simples Nacional (PLP 108/21)?",
+      "back": "Atualização de limites de faturamento condicionada à ausência de impacto fiscal negativo sobre as contas públicas. — Status: Adiado para a 58ª Legislatura (2027).",
+      "hint": "Adiado para a 58ª Legislatura (2027).",
+      "interval_days": 1,
+      "next_review": "2026-12-27",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 319,
+      "category": "Brasil",
+      "ref_date": "2026-12-27",
+      "front": "O que você precisa lembrar sobre: Reforma Regimental na Câmara (PRCs 63/26 e 71/25)?",
+      "back": "Mesa Diretora assume redação final e redação do vencido; Bancada Cristã ganha voto no Colégio de Líderes e 5 min semanais. — Status: Aprovados na Câmara; PRC 71/25 já promulgado.",
+      "hint": "Aprovados na Câmara; PRC 71/25 já promulgado.",
+      "interval_days": 1,
+      "next_review": "2026-12-27",
       "review_count": 0,
       "last_result": "new"
     }

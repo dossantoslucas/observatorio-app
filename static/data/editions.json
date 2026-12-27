@@ -1,6 +1,178 @@
 {
-  "updated_at": "2026-12-26T21:43:24.453492-03:00",
+  "updated_at": "2026-12-27T04:16:44.120917-03:00",
   "editions": [
+    {
+      "id": 106,
+      "category": "Brasil",
+      "date": "2026-12-27",
+      "mode": "domingo_auditoria",
+      "title": "Observatório 🇧🇷 Brasil — 27/12/2026",
+      "data": {
+        "subtitle": "🔎 Auditoria Semanal & Preparação · 27/12/2026",
+        "priming": [
+          "**Derrubada de 18 vetos no Congresso:** INSS patronal cai de 20% para 10% no Primeiro Emprego, safristas deixam base do Bolsa Família e bancos entram no transporte de valores.",
+          "**Pauta travada para 2027 (Câmara):** Simples Nacional (PLP 108/21), maioridade penal (PEC 32/15) e misoginia (PL 896/23) são adiados sob exigência de neutralidade fiscal.",
+          "**Reforma regimental na Câmara (PRCs 63/26 e 71/25):** Mesa Diretora assume redação final de projetos e Bancada Cristã ganha voz, voto e tempo semanal no Colégio de Líderes.",
+          "**Pacote orçamentário de fim de ano (Leis 15.590 a 15.594/26):** DOU libera R$ 12,6 milhões via cortes no FNDE, Codevasf e auxílio-moradia do CNMP, incluindo R$ 2,22 mi a juízes punidos.",
+          "**Recesso e renovação de 202 cadeiras:** Comissão Representativa de 33 deputados opera até 01/02/2027 antes da posse da 58ª Legislatura, que troca 39,4% da Câmara."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Derrubada de 18 vetos (PLs 5228/19, 4238/12, 3278/21, 715/23)",
+            "Vetos rejeitados em sessão conjunta; aguardam promulgação em lei",
+            "Desoneração trabalhista de 18–29 anos, novo risco fiscal no transporte e bancos na segurança"
+          ],
+          [
+            "Adiamento de PLP 108/21, PEC 32/15 e PL 896/23",
+            "Transferidos para a 58ª Legislatura por acordo de líderes (21/12)",
+            "Revisão do Simples Nacional fica condicionada a compensação fiscal integral"
+          ],
+          [
+            "PRCs 63/26 (Mesa) e 71/25 (Bancada Cristã)",
+            "Aprovados na Câmara; PRC 71/25 já promulgado por Hugo Motta",
+            "Cúpula acelera envio de textos e bloco religioso vota na definição da pauta"
+          ],
+          [
+            "Leis 15.590 a 15.594/2026 (PLNs 5, 9, 21, 31 e 32/26)",
+            "Publicadas no DOU de 23/12 com R$ 12,6 milhões remanejados",
+            "Verba do FNDE e auxílio-moradia cobrem ANA, tribunais, CNMP e ministérios"
+          ],
+          [
+            "Comissão Representativa e saída de 202 deputados",
+            "33 deputados de plantão (23/12 a 01/02); 60 despedidas em plenário",
+            "Apenas 1 constituinte de 1988 permanece; 17 deputados migram para o Senado"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Congresso derruba 18 vetos e muda regras de emprego, bancos, Bolsa Família e transporte",
+            "fact": "Em sessão conjunta, deputados e senadores rejeitaram vetos presidenciais a 18 projetos de lei, incluindo vetos integrais que agora serão promulgados em lei. O pacote restabelece a Lei do Primeiro Emprego (PL 5228/19, de Irajá/PSD-TO, com substitutivo de Adriana Ventura/Novo-SP), exclui renda de safristas do Bolsa Família (PL 715/23), libera bancos no controle de empresas de transporte de valores (PL 4238/12), fixa idade máxima para PMs e bombeiros (PL 1469/20) e cria dever compartilhado no transporte coletivo (PL 3278/21, convertido na Lei 15.432/26).",
+            "mechanism": "No PL 5228/19, empresas que contratarem jovens de 18 a 29 anos por 6 a 24 meses (até 3 prorrogações) terão corte da contribuição previdenciária patronal de 20% para 10% e redução do FGTS de 8% (o texto da Agência Câmara omite a nova alíquota após o corte), exigindo matrícula escolar em até 2 meses e adaptação futura da jornada de 44h para 40h semanais pela PEC da escala 5x2 em 1 ano. O PL 4238/12 dá 2 anos de adaptação para bancos e cooperativas controlarem segurança privada orgânica; o PL 3278/21 autoriza receitas extratarifárias (ganhos fora da tarifa de passagem) com créditos de carbono e impõe dever conjunto à União, estados e municípios; o PL 1469/20 limita editais de PMs e bombeiros a 35 anos (40 para saúde); e o PL 1825/22 dispensa prestação de contas online de entidades esportivas sem condições técnicas, além de isentar II/IPI de equipamentos sem similar nacional.",
+            "analysis": "",
+            "impact": "A União absorve perda de arrecadação previdenciária estimada sobre até 10 milhões de jovens elegíveis e assume passivo jurídico no transporte coletivo sem fonte orçamentária carimbada, enquanto grandes bancos reduzem custos de custódia ao verticalizar o transporte de numerário. No campo agrícola e social, produtores de laranja, uva e maçã destravam oferta de mão de obra temporária sem punir beneficiários do Bolsa Família, mas a isenção de transparência a entidades esportivas com verba pública abre brecha de fiscalização em 2027.",
+            "source_name": "Agência Câmara",
+            "source_url": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+          },
+          {
+            "tag": "IMPACTO FISCAL",
+            "title": "Trava fiscal empurra Simples Nacional, maioridade penal e misoginia para 2027",
+            "fact": "O presidente da Câmara, Hugo Motta (Republicanos-PB), anunciou em 21/12/2026 acordo de líderes para adiar à 58ª Legislatura a votação do PLP 108/21 (reajuste do Simples Nacional), da PEC 32/15 (redução da maioridade penal) e do PL 896/23 (criminalização da misoginia). Motta negou vinculação política entre os três textos e justificou o adiamento pela necessidade de respeitar a tramitação e preservar o equilíbrio das contas públicas após a aprovação recente de medidas de ajuste fiscal.",
+            "mechanism": "Antes do recesso, o PLP 108/21 (relator Jorge Goetten/Republicanos-SC) discutia elevar o teto do Simples para R$ 8 milhões e o do MEI para R$ 140 mil, mas Motta condicionou a pauta em plenário à comprovação de impacto fiscal neutro para não pressionar a taxa de juros. A PEC 32/15 (relator Mendonça Filho/PL-PE) e o PL 896/23 (relatora Tabata Amaral/PSB-SP) aproveitarão em 2027 o texto acumulado nas comissões; as fontes não detalham a estimativa de renúncia tributária do PLP 108/21 nem datas exatas de votação no novo ano.",
+            "analysis": "",
+            "impact": "Micro e pequenas empresas iniciam 2027 sem correção da tabela do Simples e empurram para o novo colegiado de líderes a disputa por compensação orçamentária via corte de gastos ou aumento de alíquotas em outros setores. Politicamente, o adiamento protege a cúpula da Câmara de rupturas na base governista e na oposição durante a transição para a reeleição da Mesa em 01/02/2027.",
+            "source_name": "Agência Câmara",
+            "source_url": "https://www.camara.leg.br/noticias/1331940-projetos-sobre-simples-misoginia-e-reducao-da-maioridade-penal-ficam-para-2027-diz-motta"
+          },
+          {
+            "tag": "PODER REGIMENTAL",
+            "title": "Câmara centraliza redação final na Mesa Diretora e dá voto à Bancada Cristã",
+            "fact": "Antes de entrar em recesso, o Plenário da Câmara aprovou duas alterações regimentais estruturais: o PRC 63/26, que transfere à Mesa Diretora a redação final das propostas aprovadas, e o PRC 71/25 (substitutivo de Diego Garcia/União-PR a texto de Gilberto Nascimento/Pode-SP e Luiz Gastão/PSD-CE), já promulgado por Hugo Motta para institucionalizar a Bancada Cristã no Colégio de Líderes.",
+            "mechanism": "Pelo PRC 63/26, a CCJ e as comissões especiais perdem a competência de elaborar a redação final e a redação do vencido (texto consolidado após o primeiro turno), acelerando o despacho de matérias ao Senado ou à sanção sem suprimir o poder do Plenário de emendar o texto definitivo. Já o PRC 71/25 equipara a Bancada Cristã às bancadas negra e feminina com direito a voz e voto nas reuniões de líderes, 1 coordenação-geral, 3 vice-coordenadorias (sem criação formal de despesas) e 5 minutos semanais de fala como líder; o texto não especifica o critério de adesão formal dos deputados à bancada.",
+            "analysis": "",
+            "impact": "A concentração técnica na Mesa Diretora elimina gargalos de comissão usados pela oposição para atrasar projetos sensíveis, aumentando o controle do presidente da Casa sobre o cronograma legislativo. Simultaneamente, o assento votante da Bancada Cristã amplia o poder de veto sobre pautas de costumes e tributação religiosa, gerando contestação de partidos como PT, Psol e PCdoB sobre a laicidade do Parlamento e possível judicialização.",
+            "source_name": "Agência Câmara",
+            "source_url": "https://www.camara.leg.br/noticias/1330787-camara-aprova-criacao-da-bancada-crista-com-direito-a-voto-nas-reunioes-de-lideres"
+          },
+          {
+            "tag": "ORÇAMENTO",
+            "title": "Leis de fim de ano liberam R$ 12,6 mi com cortes no FNDE, Codevasf e auxílio-moradia",
+            "fact": "Publicadas no Diário Oficial da União de 23/12/2026 após aprovação no Congresso em 17/12, as Leis 15.590 a 15.594/2026 (oriundas dos PLNs 5, 9, 21, 31 e 32/2026) remanejam cerca de R$ 12,6 milhões no Orçamento de 2026 para a Agência Nacional de Águas (ANA), órgãos do Judiciário, Conselho Nacional do Ministério Público (CNMP) e quatro ministérios.",
+            "mechanism": "A Lei 15.590/26 destina R$ 3,15 milhões de cobrança hídrica à ANA (R$ 1,27 mi para o São Francisco) via cancelamento de verba do FNDE para poupança do ensino médio, após o governo retirar R$ 30,47 milhões que iriam para irrigação na Codevasf. A Lei 15.591/26 libera R$ 3,9 milhões ao TRT-9 (compra de terreno de 737 m² do IBGE em Curitiba) e R$ 284 mil ao TRE-AL; a Lei 15.592/26 destina R$ 2,22 milhões ao TJDFT para pagar aposentadoria compulsória (afastamento punitivo com manutenção salarial) de magistrados e R$ 60 mil ao TSE/TREs; a Lei 15.593/26 aloca R$ 2,76 milhões entre Agricultura, Gestão, Cidades e Trabalho (sem detalhar a fatia de cada pasta); e a Lei 15.594/26 transfere R$ 223 mil a ativos do CNMP cortando o auxílio-moradia do órgão para R$ 1,35 milhão (-34,8% ante os R$ 2,07 mi da LOA 2026), sem alterar o resultado primário (saldo antes do pagamento de juros).",
+            "analysis": "",
+            "impact": "A engenharia orçamentária de encerramento de exercício preserva a meta fiscal ao cancelar dotações educacionais e benefícios subexecutados, mas evidencia a rigidez de despesas obrigatórias do Judiciário ao exigir suplementação específica para magistrados punidos administrativamente. Para 2027, o corte de R$ 30,47 milhões na Codevasf restringe a manutenção imediata de perímetros públicos de irrigação no Nordeste.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/credito-suplementar-preve-r-3-15-milhoes-para-acoes-em-bacias-hidrograficas"
+          },
+          {
+            "tag": "TRANSIÇÃO LEGISLATIVA",
+            "title": "Comissão de 33 deputados assume recesso antes da saída de 202 parlamentares",
+            "fact": "A Câmara aprovou em 21/12/2026 a lista de 33 deputados que integram a Comissão Representativa do Congresso Nacional durante o recesso de 23/12/2026 a 01/02/2027, enquanto 60 dos 202 deputados federais que não retornam na 58ª Legislatura realizaram discursos de despedida no plenário até 17/12.",
+            "mechanism": "Prevista na Constituição e composta proporcionalmente às bancadas de Câmara e Senado (cujos membros já haviam sido indicados anteriormente, embora o texto não detalhe os nomes dos senadores nem a presidência do colegiado), a Comissão Representativa delibera apenas sobre temas urgentes até o início da nova legislatura em 02/02/2027. Na renovação de 39,4% das 513 cadeiras, 23 deputados assumem novos mandatos (1 governador, 17 senadores e 5 deputados estaduais), restando apenas 1 constituinte de 1988 na Casa — Sérgio Brito (PSD-BA) — após as saídas de Benedita da Silva (PT-RJ), Lídice da Mata (PSB-BA) e Luiza Erundina (Psol-SP, eleita à Alesp).",
+            "analysis": "",
+            "impact": "A migração de 17 deputados para o Senado e a saída de lideranças históricas reduzem o custo de coordenação da atual maioria no plenário, mas transferem quadros experientes da Câmara para a Casa revisora em 2027. Durante os 40 dias de recesso, a Comissão Representativa funciona como trava institucional para medidas provisórias urgentes ou decretos do Executivo que não possam aguardar fevereiro.",
+            "source_name": "Agência Câmara",
+            "source_url": "https://www.camara.leg.br/noticias/1331993-camara-aprova-integrantes-da-comissao-representativa-do-congresso-nacional"
+          }
+        ],
+        "connections": [
+          "O corte patronal de 20% para 10% no INSS (PL 5228/19) e o dever fiscal compartilhado no transporte coletivo (PL 3278/21) criam pressões de receita e despesa exatamente enquanto Hugo Motta trava o PLP 108/21 (Simples Nacional) em 2027 sob exigência de neutralidade fiscal.",
+          "A centralização da redação final na Mesa Diretora (PRC 63/26) combinada ao direito de voto da Bancada Cristã no Colégio de Líderes (PRC 71/25) concentra o controle de pauta na cúpula da Câmara antes da chegada de 202 novos deputados em fevereiro.",
+          "Os remanejamentos de R$ 12,6 milhões no DOU de 23/12 mostram o Executivo e o Legislativo raspando sobras de custeio (como auxílio-moradia do CNMP e poupança do FNDE) para fechar despesas obrigatórias de pessoal e patrimônio sem estourar a meta primária de 2026."
+        ],
+        "memory_radar": [
+          {
+            "title": "Lei do Primeiro Emprego (PL 5228/19)",
+            "rule": "Corta INSS patronal de 20% para 10% em contratos de 6 a 24 meses para jovens de 18 a 29 anos, com adaptação à escala 5x2 (40h após transição de 1 ano).",
+            "status": "Veto derrubado pelo Congresso; aguarda promulgação."
+          },
+          {
+            "title": "Reforma Regimental na Câmara (PRCs 63/26 e 71/25)",
+            "rule": "Mesa Diretora assume redação final e redação do vencido; Bancada Cristã ganha voto no Colégio de Líderes e 5 min semanais.",
+            "status": "Aprovados na Câmara; PRC 71/25 já promulgado."
+          },
+          {
+            "title": "Trava Fiscal do Simples Nacional (PLP 108/21)",
+            "rule": "Atualização de limites de faturamento condicionada à ausência de impacto fiscal negativo sobre as contas públicas.",
+            "status": "Adiado para a 58ª Legislatura (2027)."
+          },
+          {
+            "title": "Recesso e Renovação da 58ª Legislatura",
+            "rule": "Comissão Representativa (33 deputados + senadores) atua no plantão enquanto 202 deputados deixam a Câmara (17 eleitos ao Senado).",
+            "status": "Recesso vigente de 23/12/2026 a 01/02/2027."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "01/02/2027",
+            "event": "Encerramento do recesso parlamentar e do mandato da Comissão Representativa do Congresso Nacional."
+          },
+          {
+            "date": "02/02/2027",
+            "event": "Início do período legislativo da 58ª Legislatura no Congresso Nacional, com retomada da pauta adiada (PLP 108/21, PEC 32/15 e PL 896/23)."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Quais duas regras de custeio e prazo diferenciam a contratação pelo PL 5228/19 (Lei do Primeiro Emprego) da contratação trabalhista padrão, e que informação financeira crucial ainda está ausente no resumo divulgado pela Câmara?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a derrubada do veto ao PL 3278/21 (transporte coletivo) e ao PL 5228/19 dificulta a aprovação do reajuste do Simples Nacional (PLP 108/21) sob a condição imposta por Hugo Motta para 2027?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando que 202 deputados deixarão a Câmara (com 17 migrando ao Senado), de que forma a combinação do PRC 63/26 com o PRC 71/25 altera o poder de barganha entre o plenário renovado, as comissões e a cúpula da Casa a partir de 02/02/2027?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "🔎 Auditoria Semanal & Preparação",
+        "usage": {
+          "input_tokens": 10935,
+          "output_tokens": 12907,
+          "total_tokens": 23842,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-27T04:16:44.103585-03:00"
+    },
     {
       "id": 105,
       "category": "Industria_e_Tecnologia",
