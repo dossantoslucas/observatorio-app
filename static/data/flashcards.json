@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:06:06.403414-03:00",
+  "updated_at": "2026-12-28T16:00:26.565300-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3382,6 +3382,54 @@
       "hint": "Aprovados na Câmara; PRC 71/25 já promulgado.",
       "interval_days": 1,
       "next_review": "2026-12-27",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 335,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-28",
+      "front": "O que você precisa lembrar sobre: Transição Política na Sérvia?",
+      "back": "Presidente sérvio tem mandato de 5 anos com comando militar e indicação do premiê; usina Prva Iskra em Barič é uma das poucas produtoras de TNT da Europa. — Status: Saičić eleito com >83% (comparecimento de 33,2%); perícia com apoio da UE apura explosão de 12/12 (20 mortos).",
+      "hint": "Saičić eleito com >83% (comparecimento de 33,2%); perícia com apoio da UE apura explosão de 12/12 (20 mortos).",
+      "interval_days": 1,
+      "next_review": "2026-12-28",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 334,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-28",
+      "front": "O que você precisa lembrar sobre: Jurisdição Penal em Hubs de Semicondutores?",
+      "back": "Lei anticorrupção de Singapura impõe multa de até 1 milhão de dólares singapurianos (US$ 770 mil) ou o dobro do valor dos ativos ilícitos em desvios de servidores de IA. — Status: Megaspeed é a 7ª empresa denunciada (576 servidores Nvidia de US$ 162 mi); audiência adiada por 8 semanas.",
+      "hint": "Megaspeed é a 7ª empresa denunciada (576 servidores Nvidia de US$ 162 mi); audiência adiada por 8 semanas.",
+      "interval_days": 1,
+      "next_review": "2026-12-28",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 333,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-28",
+      "front": "O que você precisa lembrar sobre: Lei de Controle de Chips de IA (EUA)?",
+      "back": "Aprovada por 331–0 na Câmara (21/12) e por unanimidade no Senado, torna-se lei após 10 dias mesmo sem assinatura presidencial, exigindo rastreamento de chips e adesão de aliados como a ASML. — Status: Trump recusa assinar para evitar ruptura com Pequim; trégua tarifária EUA–China vigora até 10/07/2027.",
+      "hint": "Trump recusa assinar para evitar ruptura com Pequim; trégua tarifária EUA–China vigora até 10/07/2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-28",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 332,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-28",
+      "front": "O que você precisa lembrar sobre: Embargo e Crise Energética em Cuba?",
+      "back": "Embargo americano vigora desde 1962 e a ilha não sofria ataque armado direto dos EUA desde a Baía dos Porcos (1961); bloqueio de combustível pós-Maduro causou 11 blecautes gerais em 2026. — Status: Relações diplomáticas rompidas em 28/12; voos de repatriação suspensos e ameaça dos EUA de 'fase 2'.",
+      "hint": "Relações diplomáticas rompidas em 28/12; voos de repatriação suspensos e ameaça dos EUA de 'fase 2'.",
+      "interval_days": 1,
+      "next_review": "2026-12-28",
       "review_count": 0,
       "last_result": "new"
     },

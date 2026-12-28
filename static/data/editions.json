@@ -1,6 +1,167 @@
 {
-  "updated_at": "2026-12-28T05:06:06.403414-03:00",
+  "updated_at": "2026-12-28T16:00:26.565300-03:00",
   "editions": [
+    {
+      "id": 110,
+      "category": "Geopolitica",
+      "date": "2026-12-28",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 28/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 28/12/2026",
+        "priming": [
+          "**Ataque dos EUA a Cuba:** Caças F-35 lançam 32 bombas em Havana no 1º bombardeio desde 1961; ilha rompe laços diplomáticos.",
+          "**Chips de IA e Taiwan:** Trump recusa assinar lei aprovada por 331–0 na Câmara e chama ilha de parte da China.",
+          "**Singapura × Megaspeed:** País torna-se o 1º a denunciar empresa criminalmente por desvio de US$ 162 milhões em servidores Nvidia.",
+          "**Eleição na Sérvia:** Movimento estudantil elege Radomir Saičić com mais de 83% dos votos sob sombra de explosão em fábrica de TNT."
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ofensiva EUA–Cuba",
+            "32 bombas em Havana",
+            "1º ataque direto desde 1961; ruptura diplomática e ameaça de 'fase 2' elevam risco no Caribe."
+          ],
+          [
+            "Chips EUA–China–Taiwan",
+            "Votação 331–0 / 10 dias",
+            "Lei entra em vigor sem assinatura de Trump; fala sobre Taiwan abala dissuasão e cadeias de IA."
+          ],
+          [
+            "Caso Megaspeed (Singapura)",
+            "576 servidores (US$ 162 mi)",
+            "Multa de até 2x o valor ilícito inaugura cerco penal asiático contra contrabando de chips."
+          ],
+          [
+            "Sérvia (UE × Rússia)",
+            "Saičić >83% (33,2% adesão)",
+            "Vitória pró-UE após queda de Vučić enfrenta teste imediato com suspeita de sabotagem do GRU."
+          ],
+          [
+            "Mercados Globais e Brasil",
+            "S&P 7.412 (+1.52%) | IBOV 166.439 (+0.86%)",
+            "Dólar sobe a R$ 5,68 (+0.68%) e Petróleo Brent cai 6,33% a US$ 87,96 apesar do choque em Havana."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "EUA bombardeiam porto de Havana após 65 anos e Cuba rompe relações diplomáticas",
+            "fact": "Na madrugada de segunda-feira (28/12), caças F-35 do Comando Sul dos EUA lançaram 32 bombas sobre um estaleiro naval e instalações militares em Havana, no primeiro ataque armado americano contra Cuba desde a Invasão da Baía dos Porcos (abril de 1961). Donald Trump e o secretário de Guerra, Pete Hegseth, afirmaram que a ofensiva sem tropas terrestres destruiu um programa secreto de drones aéreos, mísseis e sistemas submarinos não tripulados, evocando a Doutrina Donroe (política de domínio militar e comercial hemisférico). O presidente cubano Miguel Díaz-Canel negou a presença de armas ofensivas no local, informou 1 ferido e cerca de 6 mil moradores expostos no entorno, acusou Washington de buscar 'exterminar' a ilha e anunciou o rompimento das relações diplomáticas, a expulsão de diplomatas dos EUA, o cancelamento de voos de repatriação de migrantes e um pedido de reunião de emergência no Conselho de Segurança da ONU.",
+            "mechanism": "Antes do bombardeio, os EUA capturaram Nicolás Maduro em Caracas (janeiro de 2026), cortaram o suprimento de petróleo venezuelano e impuseram bloqueio marítimo de combustíveis, desencadeando ao menos 11 blecautes gerais em Cuba em 2026 (com apagões de até 48 horas) e levando o litro de óleo básico a 5.000 pesos cubanos (R$ 1.181). Ao passar da asfixia energética para a ação cinética — classificada por Trump ora como concluída, ora como 'fase 1' —, Washington busca forçar concessões do regime em tratativas conduzidas por Marco Rubio. Há lacunas relevantes não esclarecidas pelas fontes: Trump admitiu não haver indícios de ataque cubano iminente contra os EUA, não definiu prazo para sua 'paciência não infinita' nem detalhou a origem dos supostos torpedos; no plano interno, o Congresso americano está em recesso e não autorizou a ofensiva, provocando críticas de democratas e cobranças do senador republicano Mike Lee.",
+            "analysis": "",
+            "impact": "A Casa Branca amplia a pressão imediata sobre Havana antes de eventual mudança no controle do Congresso dos EUA, enquanto parlamentares republicanos da Flórida (como Carlos Giménez) consolidam capital político com o eleitorado exilado. Pagam a conta os 9,6 milhões de habitantes da ilha — já submetidos a restrições de cabos submarinos e racionamento severo — e a diplomacia brasileira, cujo Itamaraty condenou a operação e o presidente Lula articula carta aos membros do Conselho de Segurança da ONU. Em 3 a 6 meses, a suspensão dos voos de deportação combinada ao risco de novos ataques tende a intensificar fluxos migratórios para o Brasil (que já registra 33.185 refugiados cubanos) e a pressionar aliados do G7 como Itália e Canadá, que atuam para conter uma escalada semelhante à venezuelana.",
+            "source_name": "G1 / BBC",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/28/em-pronunciamento-na-tv-diaz-canel-diz-que-governo-dos-eua-busca-exterminar-cuba.ghtml"
+          },
+          {
+            "tag": "ESTRATÉGICO",
+            "title": "Trump recusa assinar lei de controle de chips de IA e chama Taiwan de 'parte da China'",
+            "fact": "Em publicação na Truth Social no domingo (27/12, repercutida em 28/12), Donald Trump anunciou que não assinará a Lei de Modernização dos Controles de Exportação, pacote aprovado por unanimidade no Senado e por 331–0 na Câmara (21/12) para barrar a venda de equipamentos de semicondutores à China. Trump classificou a norma como 'hostil e insultante' a Pequim, mas afirmou que a deixará avançar sem sua assinatura (mecanismo de promulgação automática em 10 dias). Na mesma postagem, o presidente declarou que 'quase todos os chips são fabricados na China (Taiwan!)' e, segundo Axios e Wall Street Journal, alertou parlamentares republicanos que privar Pequim de chips de inteligência artificial tornaria uma invasão chinesa a Taiwan 'inevitável'.",
+            "mechanism": "Por ter sido aprovada com maioria à prova de veto (331–0) e sem veto formal da Casa Branca, a lei entrará em vigor após o prazo constitucional de 10 dias, obrigando empresas a rastrear processadores de IA e cobrando que países aliados adotem bloqueios equivalentes — medida que atinge diretamente a holandesa ASML (líder europeia em máquinas de litografia) até na manutenção de equipamentos antigos. Já a referência a Taiwan rompe retoricamente com a política adotada desde 1979 por Washington, que reconhece Pequim sem definir posição sobre a soberania da ilha e lhe fornece armamentos. As fontes não esclarecem se o Executivo americano aplicará com rigor os dispositivos de rastreamento da nova lei nem se a recusa de Trump em assiná-la envolve acordo prévio com Xi Jinping para proteger a trégua tarifária de 6 meses vigente até 10/07/2027.",
+            "analysis": "",
+            "impact": "Pequim ganha reforço diplomático imediato para sua tese de 'uma só China' — reiterada pela porta-voz Mao Ning —, enquanto o S&P 500 subiu 1,52% (7.412 pts) com o alívio parcial diante da postura conciliatória de Trump no comércio bilateral. Pagam a conta Taiwan (cuja chancelaria rebateu dizendo que a TSMC e a ilha são entidades separadas de Pequim), aliados como União Europeia e Japão (António Costa e o ministro Ryosei Akazawa criticaram a interferência sobre soberania comercial) e produtores agrícolas dos EUA, ameaçados por eventual suspensão de compras chinesas de soja e milho e por retaliações em terras raras (minerais críticos sob quase monopólio chinês). Em 3 a 6 meses, a divergência entre o Congresso americano e a Casa Branca tende a travar decisões de investimento na cadeia global de semicondutores e aumentar o uso de controles minerais por Pequim como moeda de barganha.",
+            "source_name": "BBC / G1",
+            "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "SEMICONDUTORES",
+            "title": "Singapura torna-se 1º país a denunciar Megaspeed em escândalo de US$ 162 mi com chips da Nvidia",
+            "fact": "Nesta segunda-feira (28/12), promotores de Singapura apresentaram duas acusações criminais contra a Megaspeed sob a legislação local anticorrupção, tornando o país o primeiro do mundo a processar formalmente a empresa no escândalo de desvio de chips da Nvidia. Segundo documentos judiciais, a Megaspeed e a Aperia International conspiraram em 2024 para transferir ilegalmente 576 servidores com processadores Nvidia, avaliados em US$ 162 milhões (£ 126 milhões), para a empresa local Superphi (denunciada em novembro). A Justiça concedeu adiamento de 8 semanas à defesa; desde o início de 2025, a investigação já acusou 7 empresas e 5 indivíduos por declarações falsas e movimentação ilícita de bens.",
+            "mechanism": "Antes do cerco judicial, a Megaspeed atuava como a maior compradora de placas da Nvidia no Sudeste Asiático, até o desligamento em 2025 da ex-CEO Alice Huang — investigada nos EUA sob suspeita de espionagem chinesa após relação pessoal com o presidente da Nvidia, Jensen Huang, fato que motivou a lei americana de rastreamento de chips. Com a denúncia em Singapura, a transferência de servidores obtidos mediante fraude passa a ser processada como crime de movimentação de recursos ilícitos, sujeito a multa de até 1 milhão de dólares singapurianos (US$ 770 mil) ou ao dobro do valor do ilícito, prevalecendo a maior quantia. O limite processual permanece visível nas fontes: os tribunais locais punem a fraude documental e o trânsito societário interno, sem indicação confirmada de provas judiciais sobre a entrega física final dos 576 servidores em território chinês.",
+            "analysis": "",
+            "impact": "Autoridades dos EUA ganham um precedente prático de execução penal na Ásia, reforçando a pressão do Congresso sobre o Departamento de Comércio e sobre a Nvidia para fechar brechas de reexportação. Pagam a conta intermediários asiáticos de computação em nuvem, agora expostos a multas milionárias, além do próprio governo de Singapura, que precisa equilibrar sua imagem de centro financeiro aberto com exigências de segurança nacional de Washington. Em 3 a 6 meses, a combinação entre condenações locais e a entrada em vigor da lei americana de rastreamento tende a encarecer o mercado paralelo de processamento de IA e forçar fabricantes globais a auditar revendedores no Sudeste Asiático.",
+            "source_name": "BBC",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "EUROPA",
+            "title": "Movimento estudantil vence presidência da Sérvia com 83%+ dos votos sob sombra de explosão de TNT",
+            "fact": "Resultados preliminares divulgados após a votação de domingo (27/12, repercutidos em 28/12) mostram vitória do professor de química Radomir Saičić (65 anos), candidato da Lista Estudantil, na eleição presidencial da Sérvia, com 83,7% dos votos pelo levantamento do observatório CRTA (86,6% segundo o movimento) e comparecimento de 33,2%. Saičić sucederá o nacionalista Aleksandar Vučić, cujo partido (SNS) boicotou o pleito após perder o poder nas eleições parlamentares de outubro depois de 14 anos; o ex-ministro Ivica Dačić obteve 9,2% e Bogoljub Karić, 4,1%. A presidente da Comissão Europeia, Ursula von der Leyen, saudou o resultado pró-UE, que ocorre semanas após uma explosão em 12/12 na fábrica de explosivos Prva Iskra, em Barič, matar 20 pessoas e ferir 1.800.",
+            "mechanism": "Nascido dos protestos contra o desabamento da estação ferroviária de Novi Sad (novembro de 2024, 16 mortos e 13 acusados ainda sem data de julgamento), o movimento estudantil já havia escolhido Dejan Šoškić como premiê designado — pendente de aval parlamentar — e agora assegura o cargo presidencial, que cumpre papel majoritariamente cerimonial por 5 anos, mas comanda as Forças Armadas e indica o primeiro-ministro. A vitória desloca Belgrado da postura equilibrista entre Moscou e Bruxelas para uma agenda explícita de aceleração da entrada na União Europeia. Duas vulnerabilidades marcam a transição: a abstenção elevada (66,8%) reduz o peso político do mandato, e o caso Prva Iskra — uma das poucas produtoras de TNT da Europa — segue sem conclusão, com relatos americanos apontando o GRU (serviço de inteligência militar da Rússia), negação categórica de Moscou e investigadores europeus acionados para apurar se houve sabotagem ou acidente.",
+            "analysis": "",
+            "impact": "A União Europeia conquista um governo alinhado nos Bálcãs Ocidentais, reduzindo o espaço de influência russa sem custo financeiro imediato de novos pacotes de contenção. Pagam a conta a antiga base nacionalista de Vučić e Dačić, isolada institucionalmente, e a nova administração de Belgrado, que assume sob risco de crise de segurança caso a perícia em Barič confirme ingerência externa. Em 3 a 6 meses, o laudo da explosão na fábrica de TNT definirá se a Sérvia avança em capítulos de adesão ao bloco europeu ou se enfrentará novos episódios de pressão híbrida em infraestrutura estratégica.",
+            "source_name": "BBC",
+            "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "connections": [
+          "**Asfixia hemisférica × Mercado de Energia:** O bombardeio dos EUA em Havana sucede a captura de Maduro e o bloqueio petroleiro a Cuba, mas o escopo limitado sem tropas terrestres coincidiu com queda de 6,33% do Brent (US$ 87,96), enquanto o Brasil absorve o impacto diplomático na ONU e potencial pressão migratória.",
+          "**Cerco Legislativo × Justiça Asiática (Chips de IA):** O desvio de US$ 162 milhões em servidores Nvidia investigado em Singapura motivou a lei americana aprovada por 331–0 que Trump recusa assinar para proteger sua trégua comercial com Pequim e evitar escalada sobre Taiwan.",
+          "**Erosão de Regras Multilaterais:** O ataque unilateral a Cuba sem aval do Congresso dos EUA (criticado por ONU, França e Brasil) e a relativização da política para Taiwan por Trump enfraquecem consensos internacionais, ampliando riscos de pressão híbrida como a suspeita de sabotagem em fábrica de TNT na Sérvia."
+        ],
+        "memory_radar": [
+          {
+            "title": "Embargo e Crise Energética em Cuba",
+            "rule": "Embargo americano vigora desde 1962 e a ilha não sofria ataque armado direto dos EUA desde a Baía dos Porcos (1961); bloqueio de combustível pós-Maduro causou 11 blecautes gerais em 2026.",
+            "status": "Relações diplomáticas rompidas em 28/12; voos de repatriação suspensos e ameaça dos EUA de 'fase 2'."
+          },
+          {
+            "title": "Lei de Controle de Chips de IA (EUA)",
+            "rule": "Aprovada por 331–0 na Câmara (21/12) e por unanimidade no Senado, torna-se lei após 10 dias mesmo sem assinatura presidencial, exigindo rastreamento de chips e adesão de aliados como a ASML.",
+            "status": "Trump recusa assinar para evitar ruptura com Pequim; trégua tarifária EUA–China vigora até 10/07/2027."
+          },
+          {
+            "title": "Jurisdição Penal em Hubs de Semicondutores",
+            "rule": "Lei anticorrupção de Singapura impõe multa de até 1 milhão de dólares singapurianos (US$ 770 mil) ou o dobro do valor dos ativos ilícitos em desvios de servidores de IA.",
+            "status": "Megaspeed é a 7ª empresa denunciada (576 servidores Nvidia de US$ 162 mi); audiência adiada por 8 semanas."
+          },
+          {
+            "title": "Transição Política na Sérvia",
+            "rule": "Presidente sérvio tem mandato de 5 anos com comando militar e indicação do premiê; usina Prva Iskra em Barič é uma das poucas produtoras de TNT da Europa.",
+            "status": "Saičić eleito com >83% (comparecimento de 33,2%); perícia com apoio da UE apura explosão de 12/12 (20 mortos)."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "31/12",
+            "event": "Início da segunda trégua temporária Rússia–Ucrânia mediada pelos EUA (válida até 02/01)."
+          },
+          {
+            "date": "06/01",
+            "event": "Previsão da terceira pausa temporária de combates na Ucrânia (até 08/01, cobrindo o Natal Ortodoxo)."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que a recusa de Donald Trump em assinar a Lei de Modernização dos Controles de Exportação não impede que as restrições aos chips de IA e a equipamentos da ASML entrem em vigor nos Estados Unidos?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Considerando que a denúncia contra a Megaspeed em Singapura envolve US$ 162 milhões em servidores Nvidia e que o Congresso americano exigiu rastreamento obrigatório de chips, por que a fala de Trump chamando Taiwan de 'parte da China' gera atrito simultâneo com Taipé, a União Europeia (ASML) e o Japão?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Ao cruzar o ataque aéreo com 32 bombas em Havana (seguido de ruptura diplomática e fim dos voos de repatriação) com a queda de 6,33% do petróleo Brent (US$ 87,96) e o bloqueio de combustível pós-Maduro, qual é a contradição tática da ofensiva de Washington e qual o efeito prático para o Brasil em 3 a 6 meses?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 27095,
+          "output_tokens": 14643,
+          "total_tokens": 41738,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-28T16:00:26.550259-03:00"
+    },
     {
       "id": 109,
       "category": "Brasil",
