@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:40:28.668188-03:00",
+  "updated_at": "2026-12-28T05:06:06.403414-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3382,6 +3382,42 @@
       "hint": "Aprovados na Câmara; PRC 71/25 já promulgado.",
       "interval_days": 1,
       "next_review": "2026-12-27",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 331,
+      "category": "Brasil",
+      "ref_date": "2026-12-28",
+      "front": "O que você precisa lembrar sobre: Regra de redação final na Câmara (PRC 63/26)?",
+      "back": "Mesa Diretora centraliza a redação final e a redação do vencido, retirando a etapa da CCJ e de comissões especiais. — Status: Aprovado no Plenário da Câmara para acelerar remessas ao Senado e à sanção.",
+      "hint": "Aprovado no Plenário da Câmara para acelerar remessas ao Senado e à sanção.",
+      "interval_days": 1,
+      "next_review": "2026-12-28",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 330,
+      "category": "Brasil",
+      "ref_date": "2026-12-28",
+      "front": "O que você precisa lembrar sobre: Recesso e Comissão Representativa?",
+      "back": "Recesso parlamentar vigora de 23/12/2026 a 01/02/2027 com colegiado de plantão formado por deputados e senadores. — Status: Ativo até a abertura da 58ª Legislatura em 02/02/2027.",
+      "hint": "Ativo até a abertura da 58ª Legislatura em 02/02/2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-28",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 329,
+      "category": "Brasil",
+      "ref_date": "2026-12-28",
+      "front": "O que você precisa lembrar sobre: Novo calendário da posse presidencial?",
+      "back": "Cerimônia passa de 1º de janeiro à tarde para 5 de janeiro às 9h30 (saída às 8h30), em dia útil. — Status: Ensaio geral concluído em 27/12/2026; visitação ao Congresso fechada até 06/01/2027.",
+      "hint": "Ensaio geral concluído em 27/12/2026; visitação ao Congresso fechada até 06/01/2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-28",
       "review_count": 0,
       "last_result": "new"
     }

@@ -1,6 +1,148 @@
 {
-  "updated_at": "2026-12-27T11:40:28.668188-03:00",
+  "updated_at": "2026-12-28T05:06:06.403414-03:00",
   "editions": [
+    {
+      "id": 109,
+      "category": "Brasil",
+      "date": "2026-12-28",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 28/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 28/12/2026",
+        "priming": [
+          "**Posse Presidencial (05/01/2027):** Senado realiza ensaio geral para cerimônia inédita pela manhã (9h30), com 26 chefes de Estado e de governo e público estimado entre 500 mil e 1 milhão.",
+          "**Tratores, CNH e Leiloeiros (PL 6.124/2026):** Câmara rejeita alterações do Senado sobre mistura de temas na mesma lei e envia projeto à sanção presidencial.",
+          "**Acompanhante na Saúde (PL 2.383/2023):** Projeto relatado por Mara Gabrilli (PSD-SP) na CAS altera o Estatuto da Pessoa com Deficiência e vai em urgência ao Plenário do Senado."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Posse de Lula e Alckmin (05/01)",
+            "Ensaio geral concluído em 27/12; visitação suspensa até 06/01",
+            "Bloqueio viário em dia útil, transmissão às 8h e 26 líderes externos"
+          ],
+          [
+            "PL 6.124/2026 (Tratores, CNH e Leiloeiros)",
+            "Aprovado na Câmara sem ajustes do Senado; segue à sanção",
+            "Libera tratores em acostamentos e impõe decisão de veto ou sanção ao Planalto"
+          ],
+          [
+            "PL 2.383/2023 (Acompanhante para PCD)",
+            "Aguarda votação em urgência no Plenário do Senado",
+            "Obriga adaptação de hospitais e clínicas em consultas e exames"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Senado conclui ensaio geral para posse inédita de Lula em 5 de janeiro",
+            "fact": "Segundo a Agência Senado, a Secretaria de Relações Públicas do Senado realizou na manhã de domingo (27/12/2026), no Congresso Nacional, o ensaio geral da posse do presidente reeleito Luiz Inácio Lula da Silva (quarto mandato) e do vice-presidente Geraldo Alckmin. Pela primeira vez, a cerimônia ocorrerá em 5 de janeiro (terça-feira) e pela manhã, com saída do Palácio da Alvorada às 8h30, sessão solene no Plenário da Câmara às 9h30 e transmissão oficial iniciada às 8h. A organização e o governo do Distrito Federal estimam entre 500 mil e 1 milhão de pessoas na Esplanada dos Ministérios e já contabilizam 26 chefes de Estado e de governo confirmados, número superior ao de 2023.",
+            "mechanism": "Antes realizada em 1º de janeiro à tarde (feriado), a posse passa para um dia útil pela manhã, o que, segundo a diretora de Relações Públicas Juliana Borges, antecipa montagens para a véspera e eleva a presença prevista de autoridades no Plenário. O trajeto envolve desfile em Rolls-Royce aberto da Catedral ao Congresso, recepção pelos presidentes Davi Alcolumbre (Senado) e Hugo Motta (Câmara), ou entrada alternativa pelo Salão Branco (Chapelaria) em caso de chuva. O público poderá ocupar pela primeira vez a área em frente ao espelho d'água do Congresso, sob revista obrigatória, restrição viária no centro após as 8h30 e suspensão da visitação pública até 6 de janeiro; a captação de imagens no Congresso caberá exclusivamente à TV Senado e à TV Câmara, com coordenação geral do pool (consórcio integrado de emissoras de transmissão) pela EBC. Lacunas não informadas na fonte: o custo total da operação cerimonial e do Festival do Brasil, a lista nominal das 26 delegações estrangeiras e quem entregará a faixa presidencial no Parlatório.",
+            "analysis": "",
+            "impact": "A realização da posse em dia útil e horário comercial transfere o ônus logístico das interdições viárias e do policiamento conjunto (Polícias Legislativas, PF, GSI e Forças Armadas) diretamente para a rotina administrativa de Brasília, exigindo entrada da imprensa a partir das 6h. Do ponto de vista institucional, a confirmação de 26 líderes estrangeiros — acima da marca de 2023 — e a abertura do espelho d'água amplificam a vitrine diplomática e popular do início do quarto mandato, justamente durante o recesso parlamentar que antecede a posse da nova legislatura em fevereiro.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula"
+          },
+          {
+            "tag": "PROCESSO LEGISLATIVO",
+            "title": "Câmara derruba mudanças do Senado e envia PL 6.124/2026 à sanção",
+            "fact": "Conforme informou o Senado Federal em 23/12/2026, o Projeto de Lei (PL) 6.124/2026 avançou para a etapa de sanção presidencial após a Câmara dos Deputados rejeitar as modificações aprovadas anteriormente pelos senadores. A proposta libera a circulação de tratores e máquinas agrícolas nos acostamentos das rodovias, além de incorporar dispositivos sobre Carteira Nacional de Habilitação (CNH), nos formatos físico e digital, e sobre o exercício de atividades de leiloeiros. O texto prevaleceu na versão da Câmara apesar do alerta feito pelo relator no Senado, senador Alan Rick (Republicanos-AC), contra a reunião de matérias desconexas em um único diploma legal.",
+            "mechanism": "Na tramitação bicameral (processo decisório entre Câmara e Senado), a rejeição das emendas senatoriais pelos deputados consolida o texto da Câmara como redação final enviada ao Palácio do Planalto, que decide entre sancionar integralmente ou vetar trechos específicos. A prática de acoplar temas como CNH e leiloeiros a um projeto sobre maquinário agrícola configura os chamados jabutis (dispositivos estranhos ao tema original). Lacunas não informadas na fonte: o boletim não detalha quais modificações específicas o Senado havia proposto, o conteúdo técnico das regras sobre CNH e leiloeiros, eventuais limites de velocidade ou sinalização exigidos nos acostamentos, nem a data limite para a decisão presidencial.",
+            "analysis": "",
+            "impact": "Produtores rurais e operadores agrícolas ganham respaldo legal imediato caso o projeto seja sancionado, reduzindo o risco de autuações no deslocamento entre propriedades por rodovias. Por outro lado, o formato híbrido do PL 6.124/2026 empurra para o Executivo o desgaste político de usar o veto cirúrgico nas próximas semanas e pode gerar insegurança viária em acostamentos ou disputas regulatórias secundárias envolvendo o trânsito digital e a categoria dos leiloeiros.",
+            "source_name": "Senado Federal",
+            "source_url": "https://www12.senado.leg.br/noticias/audios/2026/12/autorizacao-para-tratores-circularem-em-acostamentos-vai-a-sancao"
+          },
+          {
+            "tag": "LEGISLAÇÃO SOCIAL",
+            "title": "PL 2.383/2023 garante acompanhante a PCDs em exames e vai ao Plenário do Senado",
+            "fact": "De acordo com registro da Rádio Senado, o PL 2.383/2023, que altera o Estatuto da Pessoa com Deficiência para assegurar o direito a acompanhante a pessoas com deficiência em atendimentos, procedimentos e exames médicos, seguiu para votação em regime de urgência (tramitação acelerada que dispensa prazos regimentais) no Plenário do Senado. A matéria teve relatoria da senadora Mara Gabrilli (PSD-SP) na Comissão de Assuntos Sociais (CAS), que embasou o parecer em pesquisas sobre barreiras de comunicação entre profissionais de saúde e pacientes com deficiência.",
+            "mechanism": "A proposta amplia a proteção estatutária ao incluir explicitamente exames e procedimentos médicos além das consultas habituais, visando garantir segurança clínica e suporte comunicacional ao paciente. O regime de urgência permite incluir o projeto diretamente na pauta do Plenário sem aguardar o calendário ordinário das comissões temáticas. Lacunas não informadas na fonte: o resumo não informa a data prevista para a deliberação em Plenário, o placar de votação na CAS, se haverá retorno à Câmara dos Deputados em caso de alteração do texto, nem se a norma prevê exceções sanitárias para áreas estéreis ou exames com radiação.",
+            "analysis": "",
+            "impact": "Caso aprovado e convertido em lei após o recesso parlamentar, o texto transfere para unidades do SUS (Sistema Único de Saúde) e prestadores da rede privada o dever operacional de adaptar protocolos de acolhimento, triagem e controle de acesso em salas de exame nos próximos meses. A eventual ausência de ressalvas detalhadas para ambientes de risco biológico ou radiológico tende a gerar demanda posterior por regulamentação técnica de conselhos médicos e órgãos sanitários.",
+            "source_name": "Senado Federal",
+            "source_url": "https://www12.senado.leg.br/noticias/audios/2026/12/direito-a-acompanhante-para-pessoas-com-deficiencia-em-exames-vai-ao-plenario"
+          }
+        ],
+        "connections": [
+          "O ensaio da posse de 05/01/2027 consolida o início do quarto mandato de Lula em pleno recesso do Congresso (23/12 a 01/02), período em que a comissão representativa assume demandas urgentes enquanto projetos já finalizados, como o PL 6.124/2026, chegam à mesa do Planalto para sanção ou veto na virada de mandato.",
+          "A tramitação final do PL 6.124/2026 e a urgência do PL 2.383/2023 ilustram dinâmicas opostas de poder entre as Casas: na primeira, a Câmara impôs sua versão sobre o alerta senatorial contra temas misturados; na segunda, o Senado acelera em Plenário uma pauta assistencial cujo impacto operacional recairá sobre redes de saúde após a posse da 58ª Legislatura."
+        ],
+        "memory_radar": [
+          {
+            "title": "Novo calendário da posse presidencial",
+            "rule": "Cerimônia passa de 1º de janeiro à tarde para 5 de janeiro às 9h30 (saída às 8h30), em dia útil.",
+            "status": "Ensaio geral concluído em 27/12/2026; visitação ao Congresso fechada até 06/01/2027."
+          },
+          {
+            "title": "Recesso e Comissão Representativa",
+            "rule": "Recesso parlamentar vigora de 23/12/2026 a 01/02/2027 com colegiado de plantão formado por deputados e senadores.",
+            "status": "Ativo até a abertura da 58ª Legislatura em 02/02/2027."
+          },
+          {
+            "title": "Regra de redação final na Câmara (PRC 63/26)",
+            "rule": "Mesa Diretora centraliza a redação final e a redação do vencido, retirando a etapa da CCJ e de comissões especiais.",
+            "status": "Aprovado no Plenário da Câmara para acelerar remessas ao Senado e à sanção."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "05/01",
+            "event": "Posse presidencial de Luiz Inácio Lula da Silva e Geraldo Alckmin no Congresso Nacional (transmissão a partir das 8h; saída da Alvorada às 8h30; sessão solene às 9h30)."
+          },
+          {
+            "date": "06/01",
+            "event": "Retomada prevista da visitação pública ao Congresso Nacional após o desmonte das estruturas da posse."
+          },
+          {
+            "date": "01/02",
+            "event": "Término do recesso parlamentar do Congresso Nacional."
+          },
+          {
+            "date": "02/02",
+            "event": "Início do novo período legislativo no Congresso Nacional."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Quais duas alterações operacionais estruturais o Senado precisou adaptar no ensaio de 27/12 por causa da mudança da posse presidencial de 1º de janeiro à tarde para 5 de janeiro às 9h30?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a decisão da Câmara de rejeitar as alterações do Senado no PL 6.124/2026 — mantendo regras de tratores, CNH e leiloeiros no mesmo texto — altera o cálculo político do Palácio do Planalto na etapa de sanção?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Se o PL 2.383/2023 for aprovado em urgência no Senado após o recesso sem detalhar restrições para áreas hospitalares estéreis ou de radiação, que efeito regulatório de 2ª ordem recairá sobre o SUS e a rede privada?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 12187,
+          "output_tokens": 9537,
+          "total_tokens": 21724,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-28T05:06:06.306313-03:00"
+    },
     {
       "id": 108,
       "category": "Geopolitica",
