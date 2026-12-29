@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T00:48:38.455395-03:00",
+  "updated_at": "2026-12-29T09:28:22.207001-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3466,6 +3466,54 @@
       "hint": "Ensaio geral concluído em 27/12/2026; visitação ao Congresso fechada até 06/01/2027.",
       "interval_days": 1,
       "next_review": "2026-12-28",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 345,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Rota Transfronteiriça Sudão–Etiópia?",
+      "back": "Estado de Gedaref abriga >55 mil refugiados e >150 mil deslocados sob risco de choque direto entre Cartum e Adis Abeba. — Status: Embaixador sudanês convocado e Etiópia declarada Estado agressor",
+      "hint": "Embaixador sudanês convocado e Etiópia declarada Estado agressor",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 344,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Vulnerabilidade Aérea da Ucrânia?",
+      "back": "Entregas de mísseis Nasams paralisadas e escassez de baterias Patriot elevam risco contra ataques balísticos russos. — Status: Trégua de Ano Novo (31/12–02/01) sob alerta de ataque massivo",
+      "hint": "Trégua de Ano Novo (31/12–02/01) sob alerta de ataque massivo",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 343,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Corolário Trump à Doutrina Monroe?",
+      "back": "Estratégia de Segurança Nacional de dezembro de 2026 prevê reajuste militar no Hemisfério Ocidental após captura de Maduro em 03/01/2026. — Status: Em vigor após bombardeio de 32 bombas em Havana",
+      "hint": "Em vigor após bombardeio de 32 bombas em Havana",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 342,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Poderes de Guerra nos EUA?",
+      "back": "Maioria democrata assume Câmara e Senado em 03/01 e prepara resolução para proibir hostilidades contra Cuba sem AUMF. — Status: Audiências com DNI e CIA marcadas para a próxima semana",
+      "hint": "Audiências com DNI e CIA marcadas para a próxima semana",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
       "review_count": 0,
       "last_result": "new"
     },

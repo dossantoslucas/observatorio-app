@@ -1,6 +1,185 @@
 {
-  "updated_at": "2026-12-29T00:48:38.455395-03:00",
+  "updated_at": "2026-12-29T09:28:22.207001-03:00",
   "editions": [
+    {
+      "id": 113,
+      "category": "Geopolitica",
+      "date": "2026-12-29",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 29/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 29/12/2026",
+        "priming": [
+          "**EUA × Cuba (Pós-Ataque):** Democratas preparam resolução de poderes de guerra para 03/01 após 32 bombas em Havana, enquanto ONU reúne Conselho com o Brasil",
+          "**Rússia × Otan (Finlândia):** Putin pede desculpas raras a Stubb por míssil Kh-101 de 400 kg abatido e invasão de jato no Golfo da Finlândia",
+          "**Ucrânia × Rússia:** Troca de 700 prisioneiros marcada para 30/12 ocorre sob paralisação de mísseis Nasams e alerta de novo ataque massivo",
+          "**Sudão × Etiópia:** Cartum declara vizinho Estado agressor após combates da RSF em Gedaref ameaçarem mais de 205 mil refugiados e deslocados",
+          "**Índia × Bangladesh:** Retorno frustrado de Sheikh Hasina na fronteira Petrapole-Benapole trava reaproximação com governo Rahman e expõe impasse de Déli"
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Mercados (EUA / BR)",
+            "S&P 500: 7.419 pts (+1.61%) · Ibovespa: 166.997 pts (+1.19%)",
+            "Apetite por risco absorve tensão militar no Caribe"
+          ],
+          [
+            "Câmbio & Energia",
+            "Dólar: R$ 5,68 (+0.41%) · Petróleo Brent: US$ 88,16 (-2.75%)",
+            "Recuo do barril modera pressão cambial imediata"
+          ],
+          [
+            "EUA × Cuba (ONU)",
+            "4 galpões atingidos · Posse do Congresso em 03/01",
+            "Racha legislativo nos EUA e debate no Conselho com Brasil"
+          ],
+          [
+            "Otan × Rússia",
+            "Kh-101 (400 kg) abatido · Voo de 3 min em 25/12",
+            "Desculpa inédita de Putin tenta conter atrito direto com a Otan"
+          ],
+          [
+            "Ucrânia × Rússia",
+            "700 prisioneiros (30/12) · Trégua 31/12–02/01",
+            "Trava no sistema Nasams amplia risco ante ataque russo"
+          ],
+          [
+            "Chifre da África & Ásia",
+            ">205 mil em risco (Gedaref) · Fronteira Índia–Bangladesh fechada",
+            "Escalada transfronteiriça e atrito diplomático Déli–Daca"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Ofensiva em Havana abre choque no Congresso dos EUA, ativa Conselho da ONU e reordena o tabuleiro hemisférico",
+            "fact": "Imagens de satélite Pléiades Neo (Airbus DS) e vídeo checado pela Reuters confirmaram nesta terça (29/12) a destruição de quatro galpões no porto de Havana após o bombardeio de 28/12 (3h locais; 4h em Brasília), no qual quatro caças F-35 dos EUA lançaram 32 bombas. Em resposta interna, líderes democratas que assumem o controle da Câmara e do Senado em 03/01 — Hakeem Jeffries e Chuck Schumer — anunciaram para a próxima semana uma resolução de poderes de guerra (norma que limita ações sem aval parlamentar) para barrar novas hostilidades contra Cuba, além de convocar os chefes da Inteligência Nacional (DNI) e da CIA ao Comitê de Inteligência do Senado. Em paralelo, o regime cubano deteve o opositor Manuel Cuesta, de 63 anos, em Alamar há mais de 24 horas, enquanto o Conselho de Segurança da ONU realiza reunião de emergência hoje com participação do Brasil.",
+            "mechanism": "Antes do ataque, a Casa Branca publicou em dezembro sua Estratégia de Segurança Nacional invocando a Doutrina Monroe (doutrina de hegemonia americana nas Américas), citada ontem pelo secretário de Defesa Pete Hegseth, e cortou o suprimento de petróleo venezuelano subsidiado a Cuba após capturar Nicolás Maduro em 03/01/2026 e negociar acesso petrolífero com a presidente interina Delcy Rodríguez. Na prática, o presidente americano pode ordenar ataques pontuais sem aval prévio, notificando apenas a chamada gangue dos oito (cúpula bipartidária informada sobre ações secretas), mas depende de autorização formal (AUMF, autorização legislativa para uso militar) e verba parlamentar para campanhas sustentadas — ponto cobrado até pelo senador republicano Mike Lee. Como lacuna aberta, as fontes não trazem provas técnicas independentes dos supostos drones e torpedos cubanos citados por Donald Trump, nem detalham se os democratas têm votos para derrubar um veto presidencial ou qual será o teor exato da fala brasileira na ONU.",
+            "impact": "No curto prazo, o governo Trump consolida apoio da base cubano-americana na Flórida e asfixia a infraestrutura portuária de Havana, enquanto o regime de Cuba ganha pretexto para fechar o cerco contra dissidentes internos sem comunicação externa. Quem paga a conta geopolítica imediata são a previsibilidade jurídica das regras da ONU e o poder de barganha de Washington: analistas como Oliver Stuenkel e Regiane Bressan apontam que Moscou (contra Ucrânia e Países Bálticos) e Pequim (sobre Taiwan) ganham precedente retórico para zonas de influência à força, ainda que sem capacidade logística para defender Cuba militarmente. Em 3 a 6 meses, o efeito de segunda ordem tende a ser a aceleração de acordos comerciais e estratégicos da América Latina com a China e a União Europeia (via Mercosul) para reduzir exposição a sanções ou ações unilaterais dos EUA — movimento paralelo ao risco de pressão militar semelhante contra a Nicarágua.",
+            "source_name": "G1 / BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+          },
+          {
+            "tag": "OTAN & RÚSSIA",
+            "title": "Putin admite responsabilidade e pede desculpas à Finlândia por míssil Kh-101 e invasão aérea no Báltico",
+            "fact": "Em telefonema iniciado por Moscou na segunda-feira (28/12), o presidente russo Vladimir Putin assumiu a responsabilidade e pediu desculpas ao presidente finlandês Alexander Stubb pela entrada de um míssil de cruzeiro Kh-101 (míssil de cruzeiro aéreo de longo alcance) no espaço aéreo da Finlândia em 23/12. O artefato, equipado com ogiva de alto explosivo de 400 kg e alcance de 2.800 km, foi abatido por caças F/A-18 Hornet sobre Havukkamäki — o primeiro abate do tipo em território finlandês desde a Segunda Guerra Mundial. Putin também confirmou que um avião militar russo violou o espaço aéreo finlandês sobre o Golfo da Finlândia por três minutos em 25/12, atribuindo ambos os casos a falhas técnicas.",
+            "mechanism": "Antes do episódio, a Rússia já havia acumulado incidentes na borda oriental da aliança atlântica, como a queda de outro Kh-101 em área rural do sudeste da Polônia a 50 km da fronteira ucraniana em novembro, sob forte condenação do secretário-geral da Otan, Mark Rutte, e da chefe diplomática da UE, Kaja Kallas. Na prática, o gesto de Putin — classificado por Stubb como bastante raro — busca circunscrever o ocorrido a erro operacional e afastar o acionamento de respostas coletivas da Otan, prometendo investigação conjunta após aviso prévio do controle aéreo russo antes do incidente de 23/12. Permanecem sem resposta nas fontes os achados técnicos da investigação finlandesa sobre o voo militar de 25/12 e se o alerta prévio russo permitiu rastreamento antecipado ou apenas mitigou riscos civis.",
+            "impact": "Helsinque ganha capital diplomático ao comprovar capacidade de interceptação e arrancar uma retratação formal incomum do Kremlin sem precisar escalar militarmente a fronteira. Por outro lado, o custo operacional recai sobre o tráfego aéreo e a defesa do flanco norte europeu, que passa a operar sob prontidão permanente contra desvios de trajetória ou testes de tempo de reação em meio à guerra na Ucrânia. Em 3 a 6 meses, a combinação de admissão de falha técnica em armas estratégicas e incursões repetidas reforça o orçamento e a integração antimíssil entre países nórdicos, Bálticos e Polônia, reduzindo a margem de tolerância da Otan para futuros desvios não anunciados.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
+          },
+          {
+            "tag": "CONFLITO LESTE EUROPEU",
+            "title": "Rússia e Ucrânia marcam troca de 700 prisioneiros para 30/12 sob paralisação de mísseis Nasams",
+            "fact": "O líder governista no Parlamento ucraniano, Davyd Arakhamia, anunciou nesta terça-feira (29/12) a troca de 700 prisioneiros de guerra com a Rússia para quarta-feira (30/12), um dia antes do início da trégua de Ano Novo (31/12 a 02/01). O acordo integra a rodada de negociações mediada pelos Estados Unidos, que já resultou em um cessar-fogo de 48 horas no Natal, na libertação de pouco mais de 2 mil prisioneiros em meados de dezembro e em outra pausa prevista para o Natal ortodoxo (06/01 a 08/01). Contudo, o presidente Volodymyr Zelensky alertou na segunda (28/12) que Moscou prepara um novo ataque massivo nesta semana e revelou que as entregas de mísseis para o sistema Nasams (sistema antiaéreo conjunto de EUA e Noruega) estão paralisadas.",
+            "mechanism": "O desenho diplomático americano separa metas humanitárias pontuais (trocas de prisioneiros e janelas festivas de 48 a 72 horas) do impasse central por um cessar-fogo definitivo, permitindo a ambos os lados recompor efetivos sem ceder território. Na prática militar, porém, a suspensão dos carregamentos de Nasams soma-se à escassez crítica de baterias Patriot (bateria antimíssil balístico de longo alcance), deixando a rede elétrica e a indústria bélica ucranianas expostas assim que cada trégua expira. As fontes não informam a proporção exata de prisioneiros por país na leva de 700 combatentes nem explicam o motivo da paralisação nas entregas do Nasams — se por gargalo fabril, trâmite orçamentário ou trava política em Washington.",
+            "impact": "No curto prazo, Moscou lucra assimetricamente ao explorar as janelas curtas para reabastecer salvas de mísseis e atacar a infraestrutura energética no auge do inverno, tentando forçar Kiev a aceitar termos de rendição via desgaste civil e econômico. A conta imediata é paga pela população ucraniana e pela capacidade produtiva militar doméstica, enquanto os EUA preservam uma vitrine de mediação humanitária sem destravar a paz estrutural. Em 3 a 6 meses, caso a paralisação do Nasams persista e o novo Congresso democrata nos EUA reoriente disputas orçamentárias entre o Oriente Médio, o Caribe e a Europa, Kiev ficará mais dependente da produção europeia e de ataques de longo alcance próprios para dissuadir o Kremlin.",
+            "source_name": "G1 / Associated Press",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml"
+          },
+          {
+            "tag": "CHIFRE DA ÁFRICA",
+            "title": "Combate na fronteira Sudão–Etiópia ameaça 205 mil refugiados e acende alerta de guerra regional",
+            "fact": "A Organização das Nações Unidas alertou nesta semana para uma escalada armada no estado sudanês de Gedaref, na fronteira com a Etiópia, após o Sudão convocar seu embaixador em Adis Abeba no domingo (27/12) e declarar o país vizinho Estado agressor. Cartum acusa a Etiópia de permitir ataques transfronteiriços das paramilitares RSF (milícia paramilitar rival do exército sudanês), alegação negada pelo governo etíope. Segundo a Organização Internacional para as Migrações (OIM), 4.975 pessoas fugiram de Gallabat apenas na sexta-feira e 5.750 foram deslocadas em Basunda desde 05/12, enquanto o chefe humanitário da ONU, Tom Fletcher, advertiu que mais de 55 mil refugiados e 150 mil deslocados já instalados em Gedaref correm risco imediato.",
+            "mechanism": "Desde abril de 2023, Gedaref havia se mantido relativamente isolada da guerra civil sudanesa, funcionando como corredor de refúgio e abastecimento no leste do país próximo ao Mar Vermelho. A abertura de uma frente direta na divisa rompe essa zona tampão e eleva o risco de transbordamento armado para dentro da Etiópia, onde comunidades já enfrentam conflitos internos e insegurança alimentar — motivo pelo qual Arábia Saudita, Egito, Catar, Turquia, União Europeia e o secretário-geral da ONU, António Guterres, pressionam Adis Abeba a impedir o uso de seu território. Como lacuna, as fontes não divulgam as supostas provas reunidas pelo Conselho de Segurança e Defesa do Sudão nem trazem balanço independente de baixas civis na região.",
+            "impact": "A resposta humanitária da ONU, já no limite operacional, sofre estrangulamento logístico, enquanto o exército sudanês tenta internacionalizar a crise para constranger financiadores e rotas de apoio das RSF no Chifre da África. Potências do Golfo e o Egito ganham urgência para mediar ou conter o conflito, pois a instabilidade no eixo Sudão–Etiópia ameaça diretamente a segurança marítima e os fluxos comerciais adjacentes ao Mar Vermelho. Em 3 a 6 meses, se a fronteira virar teatro contínuo de operações por procuração (guerra travada por forças locais aliadas), haverá nova onda migratória regional e choque no preço de assistência humanitária internacional.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
+          },
+          {
+            "tag": "SUL DA ÁSIA",
+            "title": "Retorno frustrado de Sheikh Hasina barra diálogo Índia–Bangladesh e expõe cálculo de segurança de Déli",
+            "fact": "A ex-primeira-ministra deposta de Bangladesh Sheikh Hasina, de 79 anos, tentou cruzar na segunda-feira (28/12) o posto fronteiriço de Petrapole-Benapole a partir da Índia, mas foi impedida de entrar pelo governo de Daca. Exilada em solo indiano desde agosto de 2024 após uma revolta estudantil — cuja repressão deixou até 1.400 mortos estimados pela ONU —, Hasina foi condenada à morte por condenação à revelia (sentença proferida sem presença do réu) por crimes contra a humanidade e teve seu partido, a Liga Awami, banido. Seu filho, Sajeeb Wazed, declarou à Reuters que nova tentativa é improvável enquanto o atual governo permanecer no poder.",
+            "mechanism": "Antes do episódio, o novo primeiro-ministro de Bangladesh, Tarique Rahman, do Partido Nacionalista de Bangladesh (BNP), havia sinalizado interesse em visitar Nova Déli em janeiro para tentar normalizar as relações bilaterais apesar dos pedidos de extradição de Hasina. Ao aparecer na fronteira com cobertura ao vivo sem ser detida pela Índia, Hasina mudou o enquadramento político de fugitiva para líder impedida de voltar ao país, pressionando o BNP entre o risco de prendê-la — e enfrentar protestos ou questionamentos de segurança — e o desgaste de vê-la como mártir política. As fontes não esclarecem se autoridades indianas facilitaram ou apenas toleraram a ida de Hasina até a divisa, nem confirmam se a viagem de Rahman em janeiro foi cancelada.",
+            "impact": "Hasina recupera visibilidade política às custas do recém-instalado governo do BNP, que reagiu de forma reativa e pode endurecer a perseguição contra quadros da Liga Awami, alimentando um ciclo de violência interna. Para a Índia, o incentivo estratégico oculto vai além da aliança pessoal com Hasina: conforme o analista Avinash Paliwal, Nova Déli vê a extinção da Liga Awami como risco à própria segurança nacional diante da eventual ascensão de uma coalizão islâmica de direita hostil em sua fronteira leste. Em 3 a 6 meses, o impasse tende a congelar projetos de integração comercial e infraestrutura Índia–Bangladesh e abrir espaço para maior aproximação de Daca com China ou Paquistão como contrapeso regional.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko"
+          }
+        ],
+        "connections": [
+          "O ataque unilateral dos EUA a Havana sem aval do Congresso e o corte prévio do petróleo venezuelano dão argumento retórico a Moscou e Pequim sobre zonas de influência, ao mesmo tempo em que obrigam Putin a conter atritos diretos com a Otan (via desculpas à Finlândia) para concentrar pressão aérea sobre uma Ucrânia com defesa Nasams travada.",
+          "A multiplicação de focos militares e diplomáticos simultâneos — Caribe, Leste Europeu, Chifre da África e Sul da Ásia — ocorre às vésperas da troca de controle do Congresso americano em 03/01, criando uma janela de disputa sobre restrições de guerra e prioridades de ajuda externa de Washington no primeiro semestre de 2027."
+        ],
+        "memory_radar": [
+          {
+            "title": "Poderes de Guerra nos EUA",
+            "rule": "Maioria democrata assume Câmara e Senado em 03/01 e prepara resolução para proibir hostilidades contra Cuba sem AUMF.",
+            "status": "Audiências com DNI e CIA marcadas para a próxima semana"
+          },
+          {
+            "title": "Corolário Trump à Doutrina Monroe",
+            "rule": "Estratégia de Segurança Nacional de dezembro de 2026 prevê reajuste militar no Hemisfério Ocidental após captura de Maduro em 03/01/2026.",
+            "status": "Em vigor após bombardeio de 32 bombas em Havana"
+          },
+          {
+            "title": "Vulnerabilidade Aérea da Ucrânia",
+            "rule": "Entregas de mísseis Nasams paralisadas e escassez de baterias Patriot elevam risco contra ataques balísticos russos.",
+            "status": "Trégua de Ano Novo (31/12–02/01) sob alerta de ataque massivo"
+          },
+          {
+            "title": "Rota Transfronteiriça Sudão–Etiópia",
+            "rule": "Estado de Gedaref abriga >55 mil refugiados e >150 mil deslocados sob risco de choque direto entre Cartum e Adis Abeba.",
+            "status": "Embaixador sudanês convocado e Etiópia declarada Estado agressor"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "30/12",
+            "event": "Previsão de troca de 700 prisioneiros de guerra entre Rússia e Ucrânia"
+          },
+          {
+            "date": "31/12",
+            "event": "Início da trégua de Ano Novo na guerra da Ucrânia (prevista até 02/01)"
+          },
+          {
+            "date": "03/01",
+            "event": "Posse do novo Congresso dos EUA com controle democrata na Câmara e no Senado"
+          },
+          {
+            "date": "06/01",
+            "event": "Início da trégua de Natal ortodoxo na guerra da Ucrânia (prevista até 08/01)"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que o corte do fornecimento de petróleo venezuelano após a captura de Nicolás Maduro em 03/01/2026 enfraqueceu estruturalmente Cuba antes do bombardeio de 28/12, e qual ferramenta legislativa os democratas pretendem usar após 03/01?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Mesmo sem capacidade logística de defender Cuba militarmente, de que forma a combinação entre o ataque em Havana e a paralisação dos mísseis Nasams na Ucrânia pode alterar o cálculo estratégico de países latino-americanos e de Moscou nos próximos meses?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Compare a postura russa ao pedir desculpas à Finlândia pelo Kh-101 de 400 kg com a aposta indiana ao abrigar Sheikh Hasina na fronteira com Bangladesh: qual é a lógica comum de gestão de risco de segurança nacional por trás de duas decisões diplomáticas aparentemente opostas?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 24034,
+          "output_tokens": 11047,
+          "total_tokens": 35081,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-29T09:28:22.188203-03:00"
+    },
     {
       "id": 112,
       "category": "Brasil",
