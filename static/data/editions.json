@@ -1,6 +1,294 @@
 {
-  "updated_at": "2026-12-28T16:00:26.565300-03:00",
+  "updated_at": "2026-12-29T00:48:38.455395-03:00",
   "editions": [
+    {
+      "id": 112,
+      "category": "Brasil",
+      "date": "2026-12-29",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 29/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 29/12/2026",
+        "priming": [
+          "**Salário Mínimo 2027 (Decreto nº 13.219/2026):** Piso nacional sobe 7,53%, de R$ 1.621,00 para R$ 1.743,00 a partir de 1º/01/2027, indexando benefícios do INSS.",
+          "**Crise EUA–Cuba no Senado (28/12):** Ataque aéreo americano gera divisão entre base governista e oposição, enquanto presidente da CRE aciona diálogo com o Senado dos EUA.",
+          "**Vale-Cultura em Eventos Esportivos (Lei nº 15.596/2026):** Norma promulgada em 23/12 após derrubada de veto autoriza uso do benefício mensal de R$ 50,00 em esportes."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Salário mínimo 2027 (Decreto nº 13.219/2026)",
+            "Publicado em edição extra do DOU (23/12); vigência em 01/01/2027",
+            "Passa de R$ 1.621,00 para R$ 1.743,00 (+7,53%), elevando pisos do INSS"
+          ],
+          [
+            "Reação à ofensiva dos EUA em Cuba",
+            "Ataque aéreo em 28/12; CRE busca contato com o Senado americano",
+            "Governo Lula, PT e PSB repudiam ação; Novo e PL atacam regime cubano"
+          ],
+          [
+            "Lei do Vale-Cultura (Lei nº 15.596/2026)",
+            "Promulgada em 23/12 após Congresso derrubar veto em 17/12",
+            "Vale facultativo de R$ 50/mês passa a cobrir eventos esportivos"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "POLÍTICA FISCAL",
+            "title": "Decreto nº 13.219/2026 fixa salário mínimo de 2027 em R$ 1.743 com alta de 7,53%",
+            "fact": "Segundo a Agência Senado e fontes cruzadas (Portal Contábeis, Congresso em Foco e VEJA), o governo federal publicou em edição extra do Diário Oficial da União (DOU) de 23/12/2026 o Decreto nº 13.219, fixando o salário mínimo em R$ 1.743,00 a partir de 1º de janeiro de 2027. O novo piso representa aumento nominal de R$ 122,00 (7,53%) sobre o valor vigente de R$ 1.621,00, frente a projeções de inflação em torno de 5% para 2026.",
+            "mechanism": "Antes da virada do ano, o piso nacional de R$ 1.621,00 balizava contratos com carteira assinada e o piso previdenciário (menor valor pago em benefícios do INSS). Com o Decreto nº 13.219/2026, o reajuste de 7,53% aplica-se automaticamente a trabalhadores celetistas, aposentadorias, pensões e auxílios pagos pelo INSS a partir de 01/01/2027, não havendo menção a exceções setoriais nas fontes. As matérias coletadas não detalham a decomposição exata da fórmula de cálculo (inflação medida versus ganho real), não especificam os dois valores por hora citados em chamada do Portal Contábeis nem quantificam o custo orçamentário líquido na peça fiscal de 2027.",
+            "analysis": "",
+            "impact": "Ganham trabalhadores formais que recebem o piso e segurados do INSS com benefícios indexados ao mínimo, que obtêm ganho real acima da inflação projetada de ~5%. A conta recai sobre o Tesouro Nacional e empregadores da base salarial: como os benefícios previdenciários são despesas obrigatórias (gastos exigidos por lei sem corte), o avanço real do piso amplia automaticamente a rigidez do Orçamento de 2027 em um cenário de R$ 68,7 bilhões em emendas aprovadas e reduz o espaço fiscal para investimentos ou queda acelerada de juros nos próximos 3 a 6 meses.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027"
+          },
+          {
+            "tag": "POLÍTICA EXTERNA E CONGRESSO",
+            "title": "Ataque dos EUA a Cuba leva CRE a buscar diálogo e divide governistas e oposição no Senado",
+            "fact": "De acordo com a Agência Senado em 28/12/2026, o ataque aéreo dos Estados Unidos contra Cuba realizado nesta segunda-feira (28/12) levou o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), a anunciar interlocução com o Parlamento americano. No Senado, parlamentares da base governista e o governo federal condenaram a ofensiva militar, enquanto bancadas e senadores de oposição criticaram o regime cubano e respaldaram a investida.",
+            "mechanism": "Nelsinho Trad informou que recorrerá à diplomacia parlamentar (negociação direta entre congressistas de países) construída durante a missão do Tarifaço em Washington, acionando especialmente o senador americano Chris Coons, futuro presidente da comissão de relações exteriores do Senado dos EUA, para apurar a atuação do Congresso americano, as perspectivas de contenção do conflito e os efeitos na América Latina. Segundo Jaques Wagner (PT-BA), o governo do presidente Lula repudia a ofensiva por violar a Carta da ONU e a soberania; Randolfe Rodrigues (PT-AP) classificou a ação como 'covardia' do presidente Donald Trump contra o direito internacional, posição acompanhada por Humberto Costa (PT-PE), Camilo Santana (PT-CE) e pela bancada do PSB no Senado, que citou o bloqueio econômico (restrição comercial e financeira imposta externamente) de mais de seis décadas. Em sentido oposto, a bancada do Novo no Congresso afirmou que o direito internacional não pode servir de 'escudo para ditaduras', enquanto Magno Malta (PL-ES) apoiou a ação americana contra o regime cubano e Marcio Bittar (PL-AC) defendeu democracia em Cuba. Os despachos não informam se a CRE convocará reunião extraordinária no recesso parlamentar (23/12 a 01/02) nem detalham a operação militar.",
+            "analysis": "",
+            "impact": "A crise externa entrega ao bloco de oposição uma bandeira de alinhamento ideológico com Washington e pressiona o Planalto a equilibrar sua posição diplomática sem comprometer agendas econômicas bilaterais. Em 3 a 6 meses, o episódio tende a pautar a posse da nova chefia do Itamaraty (com Audo Faleiro substituindo Mauro Vieira em 2027) e a testar os canais legislativos abertos na missão do Tarifaço, podendo gerar ruídos em negociações comerciais e tarifárias entre Brasil e EUA logo no início da 58ª Legislatura em fevereiro.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba"
+          },
+          {
+            "tag": "LEGISLAÇÃO E TRABALHO",
+            "title": "Lei nº 15.596/2026 entra em vigor e libera uso do vale-cultura em eventos esportivos",
+            "fact": "Conforme noticiado pela Agência Senado e pelo Portal da Câmara dos Deputados em 28/12/2026, foi promulgada em 23/12/2026 a Lei nº 15.596/2026, originada do PL 5.979/2019, que permite utilizar o vale-cultura também em eventos esportivos. A norma resulta da derrubada de veto (rejeição legislativa que restaura texto vetado) promovida pelo Congresso Nacional em sessão conjunta realizada em 17/12/2026.",
+            "mechanism": "Antes da nova lei, o vale-cultura — benefício facultativo (vantagem salarial opcional paga pela empresa) no valor de R$ 50,00 mensais em cartão magnético, cumulativo e sem prazo de validade — restringia-se a produtos e serviços culturais. Com a Lei nº 15.596/2026, o saldo passa a cobrir ingressos e eventos esportivos; o Executivo havia vetado o projeto sob o argumento de prejuízo aos objetivos constitucionais de valorização da cultura, mas o veto foi revertido pelo Legislativo. A regra mantém faixas distintas de desconto em folha: para trabalhadores com renda de até cinco salários mínimos (público prioritário), a empresa pode descontar no máximo 10% do vale (R$ 5,00), enquanto acima dessa faixa o desconto varia de 20% a 90% (R$ 10,00 a R$ 45,00). As fontes não informam eventual renúncia fiscal (tributo que a União deixa de arrecadar) adicional nem prazos de credenciamento de entidades esportivas nas operadoras dos cartões.",
+            "analysis": "",
+            "impact": "Ganham promotoras de eventos esportivos, que passam a disputar uma fatia direta de R$ 50,00 mensais por trabalhador atendido, enquanto o setor cultural perde a exclusividade sobre a verba do programa e o Executivo sofre mais uma reversão de diretriz de política pública pelo Congresso. Em 3 a 6 meses, a combinação da nova lei com o reajuste do salário mínimo para R$ 1.743,00 em 01/01/2027 eleva o teto da faixa prioritária de cinco pisos de R$ 8.105,00 para R$ 8.715,00, ampliando o contingente de empregados elegíveis ao desconto mínimo de R$ 5,00 em folha.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos"
+          }
+        ],
+        "connections": [
+          "Elo salário mínimo x vale-cultura: a alta do piso nacional para R$ 1.743,00 em 01/01/2027 (Decreto nº 13.219/2026) desloca o teto de cinco salários mínimos da Lei nº 15.596/2026 para R$ 8.715,00, mantendo mais trabalhadores na faixa de desconto máximo de 10% (R$ 5,00).",
+          "Elo pressão fiscal x agenda externa de 2027: enquanto o reajuste de 7,53% do mínimo amplia despesas obrigatórias na abertura do Orçamento de 2027, a reação polarizada ao ataque dos EUA a Cuba testa os canais de diálogo da CRE ligados à missão do Tarifaço às vésperas da posse presidencial de 05/01 e da nova legislatura em 02/02."
+        ],
+        "memory_radar": [
+          {
+            "title": "Salário Mínimo 2027 (Decreto nº 13.219/2026)",
+            "rule": "Valor fixado em R$ 1.743,00 (+7,53% sobre R$ 1.621,00), com reflexo automático em aposentadorias, pensões e auxílios do INSS.",
+            "status": "Publicado em edição extra do DOU (23/12); vigência em 01/01/2027."
+          },
+          {
+            "title": "Lei do Vale-Cultura (Lei nº 15.596/2026)",
+            "rule": "Benefício facultativo de R$ 50,00/mês ampliado para eventos esportivos; desconto em folha de até 10% até 5 salários mínimos e de 20% a 90% acima disso.",
+            "status": "Promulgada em 23/12/2026 após derrubada de veto presidencial em 17/12/2026."
+          },
+          {
+            "title": "Recesso e Comissão Representativa do Congresso",
+            "rule": "Colegiado misto de deputados e senadores exerce atribuições urgentes durante o intervalo legislativo antes da 58ª Legislatura.",
+            "status": "Em vigor de 23/12/2026 a 01/02/2027; retomada do Plenário em 02/02/2027."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "01/01",
+            "event": "Entrada em vigor do salário mínimo de R$ 1.743,00 fixado pelo Decreto nº 13.219/2026."
+          },
+          {
+            "date": "05/01",
+            "event": "Cerimônia de posse presidencial (prevista para 9h30)."
+          },
+          {
+            "date": "01/02",
+            "event": "Encerramento do recesso parlamentar do Congresso Nacional (iniciado em 23/12/2026) e eleição da Mesa da Câmara."
+          },
+          {
+            "date": "02/02",
+            "event": "Início do período legislativo de 2027 com a posse da 58ª Legislatura."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Pelas regras da Lei nº 15.596/2026 e do Decreto nº 13.219/2026, por que o reajuste do salário mínimo para R$ 1.743,00 altera diretamente quem pode receber o vale-cultura de R$ 50,00 com desconto máximo de R$ 5,00 em folha?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Considerando que o aumento de 7,53% do salário mínimo supera a projeção de inflação de ~5% para 2026 e corrige benefícios do INSS, qual efeito colateral esse decreto produz sobre a margem discricionária do Orçamento de 2027 diante da cobrança por ajuste fiscal e controle dos juros?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Ao recorrer ao senador Chris Coons pelos canais da missão do Tarifaço em meio à divergência aberta entre PT/PSB/Lula e Novo/PL sobre o ataque dos EUA a Cuba, que risco diplomático e comercial o presidente da CRE busca conter antes da instalação da 58ª Legislatura em fevereiro?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 11108,
+          "output_tokens": 12242,
+          "total_tokens": 23350,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-29T00:48:38.445026-03:00"
+    },
+    {
+      "id": 111,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-29",
+      "mode": "diaria",
+      "title": "Observatório 📈 Mercado Financeiro — 29/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 29/12/2026",
+        "priming": [
+          "**Tensão Geopolítica e Desancoragem no Focus:** Ibovespa sustenta 166.997 pontos e dólar fecha a R$ 5,68 sob ataque dos EUA a Cuba, tombo do Brent a US$ 88,89 e revisão do IPCA para 5,21% em 2026 e 5,38% em 2027.",
+          "**Recorde de Inadimplência e Trava do CMN:** Inadimplência total bate ápice histórico de 5,2% (6,3% em pessoas físicas), endividamento familiar atinge 50,1% da renda e volume no rotativo chega a R$ 425 bilhões sob juros de 452,4% ao ano."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "166.997 pts (+1.19%)",
+            "Bolsa resiste ao choque externo amparada por fluxo defensivo e rotação setorial doméstica."
+          ],
+          [
+            "Dólar Comercial",
+            "R$ 5,68 (+0.35%)",
+            "Aversão a risco geopolítico sustenta a moeda acima do suporte de R$ 5,65 no encerramento do ano."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 88,89 (-5.34%)",
+            "Contratos futuros devolvem prêmio de risco militar diante de contenção imediata da escalada cubana."
+          ],
+          [
+            "S&P 500",
+            "7.419 pts (+1.61%)",
+            "Índice norte-americano recupera fôlego com alívio nas restrições comerciais pré-mudança de Congresso."
+          ],
+          [
+            "Taxa Selic",
+            "13,75% a.a. (Focus: 13,75%)",
+            "Mercado precifica manutenção integral dos juros pelo Copom em janeiro diante da desancoragem da meta."
+          ],
+          [
+            "Inadimplência Bancária",
+            "5,2% (Recorde Histórico)",
+            "Pico da série iniciada em 2011 pressiona provisões para devedores duvidosos no sistema financeiro."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "MACRO & CÂMBIO",
+            "title": "Mercado Absorve Ataque Militar dos EUA a Cuba em Meio à Piora das Expectativas de Inflação no Focus",
+            "fact": "No encerramento de negócios de 28 de dezembro de 2026, o Ibovespa operou aos 166.997 pontos e a cotação da moeda norte-americana subiu a R$ 5,68 (+0,35%), acompanhando a aversão externa disparada pelo bombardeio ordenado por Donald Trump com 32 bombas lançadas por jatos F-35 no porto militar de Havana. Paralelamente, o Boletim Focus do Banco Central elevou as projeções do IPCA de 2026 para 5,21% (contra 5,20% anterior) e de 2027 para 5,38%, mantendo ambas acima do teto de tolerância da meta (limite máximo fixado em 4,5% ao ano) e forçando o consenso a projetar a Selic estacionada em 13,75% ao ano na reunião do Copom de janeiro de 2027.",
+            "mechanism": "O canal de transmissão financeiro desdobrou-se em dois vetores: no front internacional, o índice DXY subiu para 106,40 pontos com fuga de capital para a moeda norte-americana, mas os contratos futuros do petróleo Brent recuaram 5,34% para US$ 88,89 após o presidente cubano Miguel Díaz-Canel sinalizar contenção militar para evitar retaliações diretas. No plano doméstico, a revisão altista do IPCA somada ao corte na previsão do PIB de 2026 de 1,69% para 1,67% (e 0,60% em 2027) cristalizou um ambiente de estagflação técnica, travando a curva de juros futuros (contratos de derivativos atrelados ao DI) em patamares restritivos e impedindo reprecificações de alívio fiscal pelo Tesouro Nacional.",
+            "analysis": "",
+            "impact": "Exportadores dolarizados e posições compradas em moeda forte ganham rentabilidade imediata, enquanto empresas de consumo discricionário e alavancadas sofrem desvalorização patrimonial devido ao custo de dívida indexado ao CDI. O ponto crítico reside no risco de desancoragem crônica: o mercado passa a precificar juros de 12,75% para o fim de 2027, impedindo qualquer ciclo agressivo de afrouxamento monetário nos próximos 3 a 6 meses pela nova diretoria do Banco Central.",
+            "source_name": "G1 Economia",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml"
+          },
+          {
+            "tag": "CRÉDITO & BANCOS",
+            "title": "Inadimplência Atinge Topo Histórico de 5,2% e Força Intervenção Regulatória no Rotativo de R$ 425 Bilhões",
+            "fact": "Estatísticas do Banco Central divulgadas em 28 de dezembro apontam que a taxa média de inadimplência total das operações de crédito bancário subiu para 5,2% em novembro de 2026 (contra 5,1% em outubro), o maior nível desde o início da série revisada em março de 2011. O endividamento das famílias atingiu a marca inédita de 50,1% da renda anual em outubro, enquanto o uso acumulado do cartão de crédito rotativo somou recordes R$ 425 bilhões em onze meses — sob taxa de juros média bancária de 452,4% ao ano e índice de calote de 63,5% —, superando todo o volume registrado no ano de 2025.",
+            "mechanism": "O estrangulamento da liquidez das famílias ocorre pelo acúmulo de compromissos com serviço da dívida sob juros básicos reais acima de 9% ao ano, esgotando o efeito amortecedor do programa Desenrola Brasil 2.0. Em resposta, resolução aprovada pelo Conselho Monetário Nacional (órgão normativo máximo do sistema financeiro) determinou que as instituições financeiras serão obrigadas, a partir de julho de 2027, a cortar gradualmente os limites operacionais de cartões de clientes que recorrem de forma reiterada ao rotativo. A regra alcançará até 20 milhões dos 40 milhões de brasileiros com dívidas ativas nessa modalidade, mitigando a bola de neve de juros compostos.",
+            "analysis": "",
+            "impact": "Fintechs e grandes bancos emissores de cartão sofrem redução de margem financeira líquida e necessitam elevar despesas com PDD (provisão contábil para perdas de crédito), comprimindo dividendos aos acionistas na B3. Em contrapartida, devedores superendividados evitam a espiral impagável, mas o efeito de segunda ordem no horizonte de 6 meses será a contração severa da liquidez de curto prazo do varejo físico e eletrônico, dependentes da concessão frouxa de limite de consumo.",
+            "source_name": "G1 Economia / Banco Central",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml"
+          }
+        ],
+        "connections": [
+          "A desancoragem inflacionária aferida pelo Focus (IPCA a 5,21% em 2026 e 5,38% em 2027) obriga o Copom a manter a Selic em 13,75% ao ano, o que alimenta diretamente o juro do crédito rotativo de 452,4% a.a. e culmina no recorde histórico de 5,2% de inadimplência bancária.",
+          "A aversão geopolítica deflagrada pela ofensiva dos EUA contra Cuba preserva a força estrutural do dólar em R$ 5,68, encarecendo bens comercializáveis e limitando o espaço de afrouxamento na política monetária do Banco Central nos primeiros trimestres de 2027."
+        ],
+        "memory_radar": [
+          {
+            "title": "Teto e Tolerância da Meta de Inflação",
+            "rule": "Meta central fixada em 3,0% ao ano, com limite superior de tolerância de 4,5% pelo CMN",
+            "status": "Violada pelas projeções de mercado (5,21% em 2026 e 5,38% em 2027)"
+          },
+          {
+            "title": "Freio ao Crédito Rotativo do Cartão",
+            "rule": "Obrigação bancária de corte progressivo de limite para usuários frequentes a partir de julho de 2027",
+            "status": "Resolução do CMN vigente atingindo até 20 milhões de tomadores"
+          },
+          {
+            "title": "Transição Tributária do Imposto Seletivo",
+            "rule": "Início da cobrança adiado para 1º de março de 2027 via homologação do STF",
+            "status": "Período de testes homologado mantendo IPI e PIS/Cofins até fim de fevereiro de 2027"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "30/12",
+            "event": "Último dia útil para liquidação financeira de TEDs e transferências corporativas na B3 e Febraban"
+          },
+          {
+            "date": "01/01",
+            "event": "Feriado bancário nacional com paralisação total das câmaras de compensação e liquidação interbancária"
+          },
+          {
+            "date": "07/01",
+            "event": "Abertura de prazo processual de 5 dias pelo STF para manifestação sobre inquéritos do Banco Master"
+          },
+          {
+            "date": "28/01",
+            "event": "Reunião ordinária do Copom para deliberar sobre a taxa básica de juros Selic para início de 2027"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual métrica oficial de crédito divulgada pelo Banco Central atingiu o topo de sua série histórica revisada iniciada em março de 2011 e qual era a taxa observada?",
+              "hint": "Considere o indicador agregado de atrasos superiores a 90 dias registrado pelos bancos para pessoas físicas e jurídicas em novembro de 2026."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que maneira a manutenção da Selic em 13,75% somada à determinação do CMN de cortar limites do rotativo em julho de 2027 afeta a composição dos balanços dos bancos comerciais na B3?",
+              "hint": "Pense no custo de risco versus receitas tarifárias e margem de juros em modalidades de alto spread."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando o dólar a R$ 5,68 impulsionado pelo choque militar em Cuba e o IPCA projetado a 5,38% para 2027 pelo Focus, qual é o dilema operacional do Banco Central sob Gabriel Galípolo ao conciliar a inflação de oferta e o risco de crédito das famílias endividadas a 50,1% da renda?",
+              "hint": "Cruze a rigidez de preços de importados com o aperto financeiro dos tomadores de empréstimos sob juros reais acima de 9%."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 15611,
+          "output_tokens": 4973,
+          "total_tokens": 20584,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-29T00:44:11.910235-03:00"
+    },
     {
       "id": 110,
       "category": "Geopolitica",

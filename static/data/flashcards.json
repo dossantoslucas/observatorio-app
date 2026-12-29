@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:00:26.565300-03:00",
+  "updated_at": "2026-12-29T00:48:38.455395-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3466,6 +3466,78 @@
       "hint": "Ensaio geral concluído em 27/12/2026; visitação ao Congresso fechada até 06/01/2027.",
       "interval_days": 1,
       "next_review": "2026-12-28",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 341,
+      "category": "Brasil",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Recesso e Comissão Representativa do Congresso?",
+      "back": "Colegiado misto de deputados e senadores exerce atribuições urgentes durante o intervalo legislativo antes da 58ª Legislatura. — Status: Em vigor de 23/12/2026 a 01/02/2027; retomada do Plenário em 02/02/2027.",
+      "hint": "Em vigor de 23/12/2026 a 01/02/2027; retomada do Plenário em 02/02/2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 340,
+      "category": "Brasil",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Lei do Vale-Cultura (Lei nº 15.596/2026)?",
+      "back": "Benefício facultativo de R$ 50,00/mês ampliado para eventos esportivos; desconto em folha de até 10% até 5 salários mínimos e de 20% a 90% acima disso. — Status: Promulgada em 23/12/2026 após derrubada de veto presidencial em 17/12/2026.",
+      "hint": "Promulgada em 23/12/2026 após derrubada de veto presidencial em 17/12/2026.",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 339,
+      "category": "Brasil",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Salário Mínimo 2027 (Decreto nº 13.219/2026)?",
+      "back": "Valor fixado em R$ 1.743,00 (+7,53% sobre R$ 1.621,00), com reflexo automático em aposentadorias, pensões e auxílios do INSS. — Status: Publicado em edição extra do DOU (23/12); vigência em 01/01/2027.",
+      "hint": "Publicado em edição extra do DOU (23/12); vigência em 01/01/2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 338,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Transição Tributária do Imposto Seletivo?",
+      "back": "Início da cobrança adiado para 1º de março de 2027 via homologação do STF — Status: Período de testes homologado mantendo IPI e PIS/Cofins até fim de fevereiro de 2027",
+      "hint": "Período de testes homologado mantendo IPI e PIS/Cofins até fim de fevereiro de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 337,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Freio ao Crédito Rotativo do Cartão?",
+      "back": "Obrigação bancária de corte progressivo de limite para usuários frequentes a partir de julho de 2027 — Status: Resolução do CMN vigente atingindo até 20 milhões de tomadores",
+      "hint": "Resolução do CMN vigente atingindo até 20 milhões de tomadores",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 336,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Teto e Tolerância da Meta de Inflação?",
+      "back": "Meta central fixada em 3,0% ao ano, com limite superior de tolerância de 4,5% pelo CMN — Status: Violada pelas projeções de mercado (5,21% em 2026 e 5,38% em 2027)",
+      "hint": "Violada pelas projeções de mercado (5,21% em 2026 e 5,38% em 2027)",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
       "review_count": 0,
       "last_result": "new"
     }
