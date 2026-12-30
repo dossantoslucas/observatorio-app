@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:28:22.207001-03:00",
+  "updated_at": "2026-12-29T22:53:24.985876-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3466,6 +3466,54 @@
       "hint": "Ensaio geral concluído em 27/12/2026; visitação ao Congresso fechada até 06/01/2027.",
       "interval_days": 1,
       "next_review": "2026-12-28",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 349,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Redimensionamento de SMRs?",
+      "back": "Conversão de micro-reatores em módulos de alta potência (75 MW a 320 MW) — Status: Processos de licenciamento em curso na NRC dos EUA",
+      "hint": "Processos de licenciamento em curso na NRC dos EUA",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 348,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Manufatura XPeng IRON?",
+      "back": "Robô bípede com 75% de base veicular e operação em 40 idiomas — Status: Início de produção em série fabril confirmado para janeiro de 2027",
+      "hint": "Início de produção em série fabril confirmado para janeiro de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 347,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Export Control Modernization Act?",
+      "back": "Rastreamento obrigatório de GPUs sem necessidade de sanção presidencial — Status: Avanço automático em vigor pelo decurso de prazo de 10 dias úteis",
+      "hint": "Avanço automático em vigor pelo decurso de prazo de 10 dias úteis",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 346,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-29",
+      "front": "O que você precisa lembrar sobre: Ação Judicial Megaspeed?",
+      "back": "Transferência ilícita de 576 servidores de IA e US$ 4,8 bi em movimentações — Status: Denúncia criminal protocolada em corte de Singapura em 28/12/2026",
+      "hint": "Denúncia criminal protocolada em corte de Singapura em 28/12/2026",
+      "interval_days": 1,
+      "next_review": "2026-12-29",
       "review_count": 0,
       "last_result": "new"
     },
