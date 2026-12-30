@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:27:52.196336-03:00",
+  "updated_at": "2026-12-30T15:55:13.319334-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3634,6 +3634,42 @@
       "hint": "Violada pelas projeções de mercado (5,21% em 2026 e 5,38% em 2027)",
       "interval_days": 1,
       "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 359,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Proteção de Modelos de Raciocínio?",
+      "back": "Isolamento de parâmetros de peso sináptico e repositórios de arquitetura contra exfiltração em nuvem — Status: Investigação federal ativa após violação comprovada dos códigos Gemini Hydrogen e Carbon",
+      "hint": "Investigação federal ativa após violação comprovada dos códigos Gemini Hydrogen e Carbon",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 358,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Marco Mandatório de Testes de IA?",
+      "back": "Exigência de auditorias independentes pré-lançamento e conformidade sob controle legislativo — Status: Audiência com os 5 principais CEOs do setor convocada para 9 de fevereiro de 2027",
+      "hint": "Audiência com os 5 principais CEOs do setor convocada para 9 de fevereiro de 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 357,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Geotermia Super-Hot Rock para IA?",
+      "back": "Potencial estimado em até 57 TW nos EUA com redução de custo de perfuração (25-30% do CAPEX) — Status: Projetos em escala industrial com início de operação e testes de campo previstos para 2027",
+      "hint": "Projetos em escala industrial com início de operação e testes de campo previstos para 2027",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
       "review_count": 0,
       "last_result": "new"
     },
