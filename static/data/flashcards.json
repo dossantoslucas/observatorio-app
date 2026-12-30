@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:53:24.985876-03:00",
+  "updated_at": "2026-12-30T06:27:52.196336-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3634,6 +3634,90 @@
       "hint": "Violada pelas projeções de mercado (5,21% em 2026 e 5,38% em 2027)",
       "interval_days": 1,
       "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 356,
+      "category": "Brasil",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Comissão Representativa do Congresso?",
+      "back": "Colegiado misto de deputados e senadores atua em urgências durante o recesso parlamentar. — Status: Em funcionamento de 23/12/2026 a 01/02/2027 antes da 58ª Legislatura.",
+      "hint": "Em funcionamento de 23/12/2026 a 01/02/2027 antes da 58ª Legislatura.",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 355,
+      "category": "Brasil",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Posse de Executivo e Legislativo em 2027 (EC 111/2021)?",
+      "back": "Separa datas de posse: Presidente em 05/01, governadores em 06/01 e Congresso em 01/02. — Status: Vigente para os mandatos iniciados em 2027, após transição da reforma de 2021.",
+      "hint": "Vigente para os mandatos iniciados em 2027, após transição da reforma de 2021.",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 354,
+      "category": "Brasil",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Sustentação oral obrigatória em HC (Lei 15.605/2026)?",
+      "back": "Garante 15 min de fala (inclusive por vídeo) e intimação prévia se requerida na inicial. — Status: Publicada no DOU (29/12); vale também contra extinção monocrática.",
+      "hint": "Publicada no DOU (29/12); vale também contra extinção monocrática.",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 353,
+      "category": "Brasil",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Isenção do AFRMM sem redutor gradual (Lei 15.599/2026)?",
+      "back": "Mantém isenção do frete marítimo/fluvial no Norte e Nordeste e revoga corte de 10% ao ano. — Status: Promulgada no DOU (29/12) após derrubada do VET 27/2025; texto cita prazo de 08/01/2027.",
+      "hint": "Promulgada no DOU (29/12) após derrubada do VET 27/2025; texto cita prazo de 08/01/2027.",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 352,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Regime Trabalhista Rural 5x2?",
+      "back": "Impacto de 6,2% no custo de folha do agro com demanda de 313,5 mil contratações — Status: Adequação setorial obrigatória em curso",
+      "hint": "Adequação setorial obrigatória em curso",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 351,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Transição Tributária CBS/PIS?",
+      "back": "Prorrogação da convivência de PIS/Cofins com CBS proposta por mais 60 dias até 1º de março de 2027 — Status: Em tramitação no Supremo Tribunal Federal",
+      "hint": "Em tramitação no Supremo Tribunal Federal",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 350,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Barreira Regulatória EUDR?",
+      "back": "Bloqueio de importação pela UE para supressão vegetal pós-31/12/2020 sob amostragem de 3% — Status: Em vigor desde 30/12/2026 para grandes/médias empresas; PMEs entram em 30/06/2027",
+      "hint": "Em vigor desde 30/12/2026 para grandes/médias empresas; PMEs entram em 30/06/2027",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
       "review_count": 0,
       "last_result": "new"
     }

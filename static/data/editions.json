@@ -1,6 +1,277 @@
 {
-  "updated_at": "2026-12-29T22:53:24.985876-03:00",
+  "updated_at": "2026-12-30T06:27:52.196336-03:00",
   "editions": [
+    {
+      "id": 116,
+      "category": "Brasil",
+      "date": "2026-12-30",
+      "mode": "diaria",
+      "title": "Observatório 🇧🇷 Brasil — 30/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 30/12/2026",
+        "priming": [
+          "**Lei nº 15.599/2026 (AFRMM Norte/Nordeste):** Congresso derruba veto presidencial, prorroga isenção portuária e elimina redutor gradual de 10% ao ano.",
+          "**Lei nº 15.605/2026 (Habeas Corpus):** Nova regra garante sustentação oral de 15 minutos da defesa, inclusive por vídeo, e proíbe veto por regimento interno.",
+          "**Lei nº 15.602/2026 (SUS e Girassóis):** Derrubada de veto obriga rede pública a distribuir cordão de identificação para deficiências ocultas sem detalhar custeio."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Lei nº 15.599/2026 (Isenção AFRMM N/NE)",
+            "Promulgada no DOU (29/12) após derrubada do VET 27/2025",
+            "Zera corte gradual de 10%/ano no frete e abre risco de vencimento em 08/01/2027"
+          ],
+          [
+            "Lei nº 15.605/2026 (Fala da defesa em HC)",
+            "Publicada no DOU (29/12); origem no PL 2.231/2022",
+            "Garante 15 min por vídeo/presencial e intimação prévia contra regras internas de tribunais"
+          ],
+          [
+            "Lei nº 15.602/2026 (Cordão de girassóis)",
+            "Em vigor no DOU (29/12) após derrubada de veto em 17/12",
+            "Cria item obrigatório no SUS sem estimativa de gasto ou prazo de norma do MS"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Derrubada de veto prorroga isenção do AFRMM no Norte e Nordeste e corta redutor anual",
+            "fact": "Publicada no Diário Oficial da União em 29/12/2026, a Lei nº 15.599/2026 foi promulgada pelo presidente do Senado, Davi Alcolumbre, depois de o Congresso Nacional rejeitar em 17/12/2026 o veto total do presidente Luiz Inácio Lula da Silva (VET 27/2025) ao PL 1.765/2019, de autoria do deputado Júnior Ferrari (PSD-PA) e aprovado pelos parlamentares em outubro de 2024.",
+            "mechanism": "Antes da norma, a isenção do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM, tributo de 1958 sobre frete portuário) para cargas no Norte e Nordeste convivia com a previsão, aprovada pela Câmara em 2022, de redução gradual de pelo menos 10% ao ano. A nova lei elimina esse redutor gradual e mantém o benefício integral para navegação fluvial e de longo curso com origem ou destino nas duas regiões. Lacuna nas fontes: o texto oficial da Agência Senado fixa o prazo da prorrogação até 8 de janeiro de 2027, mas a URL da própria matéria cita '2031', e nenhuma fonte informa a alíquota vigente do AFRMM ou a renúncia fiscal estimada para o Fundo da Marinha Mercante (fundo público de fomento naval).",
+            "analysis": "",
+            "impact": "Embarcadores e operadores portuários do Norte e Nordeste preservam alívio logístico imediato sem a escada de redução de 10% ao ano, enquanto o Fundo da Marinha Mercante absorve a perda de receita para modernização e expansão da frota. Ponto de atenção para os próximos 3 a 6 meses: caso o prazo curto de 08/01/2027 registrado no corpo da publicação prevaleça sobre a referência a 2031, o Congresso recém-empossado e o Executivo enfrentarão um penhasco tributário já na primeira semana de janeiro, criando barganha para nova medida provisória sem a trava anterior de redução gradual.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste"
+          },
+          {
+            "tag": "INSTITUCIONAL",
+            "title": "Lei garante sustentação oral de 15 minutos e intimação prévia da defesa em habeas corpus",
+            "fact": "Publicada no Diário Oficial da União em 29/12/2026, a Lei nº 15.605/2026 assegura o direito de fala da defesa aos magistrados antes do julgamento de habeas corpus (ação judicial de proteção à liberdade). Oriunda do PL 2.231/2022 — apresentado em 2012 pela então deputada e hoje senadora Professora Dorinha Seabra (União-TO), relatado pelo senador Marcos Rogério (PL-RO) e aprovado pelo Senado em dezembro —, a norma recebeu apoio direto de seccionais da OAB.",
+            "mechanism": "Antes da alteração, diversos tribunais restringiam ou negavam a sustentação oral (fala do advogado antes dos votos) amparados em seus regimentos internos (regras administrativas de cada tribunal). Com a nova lei, se o impetrante declarar na petição inicial a intenção de falar, a corte fica obrigada a intimá-lo previamente com a data da sessão e conceder 15 minutos de sustentação, conforme o art. 937 do Código de Processo Civil, inclusive por videoconferência. O direito estende-se ao recurso contra decisão monocrática (decisão individual de um juiz) que extinguir o pedido. Lacuna nas fontes: os textos não informam se houve vetos parciais na sanção nem detalham eventual período de vacância (prazo entre publicação e vigência).",
+            "analysis": "",
+            "impact": "Advogados criminalistas e réus ganham escudo federal contra restrições regimentais em tribunais estaduais, federais e cortes superiores, enquanto secretarias e colegiados criminais assumem o custo operacional de intimação prévia e abertura de pauta para agravos internos. Efeito de 2ª ordem em 3 a 6 meses: a obrigatoriedade de pauta presencial ou telepresencial em recursos contra extinção monocrática tende a alongar a fila das turmas criminais e abrir contencioso de nulidade por cerceamento de defesa caso regimentos internos não sejam adaptados rapidamente.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus"
+          },
+          {
+            "tag": "ORÇAMENTO & GESTÃO",
+            "title": "Congresso derruba veto e torna obrigatória distribuição de cordão de girassóis pelo SUS",
+            "fact": "Publicada e já em vigor no Diário Oficial da União de 29/12/2026, a Lei nº 15.602/2026 obriga o Sistema Único de Saúde (SUS) a fornecer cordões de fita com desenhos de girassóis para pessoas com deficiências ocultas. O texto resulta do PL 2.621/2023, do deputado Capitão Alberto Neto (PL-AM), relatado pelo senador Plínio Valério (PSDB-AM), aprovado em novembro de 2025, vetado integralmente pela Presidência da República e promulgado após o Congresso derrubar o veto em 17/12/2026.",
+            "mechanism": "A norma altera o Estatuto da Pessoa com Deficiência para equiparar o cordão de girassóis a itens de entrega obrigatória pelo SUS, ao lado de órteses, próteses, medicamentos, meios de locomoção, insumos e fórmulas nutricionais, atendendo condições como transtorno do espectro autista, TDAH, ansiedade, depressão e epilepsia. O uso permanece opcional, sem prejuízo de direitos para quem não o portar, e a entrega seguirá normas vigentes do Ministério da Saúde. Lacuna nas fontes: a legislação promulgada e as notícias não trazem estimativa de custo anual, definição de partilha financeira entre União, estados e municípios nem prazo para o Ministério da Saúde regulamentar a aquisição.",
+            "analysis": "",
+            "impact": "Usuários com condições não visíveis conquistam direito ao fornecimento gratuito do identificador na rede pública, mas estados, municípios e União herdam nova obrigação de compra fora do planejamento original do Executivo após o veto derrubado. Ponto de atenção em 3 a 6 meses: sem fonte de custeio discriminada nem cronograma de compra centralizada pelo Ministério da Saúde, secretarias municipais ficam expostas a demandas administrativas e ações judiciais individuais por fornecimento imediato.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas"
+          }
+        ],
+        "connections": [
+          "As Leis nº 15.599/2026 (AFRMM) e nº 15.602/2026 (SUS) materializam no DOU de 29/12 a ofensiva do Congresso na sessão de derrubada de vetos de 17/12, transferindo para 2027 tanto a pressão de renúncia fiscal no Fundo da Marinha Mercante quanto nova despesa obrigatória sem custeio explícito na saúde pública.",
+          "A Lei nº 15.605/2026 reforça o movimento do Legislativo de limitar discricionariedades internas de outros Poderes por via legal, retirando dos tribunais a prerrogativa regimental de barrar sustentação oral da defesa em habeas corpus e agravos monocráticos."
+        ],
+        "memory_radar": [
+          {
+            "title": "Isenção do AFRMM sem redutor gradual (Lei 15.599/2026)",
+            "rule": "Mantém isenção do frete marítimo/fluvial no Norte e Nordeste e revoga corte de 10% ao ano.",
+            "status": "Promulgada no DOU (29/12) após derrubada do VET 27/2025; texto cita prazo de 08/01/2027."
+          },
+          {
+            "title": "Sustentação oral obrigatória em HC (Lei 15.605/2026)",
+            "rule": "Garante 15 min de fala (inclusive por vídeo) e intimação prévia se requerida na inicial.",
+            "status": "Publicada no DOU (29/12); vale também contra extinção monocrática."
+          },
+          {
+            "title": "Posse de Executivo e Legislativo em 2027 (EC 111/2021)",
+            "rule": "Separa datas de posse: Presidente em 05/01, governadores em 06/01 e Congresso em 01/02.",
+            "status": "Vigente para os mandatos iniciados em 2027, após transição da reforma de 2021."
+          },
+          {
+            "title": "Comissão Representativa do Congresso",
+            "rule": "Colegiado misto de deputados e senadores atua em urgências durante o recesso parlamentar.",
+            "status": "Em funcionamento de 23/12/2026 a 01/02/2027 antes da 58ª Legislatura."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "05/01",
+            "event": "Posse presidencial para o novo mandato conforme a Emenda Constitucional 111/2021."
+          },
+          {
+            "date": "06/01",
+            "event": "Posse dos governadores eleitos conforme regra da EC 111/2021."
+          },
+          {
+            "date": "08/01",
+            "event": "Término do prazo citado no texto publicado da Lei nº 15.599/2026 para isenção do AFRMM no Norte e Nordeste."
+          },
+          {
+            "date": "01/02",
+            "event": "Posse de deputados federais e senadores e encerramento dos trabalhos da Comissão Representativa de recesso."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual trava financeira a Lei nº 15.599/2026 removeu do projeto original da Câmara de 2022 ao prorrogar a isenção do AFRMM no Norte e Nordeste, e qual requisito o advogado precisa cumprir na Lei nº 15.605/2026 para obrigar o tribunal a intimá-lo para sustentação oral em habeas corpus?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Considerando que a Lei nº 15.602/2026 entrou em vigor imediatamente após a derrubada do veto presidencial sem detalhar partilha de custos entre União, estados e municípios ou prazo de norma do Ministério da Saúde, qual risco jurídico e orçamentário recai sobre as secretarias locais nos próximos 3 a 6 meses?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Cruzando a agenda institucional de janeiro (posse presidencial em 05/01 e recesso parlamentar até 01/02 com atuação apenas da Comissão Representativa) com o prazo de 08/01/2027 citado na publicação da Lei nº 15.599/2026 e a eliminação do redutor de 10% ao ano, que dilema tributário e legislativo o novo governo enfrenta na primeira semana de mandato?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 8951,
+          "output_tokens": 7259,
+          "total_tokens": 16210,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-30T06:27:52.177521-03:00"
+    },
+    {
+      "id": 115,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-30",
+      "mode": "diaria",
+      "title": "Observatório 📈 Mercado Financeiro — 30/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 30/12/2026",
+        "priming": [
+          "**Barreira Não Tarifária da UE (EUDR):** Vigência da lei antidesmatamento europeia atinge US$ 18 bilhões em exportações (72% das vendas do agronegócio ao bloco) e impõe segregação física e custo logístico adicional sobre soja e café."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "168.225 pts (+1,92%)",
+            "Rali impulsionado por liquidez defensiva e alívio nos custos operacionais globais."
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,66 (+0,29%)",
+            "Leve pressão compradora reflete cautela com termos de troca e novas travas comerciais da UE."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 86,09 (-5,03%)",
+            "Forte correção deflacionária mitiga pressões de combustíveis e abre espaço para descompressão no IPCA."
+          ],
+          [
+            "S&P 500",
+            "7.393 pts (+0,60%)",
+            "Bolsas norte-americanas sustentam trajetórias positivas na penúltima sessão do exercício financeiro."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Vigência da EUDR Europeia e Risco ao Fluxo Cambial de US$ 18 Bilhões do Agronegócio",
+            "fact": "Nesta quarta-feira (30 de dezembro de 2026), após dois anos de prorrogações diplomáticas, entrou formalmente em vigor a Lei Antidesmatamento da União Europeia (EUDR) para médias e grandes empresas, barrando a importação de carne bovina, soja, café, cacau, madeira, óleo de palma e borracha originados de propriedades desmatadas após 31 de dezembro de 2020. A regulação atinge um mercado anual de US$ 18 bilhões para o Brasil, correspondente a 72% das exportações do agronegócio direcionadas ao bloco econômico europeu em 2026, de acordo com registros do Ministério da Agricultura e Pecuária (Mapa). O marco legal manteve o Brasil classificado na categoria de 'risco padrão', o que impõe a cada país-membro da União Europeia a obrigatoriedade de fiscalizar ao menos 3% de todas as companhias europeias importadoras de cargas brasileiras ao ano, enquanto a adesão compulsória para micro e pequenas empresas foi postergada para 30 de junho de 2027.",
+            "mechanism": "O ordenamento jurídico anterior permitia a exportação de produtos colhidos em áreas com desmatamento legal autorizado sob o Código Florestal (Lei nº 12.651/2012), que autoriza a supressão de vegetação nativa mantendo de 20% a 80% da propriedade como Reserva Legal conforme o bioma. Com a EUDR, a União Europeia aplica critério extraterritorial que proíbe qualquer tipo de supressão florestal pós-2020, inclusive as autorizadas pela legislação brasileira. Para viabilizar os embarques, tradings de soja e cooperativas de café foram forçadas a redesenhar a logística: caminhões graneleiros agora passam por checagem de geolocalização e imagens de satélite antes da descarga para impedir a contaminação cruzada, segregando armazéns, esmagadoras e terminais portuários dedicados em Santos (SP) e Paranaguá (PR) para abastecer a Europa, apartando-se dos lotes operados via sistema convencional de divisão de porão ('pool' de navios). O governo federal estruturou a plataforma pública 'Agro Brasil Mais Sustentável' para comprovar conformidade ambiental e fundiária, mas persistem lacunas regulatórias na alfândega europeia sobre a distinção automática de falsos alertas de desmatamento gerados pelo corte de florestas plantadas (como eucalipto).",
+            "analysis": "",
+            "impact": "No segmento operacional, grandes tradings internacionalizadas e produtores de café já estruturados em plataformas de rastreabilidade garantem a continuidade dos fluxos, enquanto produtores não georreferenciados e operadores de menor porte enfrentam descontos punitivos no preço de balcão e custos adicionais de frete segregado. As exportações de carne bovina ao bloco europeu, suspensas desde setembro de 2026 por exigências técnicas sobre antibióticos, tornam o impacto imediato concentrado nas cadeias de grãos e café. Em um horizonte de 3 a 6 meses, a elevação das despesas operacionais portuárias comprimirá as margens de lucro de empresas agrícolas listadas na B3 e poderá desviar excedentes para compradores asiáticos com margem reduzida, gerando atrito no fluxo cambial de dólares para o Brasil e reduzindo a rentabilidade líquida do agronegócio que ancora o saldo comercial brasileiro.",
+            "source_name": "G1 Economia / Agronegócios",
+            "source_url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml"
+          }
+        ],
+        "connections": [
+          "A entrada em vigor da EUDR cria custos estruturais de segregação logística que tendem a limitar a rentabilidade das tradings agrícolas na B3 e a diminuir a entrada líquida de moeda estrangeira, atuando como força de suporte para o dólar a R$ 5,66 mesmo diante do alívio inflacionário proporcionado pela queda de 5,03% no petróleo Brent (US$ 86,09)."
+        ],
+        "memory_radar": [
+          {
+            "title": "Barreira Regulatória EUDR",
+            "rule": "Bloqueio de importação pela UE para supressão vegetal pós-31/12/2020 sob amostragem de 3%",
+            "status": "Em vigor desde 30/12/2026 para grandes/médias empresas; PMEs entram em 30/06/2027"
+          },
+          {
+            "title": "Transição Tributária CBS/PIS",
+            "rule": "Prorrogação da convivência de PIS/Cofins com CBS proposta por mais 60 dias até 1º de março de 2027",
+            "status": "Em tramitação no Supremo Tribunal Federal"
+          },
+          {
+            "title": "Regime Trabalhista Rural 5x2",
+            "rule": "Impacto de 6,2% no custo de folha do agro com demanda de 313,5 mil contratações",
+            "status": "Adequação setorial obrigatória em curso"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "31/12",
+            "event": "Último dia útil do ano para consolidação contábil de posições financeiras e encerramento de compensações bancárias."
+          },
+          {
+            "date": "01/01",
+            "event": "Início da vigência do novo teto de faturamento do MEI (R$ 110 mil anuais) e perdão de dívidas previdenciárias."
+          },
+          {
+            "date": "25/01",
+            "event": "Abertura do calendário de pagamento de benefícios previdenciários do INSS para piso de um salário mínimo."
+          },
+          {
+            "date": "30/06",
+            "event": "Fim do prazo de transição e início da exigência da EUDR para micro e pequenas empresas exportadoras."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que o cumprimento integral do Código Florestal brasileiro não isenta automaticamente os produtores de soja e café das restrições de importação da EUDR europeia?",
+              "hint": "Avalie o tratamento concedido pela norma da União Europeia ao conceito brasileiro de desmatamento legal com manutenção de Reserva Legal."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que maneira a exigência de segregação logística nos portos de Santos e Paranaguá afeta a remuneração de produtores que não possuem certificação digital de rastreabilidade?",
+              "hint": "Observe o rompimento do modelo tradicional de pool graneleiro e a necessidade de desconto de preço para redirecionar excedentes não certificados a mercados alternativos."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Considerando o dólar a R$ 5,66 e a queda de 5,03% do petróleo Brent para US$ 86,09, qual é a consequência macroeconômica combinada entre a barreira da EUDR de US$ 18 bilhões e o alívio nas cotações de energia sobre o balanço de pagamentos e a curva de juros?",
+              "hint": "Cruze o impacto do encarecimento e fricção na balança comercial do agro com a redução do IPCA gerada pelos combustíveis e o impacto líquido sobre as expectativas do Copom."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 13850,
+          "output_tokens": 8431,
+          "total_tokens": 22281,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-30T06:18:51.496610-03:00"
+    },
     {
       "id": 114,
       "category": "Industria_e_Tecnologia",
