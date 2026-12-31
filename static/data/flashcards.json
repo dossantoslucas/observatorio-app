@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:55:13.319334-03:00",
+  "updated_at": "2026-12-30T22:42:24.058149-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3634,6 +3634,54 @@
       "hint": "Violada pelas projeções de mercado (5,21% em 2026 e 5,38% em 2027)",
       "interval_days": 1,
       "next_review": "2026-12-29",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 363,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Risco de nova escalada EUA–Irã?",
+      "back": "Trump assumiu liderança das discussões sobre novos bombardeios após impasses negociais e ataques contínuos no Estreito de Ormuz — Status: Israel em alerta máximo; Tesouro dos EUA diverge temendo alta nos combustíveis",
+      "hint": "Israel em alerta máximo; Tesouro dos EUA diverge temendo alta nos combustíveis",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 362,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Pressão interna e externa pós-ataque a Cuba?",
+      "back": "Pesquisa WaPo registra 58% de rejeição contra 27% de apoio nos EUA; Alemanha e Guterres questionam legalidade internacional — Status: Maioria democrata entrante no Congresso promete conter ações em Cuba e Irã",
+      "hint": "Maioria democrata entrante no Congresso promete conter ações em Cuba e Irã",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 361,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Arquitetura das tréguas Rússia–Ucrânia?",
+      "back": "Três pausas de 48h programadas (24–25/12, 30/12–01/01 e 06–07/01), troca de 1.400 prisioneiros em 2 dias e +500 em janeiro — Status: 80% dos ucranianos desacreditam paz duradoura; rodada em Abu Dhabi prevista para janeiro",
+      "hint": "80% dos ucranianos desacreditam paz duradoura; rodada em Abu Dhabi prevista para janeiro",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 360,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-30",
+      "front": "O que você precisa lembrar sobre: Mandato-tampão na liderança da ONU?",
+      "back": "Catherine Pollard chefia a ONU de 01/01 a 28/02/2027 sem poder concorrer à vaga definitiva, por acordo do Conselho de Segurança — Status: Sem data para nova votação entre Grynspan, Grossi e Nusseibeh",
+      "hint": "Sem data para nova votação entre Grynspan, Grossi e Nusseibeh",
+      "interval_days": 1,
+      "next_review": "2026-12-30",
       "review_count": 0,
       "last_result": "new"
     },

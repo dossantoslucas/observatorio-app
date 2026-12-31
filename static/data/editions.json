@@ -1,6 +1,184 @@
 {
-  "updated_at": "2026-12-30T15:55:13.319334-03:00",
+  "updated_at": "2026-12-30T22:42:24.058149-03:00",
   "editions": [
+    {
+      "id": 118,
+      "category": "Geopolitica",
+      "date": "2026-12-30",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 30/12/2026",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 30/12/2026",
+        "priming": [
+          "**EUA × Irã (Estreito de Ormuz):** Trump assume liderança por novos bombardeios após reunião em Mar-a-Lago e alerta máximo em Israel",
+          "**Ucrânia × Rússia (Trégua e Prisioneiros):** 2ª pausa de 48h entra em vigor até 01/01 após 18 mortos em Kursk e troca de 700 prisioneiros",
+          "**EUA × Cuba (Fissura Jurídica e 2028):** Alemanha contesta legalidade do ataque em Havana e rejeição de 58% nos EUA divide Rubio e Vance",
+          "**Sucessão na ONU (Mandato-Tampão):** Impasse no Conselho de Segurança impõe interinidade até 28/02 enquanto Guterres destaca papel do Brasil"
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "EUA × Irã (Ormuz)",
+            "Reunião em Mar-a-Lago; alerta máximo israelense",
+            "Trump avalia bombardeios, mas Tesouro teme choque nos combustíveis"
+          ],
+          [
+            "Ucrânia × Rússia",
+            "Trégua de 48h até 01/01; troca de 700 homens",
+            "Pausa festiva após baixas civis precede negociação de janeiro em Abu Dhabi"
+          ],
+          [
+            "EUA × Cuba",
+            "58% rejeitam ataque nos EUA; Berlim critica",
+            "Atrito com aliados europeus e disputa interna Rubio × Vance rumo a 2028"
+          ],
+          [
+            "ONU & Brasil",
+            "Catherine Pollard assume de 01/01 a 28/02",
+            "Paralisia para eleger sucessor reforça discurso de Guterres sobre Brasil"
+          ],
+          [
+            "Energia & Wall Street",
+            "Brent US$ 85,87 (-5,27%) · S&P 500 7.331 pts (+0,18%)",
+            "Petróleo devolve prêmio de risco antes de definição militar sobre o Irã"
+          ],
+          [
+            "Brasil (Câmbio/Bolsa)",
+            "Dólar R$ 5,71 (+1,03%) · Ibovespa 168.104 pts (+0,43%)",
+            "Câmbio pressionado acima de R$ 5,70 em meio a tensões externas simultâneas"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Trump assume ofensiva por novos ataques ao Irã sob resistência do Tesouro",
+            "fact": "Em 30/12, o The New York Times revelou que o presidente Donald Trump lidera discussões na residência de Mar-a-Lago (Flórida) para retomar bombardeios em larga escala contra o Irã após fracasso negocial e ataques contínuos no Estreito de Ormuz (passagem marítima vital para petróleo global). No início da semana, o vice-presidente JD Vance reuniu-se com o novo conselheiro de segurança nacional de Israel, Nitzan Alon, enquanto as Forças de Defesa de Israel elevaram sua prontidão para alerta máximo.",
+            "mechanism": "Desde abril, a pressão por retomar operações vinha principalmente de Israel, mas a condução passou agora para Trump, com o Pentágono mantendo planos prontos sem decisão final anunciada. O secretário do Tesouro, Scott Bessent, resiste à ofensiva por temer repique nos preços de combustíveis, e assessores questionam se eliminar remanescentes da liderança iraniana interromperia as hostilidades em Ormuz; as fontes não detalham alvos específicos, volume de forças nem prazos discutidos na Flórida.",
+            "analysis": "",
+            "impact": "Embora o Brent tenha recuado 5,27% hoje para US$ 85,87, uma retaliação de Teerã contra bases americanas, países árabes aliados e Israel reintroduziria prêmio de risco energético nos próximos 3 a 6 meses. Como a nova maioria democrata eleita para o Congresso dos EUA promete restringir os poderes presidenciais sobre Irã e Cuba, a Casa Branca enfrenta janela política estreita entre buscar dissuasão armada ou absorver desgaste eleitoral com inflação nos postos.",
+            "source_name": "G1 / The New York Times",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/30/trump-avalia-nova-rodada-de-grandes-ataques-contra-o-ira-diz-jornal.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Ucrânia e Rússia iniciam 2ª trégua de 48h após ataques letais e troca de 700 prisioneiros",
+            "fact": "Às 21h00 GMT de 30/12 entrou em vigor o segundo cessar-fogo de 48 horas (até a noite de 01/01) entre Rússia e Ucrânia, precedido por um ataque ucraniano com drone que matou 18 pessoas — incluindo uma criança de 4 anos — e feriu 40 em Lgov (Kursk, Rússia) e por ofensiva noturna russa que deixou um morto e milhares sem luz ou água em Kiev. Em paralelo, ocorreu em Belarus a primeira metade de uma troca de 1.400 prisioneiros em dois dias (700 homens hoje, restante em 31/12, além de mais 500 previstos para janeiro), logo após a 8ª ligação telefônica do ano entre Vladimir Putin e Donald Trump.",
+            "mechanism": "Na conversa, Putin e Trump trataram de retomar negociações em Abu Dhabi em janeiro, enquanto a terceira e última trégua festiva está marcada para 06 e 07/01 (Natal Ortodoxo). Contudo, Volodymyr Zelensky contestou a afirmação de Trump de que Putin deseja encerrar a guerra, e pesquisa do Instituto Internacional de Sociologia de Kiev mostra que 80% dos ucranianos não creem em paz duradoura nessas tratativas (+9 pontos percentuais desde março de 2026); as reportagens não esclarecem quais mecanismos de verificação evitarão retomada imediata de bombardeios após 01/01.",
+            "analysis": "",
+            "impact": "Pausas curtas de 48 horas intercaladas por ataques à rede elétrica favorecem o cálculo de Moscou ao permitir reabastecimento de tropas e ganho de boa vontade na Casa Branca sem suspender o desgaste sobre cidades ucranianas no inverno. Às vésperas do 5º aniversário da invasão em fevereiro, o abismo entre exigências territoriais russas e concessões aceitas por Kiev mantém elevado o risco de a rodada de janeiro em Abu Dhabi terminar sem acordo estrutural.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Repercussão do ataque a Cuba isola EUA na Europa e expõe racha Rubio–Vance para 2028",
+            "fact": "Dois dias após o bombardeio americano a um estaleiro em Havana, o presidente cubano Miguel Díaz-Canel afirmou em 30/12 à estatal Radio Rebelde que o país \"não se ajoelhará\" e alegou que parte das instalações atingidas fabricava panelas, refutando as imagens de drones exibidas por Washington. No mesmo dia, o governo da Alemanha declarou não concluir que o ataque respeitou o direito internacional, somando-se às críticas do secretário-geral da ONU António Guterres, Rússia, China e México, enquanto Colômbia e Argentina apoiaram os EUA.",
+            "mechanism": "No Conselho de Segurança da ONU (órgão máximo para paz e segurança), o embaixador Mike Waltz defendeu a ação contra supostos arsenais de drones, e Trump acusou sem provas o Irã de armar a ilha, ao passo que Díaz-Canel apontou interesse empresarial americano em reservas cubanas de níquel, cobalto e zeólitos (minerais críticos para baterias e água). Nos EUA, pesquisa Washington Post registrou 58% de oposição contra 27% de apoio ao ataque, acentuando estratégias opostas entre Marco Rubio — condutor declarado das conversas que admite que mudanças levarão \"tempo e paciência\" — e JD Vance, ausente da coletiva em Mar-a-Lago; as fontes não revelam quem são os interlocutores cubanos que estariam negociando com Rubio.",
+            "analysis": "",
+            "impact": "A divergência jurídica com aliados da Otan como a Alemanha reduz a margem diplomática americana em outras frentes e consolida um passivo político interno antes da posse da maioria democrata no Congresso. Rumo às primárias republicanas de 2028, Rubio vincula seu capital político a um desfecho incerto em Havana somado à incursão na Venezuela e à guerra do Irã, enquanto Vance busca preservar distância após atribuir ao conflito iraniano a derrota republicana nas eleições de novembro.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ESTRUTURAL",
+            "title": "Impasse na sucessão da ONU impõe mandato interino e Guterres destaca papel do Brasil",
+            "fact": "Em 30/12, ao encerrar dez anos de mandato na sede das Nações Unidas em Nova York, António Guterres acusou membros permanentes do Conselho de Segurança de violarem o direito internacional e afirmou ao Podcast ONU News que o Brasil detém \"autoridade moral\" para atuar como ponte em meio à divisão global. Diante do fracasso de sucessivas votações para escolher um nome definitivo, a Assembleia Geral aprovou em 23/12 por aclamação (aprovação unânime sem votação formal) a diplomata guianense Catherine Pollard para chefiar interinamente a ONU entre 01/01 e 28/02/2027.",
+            "mechanism": "Embora já empossada sob juramento, Pollard está impedida pelo acordo do Conselho de Segurança de disputar o cargo permanente, criando um intervalo de 59 dias para destravar negociações entre candidatos cotados como Rebeca Grynspan (Costa Rica), Rafael Grossi (diretor da Agência Internacional de Energia Atômica, AIEA) e Lana Nusseibeh (Emirados Árabes Unidos). Os 193 Estados-membros permanecem sem data marcada para nova votação, e as fontes não informam quais membros permanentes bloquearam as candidaturas anteriores.",
+            "analysis": "",
+            "impact": "A necessidade de um mandato-tampão inédito confirma a paralisia decisória no Conselho de Segurança justamente quando crises simultâneas na Ucrânia, em Cuba e no Oriente Médio exigem mediação e regime de sanções crível. Para a diplomacia brasileira, o reconhecimento público de Guterres fortalece a projeção de Brasília em coalizões do Sul Global, mas sem poder de veto a conversão dessa \"autoridade moral\" em influência prática dependerá da articulação na escolha definitiva até 28/02.",
+            "source_name": "G1 / ONU News",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/30/deixando-a-onu-guterres-diz-que-brasil-tem-autoridade-moral-em-meio-a-tensoes-internacionais.ghtml"
+          }
+        ],
+        "connections": [
+          "Restrição fiscal-energética e legislativa nos EUA: a mesma maioria democrata que promete limitar poderes de guerra contra Cuba mira o Irã, enquanto a queda de 5,27% do Brent (US$ 85,87) permanece vulnerável ao risco de retaliação em Ormuz apontado pelo Tesouro americano.",
+          "Erosão simultânea da ordem multilateral: o bloqueio entre potências que forçou um mandato interino inédito na ONU até 28/02 reflete a mesma ruptura jurídica vista na contestação da Alemanha ao bombardeio americano em Havana.",
+          "Cálculo eleitoral de 2028 no Executivo americano: enquanto JD Vance participa de conversas ligadas a Israel e busca evitar desgaste semelhante ao das eleições de novembro pela guerra do Irã, Marco Rubio assume o protagonismo negocial e o risco político em Cuba."
+        ],
+        "memory_radar": [
+          {
+            "title": "Mandato-tampão na liderança da ONU",
+            "rule": "Catherine Pollard chefia a ONU de 01/01 a 28/02/2027 sem poder concorrer à vaga definitiva, por acordo do Conselho de Segurança",
+            "status": "Sem data para nova votação entre Grynspan, Grossi e Nusseibeh"
+          },
+          {
+            "title": "Arquitetura das tréguas Rússia–Ucrânia",
+            "rule": "Três pausas de 48h programadas (24–25/12, 30/12–01/01 e 06–07/01), troca de 1.400 prisioneiros em 2 dias e +500 em janeiro",
+            "status": "80% dos ucranianos desacreditam paz duradoura; rodada em Abu Dhabi prevista para janeiro"
+          },
+          {
+            "title": "Pressão interna e externa pós-ataque a Cuba",
+            "rule": "Pesquisa WaPo registra 58% de rejeição contra 27% de apoio nos EUA; Alemanha e Guterres questionam legalidade internacional",
+            "status": "Maioria democrata entrante no Congresso promete conter ações em Cuba e Irã"
+          },
+          {
+            "title": "Risco de nova escalada EUA–Irã",
+            "rule": "Trump assumiu liderança das discussões sobre novos bombardeios após impasses negociais e ataques contínuos no Estreito de Ormuz",
+            "status": "Israel em alerta máximo; Tesouro dos EUA diverge temendo alta nos combustíveis"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "31/12",
+            "event": "Segunda etapa da troca de 1.400 prisioneiros entre Rússia e Ucrânia em Belarus"
+          },
+          {
+            "date": "01/01",
+            "event": "Término da 2ª trégua de 48h na Ucrânia e início do mandato interino de Catherine Pollard na ONU"
+          },
+          {
+            "date": "03/01",
+            "event": "Data prevista para resolução democrata no Congresso dos EUA sobre poderes de guerra após ataque a Cuba"
+          },
+          {
+            "date": "06/01",
+            "event": "Início da 3ª trégua de 48h (Natal Ortodoxo) entre Ucrânia e Rússia até 07/01"
+          },
+          {
+            "date": "28/02",
+            "event": "Fim do prazo interino de Catherine Pollard para escolha de novo secretário-geral definitivo da ONU"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que o secretário do Tesouro dos EUA, Scott Bessent, resiste a uma nova rodada de bombardeios contra o Irã mesmo com o petróleo Brent caindo 5,27% hoje para US$ 85,87?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Considerando que 58% dos americanos rejeitam o ataque a Cuba (contra 27% de apoio) e que Vance culpou a guerra do Irã pela derrota republicana em novembro, como o protagonismo de Marco Rubio nas tratativas com Havana altera o equilíbrio entre ambos rumo a 2028?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "De que maneira a interinidade inédita na ONU até 28/02, a contestação alemã sobre a legalidade da ação em Cuba e o ceticismo de 80% dos ucranianos quanto à negociação de Abu Dhabi expõem os limites práticos da \"autoridade moral\" atribuída ao Brasil por Guterres?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 23865,
+          "output_tokens": 10101,
+          "total_tokens": 33966,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-30T22:42:24.038291-03:00"
+    },
     {
       "id": 117,
       "category": "Industria_e_Tecnologia",
