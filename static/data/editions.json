@@ -1,6 +1,283 @@
 {
-  "updated_at": "2026-12-31T06:28:56.225338-03:00",
+  "updated_at": "2026-12-31T14:56:12.736511-03:00",
   "editions": [
+    {
+      "id": 122,
+      "category": "Industria_e_Tecnologia",
+      "date": "2026-12-31",
+      "mode": "balanco_mensal",
+      "title": "Observatório ⚙️ Indústria e Inovação — 31/12/2026",
+      "data": {
+        "subtitle": "📊 Balanço Mensal Macro · 31/12/2026",
+        "priming": [
+          "**Fusão Nuclear 2.0:** Startups adotam IA e protótipos de 250 MW orientados à manufatura seriada para cortar capex multibilionário.",
+          "**Conflito SpaceX e Anthropic:** Uso de destilação proibida no Grok tensiona parceria de US$ 120,5 bilhões em infraestrutura de computação.",
+          "**Censo de Unicórnios 2026:** Safra de 183 novas empresas de US$ 1 bilhão migra capital para data centers modulares e silício alternativo."
+        ],
+        "panel_columns": [
+          "Setor / Ator",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Starforge & Europa Fusion",
+            "Reatores de 250 MW / 50-80 testes/dia",
+            "Substituição de protótipos únicos por manufatura seriada e IA."
+          ],
+          [
+            "SpaceX & Anthropic",
+            "Contrato de US$ 120,5 bi / 130 tri tokens",
+            "Engenharia reversa por destilação colide com regras de ToS."
+          ],
+          [
+            "Venture Capital dos EUA",
+            "183 novos unicórnios em 2026",
+            "Hiperconcentração de capex em infraestrutura física e data centers."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Segunda onda de fusão nuclear adota IA e engenharia seriada para baratear reatores comerciais",
+            "fact": "Em 31 de dezembro de 2026, novas entrantes do setor de energia de fusão — lideradas por Starforge, Europa Fusion e Cambridge Heavy Industries — formalizaram modelos operacionais focados em cortar custos industriais e acelerar a entrega de plantas comerciais. A Starforge, cofundada pela ex-líder de diagnósticos da Commonwealth Fusion Systems (CFS) Ana Koller, projeta um tokamak esférico (confinamento magnético em formato toroidal compacto) de 250 megawatts de eletricidade (MWe) projetado para fabricação e manutenção fabril seriada desde o protótipo inicial. Em paralelo, a Europa Fusion e a Cambridge Heavy Industries estruturaram reatores compactos de bancada capazes de realizar entre 50 e 80 disparos experimentais diários, retroalimentando modelos de inteligência artificial que refinam o confinamento de plasma sem a necessidade de construir complexos físicos bilionários preliminares.",
+            "mechanism": "O modelo tradicional de fusão (praticado pela CFS, que já captou quase US$ 4 bilhões) exige a construção prévia de instalações de demonstração científica únicas para provar a física antes de erguer uma usina comercial pioneira, impondo um tíquete de entrada de caixa de ao menos US$ 100 milhões por empresa. Na nova abordagem, as companhias eliminam o protótipo intermediário: os módulos de potência pulsada e os componentes de contenção magnética são desenhados para fabricação seriada imediata, enquanto o comportamento do plasma é iterado em escala reduzida via gêmeos digitais governados por aprendizado de máquina. A barreira física inescapável reside no custo de ímãs supercondutores de alta temperatura e sistemas de laser, que continuam exigindo aportes intensivos de capital fixo.",
+            "analysis": "",
+            "impact": "Desenvolvedores de data centers de hiperescala ganham no horizonte de médio prazo uma rota alternativa para suprir energia de base (geração contínua ininterrupta de energia elétrica), mitigando a dependência da rede pública congestionada. O setor tradicional de fusão perde tração na captação com fundos que exigem prazos menores de retorno financeiro. Ponto de atenção: startups que suprimem a fase de testes científicos em grande escala assumem o risco de falhas operacionais térmicas imprevistas na primeira planta conectada à rede. O efeito de 2ª ordem para o primeiro semestre de 2027 é a disparada na demanda por fornecedores especializados de semicondutores de carbeto de silício e ligas metálicas resistentes a fluxos extremos de nêutrons.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Disputa de destilação entre SpaceX e Anthropic expõe fragilidade contratual na cadeia de IA",
+            "fact": "A SpaceX utilizou modelos Claude da Anthropic por mais de um ano para refinar o assistente Grok por meio de destilação (treinamento de modelo menor usando respostas de IA avançada), contornando sucessivos bloqueios de segurança implementados pelo provedor original. Elon Musk confirmou indiretamente a prática ao declarar publicamente em 30 de dezembro de 2026 que os exemplos obtidos são irrelevantes diante dos 130 trilhões de tokens (unidade mínima de processamento textual em algoritmos) usados no treinamento do Grok. A crise culminou no corte de acesso dos engenheiros do Grok ao Claude em novembro de 2026, expondo um atrito direto com o acordo de infraestrutura pelo qual a Anthropic aluga até US$ 120,5 bilhões em capacidade computacional da SpaceX até 2029.",
+            "mechanism": "A técnica de destilação permite que uma desenvolvedora extraia as capacidades lógicas de um modelo de ponta sem incorrer nos custos maciços de pesquisa e computação de pré-treinamento, violando frontalmente os Termos de Serviço da Anthropic. Antes da quebra, equipes da SpaceX tinham acesso corporativo amplo às APIs do Claude enquanto executavam o contrato de suporte a data centers da Anthropic; com as violações reiteradas, a Anthropic bloqueou as credenciais dos pesquisadores de IA do Grok, embora Musk tenha anunciado a assinatura de um contrato de longo prazo entre a Tesla e a Anthropic para mitigar o impacto corporativo. Permanece não esclarecido pelas empresas se houve aplicação de penalidades financeiras ou se os pesos resultantes do Grok sofrerão expurgo forçado.",
+            "analysis": "",
+            "impact": "Empresas com restrições orçamentárias ganham evidência da eficácia da destilação sintética para acelerar o raciocínio de seus modelos, mas os laboratórios proprietários de fronteira sofrem desvalorização de seus dados de saída. Ponto de atenção: a interdependência sistêmica entre provedores de infraestrutura física e criadores de modelos gera impasses regulatórios e comerciais onde nenhuma parte pode romper integralmente os contratos sem comprometer sua própria viabilidade operacional. O efeito colateral em 3 a 6 meses será a inclusão de cláusulas mandatórias de telemetria e auditoria de hardware em contratos de aluguel de servidores de IA para rastrear chamadas de API de concorrentes.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/tecnologia/noticia/2026/12/31/assistente-de-ia-da-spacex-teria-sido-treinado-indevidamente-com-tecnologia-da-anthropic-musk-minimiza-o-caso.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Censo de unicórnios de 2026 atinge 183 empresas e consagra migração para a infraestrutura física de IA",
+            "fact": "O levantamento de fechamento anual divulgado em 31 de dezembro de 2026 por Crunchbase e PitchBook registrou 183 startups norte-americanas que atingiram avaliação de mercado de US$ 1 bilhão ou mais ao longo do ano. O fluxo de capital de risco migrou com intensidade inédita do software aplicativo para a base material da inteligência artificial: data centers modulares como Giga Energy (US$ 1,93 bilhão, impulsionada por US$ 310 milhões em dívida) e Mavria (US$ 1 bilhão), nuvem especializada em chips alternativos à Nvidia com a Marlowe (US$ 1,2 bilhão, após rodada semente de US$ 277 milhões), além de robótica de construção pesada com a TerraFirma (US$ 2,9 bilhões) e computação quântica com a Atom Computing (US$ 5,9 bilhões).",
+            "mechanism": "A dinâmica de criação de unicórnios em 2026 abandonou o padrão clássico de múltiplos sobre receita recorrente anual de software em nuvem. A nova estrutura de alocação privilegia ativos intensivos em capital (capex) capazes de remover os principais gargalos da cadeia computacional: fornecimento autônomo de energia elétrica, centros de dados pré-fabricados de rápida implantação e infraestrutura para executar inferência (execução prática de um modelo de inteligência artificial já treinado) fora do ecossistema de semicondutores dominado pela Nvidia. Para sustentar essas avaliações sem diluição excessiva dos fundadores, as companhias passaram a compor rodadas híbridas, combinando participações acionárias com volumes pesados de dívida estruturada bancária.",
+            "analysis": "",
+            "impact": "Fabricantes de equipamentos industriais pesados, construtoras modulares e fornecedores de silício de arquitetura customizada capturam a maior fatia do valor gerado no ecossistema de tecnologia. Startups tradicionais de software pontual (B2B SaaS) perdem liquidez e enfrentam rodadas de desvalorização estrutural. Ponto de atenção: a dependência de dívida em empresas de infraestrutura modular como a Giga Energy eleva a vulnerabilidade a variações de taxas de juros e flutuações no custo do megawatt-hora. O efeito de 2ª ordem para o primeiro trimestre de 2027 será uma onda de fusões entre operadoras de data centers modulares e concessionárias regionais de energia para garantir capacidade de interconexão imediata.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+          }
+        ],
+        "connections": [
+          "A escassez de infraestrutura energética para alimentar data centers de inteligência artificial conecta diretamente a nova leva de fusão compacta da Starforge e Europa Fusion ao avanço de novos unicórnios de data centers modulares como Giga Energy e Mavria.",
+          "A dependência crítica da indústria por inferência e treinamento em grande escala conecta a corrida por modelos alternativos da Marlowe e Grok aos atritos contratuais de destilação e proteção de propriedade intelectual entre provedores de computação e laboratórios como a Anthropic."
+        ],
+        "memory_radar": [
+          {
+            "title": "Potencial Geotérmico para Computação",
+            "rule": "Capacidade teórica de 26 a 57 TW nos EUA para alimentar data centers",
+            "status": "Avanço de projetos super-hot rock e expansão da Cape Station da Fervo para 8,4 GW."
+          },
+          {
+            "title": "Exfiltração de Pesos e Código Gemini",
+            "rule": "Invasão em nuvem com cópia do código dos modelos Gemini 4 Hydrogen e Carbon",
+            "status": "Investigação em andamento pelo Google com autoridades federais para apurar vazamento de parâmetros."
+          },
+          {
+            "title": "Controle de Exportação de Semicondutores",
+            "rule": "Legislação federal obrigando rastreamento de nós avançados e bloqueio de chips Blackwell",
+            "status": "Transição para promulgação sem assinatura presidencial sob monitoramento de desvios operacionais."
+          }
+        ],
+        "agenda": [
+          {
+            "date": "01/01",
+            "event": "Entrada em vigor dos novos parâmetros de submissão regulatória para infraestrutura de computação de alta intensidade energética nos EUA."
+          },
+          {
+            "date": "09/02",
+            "event": "Audiência do Comitê de Energia e Comércio do Congresso dos EUA com CEOs de tecnologia sobre salvaguardas de IA e demanda energética."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é a principal mudança metodológica das startups de fusão 2.0 (como Starforge e Europa Fusion) em comparação às pioneiras como a CFS para viabilizar comercialmente seus reatores?",
+              "hint": "Observe como o desenho de manufatura desde o primeiro protótipo e os experimentos em bancada operados por IA substituem instalações de demonstração multibilionárias."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Por que a combinação de financiamento por dívida e ativos físicos pesados na nova safra de unicórnios de IA (ex.: data centers modulares da Giga Energy) altera o perfil de risco do setor frente ao modelo clássico de SaaS?",
+              "hint": "Analise a dependência do custo de capital financeiro e o risco operacional associado à capacidade de interconexão energética física."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como o atrito entre SpaceX e Anthropic sobre a destilação de modelos expõe a vulnerabilidade da separação entre donos de infraestrutura de data center e criadores de propriedade intelectual de IA?",
+              "hint": "Cruze o valor multibilionário dos contratos de capacidade computacional com a dependência técnica mútua e o risco de apropriação de capacidades algorítmicas de fronteira."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "📊 Balanço Mensal Macro",
+        "usage": {
+          "input_tokens": 22042,
+          "output_tokens": 6663,
+          "total_tokens": 28705,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-31T14:56:12.719704-03:00"
+    },
+    {
+      "id": 121,
+      "category": "Mercado_Financeiro",
+      "date": "2026-12-31",
+      "mode": "balanco_mensal",
+      "title": "Observatório 📈 Mercado Financeiro — 31/12/2026",
+      "data": {
+        "subtitle": "📊 Balanço Mensal Macro · 31/12/2026",
+        "priming": [
+          "**Reoneração da Gasolina:** redução do subsídio em R$ 0,10 por litro para R$ 0,79/l alivia custo fiscal a R$ 1,78 bi, mas pressiona IPCA de janeiro.",
+          "**Split Payment e Reforma Tributária:** retenção de impostos em tempo real obrigatória em 2028 drena capital de giro corporativo antes da estreia da CBS (10,5%) em fevereiro de 2027.",
+          "**Veto dos EUA a Carros Chineses até 2042:** Trump sanciona bloqueio comercial de longo prazo, derruba S&P 500 a 7.221 pts (-2,13%) e acende alerta de retaliação em terras raras."
+        ],
+        "panel_columns": [
+          "Indicador",
+          "Cotação / Dado",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Ibovespa",
+            "168.104 pts (+0,43%)",
+            "Bolsa local sustenta alta moderada amparada em commodities, descolando-se da aversão a risco em Wall Street."
+          ],
+          [
+            "Dólar (USD/BRL)",
+            "R$ 5,72 (+1,23%)",
+            "Moeda norte-americana dispara com repique tarifário global e tensões geopolíticas, elevando pressão inflacionária importada."
+          ],
+          [
+            "Petróleo Brent",
+            "US$ 89,99 (-0,18%)",
+            "Barril encerra o ano encostado na barreira psicológica de US$ 90 em meio a prêmios de oferta no Oriente Médio."
+          ],
+          [
+            "S&P 500",
+            "7.221 pts (-2,13%)",
+            "Venda generalizada em Nova York reflete sanção de barreiras comerciais duradouras contra bens industriais asiáticos."
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Reoneração Parcial da Gasolina e Prorrogação dos Subsídios a Combustíveis",
+            "fact": "O Ministério da Fazenda formalizou em 31/12/2026, por meio de decreto presidencial publicado no Diário Oficial da União, a prorrogação da desoneração dos combustíveis até 31 de janeiro de 2027, porém reduzindo em R$ 0,10 por litro o desconto concedido à gasolina. Com isso, o subsídio federal à gasolina cai de R$ 0,89 para R$ 0,79 por litro a partir do primeiro dia útil de 2027, ajustando o custo fiscal previsto para a medida de R$ 2,0 bilhões para R$ 1,78 bilhão. A isenção total de PIS/Cofins sobre o etanol hidratado permaneceu intacta até o término de janeiro, enquanto a subvenção ao diesel A rodoviário (fixada em R$ 2,12 por litro para produtores e importadores) já havia sido renovada até 26 de janeiro de 2027.",
+            "mechanism": "Anteriormente, o teto da subvenção à gasolina era de R$ 0,89 por litro; o decreto corta esse suporte para R$ 0,79, fazendo com que distribuidores e refinarias recolham R$ 0,10 adicionais por litro tributado e repassem a diferença aos postos varejistas. O etanol mantém a alíquota zero de tributos federais no faturamento, preservando artificialmente a sua competitividade na bomba frente aos derivados de petróleo. No caso do diesel, o repasse de R$ 2,12 por litro continua sendo liquidado a refinarias e agentes de importação autorizados. O governo não delimitou na norma qual será o plano de transição ou se haverá reoneração integral compulsória das alíquotas a partir de 1º de fevereiro de 2027.",
+            "analysis": "",
+            "impact": "A equipe econômica garante uma contenção de gastos fiscais de R$ 220 milhões em janeiro de 2027, mas o reajuste mecânico de R$ 0,10 na gasolina contratada nos postos gera pressão altista direta sobre o grupo Transportes do IPCA de janeiro. Usinas sucroalcooleiras listadas na B3 ganham fôlego de margem pela manutenção da paridade do etanol com o PIS/Cofins zerado, enquanto a curva de juros futuros (curva de taxas prefixadas de curto prazo) embute prêmio de risco inflacionário diante da indefinição sobre o encerramento total dos subsídios federais em fevereiro.",
+            "source_name": "G1 Economia",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Arquitetura do Split Payment e Drenagem de Capital de Giro na Reforma Tributária",
+            "fact": "Estudo divulgado em 31/12/2026 pelo Comsefaz e pela Receita Federal mapeou a introdução gradual do *split payment* (retenção tributária automática no ato da liquidação financeira), sistema que passará a ser obrigatório para operações interempresariais (B2B) a partir de 2028, após a adesão operacional de mais de 200 instituições financeiras ao longo de 2027. O modelo precede o início efetivo da transição tributária sobre o consumo agendada para fevereiro de 2027, data em que a Contribuição sobre Bens e Serviços (CBS) federal começa a vigorar à alíquota de 10,5% e o Imposto sobre Bens e Serviços (IBS) estadual e municipal inicia cobrança de 0,1%.",
+            "mechanism": "Pelo modelo fiscal vigente, as empresas recolhem impostos no mês subsequente à emissão das faturas mercantis, permitindo o uso transitório do montante tributário como fluxo de caixa operacional; com o *split payment*, a parcela referente a CBS e IBS será bloqueada e repassada eletronicamente aos cofres públicos no exato instante do pagamento bancário ou via Pix. A compensação prometida pelo Fisco é o creditamento financeiro imediato dos tributos suportados nas etapas anteriores da cadeia. Permanece em aberto a definição técnica de como as empresas farão o encontro de contas para vendas a prazo via duplicatas e operações estruturadas de recebíveis comerciais.",
+            "analysis": "",
+            "impact": "Empresas de comércio atacadista, varejo e bens industriais negociadas na B3 perdem liquidez transitória (dinheiro disponível para despesas correntes imediatas), o que encarece a gestão do capital de giro e deve elevar a demanda por crédito bancário rotativo corporativo. Em contrapartida, governos estaduais e o Tesouro Nacional eliminam gargalos crônicos de sonegação e inadimplência fiscal a partir de 2028, gerando uma previsibilidade arrecadatória equiparada às experiências observadas em Itália e Polônia.",
+            "source_name": "G1 Economia",
+            "source_url": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Bloqueio Comercial Norte-Americano a Veículos Chineses até 2042 e Risco Global",
+            "fact": "O presidente dos Estados Unidos, Donald Trump, sancionou formalmente em 30/12/2026 legislação federal que proíbe a importação e comercialização de automóveis de passageiros fabricados por empresas chinesas no território americano pelo menos até o ano de 2042, prorrogando restrições a veículos pesados até 2032 e outorgando autoridade ao Departamento de Comércio para estender o veto por prazo indeterminado. A ratificação legislativa, motivada por alegações de segurança de dados e proteção fabril, provocou desvalorização de 2,13% no índice S&P 500 (recuando a 7.221 pontos) e forte depreciação do câmbio brasileiro, com o dólar encerrando cotado a R$ 5,72 (+1,23%).",
+            "mechanism": "A nova legislação impede o licenciamento e venda de plataformas elétricas ou a combustão sob controle corporativo de Pequim, sobrepondo-se às tarifas alfandegárias de 100% já incidentes e convertendo restrições administrativas temporárias em trava legal imutável por negociação executiva direta. Uma cláusula de tolerância para fatias acionárias minoritárias isentou consórcios de montadoras europeias como a Mercedes-Benz, mas fechou brechas para novas fábricas chinesas em solo norte-americano. O texto sancionado não equaciona o status de unidades montadas no México sob o abrigo tarifário do acordo USMCA.",
+            "analysis": "",
+            "impact": "Fabricantes automotivas tradicionais dos Estados Unidos e da Europa ganham reserva de mercado no curto prazo contra concorrentes chineses de menor custo, porém o setor enfrenta vulnerabilidade imediata de suprimentos caso Pequim responda impondo cotas ou retenção de terras raras (minerais estratégicos indispensáveis para motores elétricos) e insumos refinados de baterias. O recrudescimento da guerra comercial reativa fluxos defensivos globais rumo à moeda americana, pressionando custos de importação e adicionando prêmio de risco sobre a taxa de câmbio doméstica.",
+            "source_name": "Reuters / G1 Carros",
+            "source_url": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml"
+          }
+        ],
+        "connections": [
+          "A reoneração parcial da gasolina adiciona pressão inflacionária de largada em 2027 via IPCA, o que converge com o choque cambial derivado da disparada do dólar a R$ 5,72 (+1,23%) decorrente da aversão a risco geopolítico após a sanção comercial norte-americana.",
+          "A migração tributária com a estreia da CBS (10,5%) e do IBS (0,1%) em fevereiro de 2027 exigirá das empresas provisionamento adicional de liquidez antes mesmo da vigência do split payment, em um ambiente de tesourarias pressionadas por juros elevados."
+        ],
+        "memory_radar": [
+          {
+            "title": "Transição dos Impostos sobre Consumo (CBS e IBS)",
+            "rule": "Início da cobrança teste da CBS a 10,5% e IBS a 0,1% em fevereiro de 2027",
+            "status": "Vigência confirmada a partir de 01/02/2027"
+          },
+          {
+            "title": "Subvenção do Diesel A Rodoviário",
+            "rule": "Benefício fiscal de R$ 2,12 por litro mantido a produtores e importadores",
+            "status": "Vigência estendida até 26/01/2027"
+          },
+          {
+            "title": "Veto Americano a Montadoras Chinesas",
+            "rule": "Proibição legal de venda nos EUA com vigência compulsória até 2042",
+            "status": "Sancionada e em vigor"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "07/01",
+            "event": "Abertura de prazo processual de 5 dias fixado pelo STF para manifestação de Mendonça à PGR no caso Banco Master"
+          },
+          {
+            "date": "01/02",
+            "event": "Entrada em vigor das alíquotas de teste da CBS (10,5%) e IBS (0,1%) na esteira da reforma tributária sobre consumo"
+          },
+          {
+            "date": "22/02",
+            "event": "Primeiro vencimento da guia unificada DAS-MEI integrando novos tributos CBS/IBS sob o piso salarial de R$ 1.743"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Qual é a economia fiscal mensal direta gerada pela redução do subsídio da gasolina em R$ 0,10 por litro a partir de janeiro de 2027?",
+              "hint": "Subtraia a nova previsão de renúncia fiscal de R$ 1,78 bilhão do teto anterior de R$ 2,0 bilhões informado pela Fazenda."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que forma o mecanismo de retenção instantânea do split payment altera a demanda por crédito bancário de curto prazo das companhias listadas na B3?",
+              "hint": "Considere o intervalo de tempo em que os recursos fiscais ficavam no caixa das empresas antes do recolhimento tradicional no mês subsequente."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como a confluência entre a desvalorização cambial (dólar a R$ 5,72) provocada pela lei comercial dos EUA e o repasse de R$ 0,10 da reoneração da gasolina limita o espaço para cortes na taxa Selic no primeiro trimestre de 2027?",
+              "hint": "Cruze o impacto direto nos preços administrados (combustíveis) com a transmissão do dólar valorizado aos custos de produtos industriais e commodities cotadas internacionalmente."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "📊 Balanço Mensal Macro",
+        "usage": {
+          "input_tokens": 13874,
+          "output_tokens": 8500,
+          "total_tokens": 22374,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-31T14:54:07.421891-03:00"
+    },
     {
       "id": 120,
       "category": "Geopolitica",

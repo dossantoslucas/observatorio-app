@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:28:56.225338-03:00",
+  "updated_at": "2026-12-31T14:56:12.736511-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3802,6 +3802,78 @@
       "hint": "Em vigor desde 30/12/2026 para grandes/médias empresas; PMEs entram em 30/06/2027",
       "interval_days": 1,
       "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 377,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Controle de Exportação de Semicondutores?",
+      "back": "Legislação federal obrigando rastreamento de nós avançados e bloqueio de chips Blackwell — Status: Transição para promulgação sem assinatura presidencial sob monitoramento de desvios operacionais.",
+      "hint": "Transição para promulgação sem assinatura presidencial sob monitoramento de desvios operacionais.",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 376,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Exfiltração de Pesos e Código Gemini?",
+      "back": "Invasão em nuvem com cópia do código dos modelos Gemini 4 Hydrogen e Carbon — Status: Investigação em andamento pelo Google com autoridades federais para apurar vazamento de parâmetros.",
+      "hint": "Investigação em andamento pelo Google com autoridades federais para apurar vazamento de parâmetros.",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 375,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Potencial Geotérmico para Computação?",
+      "back": "Capacidade teórica de 26 a 57 TW nos EUA para alimentar data centers — Status: Avanço de projetos super-hot rock e expansão da Cape Station da Fervo para 8,4 GW.",
+      "hint": "Avanço de projetos super-hot rock e expansão da Cape Station da Fervo para 8,4 GW.",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 374,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Veto Americano a Montadoras Chinesas?",
+      "back": "Proibição legal de venda nos EUA com vigência compulsória até 2042 — Status: Sancionada e em vigor",
+      "hint": "Sancionada e em vigor",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 373,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Subvenção do Diesel A Rodoviário?",
+      "back": "Benefício fiscal de R$ 2,12 por litro mantido a produtores e importadores — Status: Vigência estendida até 26/01/2027",
+      "hint": "Vigência estendida até 26/01/2027",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 372,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Transição dos Impostos sobre Consumo (CBS e IBS)?",
+      "back": "Início da cobrança teste da CBS a 10,5% e IBS a 0,1% em fevereiro de 2027 — Status: Vigência confirmada a partir de 01/02/2027",
+      "hint": "Vigência confirmada a partir de 01/02/2027",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
       "review_count": 0,
       "last_result": "new"
     },
