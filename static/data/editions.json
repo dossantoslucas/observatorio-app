@@ -1,6 +1,374 @@
 {
-  "updated_at": "2026-12-30T22:42:24.058149-03:00",
+  "updated_at": "2026-12-31T06:28:56.225338-03:00",
   "editions": [
+    {
+      "id": 120,
+      "category": "Geopolitica",
+      "date": "2026-12-31",
+      "mode": "balanco_mensal",
+      "title": "Observatório 🌍 Geopolítica — 31/12/2026",
+      "data": {
+        "subtitle": "📊 Balanço Mensal Macro · 31/12/2026",
+        "priming": [
+          "**EUA × China (Veículos e Cobre):** Lei bane carros chineses até 2042 e cria tarifa de até 30% sobre cobre refinado",
+          "**EUA × Irã (Escalada e Ormuz):** Teerã reage a plano do Pentágono no NYT e alerta para guerra regional sob bloqueio de 20% do petróleo",
+          "**EUA × Cuba (Carta da ONU e Colapso):** Relatores da ONU condenam ataque em Havana e dados expõem assimetria militar e crise energética",
+          "**Rússia × Ucrânia (Trégua e Abu Dhabi):** Pausa de 48h avança com troca de 1.400 prisioneiros enquanto Trump e Putin articulam rodada em janeiro",
+          "**Balanço Geopolítico de 2026:** Ano fecha com captura de Maduro, controle dos EUA na Groenlândia e corte de 10 mil vagas na ONU"
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Protecionismo EUA × China",
+            "Banimento até 2042; cobre +15%→30% (Xangai +9%)",
+            "Fechamento estrutural do mercado americano pressiona cadeias de eletromobilidade e eleva prêmio de metais industriais"
+          ],
+          [
+            "Risco Energético (Ormuz)",
+            "Petróleo Brent: US$ 88,89 (-1.40%); ~20% do fluxo afetado",
+            "Queda diária do Brent convive com volatilidade aguda após relato de novos planos de ataque dos EUA contra o Irã"
+          ],
+          [
+            "Mercados Globais e Brasil",
+            "Ibovespa: 168.104 pts (+0.43%) | S&P 500: 7.331 pts (+0.18%)",
+            "Ações absorvem fechamento do ano com cautela, enquanto Dólar (USD/BRL) sobe a R$ 5,71 (+1.07%) ante prêmio de risco externo"
+          ],
+          [
+            "Leste Europeu (Trégua)",
+            "1.400 prisioneiros (48h) | 80% de ceticismo na Ucrânia",
+            "Pausa até 01/01 alivia negociações para Abu Dhabi, mas ataques recentes à rede elétrica mantêm impasse territorial"
+          ],
+          [
+            "Ordem Multilateral (2026)",
+            "10 mil cortes na ONU | 20% de êxodo em Cuba",
+            "Retorno da Doutrina Monroe e crise fiscal da ONU reduzem freios jurídicos a intervenções unilaterais no hemisfério"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "EUA banem veículos chineses até 2042 e tarifam cobre refinado em até 30%",
+            "fact": "Em 31/12, o presidente Donald Trump sancionou a Lei de Segurança de Veículos Conectados (aprovada com apoio bipartidário pelo Congresso em 17/12), proibindo importação, fabricação e venda de automóveis chineses e tecnologia embarcada nos EUA até pelo menos 2042. Na quarta-feira (30/12), Trump também assinou proclamação impondo tarifa de 15% sobre cobre refinado e ligas a partir de 01/01/2027, dobrando para 30% em 01/01/2028, o que disparou o contrato futuro mais negociado na Bolsa de Xangai em quase 9%. Pequim, via porta-voz Mao Ning, acusou Washington de politizar o comércio e prometeu salvaguardar seus interesses.",
+            "mechanism": "Antes, tarifas elevadas já dificultavam a entrada de carros chineses, mas o novo marco transforma barreiras comerciais em veto legal permanente ligado à segurança nacional, permitindo ao Departamento de Comércio prorrogar a proibição indefinidamente e estender até 2032 o bloqueio a caminhões pesados e ônibus (aplicável também a Rússia, Irã e Coreia do Norte). No cobre, a medida decorre de investigação iniciada em fevereiro de 2025: o secretário de Comércio Howard Lutnick deve entregar até o fim de junho relatório sobre capacidade de refino americana para definir novas alíquotas sobre derivados nas próximas semanas, enquanto Trump negocia cotas com parceiros. O texto não detalha quais países obterão isenções bilaterais de cobre nem como montadoras terceiras com componentes chineses serão auditadas; após a Suprema Corte derrubar em fevereiro de 2026 as tarifas do 'Dia da Libertação' (de 02/04/2025), a Casa Branca já havia elevado tarifas globais para 15% e agora ancora novas restrições em estatutos setoriais de defesa.",
+            "analysis": "",
+            "impact": "Montadoras tradicionais dos EUA e mineradoras/refinarias domésticas ganham reserva de mercado contra a concorrência chinesa, enquanto consumidores americanos e cadeias globais de transição energética pagam a conta via encarecimento de insumos elétricos e eletrônicos. A barganha oculta de Washington é usar a isenção tarifária sobre artigos de cobre como moeda de troca em acordos bilaterais de segurança e reindustrialização (reshoring — retorno da manufatura ao país de origem). Em 3 a 6 meses, o efeito de 2ª ordem inclui redirecionamento de excedentes chineses de veículos e autopeças para Europa e América Latina (elevando a pressão competitiva sobre a indústria instalada no Brasil) e maior volatilidade no preço do cobre até a definição do relatório de Lutnick em junho.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Irã adverte contra guerra regional após relato de novos ataques planejados pelos EUA",
+            "fact": "Em 31/12, o ministro das Relações Exteriores iraniano, Abbas Araqchi, declarou em frente à escola de Minab (sul do Irã, onde Teerã aponta 175 crianças mortas em bombardeio atribuído por apuração preliminar americana aos EUA) que o país está 'mais pronto que nunca' para a guerra e que nova ofensiva ameaçaria todo o Oriente Médio. A reação ocorreu após o 'The New York Times' revelar, citando autoridades americanas e israelenses, que Donald Trump considera seriamente retomar ataques militares em larga escala contra o Irã e já recebeu opções do Pentágono. O conflito direto entre EUA, Israel e Irã dura desde 28/02/2026, quando bombardeios mataram o líder supremo Ali Khamenei.",
+            "mechanism": "Antes do conflito, o Estreito de Ormuz escoava cerca de 20% do petróleo e gás mundiais; desde fevereiro, a paralisação do tráfego sob controle iraniano e o bloqueio naval imposto pelos EUA na entrada do canal mantêm o transporte de commodities sob restrição. Segundo a imprensa americana, Trump ainda não tomou decisão definitiva, e não há divulgação de cronograma, alvos ou dimensão de eventual nova campanha aérea — lacuna estratégica que mantém prêmios de risco elevados nos mercados de energia (o petróleo registrou salto intradiário superior a 4% após a reportagem do NYT, embora o Brent de referência tenha fechado a US$ 88,89, queda de 1,40%). Paralelamente, o conflito segue transbordando para o Líbano via foguetes do Hezbollah contra o norte israelense.",
+            "analysis": "",
+            "impact": "Atores interessados em inviabilizar a distensão diplomática regional — denunciados por Araqchi sem nominação direta — ganham poder de veto sobre negociações entre países árabes e Teerã, enquanto importadores líquidos de energia e o frete marítimo internacional arcam com seguros de guerra e desvios de rota. O incentivo oculto de Washington ao vazar opções do Pentágono é elevar a pressão coercitiva sobre Teerã antes de eventual reabertura do Estreito de Ormuz sem ceder nas sanções. Em 3 a 6 meses, caso haja nova rodada de bombardeios ou fechamento prolongado do canal, o efeito de 2ª ordem atinge o Brasil via encarecimento de diesel/fertilizantes importados e pressão cambial (dólar já a R$ 5,71), complicando o controle inflacionário.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml"
+          },
+          {
+            "tag": "CRISE HEMISFÉRICA",
+            "title": "Relatores da ONU condenam ataque dos EUA a Cuba em meio a abismo militar e colapso energético",
+            "fact": "Em 30/12, dez especialistas independentes da ONU classificaram o bombardeio de precisão do Comando Sul dos EUA contra instalações navais no porto de Havana como ato de agressão e violação flagrante da Carta da ONU. Donald Trump justificou a operação alegando acúmulo de drones e mísseis ofensivos cubanos, divulgando fotos de inteligência sem provar intenção ou capacidade de ataque ao território americano, e afirmou que o secretário Marco Rubio mantém conversas diárias com Havana — versão negada pelo governo de Miguel Díaz-Canel. Levantamento do IISS (Instituto Internacional de Estudos Estratégicos) e do Sipri contrasta 769 mil militares americanos (33% do gasto militar global) contra cerca de 39 mil efetivos ativos em Cuba.",
+            "mechanism": "Antes de janeiro de 2026, Cuba dependia do petróleo venezuelano para sustentar geração elétrica e mobilidade; após a captura de Nicolás Maduro pelos EUA em janeiro e um embargo petrolífero americano de um ano, a ilha entrou em escassez severa de combustíveis e energia. O inventário cubano listado pelo IISS resume-se a equipamentos soviéticos antigos (400 tanques T-54/55/62, 500 blindados, 10 caças MiG sendo 5 de treinamento e embarcações costeiras) apoiados por cerca de 1 milhão de milicianos na doutrina 'Guerra de Todo o Povo', mas não há dados públicos sobre quanto do arsenal está operacional nem orçamento militar atualizado desde 2018 (US$ 128,6 milhões no Sipri). Sem combustível e peças de reposição, Havana conserva apenas defesa territorial básica, sem capacidade para operações convencionais aéreas ou navais.",
+            "analysis": "",
+            "impact": "Washington demonstra supremacia hemisférica com custo operacional mínimo para sinalizar dissuasão na América Latina, enquanto a população civil cubana — que já registra êxodo estimado de 20% nos últimos anos — paga a conta da asfixia econômica e do impasse entre um regime sem apoio popular (segundo relatos colhidos pela BBC em Havana) e ataques externos. A barganha oculta na alegação americana de 'boas conversas' é explorar fissuras internas na sucessão pós-castrista sem assumir os custos de uma ocupação terrestre. Em 3 a 6 meses, a deterioração elétrica e alimentar tende a acelerar fluxos migratórios para EUA e América Latina e ampliar o desgaste diplomático de Washington em fóruns regionais que interessam diretamente à política externa brasileira.",
+            "source_name": "G1 / BBC News",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/31/davi-x-golias-como-o-poderio-militar-de-cuba-e-eua-se-comparam.ghtml"
+          },
+          {
+            "tag": "TRÉGUA E DIPLOMACIA",
+            "title": "Trégua de Ano Novo sustenta troca de 1.400 prisioneiros enquanto Trump e Putin miram Abu Dhabi",
+            "fact": "Às 21h GMT de quarta-feira (30/12), entrou em vigor a segunda trégua de 48 horas entre Rússia e Ucrânia (prevista até a noite de 01/01), mantendo Kiev sem sirenes aéreas durante a madrugada após ataques recentes que mataram 18 pessoas em Lgov (Kursk) e cortaram luz e água na capital ucraniana. Em Belarus, os países executam a maior troca de prisioneiros até aqui, somando 1.400 combatentes em dois dias (700 em 30/12 e 700 previstos para 31/12), além de outros 500 já acertados para o início de janeiro. Horas antes da pausa, Vladimir Putin e Donald Trump realizaram sua oitava ligação de 2026 e discutiram nova rodada de negociações de paz em Abu Dhabi em janeiro.",
+            "mechanism": "O formato repetido das tréguas curtas (24–25/12, 30/12–01/01 e uma terceira marcada para o Natal Ortodoxo em 06–07/01) garante alívio operacional temporário e trocas humanitárias, mas não altera as demandas territoriais maximalistas de Moscou nem restaura a infraestrutura elétrica destruída (civis relataram apenas uma hora de energia durante o Natal). Volodymyr Zelensky rejeitou a afirmação de Trump de que Putin deseja encerrar a guerra, acusando o Kremlin de usar pausas festivas para ganhar crédito com a Casa Branca e reabastecer tropas. As fontes não revelam a pauta concreta, a composição das delegações nem eventual proposta de concessões para a reunião em Abu Dhabi; pesquisa do Instituto Internacional de Sociologia de Kiev mostra que 80% dos ucranianos não acreditam que as negociações atuais trarão paz duradoura (alta de 9 pontos desde março de 2026).",
+            "analysis": "",
+            "impact": "Moscou ganha capital diplomático junto a Washington e fôlego logístico no front às vésperas do quinto aniversário da invasão em fevereiro, enquanto a população civil ucraniana segue exposta a apagões invernais e bombardeios imediatamente após o término de cada janela de 48 horas. O incentivo oculto de Trump ao intermediar pausas festivas e a mesa em Abu Dhabi é consolidar protagonismo pessoal em um acordo rápido, pressionando Kiev a não parecer obstinada diante dos EUA. Em 3 a 6 meses, caso a rodada nos Emirados Árabes Unidos fracasse em destravar garantias de segurança aceitáveis por Kiev e Moscou, o retorno de ofensivas contra redes energéticas e rotas de grãos do Mar Negro manterá pressão sobre preços agrícolas e custos de fertilizantes no mercado brasileiro.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "BALANÇO ANUAL",
+            "title": "Balanço de 2026 consolida tripolaridade entre EUA, China e Rússia e crise na ONU",
+            "fact": "Retrospectiva geopolítica divulgada em 31/12 aponta que 2026 reconfigurou a ordem internacional com concentração de poder decisório em Washington, Pequim e Moscou e enfraquecimento agudo de instituições multilaterais. Os marcos estruturais do ano incluíram a captura de Nicolás Maduro e Cilia Flores em Caracas por forças especiais dos EUA (03/01), o acordo de segurança sobre a Groenlândia (setembro), a guerra no Irã (desde 28/02), protestos massivos contra o custo de vida na Europa, o corte de 10 mil vagas na ONU por crise financeira sob risco de colapso e os ataques americanos a Cuba no fim de dezembro.",
+            "mechanism": "Na Venezuela, a operação de janeiro encerrou o mandato de Maduro (preso em Nova York por acusações de narcotráfico), mas preservou o chavismo sob a presidente interina Delcy Rodríguez, que passou a cumprir acordos de exploração petrolífera com Washington — concretizando a estratégia de política externa da Casa Branca de reativar a Doutrina Monroe (política de hegemonia americana nas Américas). Na Groenlândia, após ameaças de uso da força e tarifas comerciais contra a Dinamarca abalarem a Otan (Organização do Tratado do Atlântico Norte — aliança militar ocidental de 32 países), o acordo de setembro concedeu aos EUA controle permanente sobre a segurança da ilha ártica preservando formalmente a soberania dinamarquesa. Em paralelo, a incapacidade financeira da ONU reduziu sua capacidade de mediação e contenção em crises simultâneas.",
+            "analysis": "",
+            "impact": "Grandes potências com projeção militar e controle sobre corredores estratégicos (Ártico, Caribe e Golfo Pérsico) ampliaram sua margem de ação direta, enquanto aliados tradicionais europeus e países médios pagaram a conta em perda de autonomia securitária e erosão de regras da ONU. A barganha oculta observada na Venezuela e na Groenlândia indica que a nova doutrina americana aceita manter regimes locais ou soberanias nominais desde que haja alinhamento exclusivo em energia, minerais críticos e segurança militar contra China e Rússia. Em 3 a 6 meses, a consolidação dessa arquitetura de esferas de influência aumenta a exposição diplomática do Brasil na América do Sul e exige pragmatismo comercial diante da disputa por petróleo venezuelano, minerais estratégicos e mercados alternativos.",
+            "source_name": "G1",
+            "source_url": "https://g1.globo.com/mundo/noticia/2026/12/31/da-captura-de-maduro-a-paris-em-chamas-os-6-fatos-que-abalaram-a-geopolitica-em-2026.ghtml"
+          }
+        ],
+        "connections": [
+          "A captura de Nicolás Maduro pelos EUA em janeiro de 2026 e o subsequente embargo petrolífero cortaram o suprimento energético venezuelano que sustentava Cuba, agravando o colapso logístico que precedeu o bombardeio ao porto de Havana em dezembro.",
+          "A concentração simultânea de crises no Estreito de Ormuz (~20% do petróleo e gás mundiais) e a escalada protecionista dos EUA sobre veículos chineses e cobre refinado (15%→30%) mantêm prêmios elevados em energia e metais industriais, pressionando o dólar a R$ 5,71 (+1.07%) no fechamento do ano.",
+          "O esvaziamento fiscal da ONU (corte de 10 mil vagas) coincide com o bloqueio de Ormuz e a contestação de relatores da entidade aos ataques em Cuba, ilustrando a perda de eficácia do multilateralismo diante de ações unilaterais em 2026."
+        ],
+        "memory_radar": [
+          {
+            "title": "Veto Legal a Veículos Chineses e Tarifas de Cobre nos EUA",
+            "rule": "Lei de Segurança de Veículos Conectados proíbe carros e tecnologia da China até 2042 (caminhões/ônibus até 2032); cobre refinado sofre tarifa de 15% (01/01/2027) a 30% (01/01/2028)",
+            "status": "Sancionados por Trump em 30–31/12; relatório sobre capacidade de refino devido até fim de junho"
+          },
+          {
+            "title": "Bloqueio no Estreito de Ormuz",
+            "rule": "Cerca de 20% da produção global de petróleo e gás transita pelo canal controlado pelo Irã e bloqueado na entrada pela Marinha dos EUA",
+            "status": "Interrupção persiste desde 28/02/2026 sob risco de nova rodada de bombardeios do Pentágono"
+          },
+          {
+            "title": "Acordo de Segurança do Ártico (Groenlândia)",
+            "rule": "EUA detêm controle permanente sobre a segurança da ilha ártica enquanto a Dinamarca preserva a soberania formal",
+            "status": "Assinado em setembro de 2026 após crise diplomática na Otan"
+          },
+          {
+            "title": "Assimetria Militar e Energética EUA × Cuba",
+            "rule": "EUA respondem por 33% do gasto militar mundial (769 mil ativos); Cuba mantém ~39 mil ativos com arsenal soviético sem fluxo de petróleo venezuelano",
+            "status": "Havana sob impacto de ataque ao porto e êxodo acumulado de ~20% da população"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "01/01",
+            "event": "Entrada em vigor da tarifa inicial de 15% dos EUA sobre cobre refinado e ligas; encerramento noturno da 2ª trégua de 48h entre Rússia e Ucrânia"
+          },
+          {
+            "date": "06/01",
+            "event": "Início da 3ª trégua temporária de 48 horas entre Rússia e Ucrânia pelo Natal Ortodoxo (até 07/01)"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que a nova legislação americana sobre veículos conectados e a proclamação sobre o cobre produzem efeitos mais duradouros do que as tarifas globais anunciadas em abril de 2025?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que maneira a queda do Brent a US$ 88,89 (-1.40%) combinada ao alerta iraniano após a reportagem do NYT e à alta de quase 9% do cobre em Xangai ilustra os dois vetores de pressão externa sobre o câmbio brasileiro (R$ 5,71) e a indústria automotiva na América Latina?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Ao cruzar o corte de 10 mil vagas na ONU, o desfecho da crise na Venezuela (governo interino cooperando em petróleo) e o ataque ao porto de Havana mesmo diante de condenação de relatores da ONU, qual padrão institucional define a projeção de poder dos EUA no hemisfério ao fim de 2026?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "📊 Balanço Mensal Macro",
+        "usage": {
+          "input_tokens": 23924,
+          "output_tokens": 10724,
+          "total_tokens": 34648,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-31T06:28:56.206576-03:00"
+    },
+    {
+      "id": 119,
+      "category": "Brasil",
+      "date": "2026-12-31",
+      "mode": "balanco_mensal",
+      "title": "Observatório 🇧🇷 Brasil — 31/12/2026",
+      "data": {
+        "subtitle": "📊 Balanço Mensal Macro · 31/12/2026",
+        "priming": [
+          "**Lei nº 15.616/2026 (Streaming e Condecine):** Sancionada com vetos, cria alíquota de até 3% sobre receita bruta e cota nacional gradual de 10%.",
+          "**Lei nº 15.621/2026 (Isenções Tributárias 2027–2032):** Dispensa seis tributos federais por cinco anos para Fifa, CBF e contratadas sob crivo da Receita.",
+          "**Lei nº 15.620/2026 (Prioridade no MCMV):** Dá precedência habitacional a famílias de jovens de 0 a 19 anos com câncer após prazo de 180 dias.",
+          "**Lei nº 15.618/2026 (CTB e Cargas Rurais):** Entra em vigor regra que libera peso acima do limite rodoviário dentro de propriedades privadas rurais.",
+          "**Lei nº 15.619/2026 (Alerta Pri):** Obriga operadoras móveis a emitir alertas gratuitos em celulares e exige convênios com redes sociais.",
+          "**Balanço da CCJ do Senado em 2026:** Colegiado analisou mais de 280 matérias em 23 reuniões, aprovando PECs 18/2025 e 221/2019 e rejeitando a PEC 3/2021."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Marco do Streaming (Lei 15.616/2026)",
+            "Sancionada com vetos (DOU 29/12); vigência em 1 ano; vetos vão ao Congresso",
+            "VoD paga até 3% e redes de vídeo 0,8% ao FSA; cota nacional inicia em 2% até 10%"
+          ],
+          [
+            "Desoneração Copa 2027 (Lei 15.621/2026)",
+            "Em vigor (DOU 30/12); benefícios valem por 5 anos a partir de 25/07/2027",
+            "Isenta IR, IOF, IPI, CSLL, PIS/Cofins e importações até US$ 2,2 mil sob habilitação na Receita"
+          ],
+          [
+            "Precedência no MCMV (Lei 15.620/2026)",
+            "Publicada (DOU 30/12); entra em vigor em 180 dias",
+            "Reordena fila municipal entre grupos já prioritários sem ampliar dotação orçamentária"
+          ],
+          [
+            "Cargas Rurais no CTB (Lei 15.618/2026)",
+            "Sancionada sem vetos (DOU 30/12) e já em vigor",
+            "Reduz viagens e custo de frete interno no agro ao adotar limite técnico do fabricante"
+          ],
+          [
+            "Alerta Pri (Lei 15.619/2026)",
+            "Publicada no DOU de 30/12; depende de convênios e autoridade designada",
+            "Impõe envio gratuito por teles em desaparecimentos de crianças, idosos e PcDs"
+          ],
+          [
+            "Balanço 2026 da CCJ (Senado)",
+            "23 reuniões e >280 matérias analisadas no ano legislativo",
+            "Avançam Segurança Pública (PEC 18/25) e fim da 6x1 (PEC 221/19); cai Blindagem (PEC 3/21)"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Marco do Streaming cria Condecine de até 3% e envia vetos ao Congresso (Lei nº 15.616/2026)",
+            "fact": "O presidente Luiz Inácio Lula da Silva sancionou com vetos a Lei nº 15.616/2026, publicada em edição extra do Diário Oficial da União (DOU) de 29/12/2026, com entrada em vigor em um ano (29/12/2027). Originada do PL 2.331/2022, do senador Nelsinho Trad (PSD-MS), e relatada por Eduardo Gomes (PL-TO) na aprovação do Senado em 09/12/2026, a norma tributa e impõe cotas a plataformas de vídeo sob demanda (como Netflix), compartilhamento de vídeos (como YouTube e TikTok) e TV pela internet que atendam usuários no Brasil, mesmo sediadas no exterior.",
+            "mechanism": "Antes não havia tributação setorial específica nem cota obrigatória em catálogo para streaming; agora cria-se modalidade da Condecine (contribuição para a indústria cinematográfica) progressiva sobre a receita bruta anual obtida no país, inclusive publicidade, com teto de 3% para vídeo sob demanda e TV pela internet e de 0,8% para compartilhamento de vídeos, destinada ao FSA (fundo público de fomento audiovisual). Serviços sob demanda podem abater até 60% do tributo investindo em licenciamento de obras brasileiras independentes, e cumprirão cota de 2% na vigência inicial, subindo 1,6 ponto percentual ao ano até 10% (metade independente), com destaque em buscas e páginas iniciais. Lula vetou a dispensa de cota para plataformas com menos de 200 mil usuários ou mais de 700 obras nacionais, critérios de duração das obras, dedução tributária com capacitação profissional, vínculos comerciais que afetariam independência e regras que geravam sobreposição entre Ancine e Receita Federal; o texto não informa as faixas intermediárias da tabela progressiva nem a estimativa de arrecadação anual ao FSA.",
+            "analysis": "",
+            "impact": "Produtoras audiovisuais independentes e o FSA ganham fluxo recorrente de recursos e reserva garantida de catálogo, enquanto plataformas estrangeiras de streaming e redes de vídeo absorvem o custo tributário sobre receita bruta e publicidade. O ponto de atenção está na derrubada ou manutenção dos vetos pelo Congresso em 2027: se parlamentares restaurarem a isenção para plataformas abaixo de 200 mil usuários ou a dedução para capacitação, a base arrecadatória da Condecine encolhe na origem. Em 3 a 6 meses, a disputa migra para a articulação de lobbies na nova legislatura em torno da pauta de vetos e da definição de competências entre Ancine e Receita.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "União institui isenção de seis tributos federais por cinco anos visando à Copa Feminina de 2027 (Lei nº 15.621/2026)",
+            "fact": "Publicada no DOU de 30/12/2026 e já em vigor, a Lei nº 15.621/2026, sancionada por Lula a partir do PL 5.742/2026 do Executivo (relatoria de Leany Lemos, PSB-DF, aprovada no Senado em 15/12/2026), concede desoneração (dispensa legal de tributos federais) para a realização da Copa do Mundo Feminina de 2027. As isenções e suspensões alcançam Fifa, subsidiárias, confederações filiadas, CBF, prestadores de serviços e empresas contratadas, com validade de cinco anos contados a partir de 25/07/2027.",
+            "mechanism": "A lei zera IR, IOF, IPI, CSLL, PIS/Pasep e Cofins nas operações vinculadas ao evento e isenta de IR salários e prêmios de jogadoras, árbitros, voluntários e delegações não residentes no Brasil. Importações de alimentos, medicamentos, combustíveis, material promocional e bens duráveis de até US$ 2,2 mil por unidade ficam livres de tributos federais; equipamentos duráveis acima de US$ 2,2 mil entram com suspensão tributária, convertida em isenção definitiva apenas se reexportados ou doados após o uso à União, órgãos públicos, entidades beneficentes ou organizações sem fins lucrativos. A norma estende benefícios fiscais a um eventual fundo criado pela Fifa para projetos de longo prazo no país, condicionando o usufruto à habilitação prévia na Receita Federal; a fonte não informa a estimativa oficial de renúncia fiscal (arrecadação federal dispensada por lei) nem os tributos exatos aplicáveis ao fundo permanente.",
+            "analysis": "",
+            "impact": "Fifa, CBF e fornecedores contratados reduzem o custo tributário e cambial da operação no Brasil por um ciclo de cinco anos (2027–2032), enquanto o Tesouro Nacional absorve a renúncia fiscal sem contrapartida arrecadatória direta detalhada na norma. O incentivo oculto reside na janela estendida até 2032 e no fundo de longo prazo da Fifa, que prolongam o regime de exceção fiscal para além do torneio e podem servir de precedente para pleitos semelhantes em outros megaeventos. Nos próximos 3 a 6 meses, a Receita Federal precisará regulamentar o processo de habilitação e rastreamento das doações para evitar internação definitiva de equipamentos sem imposto.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais"
+          },
+          {
+            "tag": "MÉDIO IMPACTO",
+            "title": "Prioridade no Minha Casa, Minha Vida muda ordem da fila para famílias de jovens com câncer (Lei nº 15.620/2026)",
+            "fact": "Publicada no DOU de 30/12/2026, a Lei nº 15.620/2026, originada do PL 5.621/2023 do deputado Reimont (PT-RJ) e relatada no Senado pela senadora Dra. Eudócia (PSDB-AL), altera a Lei nº 14.620/2023 para dar precedência na fila do Minha Casa, Minha Vida a famílias com crianças ou adolescentes diagnosticados com câncer. A mudança entrará em vigor após vacatio legis (prazo entre publicação e vigência) de 180 dias.",
+            "mechanism": "Antes da alteração, a Lei nº 14.620/2023 já incluía famílias com crianças/adolescentes e famílias com pessoas com câncer entre os públicos prioritários do programa, mas sem hierarquia entre eles, cabendo aos municípios pontuar os inscritos conforme a Portaria nº 738/2024 do Ministério das Cidades. Com a nova norma, famílias em que a criança ou o adolescente (faixa de 0 a 19 anos, onde o câncer é a principal causa de morte por doença, segundo a relatora) esteja em tratamento passam à frente dentro desses dois grupos prioritários. As fontes não informam o tamanho atual da fila municipal afetada, se haverá aporte orçamentário adicional ao programa nem se o Ministério das Cidades editará nova portaria para ajustar os pesos da classificação.",
+            "analysis": "",
+            "impact": "Famílias de baixa renda com filhos em tratamento oncológico ganham avanço direto na seleção habitacional, enquanto outros grupos prioritários (como famílias com adultos com câncer ou com crianças saudáveis em moradia precária) enfrentam deslocamento relativo para trás na fila quando não há expansão de unidades entregues. Como a lei cria preferência distributiva sem dotação financeira nova, prefeituras terão de recalibrar sistemas de triagem em até 180 dias sob risco de judicialização por preterição na ordem de chamamento.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer"
+          },
+          {
+            "tag": "MÉDIO IMPACTO",
+            "title": "Código de Trânsito libera cargas acima do limite viário dentro de propriedades rurais privadas (Lei nº 15.618/2026)",
+            "fact": "Sancionada sem vetos por Lula em 29/12/2026 e publicada em vigor no DOU de 30/12/2026, a Lei nº 15.618/2026 modifica o Código de Trânsito Brasileiro (CTB) para vincular os parâmetros de segurança e saúde de motoristas profissionais às especificações dos fabricantes. A norma resulta do PL 1.134/2025, do deputado Reginaldo Lopes (PT-MG), aprovado pelo Senado em 08/12/2026 sob relatoria de Laércio Oliveira (PP-SE).",
+            "mechanism": "As características construtivas e técnicas dos veículos passam a seguir as especificações dos fabricantes homologadas (validadas oficialmente por órgão competente), preservadas as normas de segurança e saúde no trabalho. Na prática, em áreas rurais privadas não abertas à circulação pública — como o transporte da safra do campo ao armazém —, caminhões e máquinas agrícolas deixam de se submeter aos limites de peso e dimensões das rodovias públicas, podendo carregar mais desde que respeitem a capacidade técnica do fabricante. O texto não detalha como ocorrerá a fiscalização desses limites técnicos dentro de fazendas privadas nem quais penalidades incidem se a capacidade de fábrica for ultrapassada.",
+            "analysis": "",
+            "impact": "Produtores rurais e empresas de logística agrícola reduzem o fracionamento de cargas internas, cortando número de viagens e consumo de diesel na escoação entre talhão e armazém, enquanto motoristas profissionais têm o limite de segurança atrelado ao manual do veículo e às normas trabalhistas. O risco de segunda ordem em 3 a 6 meses reside em conflitos de autuação ou passivo trabalhista caso veículos adaptados para carga interna ultrapassem limites rodoviários ao cruzar trechos públicos vicinais ou operem no limite da estrutura do fabricante sem fiscalização rotineira.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor"
+          },
+          {
+            "tag": "MÉDIO IMPACTO",
+            "title": "Alerta Pri obriga operadoras móveis a emitir avisos gratuitos de desaparecimentos (Lei nº 15.619/2026)",
+            "fact": "Publicada no DOU de 30/12/2026, a Lei nº 15.619/2026 cria o Alerta Pri, exigindo alerta público imediato em celulares nos casos de desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência (PcDs). Originada do PL 3.543/2025, do ex-deputado Delegado Francischini (PR), com pareceres favoráveis no Senado de Izalci Lucas (PL-DF), Damares Alves (Republicanos-DF) e Eduardo Girão (Novo-CE), a norma altera quatro estatutos federais.",
+            "mechanism": "A lei modifica o Estatuto da Criança e do Adolescente, o Estatuto da Pessoa Idosa, o Estatuto da Pessoa com Deficiência e a Política Nacional de Busca de Pessoas Desaparecidas, obrigando operadoras de telefonia móvel a enviar gratuitamente avisos geolocalizados aos usuários na região da ocorrência. O Poder Executivo designará autoridade para coordenar, validar e autorizar os alertas — evitando comunicações falsas — e firmará convênios com teles, aplicativos de mensagens e redes sociais, expandindo o modelo do acordo de 2023 entre o Ministério da Justiça e a Meta e o sistema fluminense homônimo de 2022. As fontes não informam o prazo de início de vigência, o prazo para assinatura dos convênios, o órgão federal que assumirá a validação nem eventuais sanções às empresas por atraso.",
+            "analysis": "",
+            "impact": "Forças de segurança estaduais e famílias ganham capilaridade imediata em telefones celulares sem custo direto aos usuários, ao passo que operadoras móveis e plataformas digitais assumem o custo operacional dos disparos gratuitos e da integração técnica aos protocolos públicos. Sem prazo legal explícito nas fontes para os convênios nem órgão validador já indicado, o risco de execução nos próximos 3 a 6 meses é a lentidão burocrática na padronização entre secretarias estaduais de segurança e a autoridade federal designada.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds"
+          },
+          {
+            "tag": "BALANÇO INSTITUCIONAL",
+            "title": "CCJ do Senado fecha 2026 com mais de 280 matérias, aval a PECs estruturais e rejeição da Blindagem",
+            "fact": "Balanço divulgado pela Agência Senado em 30/12/2026 aponta que a Comissão de Constituição, Justiça e Cidadania (CCJ) do Senado realizou 23 reuniões ao longo de 2026 e analisou mais de 280 matérias, entre PECs (propostas de alteração da Constituição), projetos de lei, projetos de resolução e indicações de autoridades. Entre os principais resultados estão a aprovação das PECs da Segurança Pública (PEC 18/2025) e do fim da jornada 6x1 (PEC 221/2019), além da rejeição da PEC da Blindagem (PEC 3/2021).",
+            "mechanism": "A CCJ atua como filtro de constitucionalidade e mérito institucional antes das votações em Plenário, tendo barrado em 2026 a PEC 3/2021 — que tratava do foro privilegiado e de barreiras a processos contra parlamentares — e dado passagem às PECs 18/2025 e 221/2019. O balanço em áudio divulgado pelo Senado não informa os placares nominais das deliberações, o quantitativo exato de indicações de autoridades sabatinadas nem em qual estágio de tramitação no Plenário do Senado ou na Câmara encontram-se as PECs aprovadas ao fim do ano legislativo.",
+            "analysis": "",
+            "impact": "A triagem da CCJ deixou pautas de alto custo político e econômico — como a redução constitucional da jornada 6x1 e a reestruturação constitucional da segurança pública — engatilhadas para pressionar a agenda do novo Congresso a partir de fevereiro de 2027, enquanto o arquivamento da PEC da Blindagem bloqueou o recuo em regras de responsabilização parlamentar. Com 202 novos deputados assumindo na Câmara na 58ª Legislatura, os pareceres já consolidados na CCJ do Senado funcionam como ativo de barganha na recomposição da base aliada do Executivo.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-constituicao-e-justica-analisou-quase-300-materias-em-2026"
+          }
+        ],
+        "connections": [
+          "Movimento fiscal duplo no DOU de 29–30/12: enquanto a Lei nº 15.616/2026 cria arrecadação vinculada de até 3% sobre a receita bruta do streaming para o FSA, a Lei nº 15.621/2026 institui renúncia de seis tributos federais por cinco anos (2027–2032) sob controle da Receita Federal.",
+          "Pauta de vetos e transição legislativa: os vetos de Lula na Lei nº 15.616/2026 (sobre isenção para plataformas com menos de 200 mil usuários e atribuições entre Ancine e Receita) serão deliberados já sob a nova correlação de forças da 58ª Legislatura a partir de 02/02/2027.",
+          "Regras distributivas versus restrição orçamentária: tanto a prioridade no Minha Casa, Minha Vida (Lei nº 15.620/2026) quanto o Alerta Pri (Lei nº 15.619/2026) criam obrigações operacionais e reordenação de atendimento sem previsão de crédito orçamentário novo nas normas publicadas."
+        ],
+        "memory_radar": [
+          {
+            "title": "Calendário Constitucional de Posses (EC nº 111/2021)",
+            "rule": "A partir de 2027, a posse presidencial passa para 5 de janeiro e a dos governadores para 6 de janeiro; deputados e senadores mantêm posse em 1º de fevereiro.",
+            "status": "Regra de transição encerra mandatos de 2022 em 05 e 06/01/2027"
+          },
+          {
+            "title": "Condecine-Streaming e Cota Nacional (Lei nº 15.616/2026)",
+            "rule": "Alíquota progressiva chega a 3% (VoD/TV internet) e 0,8% (compartilhamento), com abatimento de até 60% em obras independentes e cota de 2% a 10% (+1,6 p.p./ano).",
+            "status": "Sancionada com vetos (DOU 29/12); vigência em 1 ano; vetos vão ao Congresso"
+          },
+          {
+            "title": "Isenções Federais 2027–2032 (Lei nº 15.621/2026)",
+            "rule": "Isenta IR, IOF, IPI, CSLL, PIS/Pasep e Cofins por 5 anos a partir de 25/07/2027 para Fifa, CBF e contratadas, exigindo habilitação na Receita Federal.",
+            "status": "Em vigor desde 30/12/2026; aguarda habilitação operacional"
+          },
+          {
+            "title": "Recesso e Renovação da Câmara (58ª Legislatura)",
+            "rule": "Comissão Representativa (33 deputados e senadores) responde por urgências de 23/12/2026 a 01/02/2027 antes da saída de 202 deputados da atual legislatura.",
+            "status": "Em curso durante o recesso parlamentar até 01/02/2027"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "05/01",
+            "event": "Posse do presidente da República para o novo mandato (EC nº 111/2021)"
+          },
+          {
+            "date": "06/01",
+            "event": "Posse dos governadores eleitos em todo o país (EC nº 111/2021)"
+          },
+          {
+            "date": "01/02",
+            "event": "Encerramento do recesso parlamentar e posse de deputados federais e senadores"
+          },
+          {
+            "date": "02/02",
+            "event": "Abertura oficial dos trabalhos do novo período legislativo no Congresso Nacional"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Na Lei nº 15.616/2026, qual a diferença de teto tributário da nova Condecine entre plataformas de vídeo sob demanda e redes de compartilhamento de vídeos, e qual o limite de abatimento permitido mediante investimento em obras brasileiras independentes?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a Lei nº 15.620/2026 (prioridade no Minha Casa, Minha Vida para famílias de jovens de 0 a 19 anos com câncer) não cria crédito orçamentário adicional, qual é o efeito de 2ª ordem esperado sobre a fila dos demais grupos prioritários nos municípios após o prazo de 180 dias?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Ao cruzar os vetos presidenciais pendentes na Lei nº 15.616/2026 (isenção para plataformas abaixo de 200 mil usuários e conflito Ancine/Receita), a abertura do novo período legislativo em 02/02/2027 e as PECs já aprovadas na CCJ do Senado em 2026 (como a PEC 221/2019 e a PEC 18/2025), como essa pauta acumulada afeta o poder de barganha do Executivo na formação da base aliada?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "📊 Balanço Mensal Macro",
+        "usage": {
+          "input_tokens": 10074,
+          "output_tokens": 15313,
+          "total_tokens": 25387,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2026-12-31T06:25:07.829476-03:00"
+    },
     {
       "id": 118,
       "category": "Geopolitica",

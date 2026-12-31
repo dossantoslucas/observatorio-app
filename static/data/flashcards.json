@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:42:24.058149-03:00",
+  "updated_at": "2026-12-31T06:28:56.225338-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3802,6 +3802,102 @@
       "hint": "Em vigor desde 30/12/2026 para grandes/médias empresas; PMEs entram em 30/06/2027",
       "interval_days": 1,
       "next_review": "2026-12-30",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 371,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Assimetria Militar e Energética EUA × Cuba?",
+      "back": "EUA respondem por 33% do gasto militar mundial (769 mil ativos); Cuba mantém ~39 mil ativos com arsenal soviético sem fluxo de petróleo venezuelano — Status: Havana sob impacto de ataque ao porto e êxodo acumulado de ~20% da população",
+      "hint": "Havana sob impacto de ataque ao porto e êxodo acumulado de ~20% da população",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 370,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Acordo de Segurança do Ártico (Groenlândia)?",
+      "back": "EUA detêm controle permanente sobre a segurança da ilha ártica enquanto a Dinamarca preserva a soberania formal — Status: Assinado em setembro de 2026 após crise diplomática na Otan",
+      "hint": "Assinado em setembro de 2026 após crise diplomática na Otan",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 369,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Bloqueio no Estreito de Ormuz?",
+      "back": "Cerca de 20% da produção global de petróleo e gás transita pelo canal controlado pelo Irã e bloqueado na entrada pela Marinha dos EUA — Status: Interrupção persiste desde 28/02/2026 sob risco de nova rodada de bombardeios do Pentágono",
+      "hint": "Interrupção persiste desde 28/02/2026 sob risco de nova rodada de bombardeios do Pentágono",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 368,
+      "category": "Geopolitica",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Veto Legal a Veículos Chineses e Tarifas de Cobre nos EUA?",
+      "back": "Lei de Segurança de Veículos Conectados proíbe carros e tecnologia da China até 2042 (caminhões/ônibus até 2032); cobre refinado sofre tarifa de 15% (01/01/2027) a 30% (01/01/2028) — Status: Sancionados por Trump em 30–31/12; relatório sobre capacidade de refino devido até fim de junho",
+      "hint": "Sancionados por Trump em 30–31/12; relatório sobre capacidade de refino devido até fim de junho",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 367,
+      "category": "Brasil",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Recesso e Renovação da Câmara (58ª Legislatura)?",
+      "back": "Comissão Representativa (33 deputados e senadores) responde por urgências de 23/12/2026 a 01/02/2027 antes da saída de 202 deputados da atual legislatura. — Status: Em curso durante o recesso parlamentar até 01/02/2027",
+      "hint": "Em curso durante o recesso parlamentar até 01/02/2027",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 366,
+      "category": "Brasil",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Isenções Federais 2027–2032 (Lei nº 15.621/2026)?",
+      "back": "Isenta IR, IOF, IPI, CSLL, PIS/Pasep e Cofins por 5 anos a partir de 25/07/2027 para Fifa, CBF e contratadas, exigindo habilitação na Receita Federal. — Status: Em vigor desde 30/12/2026; aguarda habilitação operacional",
+      "hint": "Em vigor desde 30/12/2026; aguarda habilitação operacional",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 365,
+      "category": "Brasil",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Condecine-Streaming e Cota Nacional (Lei nº 15.616/2026)?",
+      "back": "Alíquota progressiva chega a 3% (VoD/TV internet) e 0,8% (compartilhamento), com abatimento de até 60% em obras independentes e cota de 2% a 10% (+1,6 p.p./ano). — Status: Sancionada com vetos (DOU 29/12); vigência em 1 ano; vetos vão ao Congresso",
+      "hint": "Sancionada com vetos (DOU 29/12); vigência em 1 ano; vetos vão ao Congresso",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 364,
+      "category": "Brasil",
+      "ref_date": "2026-12-31",
+      "front": "O que você precisa lembrar sobre: Calendário Constitucional de Posses (EC nº 111/2021)?",
+      "back": "A partir de 2027, a posse presidencial passa para 5 de janeiro e a dos governadores para 6 de janeiro; deputados e senadores mantêm posse em 1º de fevereiro. — Status: Regra de transição encerra mandatos de 2022 em 05 e 06/01/2027",
+      "hint": "Regra de transição encerra mandatos de 2022 em 05 e 06/01/2027",
+      "interval_days": 1,
+      "next_review": "2026-12-31",
       "review_count": 0,
       "last_result": "new"
     }
