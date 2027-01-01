@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:56:12.736511-03:00",
+  "updated_at": "2027-01-01T06:49:39.381001-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3970,6 +3970,126 @@
       "hint": "Regra de transição encerra mandatos de 2022 em 05 e 06/01/2027",
       "interval_days": 1,
       "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 387,
+      "category": "Brasil",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Alerta Pri (Lei nº 15.619/2026)?",
+      "back": "Envia alertas gratuitos geolocalizados em celulares e apps para desaparecimentos de crianças, adolescentes, idosos e PcDs sob crivo do Executivo. — Status: Publicada no DOU em 30/12/2026; depende de convênios",
+      "hint": "Publicada no DOU em 30/12/2026; depende de convênios",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 386,
+      "category": "Brasil",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Pena de Jair Bolsonaro (STF)?",
+      "back": "Mantida em 27 anos e 3 meses por Moraes mediante divisão dos crimes em duas fases (abolição violenta e golpe de Estado). — Status: Contestada pelas defesas; impacta eleição do Senado",
+      "hint": "Contestada pelas defesas; impacta eleição do Senado",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 385,
+      "category": "Brasil",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Regra Anti-Conflito (Proposta Fachin)?",
+      "back": "Proíbe ministro de suspender decisão individual de colega e impede que pedidos de vista travem deliberação provisória do colegiado. — Status: Enviada em 28/12/2026; aguarda comissão de 3 ministros",
+      "hint": "Enviada em 28/12/2026; aguarda comissão de 3 ministros",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 384,
+      "category": "Brasil",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Quóruns na Proposta Fux (RISTF)?",
+      "back": "Extingue as 2 Turmas (5 ministros cada), fixa 6 votos para decisões do Plenário e 8 votos para liminares, com bloqueio de pauta após 60 dias sem conclusão. — Status: Encaminhada em 31/12/2026 ao presidente do STF",
+      "hint": "Encaminhada em 31/12/2026 ao presidente do STF",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 383,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Ruptura Científica por Geometria Tensorial?",
+      "back": "Dedução autônoma de problemas matemáticos seculares originada da física de semicondutores — Status: Validação de pares em curso",
+      "hint": "Validação de pares em curso",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 382,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Mortalidade de Projetos Corporativos de IA?",
+      "back": "Taxa de desistência pré-produção atinge 42% das corporações por estouro de capex computacional — Status: Consolidação forçada",
+      "hint": "Consolidação forçada",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 381,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Capitalismo de Estado em Startups dos EUA?",
+      "back": "Governo federal acumula 30 participações via warrants e contratos de compra direta vinculada — Status: Em expansão regulatória",
+      "hint": "Em expansão regulatória",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 380,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Reoneração dos Combustíveis e Âncora Fiscal?",
+      "back": "Corte de subsídio em R$ 0,10/l (alívio fiscal de R$ 1,78 bi) e meta de gastos a 1,5% acima do IPCA — Status: Em execução operacional na formação de preços de refinarias",
+      "hint": "Em execução operacional na formação de preços de refinarias",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 379,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Transição da Reforma Tributária (IBS e CBS)?",
+      "back": "Alíquota-teste de R$ 1,00 no MEI e opção de crédito no Simples Nacional com sublimite de R$ 3,6 milhões — Status: Em vigor a partir de 01/01/2027 antecedendo o teste pleno da CBS em fevereiro",
+      "hint": "Em vigor a partir de 01/01/2027 antecedendo o teste pleno da CBS em fevereiro",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 378,
+      "category": "Mercado_Financeiro",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Bloqueio Norte-Americano a Veículos Chineses?",
+      "back": "Interdição de vendas até 2042 para veículos de passeio e até 2032 para caminhões e ônibus pesados — Status: Vigente via lei sancionada com ameaça de retaliação em terras raras",
+      "hint": "Vigente via lei sancionada com ameaça de retaliação em terras raras",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
       "review_count": 0,
       "last_result": "new"
     }
