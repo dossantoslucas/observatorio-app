@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:49:39.381001-03:00",
+  "updated_at": "2027-01-01T15:11:00.150642-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -3970,6 +3970,54 @@
       "hint": "Regra de transição encerra mandatos de 2022 em 05 e 06/01/2027",
       "interval_days": 1,
       "next_review": "2026-12-31",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 391,
+      "category": "Geopolitica",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Trava de Sequenciamento em Gaza?",
+      "back": "Plano de paz dos EUA está estagnado há 14 meses: Israel ocupa >60% da Faixa e exige desarmamento total antes de recuar; Hamas condiciona entrega de armas à retirada gradual — Status: Mais de 1.800 mortos desde o cessar-fogo de out/2026; 18 novas vítimas em 01/01/2027",
+      "hint": "Mais de 1.800 mortos desde o cessar-fogo de out/2026; 18 novas vítimas em 01/01/2027",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 390,
+      "category": "Geopolitica",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Ciclo Eleitoral e Risco Fiscal da UE?",
+      "back": "8 países que somam 45% do PIB do bloco votam entre nov/2026 e 2027 sob crescimento projetado de 1,1% (OCDE) e déficit francês acima de 5% do PIB — Status: Espanha negocia coalizão PP–Vox; França vota em abril e maio com Le Pen na liderança",
+      "hint": "Espanha negocia coalizão PP–Vox; França vota em abril e maio com Le Pen na liderança",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 389,
+      "category": "Geopolitica",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Colapso do Acordo no Estreito de Ormuz?",
+      "back": "Trégua preliminar de junho de 2026 entre EUA e Irã para reabrir Ormuz ruiu em semanas após ataques a navios comerciais e retorno do bloqueio naval americano — Status: Brent a US$ 90,26; Catar atua desde 31/12 para evitar retomada de grandes combates",
+      "hint": "Brent a US$ 90,26; Catar atua desde 31/12 para evitar retomada de grandes combates",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 388,
+      "category": "Geopolitica",
+      "ref_date": "2027-01-01",
+      "front": "O que você precisa lembrar sobre: Doutrina Monroe Reativada (América Latina)?",
+      "back": "Estratégia de Segurança Nacional dos EUA de 2025 restaurou a Doutrina Monroe de 1823 após 23 tentativas de derrubada de governos na região entre 1949 e 1989 — Status: Captura de Maduro em jan/2026 e bombardeio em Havana em 28/12/2026 mantêm tensão com canal reservado via Rubio",
+      "hint": "Captura de Maduro em jan/2026 e bombardeio em Havana em 28/12/2026 mantêm tensão com canal reservado via Rubio",
+      "interval_days": 1,
+      "next_review": "2027-01-01",
       "review_count": 0,
       "last_result": "new"
     },

@@ -1,6 +1,162 @@
 {
-  "updated_at": "2027-01-01T06:49:39.381001-03:00",
+  "updated_at": "2027-01-01T15:11:00.150642-03:00",
   "editions": [
+    {
+      "id": 126,
+      "category": "Geopolitica",
+      "date": "2027-01-01",
+      "mode": "diaria",
+      "title": "Observatório 🌍 Geopolítica — 01/01/2027",
+      "data": {
+        "subtitle": "⚡ Edição Diária · 01/01/2027",
+        "priming": [
+          "**EUA × Cuba (Pós-Ataque):** Raúl Castro reaparece após bombardeio; CIA contesta Trump enquanto Rubio aciona neto do líder cubano",
+          "**EUA × Irã (Estreito de Ormuz):** Trump descarta ataque iminente após ligação do Catar, enquanto Teerã mantém alerta militar",
+          "**União Europeia (Ciclo 2027):** Eleições em 45% da economia do bloco expõem euro (-8% em 2026) e déficit francês acima de 5% do PIB",
+          "**Israel × Gaza (Governo Eisenkot):** Ataques deixam 18 mortos na virada para 2027 e mantêm plano dos EUA travado há 14 meses"
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "EUA × Cuba (Havana)",
+            "1º ataque desde 1961 (28/12); CIA nega alcance de drones",
+            "Fissura em Washington convive com canal paralelo Rubio–família Castro"
+          ],
+          [
+            "EUA × Irã & Ormuz",
+            "Brent US$ 90,26 (+0,12%) | Catar medeia; acordo de jun/26 ruiu",
+            "Recuo tático de Trump contém escalada imediata sobre 20% do óleo global"
+          ],
+          [
+            "União Europeia (2027)",
+            "8 países (45% do PIB) votam; OCDE prevê +1,1%; Euro -8%",
+            "Risco Le Pen e avanço eurocético ameaçam orçamento e ajuda à Ucrânia"
+          ],
+          [
+            "Israel × Gaza (Eisenkot)",
+            "18 mortos hoje (>75 mil total); >60% da Faixa ocupada",
+            "Exigência de desarmamento prévio bloqueia retirada e agrava inverno"
+          ],
+          [
+            "Mercados & Brasil",
+            "S&P 500 7.266 (-1,53%) | Ibov 168.104 (+0,43%) | USD R$ 5,71 (+1,03%)",
+            "Queda em Nova York fortalece dólar frente ao real na abertura do ano"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "EUA × Cuba: Raúl Castro reage a bombardeio enquanto relatório da CIA expõe fissura em Washington",
+            "fact": "No aniversário da revolução de 1959, o ex-presidente cubano Raúl Castro (95 anos) afirmou em mensagem estatal nesta sexta-feira (01/01) que o país vencerá \"todos os obstáculos\", em sua primeira declaração desde o bombardeio americano de segunda-feira (28/12) contra o estaleiro naval de Havana (o primeiro desde 1961, com 1 ferido). Em Mar-a-Lago na quinta (31/12), Donald Trump previu que a família Castro deixará a ilha e alegou ter recebido inteligência israelense de que drones cubanos poderiam atingir sua residência na Flórida (a 145 km), versão negada pelo ex-premiê israelense Benjamin Netanyahu e contestada por avaliação vazada da CIA, que concluiu não haver alcance continental nos drones cubanos.",
+            "mechanism": "Antes do ataque de 28/12, a pressão americana concentrava-se no embargo (bloqueio comercial e energético unilateral) e na Estratégia de Segurança Nacional de 2025, que resgatou a Doutrina Monroe (regra de hegemonia americana no continente) após a captura de Nicolás Maduro na Venezuela em janeiro de 2026. O que muda agora é a dualidade operacional: publicamente, Trump exige mudança de regime e a CIA ameaça punir quem vazou o relatório que esvazia a justificativa militar; nos bastidores, segundo NYT, CNN e CBS, o secretário de Estado Marco Rubio telefonou para Raúl Guillermo Rodríguez Castro (neto de Raúl), mesmo após o vice-chanceler Carlos Fernández de Cossío negar diálogo estruturado e Miguel Díaz-Canel pedir conversas sem pré-condições. Enquanto isso, Teerã negou ter enviado armas a Havana, e o governo cubano transferiu o opositor Manuel Cuesta de uma cela (57 horas detido) para prisão domiciliar. Lacuna não informada pelas fontes: o teor exato da conversa entre Rubio e o neto de Raúl Castro, bem como se o gabinete de Netanyahu repassou algum informe técnico aos EUA sem conhecimento do ex-premiê.",
+            "analysis": "",
+            "impact": "Quem ganha espaço tático no curto prazo é a ala diplomática do entorno de Trump caso o canal Rubio–neto de Raúl produza concessões sem custo militar adicional, evitando desgaste interno após o vazamento da CIA. Quem paga a conta imediata é a população cubana (sob apagões, escassez e cerco antiaéreo na Praça da Revolução) e dissidentes locais, alvo de prisões preventivas. A barganha oculta reside na sucessão familiar em Havana: ao conversar com a 3ª geração dos Castro enquanto ameaça \"ir até o fim\", Washington sinaliza aceitar uma transição negociada apenas se a cúpula histórica sair do poder. Em 3 a 6 meses, o precedente de 23 intervenções na Guerra Fria (incluindo Brasil em 1964) reativado na Venezuela e em Cuba eleva a pressão diplomática sobre governos latino-americanos e o Brasil para definir posição sobre soberania regional.",
+            "source_name": "G1 / BBC News",
+            "source_url": "https://g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "EUA × Irã: Trump nega ataque iminente após mediação do Catar, mas mantém pressão no Estreito de Ormuz",
+            "fact": "Donald Trump declarou na noite de 31/12, em Mar-a-Lago, que não há \"nada iminente\" planejado contra o Irã, embora tenha acusado Teerã de estar \"se comportando mal\" após reunir sua equipe de segurança nacional na quarta (30/12) para debater a retomada de grandes operações de combate. A sinalização ocorreu no mesmo dia em que o emir do Catar, Sheikh Tamim bin Hamad Al Thani, telefonou para Trump sobre desescalada e liberdade de navegação, e horas após o chanceler iraniano Abbas Araghchi advertir na escola Shajareh Tayyebeh em Minab (onde ataque atribuído aos EUA matou >150 pessoas, sendo 120 crianças, em 28/02/2026) que suas forças estão \"prontas e carregadas\".",
+            "mechanism": "Desde a ofensiva conjunta EUA-Israel em fevereiro de 2026 — que matou o líder supremo Ali Khamenei —, as hostilidades totais cessaram, mas deram lugar a ataques intermitentes. Um acordo preliminar firmado em junho de 2026 para encerrar a guerra e reabrir o Estreito de Ormuz (principal rota marítima de petróleo global) colapsou semanas depois: o Irã retomou disparos de mísseis e drones contra navios comerciais e Washington restabeleceu o bloqueio naval (cerco militar contra navios comerciais) aos portos iranianos. O que muda na virada de 2027 é a entrada do Catar como amortecedor direto entre a Casa Branca e Teerã, freando a iminência de bombardeios discutida no Pentágono, sem suspender as sanções nem os ataques pontuais. Lacuna não informada pelas fontes: quais exigências concretas Washington apresentou a Doha como condição para reabrir o tráfego seguro em Ormuz.",
+            "analysis": "",
+            "impact": "Quem ganha alívio imediato são os importadores de energia e mercados emergentes: o petróleo Brent estabilizou em US$ 90,26 (+0,12%), evitando choque agudo no início do ano. Quem paga a conta são armadores, seguradoras marítimas e a economia iraniana, estrangulada pelo bloqueio portuário desde meados de 2026. O incentivo oculto de Trump é manter ambiguidade coercitiva (\"não falo sobre ataques\") para arrancar garantias de navegação sem assumir o custo inflacionário de um barril acima de US$ 100 antes do ciclo econômico de 2027. Em 3 a 6 meses, qualquer incidente contra petroleiros em Ormuz pode romper a contenção mediada pelo Catar, pressionando combustíveis no Brasil mesmo com o dólar já a R$ 5,71.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ESTRATÉGICO",
+            "title": "União Europeia entra em ano eleitoral decisivo em 45% do PIB sob risco fiscal e euro desvalorizado",
+            "fact": "Oito países que respondem por 45% da atividade econômica da União Europeia atravessam eleições decisivas num ciclo de 12 meses iniciado em novembro de 2026 na Espanha — onde o conservador Alberto Núñez Feijóo (PP) encerrou 8 anos de governo de Pedro Sánchez e negocia coalizão inédita desde 1975 com o partido de ultradireita Vox. Em 2027, o foco recai sobre a eleição presidencial francesa de abril e maio (liderada nas pesquisas por Marine Le Pen), além de pleitos na Itália, Polônia, Grécia, Estônia, Finlândia, Eslováquia e cinco eleições estaduais na Alemanha, num cenário em que o euro caiu 8% em 2026 e a OCDE projeta expansão de apenas 1,1% para a zona do euro em 2027.",
+            "mechanism": "Antes desse ciclo, o eixo franco-alemão sustentava o orçamento comunitário, a ampliação do bloco e o financiamento à Ucrânia. O que muda em 2027 é a formação potencial de uma \"minoria de bloqueio\" (grupo que barra decisões coletivas) eurocética caso Le Pen vença na França — país tecnicamente em recessão e com déficit orçamentário (gastos públicos acima da arrecadação) superior a 5% do PIB. Le Pen promete reduzir a Comissão Europeia a um \"secretariado\", cortar a contribuição financeira francesa e encerrar verbas à Ucrânia, enquanto na Itália Giorgia Meloni é pressionada à direita pelo ex-general Roberto Vannacci e na Polônia o nacionalista Karol Nawrocki enfrenta o premiê pró-UE Donald Tusk sob rumores de \"Polexit\" (saída polonesa do bloco). Na Alemanha, o chanceler Friedrich Merz testa sua força após a AfD conquistar um governo estadual. Lacuna não informada pelas fontes: o tamanho exato da redução orçamentária proposta por Le Pen nem o desenho fiscal da coalizão PP–Vox em Madri.",
+            "analysis": "",
+            "impact": "Quem ganha poder de barganha são governos nacionalistas como o de Robert Fico (Eslováquia) e movimentos eurocéticos que buscam reverter regras ambientais, migratórias e fiscais de Bruxelas; lideranças europeias atuais tentam acelerar acordos orçamentários antes da votação francesa de abril. Quem paga a conta são os títulos da dívida francesa (sob menor tolerância dos investidores, segundo a Lazard Asset Management), o euro (-8% em 2026) e Kiev, ameaçada de perder seu segundo maior pilar financeiro na UE. Em 3 a 6 meses, até a definição do 2º turno francês em maio, o risco de paralisia decisória em Bruxelas encarece o crédito europeu e reduz a tração comercial para exportadores brasileiros no bloco.",
+            "source_name": "G1 / Deutsche Welle",
+            "source_url": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml"
+          },
+          {
+            "tag": "CONFLITO",
+            "title": "Israel × Gaza: ataques deixam 18 mortos no início de 2027 sob impasse de desarmamento do governo Eisenkot",
+            "fact": "Bombardeios aéreos e de artilharia israelenses mataram 18 palestinos na Faixa de Gaza na entrada de 2027 (9 no centro, 8 no norte e 1 no sul), incluindo 7 membros da família do paramédico Walid al-Khalili na Cidade de Gaza e 3 trabalhadores de um veículo de utilidade hídrica em al-Zawayda. Os ataques ocorrem em ritmo quase diário desde a posse do novo primeiro-ministro israelense Gadi Eisenkot, elevando o total acumulado na guerra iniciada em outubro de 2023 para mais de 75.000 mortos — sendo mais de 1.800 após o cessar-fogo (suspensão temporária negociada de combates) mediado pelos EUA em outubro de 2026.",
+            "mechanism": "O plano de paz de Donald Trump está paralisado há 14 meses numa trava de sequenciamento entre as partes: o Hamas aceitou entregar suas armas apenas em troca de uma retirada gradual das forças israelenses, que hoje ocupam mais de 60% de Gaza, mas o governo Eisenkot exige o desarmamento total do grupo antes de qualquer recuo militar. No plano doméstico israelense, embora o novo chanceler Yair Lapid tenha classificado em dezembro a situação dos civis em Gaza como \"tragédia humana\", a diretriz militar mantém ações contra supostos alvos em al-Tuffah, Jabalia e Zawayda (Israel diz ter matado ao menos 24 militantes do Hamas e da Jihad Islâmica recentemente). No terreno, 1,4 milhão de deslocados enfrentam o inverno em tendas: a ONU aponta restrições israelenses a suprimentos e falta de recursos, enquanto Israel afirma já ter liberado mais de 120.000 tendas. Lacuna não informada pelas fontes: o cronograma de novas rodadas de negociação sob o novo gabinete israelense e os nomes dos 24 combatentes citados pelos militares.",
+            "analysis": "",
+            "impact": "Quem ganha margem política imediata é a coalizão de Eisenkot ao demonstrar firmeza militar para destruir o braço armado do Hamas \"por acordo ou pela força\", mantendo pressão máxima antes de ceder território. Quem paga a conta é a população civil de Gaza — exposta ao frio, à destruição de infraestrutura hídrica e à perda de equipes médicas —, além da credibilidade diplomática de Washington como fiador do cessar-fogo de outubro. A barganha oculta está nos mais de 60% do território ocupados por Israel: abrir mão da presença em solo antes do desarmamento elimina a única alavanca física de Jerusalém sobre o Hamas. Em 3 a 6 meses, sem mediação que quebre a trava de sequenciamento, o cessar-fogo tende a permanecer apenas nominal, prolongando a crise humanitária e o desgaste diplomático de Israel e dos EUA.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "connections": [
+          "Fissura operacional em Washington: tanto em Cuba (avaliação vazada da CIA contra a retórica de Trump e canal paralelo de Rubio) quanto no Irã (recuo de ataques iminentes após telefonema do Catar), a Casa Branca exibe retórica maximalista em público enquanto busca válvulas de contenção nos bastidores.",
+          "Pressão simultânea sobre energia e moedas: a manutenção do bloqueio naval ao Irã (Brent a US$ 90,26) coincide com o início do ciclo eleitoral em 45% da economia da UE — cujo euro já perdeu 8% em 2026 —, empurrando investidores para o dólar (R$ 5,71) em dia de queda de 1,53% no S&P 500."
+        ],
+        "memory_radar": [
+          {
+            "title": "Doutrina Monroe Reativada (América Latina)",
+            "rule": "Estratégia de Segurança Nacional dos EUA de 2025 restaurou a Doutrina Monroe de 1823 após 23 tentativas de derrubada de governos na região entre 1949 e 1989",
+            "status": "Captura de Maduro em jan/2026 e bombardeio em Havana em 28/12/2026 mantêm tensão com canal reservado via Rubio"
+          },
+          {
+            "title": "Colapso do Acordo no Estreito de Ormuz",
+            "rule": "Trégua preliminar de junho de 2026 entre EUA e Irã para reabrir Ormuz ruiu em semanas após ataques a navios comerciais e retorno do bloqueio naval americano",
+            "status": "Brent a US$ 90,26; Catar atua desde 31/12 para evitar retomada de grandes combates"
+          },
+          {
+            "title": "Ciclo Eleitoral e Risco Fiscal da UE",
+            "rule": "8 países que somam 45% do PIB do bloco votam entre nov/2026 e 2027 sob crescimento projetado de 1,1% (OCDE) e déficit francês acima de 5% do PIB",
+            "status": "Espanha negocia coalizão PP–Vox; França vota em abril e maio com Le Pen na liderança"
+          },
+          {
+            "title": "Trava de Sequenciamento em Gaza",
+            "rule": "Plano de paz dos EUA está estagnado há 14 meses: Israel ocupa >60% da Faixa e exige desarmamento total antes de recuar; Hamas condiciona entrega de armas à retirada gradual",
+            "status": "Mais de 1.800 mortos desde o cessar-fogo de out/2026; 18 novas vítimas em 01/01/2027"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "Abr–Mai",
+            "event": "Eleição presidencial na França (1º e 2º turnos; Marine Le Pen lidera pesquisas com pauta de cortar repasses à UE e suspender verbas à Ucrânia)"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que o plano de paz dos EUA para Gaza permanece travado há 14 meses mesmo após a posse de Gadi Eisenkot e o cessar-fogo de outubro de 2026?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Considerando que a França tem déficit acima de 5% do PIB, está tecnicamente em recessão e a zona do euro cresce apenas 1,1% na projeção da OCDE, que efeito de 2ª ordem uma vitória de Marine Le Pen em abril–maio provocaria sobre o financiamento à Ucrânia e sobre o euro (já -8% em 2026)?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Cruzando o vazamento da CIA sobre Cuba (drones sem alcance aos EUA) com o telefonema de Rubio ao neto de Raúl Castro e o recuo tático de Trump sobre ataques iminentes ao Irã após mediação do Catar, que limite estratégico de Washington fica exposto e como a combinação Brent a US$ 90,26 + S&P 500 a -1,53% + dólar a R$ 5,71 reflete essa tensão?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "⚡ Edição Diária",
+        "usage": {
+          "input_tokens": 26526,
+          "output_tokens": 12378,
+          "total_tokens": 38904,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2027-01-01T15:11:00.127516-03:00"
+    },
     {
       "id": 125,
       "category": "Brasil",
