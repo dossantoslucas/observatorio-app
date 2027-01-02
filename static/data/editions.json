@@ -1,6 +1,418 @@
 {
-  "updated_at": "2027-01-01T15:11:00.150642-03:00",
+  "updated_at": "2027-01-02T06:19:39.132414-03:00",
   "editions": [
+    {
+      "id": 129,
+      "category": "Geopolitica",
+      "date": "2027-01-02",
+      "mode": "sabado_sintese",
+      "title": "Observatório 🌍 Geopolítica — 02/01/2027",
+      "data": {
+        "subtitle": "🧩 Síntese Semanal & Conexões · 02/01/2027",
+        "priming": [
+          "**Guerra EUA–Israel–Irã & Congresso:** 159 alvos americanos, 500 israelenses, Fordow atacada e retaliação iraniana fecham espaço aéreo de Dubai antes da posse democrata nos EUA",
+          "**EUA × Cuba (Dossiê de Drones):** Inteligência americana expõe programa cubano com UUVs e elo com China, Rússia e Irã, enquanto França e Reino Unido rejeitam ataque em Havana",
+          "**Israel × Gaza (Governo Eisenkot):** 20 mortos em 01/01 mantêm plano dos EUA travado há 14 meses sob ocupação de mais de 60% do enclave e inverno de 1,4 milhão em tendas"
+        ],
+        "panel_columns": [
+          "Foco Geopolítico",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "EUA–Israel × Irã (Golfo)",
+            "159 locais (EUA), ~500 alvos (IDF), MOAB e Fordow",
+            "Retaliação atinge Riade/Bagdá e fecha Dubai às vésperas do Congresso democrata"
+          ],
+          [
+            "EUA × Cuba (Havana)",
+            "30 drones aéreos, 50 navais e UUVs desde 2024",
+            "Inteligência cita eixo China–Irã–Rússia, mas Macron e Burnham rompem com Trump"
+          ],
+          [
+            "Israel × Gaza (Eisenkot)",
+            "20 mortos (01/01), >60% ocupado e 1,4 mi em tendas",
+            "Impasse de desarmamento trava cessar-fogo enquanto IDF abre frente contra Teerã"
+          ],
+          [
+            "Mercados & Brasil",
+            "Brent US$ 90,26 (+0.12%) | S&P 500 7.266 pts (-1.53%)",
+            "Aversão a risco pressiona dólar a R$ 5,71 (+1.03%); Ibovespa em 168.104 pts (+0.43%)"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "EUA e Israel reabrem guerra contra o Irã, atingem Fordow e disparam retaliação no Golfo antes da posse do Congresso democrata",
+            "fact": "Na sexta-feira (01/01, a partir das 22h15 GMT), EUA e Israel retomaram bombardeios em larga escala contra o Irã — guerra iniciada em fevereiro de 2026 que matou Ali Khamenei — após fracasso diplomático sobre o Estreito de Ormuz (rota de 20% do petróleo mundial) e o programa nuclear. Donald Trump publicou em 02/01 mapa com 159 alvos em 27 províncias, incluindo o uso inédito no conflito da bomba GBU-43/B MOAB (maior bomba não nuclear americana), de 9.800 kg, sobre uma ilha iraniana, enquanto cerca de 200 caças israelenses atingiram ~500 alvos na 'Operação Aliança da Verdade'. Um bunker em Mashhad que abrigava o líder supremo Mojtaba Khamenei e o chefe da Guarda Revolucionária, general Ahmad Vehidi, foi bombardeado — Trump estimou chance de 50-50 a 70-30 de morte de ambos —, e a mídia estatal confirmou a morte do ex-negociador nuclear Saeed Jalili e sua família, além de 8 mortos em Mashhad e 4 civis em Bandar Abbas. A instalação nuclear de Fordow foi atingida, levando a AIEA (agência de vigilância nuclear da ONU) a cobrar dados sem resposta de Teerã, que nega risco radioativo. Em resposta, o Irã disparou mísseis e drones contra Israel (108 feridos leves e 67 hospitalizados sob ação do Domo de Ferro), atingiu com drones as embaixadas dos EUA em Bagdá (5 artefatos) e Riade, e mirou bases americanas no Catar (Al-Udeid), Kuwait (Ali Al Salem), Arábia Saudita (King Khalid) e Emirados Árabes Unidos (Al-Minhad), forçando o fechamento parcial do espaço aéreo emiradense e cancelamentos no Aeroporto Internacional de Dubai (1 morto e 2 feridos por destroços). Em 02/01, os chefes da Inteligência Nacional (Jay Clayton) e da CIA (John Ratcliffe) acusaram o Irã de planejar assassinatos contra autoridades dos EUA e acelerar ogivas químicas desde novembro de 2026, enquanto Teerã pediu reunião de emergência do Conselho de Segurança da ONU (órgão decisório máximo de paz global) e os democratas Chuck Schumer e Hakeem Jeffries prometeram cortar verbas militares ofensivas assim que assumirem Câmara e Senado em dois dias.",
+            "mechanism": "Antes dos ataques de 01/01, o conflito operava em impasse de baixa intensidade desde as eleições legislativas americanas de novembro de 2026, nas quais a alta dos combustíveis puniu o Partido Republicano e deu maioria democrata às duas Casas. Com a ofensiva conjunta, Washington e Tel Aviv passaram a mirar simultaneamente a cadeia de comando política e militar iraniana (incluindo vice-presidente, chefe do Parlamento e ministros da Justiça e Interior), plataformas de mísseis e infraestrutura nuclear enterrada. Ficam fora da coalizão ofensiva as bases britânicas na região, restritas por Londres a operações defensivas, e o primeiro-ministro britânico Andy Burnham defendeu alternativa diplomática. No plano doméstico dos EUA, a guinada ocorre na janela de 48 horas antes da posse do novo Congresso: democratas preparam legislação vinculante para cortar financiamento de ações ofensivas contra Irã e Cuba e o deputado Ro Khanna articula pedido de impeachment, mas Trump detém poder de veto e o chefe de gabinete Stephen Miller já enquadra a oposição como defensora de 'rendição'. Lacunas não informadas nas fontes: o paradeiro real de Mojtaba Khamenei e de Ahmad Vehidi permanece sem confirmação independente, a AIEA ainda não obteve acesso técnico ou resposta oficial sobre a integridade estrutural de Fordow, e não há balanço definitivo de vítimas nas embaixadas em Bagdá e Riade nem confirmação de bloqueio físico adicional no Estreito de Ormuz.",
+            "analysis": "",
+            "impact": "Ganha margem tática no curto prazo a ala militar de Washington e o governo israelense de Gadi Eisenkot ao tentar decapitar a cúpula iraniana antes de perder o controle orçamentário do Capitólio, usando a desclassificação de inteligência sobre armas químicas como escudo político contra vetos legislativos. Pagam a conta imediata os hubs logísticos e aéreos do Golfo — com paralisação parcial de check-ins da Emirates e flydubai em Dubai —, os mercados globais (S&P 500 caiu 1.53% para 7.266 pts) e moedas emergentes como o real, com o dólar avançando 1.03% para R$ 5,71 apesar da alta moderada de 0.12% do Brent a US$ 90,26. O incentivo oculto de Trump está em transformar o confronto no Congresso em batalha constitucional que reaqueça sua base conservadora a dois anos do fim do mandato, enquanto o Irã aposta no custo econômico de ataques a aliados árabes para forçar pressão internacional por contenção. Em 3 a 6 meses, caso Teerã cumpra a ameaça de atingir infraestrutura energética regional — à qual Trump prometeu responder com 'obliteração' econômica — ou mantenha o tráfego aéreo e marítimo do Golfo sob risco contínuo, o choque de fretes, seguros e petróleo acima de US$ 90 tende a manter juros americanos restritivos e encarecer importações de diesel e fertilizantes no Brasil.",
+            "source_name": "BBC News / G1",
+            "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Dossiê desclassificado dos EUA liga drones cubanos a China, Rússia e Irã, enquanto França e Reino Unido rejeitam ataque a Havana",
+            "fact": "Em visita guiada à imprensa no complexo militar-industrial Granma, em Havana, na sexta-feira (01/01), o capitão Lázaro Hernández Gómez afirmou que a instalação bombardeada pelos EUA abrigava até 30 drones aéreos e 50 drones navais de uso exclusivamente 'defensivo', declaração reforçada pelo presidente Miguel Díaz-Canel ao classificar a acusação americana de armas ofensivas como 'caluniosa'. Em contraponto, autoridades de inteligência dos EUA desclassificaram carta enviada às comissões do Congresso detalhando que Cuba desenvolve sistemas não tripulados desde 2019, testa e produz UUVs (veículos submarinos não tripulados sem piloto) desde 2024 capazes de adaptação para ataques unidirecionais e acelerou pedidos urgentes de drones no início de 2026 após a captura americana do presidente venezuelano Nicolás Maduro. O documento aponta que Cuba e Nicarágua dependem fortemente da China para tecnologia de drones e recorrem a Rússia e Irã para componentes especializados, treinamento e suporte técnico. Paralelamente, vazamentos à imprensa americana revelaram avaliação interna de inteligência de que armas cubanas não alcançam o território dos EUA, crítica rebatida pela CIA. No campo diplomático, o presidente francês Emmanuel Macron declarou que o bombardeio a Havana violou o direito internacional e o premiê britânico Andy Burnham afirmou que o Reino Unido não viu provas que justifiquem a ação nem pode apoiá-la; Raúl Castro (95 anos) disse que Cuba superará obstáculos, enquanto Trump afirmou esperar a saída da família Castro e manter 'todas as opções' na mesa.",
+            "mechanism": "Antes do ataque de 28/12 e da carta desclassificada agora, o contencioso EUA–Cuba operava via sanções econômicas e contenção diplomática, sem enfrentamento cinético direto desde 1961. A nova doutrina da Casa Branca amplia o critério de ameaça iminente: mesmo sem capacidade de alcance ao território continental americano, Washington passa a tratar plataformas navais e submarinas de curto alcance (UUVs) como risco preventivo a embarcações, interesses e cidadãos americanos na bacia do Caribe caso o regime cubano se sinta ameaçado. Ficam expostos à mesma lógica países vizinhos citados no dossiê, como a Nicarágua, enquanto aliados europeus da Otan (França e Reino Unido) e parlamentares democratas americanos rejeitam o enquadramento jurídico de autodefesa preventiva sem prova pública. Lacunas não informadas nas fontes: a carta americana não identifica qual país específico recebeu os pedidos urgentes de drones cubanos no início de 2026 nem apresenta perícia técnica pública comprovando que os 80 equipamentos do complexo Granma possuíam carga ou alcance ofensivo contra alvos fora da ilha.",
+            "analysis": "",
+            "impact": "Ganha espaço geopolítico imediato Pequim e Moscou na disputa narrativa com a Europa: ao atacar Havana sem endosso de Paris e Londres e sob contestação da própria inteligência americana, Washington amplia a fissura transatlântica justamente quando precisa de apoio aliado na crise do Irã. Pagam a conta Cuba — com infraestrutura militar destruída sob crise energética prévia e ameaça explícita de mudança de regime — e os exportadores e seguradores marítimos do Caribe, sujeitos a maior militarização naval americana na região. A barganha oculta de Trump envolve usar a aliança tecnológica Cuba–China–Irã–Rússia para vincular o dossiê cubano ao pacote de segurança nacional do Irã no Congresso, tentando neutralizar o corte de verbas prometido pelos democratas para 04/01. Em 3 a 6 meses, a ruptura jurídica com França e Reino Unido tende a reduzir a coordenação ocidental em sanções secundárias e operações marítimas, enquanto aproxima ainda mais Havana e Manágua de fornecedores militares chineses, iranianos e russos — elevando o risco de atrito naval no Caribe e de pressões diplomáticas sobre o Brasil nos fóruns interamericanos.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "tag": "MÉDIO-ALTO IMPACTO",
+            "title": "Ataques em Gaza matam 20 no início de 2027 sob impasse de desarmamento e esticam Israel em duas frentes",
+            "fact": "Bombardeios aéreos e de artilharia de Israel mataram 20 palestinos na Faixa de Gaza na virada para 01/01/2027 — 10 na região central, 8 no norte e 2 no sul —, segundo autoridades médicas locais, elevando para mais de 1.800 os mortos desde o cessar-fogo mediado pelos EUA em outubro de 2026 e para mais de 75.000 o total desde outubro de 2023 (quando ataques do Hamas mataram ~1.200 pessoas e fizeram 251 reféns). Entre as vítimas de 01/01 estão sete membros de uma mesma família na Cidade de Gaza (incluindo duas crianças de 5 e 14 anos e uma mulher de 37), o paramédico Walid al-Khalili e três pessoas atingidas em um veículo da empresa municipal de água na área de al-Sawarah. As Forças de Defesa de Israel afirmaram ter mirado mais de cinco militantes — incluindo um atirador ligado ao 7 de outubro — e somar 24 integrantes do Hamas e da Jihad Islâmica mortos desde a posse do novo primeiro-ministro Gadi Eisenkot, há três semanas. O plano de paz dos EUA segue travado há 14 meses: o Hamas aceitou entregar armas em troca de retirada israelense gradual dos mais de 60% de Gaza atualmente ocupados, mas Israel exige desarmamento total antes de qualquer recuo. Enquanto o chanceler israelense Yair Lapid classificou o sofrimento civil como 'tragédia humana', cerca de 1,4 milhão de deslocados enfrentam o inverno em tendas — Israel afirma ter permitido mais de 120.000 barracas, mas a ONU aponta restrições a suprimentos críticos e déficit de financiamento.",
+            "mechanism": "Antes da chegada de Gadi Eisenkot ao cargo há três semanas, a expectativa diplomática era de flexibilização na entrada de ajuda humanitária e avanço de fases no plano americano de cessar-fogo. Na prática, o novo governo manteve ataques diários e a exigência sequencial rígida: o Hamas precisa depor integralmente o arsenal antes de Israel iniciar a evacuação da faixa superior a 60% do território sob controle militar, invertendo a ordem exigida pelo grupo palestino (retirada em fases simultânea ao desarmamento). Fica bloqueada na ponta humanitária a reposição rápida de abrigos e equipamentos pesados para o inverno devido às restrições israelenses de entrada e à escassez de recursos das agências da ONU, expondo 1,4 milhão de pessoas em estruturas improvisadas. Lacunas não informadas nas fontes: não há cronograma ou mediador ativo capaz de destravar a sequência entre retirada territorial e desarmamento, nem detalhamento de quanto da força aérea e da defesa antimísseis israelense alocada em Gaza precisará ser desviado após Eisenkot alertar que a campanha contra o Irã será um 'esforço prolongado'.",
+            "analysis": "",
+            "impact": "Paga o custo imediato a população civil deslocada em Gaza, presa entre ataques recorrentes e restrições logísticas de inverno, enquanto o governo Eisenkot enfrenta paradoxo estratégico: precisa provar firmeza militar contra o Hamas ao eleitorado doméstico ao mesmo tempo em que absorve ondas de mísseis balísticos do Irã sobre Jerusalém e Tel Aviv. O incentivo oculto de Tel Aviv e Washington está em tentar usar o enfraquecimento militar iraniano — principal patrocinador regional — para quebrar a resistência do Hamas na mesa de desarmamento sem ceder os mais de 60% do território ocupados como moeda antecipada. Em 3 a 6 meses, a manutenção simultânea de uma ocupação extensa em Gaza e de uma guerra aérea prolongada contra o Irã tende a tensionar o orçamento de defesa israelense, a disponibilidade de munição interceptora e a relação com o novo Congresso democrata dos EUA, abrindo brecha para condicionamento de ajuda militar americana à abertura de corredores humanitários e negociação política.",
+            "source_name": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "connections": [
+          "Abertura simultânea de conflitos por Trump em Cuba (28/12) e no Irã (01/01) na janela de 48 horas antes da posse do Congresso democrata (04/01) unifica a reação de Chuck Schumer e Hakeem Jeffries para cortar verbas ofensivas em ambos os teatros, convertendo segurança externa em crise orçamentária interna nos EUA.",
+          "O dossiê americano contra Cuba explicita a convergência tecnológica do eixo China–Rússia–Irã–Nicarágua em guerra assimétrica (drones aéreos, navais e UUVs), conectando o Caribe ao Oriente Médio justamente quando França e Reino Unido se recusam a respaldar ataques preventivos sem prova pública.",
+          "O governo israelense de Gadi Eisenkot (3 semanas no cargo) enfrenta guerra em duas frentes interligadas: o impasse do desarmamento em Gaza (>60% ocupados e plano dos EUA parado há 14 meses) coincide com a resposta iraniana de mísseis sobre Jerusalém e Tel Aviv, elevando o desgaste de interceptores e a incerteza sobre energia no Golfo (Brent a US$ 90,26) que já puxa o dólar a R$ 5,71."
+        ],
+        "memory_radar": [
+          {
+            "title": "Transição de Poder no Congresso dos EUA",
+            "rule": "Democratas assumem maioria na Câmara e no Senado após as midterms de nov/2026 com promessa de cortar verbas ofensivas contra Irã e Cuba; Trump mantém poder de veto",
+            "status": "Posse prevista para dois dias após 02/01 (04/01), abrindo disputa constitucional e pedido de impeachment por Ro Khanna"
+          },
+          {
+            "title": "Gargalo Nuclear e Aéreo no Golfo Pérsico",
+            "rule": "Estreito de Ormuz concentra 20% do petróleo mundial e hubs emiradenses operam sob risco de interceptação; ataque a Fordow coloca segurança nuclear sob escrutínio da AIEA",
+            "status": "Espaço aéreo dos EAU parcialmente fechado com cancelamentos em Dubai e AIEA ainda sem resposta oficial de Teerã"
+          },
+          {
+            "title": "Doutrina Preventiva dos EUA no Caribe e Fissura na Otan",
+            "rule": "Washington justifica ataques por redes de drones ligadas a China, Rússia e Irã mesmo sem alcance ao território americano; Paris e Londres exigem prova e base no direito internacional",
+            "status": "Divergência aberta com Macron e premiê britânico Andy Burnham após bombardeio ao complexo Granma em Havana"
+          },
+          {
+            "title": "Impasse Territorial e Humanitário em Gaza",
+            "rule": "Plano dos EUA travado há 14 meses: Israel mantém >60% do enclave ocupados exigindo desarmamento prévio total do Hamas; Hamas exige retirada gradual em troca de armas",
+            "status": "Mais de 75.000 mortos totais (>1.800 após cessar-fogo de out/2026) e 1,4 milhão de deslocados em tendas no inverno"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "02/01",
+            "event": "Coletiva de imprensa prevista de Donald Trump em Mar-a-Lago com cúpula militar sobre evidências desclassificadas do Irã e pedido iraniano de reunião de emergência do Conselho de Segurança da ONU"
+          },
+          {
+            "date": "04/01",
+            "event": "Entrada em função das novas maiorias democratas na Câmara e no Senado dos EUA, com pauta anunciada de legislação vinculante para cortar financiamento ofensivo contra Irã e Cuba"
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que os bombardeios conjuntos de EUA e Israel em 159 locais e ~500 alvos no Irã afetaram imediatamente o tráfego aéreo civil de Dubai e elevaram a pressão sobre o câmbio brasileiro (USD/BRL a R$ 5,71, +1.03%) mesmo sem bloqueio confirmado de infraestrutura petrolífera?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a desclassificação simultânea de relatórios de inteligência sobre ogivas químicas/assassinatos no Irã e sobre UUVs cubanos se conecta ao prazo de 48 horas antes da posse do Congresso democrata nos EUA, e qual o limite prático da legislação prometida por Chuck Schumer e Hakeem Jeffries diante do veto presidencial?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Cruze três efeitos colaterais de 3 a 6 meses: (1) a recusa de Macron e Andy Burnham em endossar o ataque a Havana; (2) a dependência operacional do governo Eisenkot em manter >60% de Gaza ocupados enquanto enfrenta uma guerra 'prolongada' contra o Irã; e (3) a reação do mercado com Brent a US$ 90,26 e S&P 500 a 7.266 pts (-1.53%). Que vulnerabilidade estratégica comum emerge para a política externa americana?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "🧩 Síntese Semanal & Conexões",
+        "usage": {
+          "input_tokens": 20894,
+          "output_tokens": 13371,
+          "total_tokens": 34265,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2027-01-02T06:19:39.101361-03:00"
+    },
+    {
+      "id": 128,
+      "category": "Brasil",
+      "date": "2027-01-02",
+      "mode": "sabado_sintese",
+      "title": "Observatório 🇧🇷 Brasil — 02/01/2027",
+      "data": {
+        "subtitle": "🧩 Síntese Semanal & Conexões · 02/01/2027",
+        "priming": [
+          "**Base aliada no Congresso (2027):** Governo busca coalizão partidária por ministérios sob risco de recessão e pressão sobre penas do STF.",
+          "**Balanço da CCJ do Senado (2026):** Colegiado analisou mais de 280 matérias em 23 reuniões, com promulgação das PECs 18/2025 e 221/2019 e rejeição da PEC 3/2021.",
+          "**Novo calendário de posses (EC 111/2021):** Posse presidencial estreia em 05/01/2027, governadores assumem em 06/01 e Congresso mantém início em 01/02."
+        ],
+        "panel_columns": [
+          "Fato / Medida",
+          "Situação Hoje",
+          "Impacto Prático"
+        ],
+        "panel_rows": [
+          [
+            "Formação da base aliada (Governo e PL)",
+            "Negociação pré-legislatura por ministérios com partidos",
+            "Aprova projetos simples; PECs travam sob corte de gastos e pressão pró-anistia"
+          ],
+          [
+            "Balanço 2026 da CCJ (PECs 18/25, 221/19 e 3/21)",
+            "Mais de 280 matérias analisadas em 23 reuniões",
+            "Novo Ministério da Segurança e fim da 6x1 exigem orçamento; sem blindagem parlamentar"
+          ],
+          [
+            "Calendário de posses (EC 111/2021)",
+            "Em vigor para mandatos de 2027 (05/01, 06/01 e 01/02)",
+            "Cria janela de 27 dias entre posse do Executivo e abertura do Congresso"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "Formação da base aliada será testada por risco de recessão e disputa Congresso–STF",
+            "fact": "Em articulação para a nova legislatura na Câmara e no Senado, o líder do governo na Câmara, deputado Paulo Pimenta (PT-RS), declarou que o Executivo buscará retomar o presidencialismo de coalizão (troca de apoio parlamentar por ministérios) negociando diretamente com direções partidárias, e não com bancadas isoladas. A oposição terá no PL sua maior bancada, representada pela deputada Soraya Santos (PL-RJ), enquanto o cientista político Antônio Augusto Queiroz projeta maioria governista para matérias ordinárias, mas elevado custo de negociação para Propostas de Emenda à Constituição (normas que alteram a Carta Magna).",
+            "mechanism": "Antes, segundo Paulo Pimenta, compromissos ocasionais fragmentavam a base no plenário; agora, partidos que integrarem a coalizão passarão a indicar nomes para ministérios em troca de alinhamento programático estável, diante do risco de recessão e da necessidade de conciliar demandas sociais com contenção de gastos públicos. Na oposição, Soraya Santos delimita quatro pilares do PL (educação, inclusão, segurança e liberdade), com defesa de redução do Estado e eventual apoio pontual em pautas sociais como saúde e alimentação. As fontes não informam quais pastas serão cedidas, quais legendas do centro já fecharam adesão nem o número exato de votos da base projetada.",
+            "analysis": "",
+            "impact": "Partidos fisiológicos ganham poder de barganha sobre o primeiro escalão da Esplanada, enquanto o Executivo paga a conta via diluição da agenda programática e disputa orçamentária em ano de ajuste fiscal. Segundo Queiroz, o ponto de atenção nos próximos 3 a 6 meses é a chantagem institucional: alas mais extremadas tendem a usar votações estratégicas para pressionar governo e Supremo Tribunal Federal caso a Corte não atenue as penas impostas a Jair Bolsonaro e aos condenados pelos atos de 8 de janeiro, elevando o risco de travamento de pautas constitucionais e conservadoras.",
+            "source_name": "Agência Câmara de Notícias",
+            "source_url": "https://www.camara.leg.br/noticias/1333492-formacao-da-base-aliada-sera-decisiva-para-as-votacoes-na-camara-e-no-senado"
+          },
+          {
+            "tag": "BALANÇO INSTITUCIONAL",
+            "title": "CCJ do Senado fecha 2026 com 280 matérias analisadas, duas PECs promulgadas e rejeição da Blindagem",
+            "fact": "Em 23 reuniões realizadas ao longo de 2026, a Comissão de Constituição, Justiça e Cidadania do Senado (CCJ) analisou mais de 280 matérias entre propostas de emenda à Constituição, projetos de lei, projetos de resolução e indicações de autoridade. O balanço consolida a aprovação e posterior promulgação da PEC da Segurança Pública (PEC 18/2025, promulgada em 03/12/2026 com criação de ministério pelo presidente Lula) e da PEC do fim da jornada 6x1 (PEC 221/2019, promulgada em 16/10/2026 junto com aposentadoria de agentes de saúde), além da rejeição da PEC da Blindagem (PEC 3/2021).",
+            "mechanism": "Na CCJ, que realiza o filtro de admissibilidade constitucional (análise prévia de compatibilidade jurídica) antes do plenário, a aprovação das PECs 18/2025 e 221/2019 viabilizou a promulgação das novas regras que passam a balizar trabalho e segurança pública em 2027, ao passo que a derrota da PEC 3/2021 bloqueou a ampliação de barreiras processuais e de foro privilegiado (julgamento direto em tribunais superiores) para congressistas. O áudio oficial e as fontes cruzadas não especificam os placares nominais na comissão, a divisão percentual das 280 proposições por tipo nem o cronograma das leis infraconstitucionais (normas ordinárias abaixo da Constituição) necessárias para operacionalizar o fim da escala 6x1 e o novo ministério.",
+            "analysis": "",
+            "impact": "Trabalhadores beneficiados pela redução da jornada e governos interessados em coordenação federal de segurança ganham marco constitucional, mas setores intensivos em mão de obra e o próprio Tesouro absorvem os custos de adaptação trabalhista e de estruturação ministerial em meio à contenção fiscal de 2027. Como efeito de segunda ordem em 3 a 6 meses, a rejeição da PEC da Blindagem mantém deputados e senadores expostos às investigações vigentes no STF, incentivando parte do Congresso a transferir a pressão corporativa para negociações de base aliada e reformas regimentais ou judiciárias.",
+            "source_name": "Agência Senado",
+            "source_url": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-constituicao-e-justica-analisou-quase-300-materias-em-2026"
+          },
+          {
+            "tag": "REGRA CONSTITUCIONAL",
+            "title": "Estreia da EC 111/2021 separa posses de presidente (05/01), governadores (06/01) e Congresso (01/02)",
+            "fact": "Pela primeira vez desde a redemocratização, o dia 1º de janeiro deixou de marcar a posse do Executivo federal e estadual por força da Emenda Constitucional 111/2021, originada da PEC 125/2011 do ex-deputado Carlos Sampaio (SP). A norma fixa a posse presidencial em 5 de janeiro de 2027 e a dos governadores em 6 de janeiro de 2027, mantendo a posse de deputados federais e senadores em 1º de fevereiro de 2027.",
+            "mechanism": "Antes da EC 111/2021, desde 1º de janeiro de 1995 (quando Fernando Henrique Cardoso sucedeu o padrão transitório de 15 de março de 1990 de Fernando Collor), presidente e governadores assumiam simultaneamente no feriado de Ano Novo, o que restringia a vinda de chefes de Estado estrangeiros e impedia governadores de comparecer à cerimônia em Brasília. Para viabilizar a transição sem questionamentos jurídicos, a emenda aplicou uma regra de transição (norma temporária entre regimes distintos) estendendo excepcionalmente até 5 e 6 de janeiro de 2027 os mandatos dos eleitos em 2022, que já concorreram sob a regra aprovada em 2021. O texto não detalha custos adicionais de transição administrativa nos estados durante os cinco dias extras de mandato.",
+            "analysis": "",
+            "impact": "A diplomacia presidencial e os governadores ganham coordenação protocolar sem conflito de datas, enquanto a União e os estados arcam com cinco a seis dias adicionais de funcionamento das equipes cessantes. Na dinâmica institucional de curto prazo, a separação entre 05/01 (Executivo) e 01/02 (posse da 58ª Legislatura, após recesso parlamentar de 23/12 a 01/02 com comissão representativa de plantão) cria uma janela de 27 dias em que o presidente já detém a caneta executiva e as nomeações ministeriais para fechar a coalizão partidária antes da primeira votação em plenário.",
+            "source_name": "Agência Câmara de Notícias",
+            "source_url": "https://www.camara.leg.br/noticias/1332473-entenda-por-que-a-posse-presidencial-mudou-de-data"
+          }
+        ],
+        "connections": [
+          "O intervalo de 27 dias criado pela EC 111/2021 entre a posse presidencial (05/01) e a posse da 58ª Legislatura (01/02) fornece ao Executivo o tempo operacional para negociar ministérios com os partidos na formação da base aliada antes da reabertura do plenário em 02/02.",
+          "A rejeição da PEC da Blindagem (PEC 3/2021) na CCJ em 2026 mantém parlamentares sujeitos às regras atuais de responsabilização no STF, ampliando o incentivo político para que bancadas opositoras usem a negociação da base aliada para pressionar por atenuação das penas de Jair Bolsonaro e do 8 de janeiro.",
+          "A promulgação das PECs 18/2025 (novo Ministério da Segurança Pública) e 221/2019 (fim da escala 6x1) pela agenda da CCJ gera demandas imediatas de regulamentação e custeio logo na posse de 05/01, colidindo diretamente com o risco de recessão e a exigência de contenção de gastos que limitam o espaço fiscal do governo."
+        ],
+        "memory_radar": [
+          {
+            "title": "Novo calendário de posses (EC 111/2021)",
+            "rule": "Presidente toma posse em 05/01, governadores em 06/01 e deputados/senadores mantêm 01/02 a partir de 2027.",
+            "status": "Em vigor (mandatos de 2022 prorrogados até 05 e 06/01/2027)"
+          },
+          {
+            "title": "Fim da escala 6x1 (PEC 221/2019)",
+            "rule": "Aprovada na CCJ do Senado e promulgada pelo Congresso em 16/10/2026.",
+            "status": "Promulgada; dependente de acomodação setorial em 2027"
+          },
+          {
+            "title": "Emenda da Segurança Pública (PEC 18/2025)",
+            "rule": "Reestrutura competências de segurança e foi acompanhada da criação de ministério próprio em 03/12/2026.",
+            "status": "Promulgada; implementação orçamentária em curso"
+          },
+          {
+            "title": "Rejeição da PEC da Blindagem (PEC 3/2021)",
+            "rule": "CCJ do Senado barrou ampliação de proteções processuais e foro a parlamentares em 2026.",
+            "status": "Rejeitada na CCJ"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "05/01",
+            "event": "Posse do presidente da República conforme a Emenda Constitucional 111/2021 e encerramento do mandato presidencial de transição de 2022."
+          },
+          {
+            "date": "06/01",
+            "event": "Posse dos governadores estaduais conforme a Emenda Constitucional 111/2021."
+          },
+          {
+            "date": "01/02",
+            "event": "Posse dos deputados federais e senadores da 58ª Legislatura e término do período de atuação da comissão representativa do recesso parlamentar."
+          },
+          {
+            "date": "02/02",
+            "event": "Abertura oficial do período legislativo de 2027 no Congresso Nacional."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que a EC 111/2021 fixou as posses em 05/01 para presidente, 06/01 para governadores e 01/02 para o Congresso, e qual mecanismo jurídico evitou contestação sobre os mandatos de 2022?",
+              "hint": ""
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "Como a janela de 27 dias entre a posse presidencial (05/01) e a posse dos parlamentares (01/02) altera o poder de barganha na estratégia de coalizão partidária do governo diante da contenção de gastos e da pressão opositora sobre o STF?",
+              "hint": ""
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "De que maneira o saldo da CCJ em 2026 — combinando a promulgação das PECs 18/2025 e 221/2019 com a rejeição da PEC 3/2021 — agrava simultaneamente a restrição fiscal e o conflito político na formação da maioria para aprovar PECs no 1º semestre de 2027?",
+              "hint": ""
+            }
+          ]
+        },
+        "generated_by": "agentic-hydrogen (gemini-4-hydrogen)",
+        "mode_label": "🧩 Síntese Semanal & Conexões",
+        "usage": {
+          "input_tokens": 10196,
+          "output_tokens": 10713,
+          "total_tokens": 20909,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2027-01-02T06:14:34.460381-03:00"
+    },
+    {
+      "id": 127,
+      "category": "Industria_e_Tecnologia",
+      "date": "2027-01-02",
+      "mode": "sabado_sintese",
+      "title": "Observatório ⚙️ Indústria e Inovação — 02/01/2027",
+      "data": {
+        "subtitle": "🧩 Síntese Semanal & Conexões · 02/01/2027",
+        "priming": [
+          "**Robótica & Mercados de Capitais:** Seis montadoras de sistemas autônomos e defesa estrearam em bolsas norte-americanas via SPACs em 2026 com captações ancoradas em PIPEs para financiar ativos industriais físicos, contornando o vácuo de aportes de risco tradicionais."
+        ],
+        "panel_columns": [
+          "Setor / Ator",
+          "Dado / Marco",
+          "Leitura Prática"
+        ],
+        "panel_rows": [
+          [
+            "Robótica Bípede / Agility",
+            "US$ 365M captados (US$ 201M PIPE + US$ 164M SPAC)",
+            "Financiamento de escala fabril atrelado a contrato comercial de US$ 300M"
+          ],
+          [
+            "Propulsão Crítica / Ursa Major",
+            "Valuation de US$ 1,6 bi antes de aportes",
+            "Listagem pública como requisito de conformidade e auditoria para contratos do Pentágono"
+          ],
+          [
+            "Regulação Financeira / SEC",
+            "Perda de imunidade jurídica sobre projeções futuras",
+            "Obrigatoriedade de premissas auditadas reduz bolhas especulativas de varejo"
+          ]
+        ],
+        "topics": [
+          {
+            "tag": "ALTO IMPACTO",
+            "title": "SPACs ressurgem como via de financiamento fabril para hard tech e robótica autônoma",
+            "fact": "Ao encerramento do exercício de 2026, seis startups de robótica aplicada a defesa, espaço e transporte completaram aberturas de capital por fusão com SPACs (empresas de fachada para aquisição pública) nos Estados Unidos, marcando o maior volume anual dessa estrutura financeira desde 2021, segundo levantamento da PitchBook divulgado em 1º de janeiro de 2027.",
+            "mechanism": "O modelo tradicional de oferta pública inicial (IPO) exige receita média histórica próxima a US$ 800 milhões, patamar inalcançável para fabricantes de hardware em escala inicial como a FORT Robotics, que registrou faturamento de US$ 16 milhões nos últimos doze meses. Diante da relutância do venture capital em financiar máquinas industriais depreciáveis sem margens de software puro, as empresas estruturam a fusão mediante compromissos de PIPE (investimento privado em ações públicas negociadas), que blindam a tesouraria contra resgates em massa de acionistas comuns antes do fechamento do negócio. Paralelamente, o marco regulatório implementado pela SEC (comissão de valores mobiliários dos EUA) extinguiu as proteções judiciais contra processos por projeções financeiras fictícias e impôs declaração explícita de conflitos de interesse aos patrocinadores das cascas listadas.",
+            "analysis": "",
+            "impact": "Ganha o setor de automação avançada e defesa (como a Agility, que levantou US$ 365 milhões combinados para bancar a entrega de um contrato de US$ 300 milhões, e a Ursa Major, avaliada em US$ 1,6 bilhão para atender demandas militares), que obtém moeda societária pública para aquisições sem a longa fila de espera de um IPO tradicional. Perdem acionistas desavisados do varejo caso a curva de adoção operacional atrase, uma vez que a maioria dessas empresas opera com fluxo de caixa negativo. O incentivo oculto para as montadoras é a obtenção de governança corporativa auditada, pré-requisito formal para concorrer a compras estratégicas do Departamento de Defesa. Em três a seis meses, o efeito de segunda ordem será a aceleração de fusões e aquisições (M&A) entre concorrentes de robótica de médio porte usando ações listadas de baixa liquidez como moeda de consolidação fabril.",
+            "source_name": "TechCrunch",
+            "source_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+          }
+        ],
+        "connections": [
+          "A escassez de capital de risco para hardware e as barreiras regulatórias governamentais convergem: enquanto startups de inteligência artificial pura enfrentam depuração de mercado com 42% de projetos descartados antes da escala comercial, a indústria de maquinário autônomo e sistemas de defesa recorre à transparência obrigatória das bolsas para legitimar contratos com agências estatais norte-americanas."
+        ],
+        "memory_radar": [
+          {
+            "title": "Regulamentação de SPACs pela SEC",
+            "rule": "Fim do porto seguro jurídico contra processos civis por projeções irreais e obrigatoriedade de divulgação de conflitos de interesse",
+            "status": "Vigente desde o pós-boom de 2021"
+          },
+          {
+            "title": "Participação Acionária Estatal (FAA/ASI)",
+            "rule": "Warrant de até 10% sem custo direto vinculado a fornecimento de software de controle aéreo de US$ 875 milhões",
+            "status": "Assinado em 31/12/2026"
+          },
+          {
+            "title": "Mortalidade de Software de IA Corporativo",
+            "rule": "Índice de 42% de cancelamento de iniciativas corporativas antes de atingirem o estágio de produção fabril ou comercial (S&P Global)",
+            "status": "Consolidado ao final de 2026"
+          }
+        ],
+        "agenda": [
+          {
+            "date": "04/01",
+            "event": "Descontinuação e desligamento dos servidores das ferramentas Anything App Builder e Skydive Agent."
+          },
+          {
+            "date": "15/01",
+            "event": "Encerramento definitivo das operações da Mem, startup investida pelo OpenAI Startup Fund."
+          },
+          {
+            "date": "30/01",
+            "event": "Aposentadoria programada da interface legada ChatGPT Classic pela OpenAI."
+          },
+          {
+            "date": "09/02",
+            "event": "Sessão de depoimentos dos executivos-chefes das principais desenvolvedoras de IA no Comitê de Energia e Comércio dos EUA."
+          }
+        ],
+        "inference_lab": {
+          "stage_note": "Estágio 2 — Cadeia de 2ª Ordem e Efeitos Colaterais",
+          "questions": [
+            {
+              "level": "facil",
+              "label": "🟢 Nível 1 — Direto (Mecanismo e 1ª Ordem)",
+              "question": "Por que montadoras de robótica com receitas incipientes, na faixa de dezenas de milhões de dólares, optam por fusões com SPACs em vez de realizarem um IPO tradicional em Wall Street?",
+              "hint": "Compare o patamar médio de faturamento exigido pelos bancos de investimento para o processo de roadshow com o capital mínimo necessário para financiar maquinário fabril."
+            },
+            {
+              "level": "medio",
+              "label": "🟡 Nível 2 — Analítico (2ª Ordem / Ponto Cego)",
+              "question": "De que maneira a substituição da captação pública ampla por investimentos ancorados em PIPE altera a estrutura de governança e proteção de liquidez das startups de robótica durante a transição para a bolsa?",
+              "hint": "Avalie o papel dos investidores institucionais que entram via colocação privada frente à possibilidade de resgate de cotas por investidores da carcaça do SPAC antes do fechamento."
+            },
+            {
+              "level": "dificil",
+              "label": "🔴 Nível 3 — Estratégico (Cruzamento Sistêmico)",
+              "question": "Como a imposição de regras mais rígidas pela SEC contra projeções hiperbólicas, combinada à demanda do Departamento de Defesa (DoD) por transparência em fornecedores, força uma reorientação do perfil financeiro das fabricantes de sistemas autônomos em 2027?",
+              "hint": "Conecte a perda de imunidade processual contra dados fictícios com a necessidade de auditoria contábil exigida para assegurar contratos de compras públicas governamentais."
+            }
+          ]
+        },
+        "generated_by": "agentic (gemini-3.8-flash)",
+        "mode_label": "🧩 Síntese Semanal & Conexões",
+        "usage": {
+          "input_tokens": 19069,
+          "output_tokens": 4047,
+          "total_tokens": 23116,
+          "cost_usd": 0.0,
+          "cost_brl": 0.0,
+          "tier": "free"
+        }
+      },
+      "created_at": "2027-01-02T06:09:30.889699-03:00"
+    },
     {
       "id": 126,
       "category": "Geopolitica",

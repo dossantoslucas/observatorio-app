@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:11:00.150642-03:00",
+  "updated_at": "2027-01-02T06:19:39.132414-03:00",
   "flashcards": [
     {
       "id": 151,
@@ -4138,6 +4138,138 @@
       "hint": "Vigente via lei sancionada com ameaça de retaliação em terras raras",
       "interval_days": 1,
       "next_review": "2027-01-01",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 402,
+      "category": "Geopolitica",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Impasse Territorial e Humanitário em Gaza?",
+      "back": "Plano dos EUA travado há 14 meses: Israel mantém >60% do enclave ocupados exigindo desarmamento prévio total do Hamas; Hamas exige retirada gradual em troca de armas — Status: Mais de 75.000 mortos totais (>1.800 após cessar-fogo de out/2026) e 1,4 milhão de deslocados em tendas no inverno",
+      "hint": "Mais de 75.000 mortos totais (>1.800 após cessar-fogo de out/2026) e 1,4 milhão de deslocados em tendas no inverno",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 401,
+      "category": "Geopolitica",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Doutrina Preventiva dos EUA no Caribe e Fissura na Otan?",
+      "back": "Washington justifica ataques por redes de drones ligadas a China, Rússia e Irã mesmo sem alcance ao território americano; Paris e Londres exigem prova e base no direito internacional — Status: Divergência aberta com Macron e premiê britânico Andy Burnham após bombardeio ao complexo Granma em Havana",
+      "hint": "Divergência aberta com Macron e premiê britânico Andy Burnham após bombardeio ao complexo Granma em Havana",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 400,
+      "category": "Geopolitica",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Gargalo Nuclear e Aéreo no Golfo Pérsico?",
+      "back": "Estreito de Ormuz concentra 20% do petróleo mundial e hubs emiradenses operam sob risco de interceptação; ataque a Fordow coloca segurança nuclear sob escrutínio da AIEA — Status: Espaço aéreo dos EAU parcialmente fechado com cancelamentos em Dubai e AIEA ainda sem resposta oficial de Teerã",
+      "hint": "Espaço aéreo dos EAU parcialmente fechado com cancelamentos em Dubai e AIEA ainda sem resposta oficial de Teerã",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 399,
+      "category": "Geopolitica",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Transição de Poder no Congresso dos EUA?",
+      "back": "Democratas assumem maioria na Câmara e no Senado após as midterms de nov/2026 com promessa de cortar verbas ofensivas contra Irã e Cuba; Trump mantém poder de veto — Status: Posse prevista para dois dias após 02/01 (04/01), abrindo disputa constitucional e pedido de impeachment por Ro Khanna",
+      "hint": "Posse prevista para dois dias após 02/01 (04/01), abrindo disputa constitucional e pedido de impeachment por Ro Khanna",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 398,
+      "category": "Brasil",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Rejeição da PEC da Blindagem (PEC 3/2021)?",
+      "back": "CCJ do Senado barrou ampliação de proteções processuais e foro a parlamentares em 2026. — Status: Rejeitada na CCJ",
+      "hint": "Rejeitada na CCJ",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 397,
+      "category": "Brasil",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Emenda da Segurança Pública (PEC 18/2025)?",
+      "back": "Reestrutura competências de segurança e foi acompanhada da criação de ministério próprio em 03/12/2026. — Status: Promulgada; implementação orçamentária em curso",
+      "hint": "Promulgada; implementação orçamentária em curso",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 396,
+      "category": "Brasil",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Fim da escala 6x1 (PEC 221/2019)?",
+      "back": "Aprovada na CCJ do Senado e promulgada pelo Congresso em 16/10/2026. — Status: Promulgada; dependente de acomodação setorial em 2027",
+      "hint": "Promulgada; dependente de acomodação setorial em 2027",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 395,
+      "category": "Brasil",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Novo calendário de posses (EC 111/2021)?",
+      "back": "Presidente toma posse em 05/01, governadores em 06/01 e deputados/senadores mantêm 01/02 a partir de 2027. — Status: Em vigor (mandatos de 2022 prorrogados até 05 e 06/01/2027)",
+      "hint": "Em vigor (mandatos de 2022 prorrogados até 05 e 06/01/2027)",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 394,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Mortalidade de Software de IA Corporativo?",
+      "back": "Índice de 42% de cancelamento de iniciativas corporativas antes de atingirem o estágio de produção fabril ou comercial (S&P Global) — Status: Consolidado ao final de 2026",
+      "hint": "Consolidado ao final de 2026",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 393,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Participação Acionária Estatal (FAA/ASI)?",
+      "back": "Warrant de até 10% sem custo direto vinculado a fornecimento de software de controle aéreo de US$ 875 milhões — Status: Assinado em 31/12/2026",
+      "hint": "Assinado em 31/12/2026",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
+      "review_count": 0,
+      "last_result": "new"
+    },
+    {
+      "id": 392,
+      "category": "Industria_e_Tecnologia",
+      "ref_date": "2027-01-02",
+      "front": "O que você precisa lembrar sobre: Regulamentação de SPACs pela SEC?",
+      "back": "Fim do porto seguro jurídico contra processos civis por projeções irreais e obrigatoriedade de divulgação de conflitos de interesse — Status: Vigente desde o pós-boom de 2021",
+      "hint": "Vigente desde o pós-boom de 2021",
+      "interval_days": 1,
+      "next_review": "2027-01-02",
       "review_count": 0,
       "last_result": "new"
     }
